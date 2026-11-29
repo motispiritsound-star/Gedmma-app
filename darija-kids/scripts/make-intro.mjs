@@ -929,11 +929,15 @@ const FILMS = {
     shots: ['leren', 'schrijven', 'geschiedenis'],
     shapes: 'verhaal,vierkant',
   },
+  ontdekken: {
+    shots: ['schrijven', 'geschiedenis', 'spreken'],
+    shapes: 'vierkant,verhaal',
+  },
 }
 
 const film = arg('film', 'intro')
 if (!FILMS[film]) {
-  console.error(`\nOnbekende film: ${film}. Er zijn er twee: intro, bonus.\n`)
+  console.error(`\nOnbekende film: ${film}. Er zijn er ${Object.keys(FILMS).length}: ${Object.keys(FILMS).join(', ')}.\n`)
   process.exit(1)
 }
 const shapes = arg('shape', FILMS[film].shapes).split(',')

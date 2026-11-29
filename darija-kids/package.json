@@ -39,6 +39,7 @@
     "verzamelfilm": "node scripts/make-intro.mjs --film verzamelen",
     "leerpadfilm": "node scripts/make-intro.mjs --film leerpad",
     "alvastfilm": "node scripts/make-intro.mjs --film alvast",
+    "ontdekfilm": "node scripts/make-intro.mjs --film ontdekken",
     "feedbackcheck": "node scripts/feedbackcheck.mjs",
     "historycheck": "node scripts/historycheck.mjs",
     "lettercheck": "node scripts/lettercheck.mjs",

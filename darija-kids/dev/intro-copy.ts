@@ -20,6 +20,7 @@ import type { Lang } from '../src/i18n/languages'
 /** Welke film. Zie FILMS in intro.ts. */
 export type FilmId = 'intro' | 'bonus' | 'spelen' | 'weetje'
   | 'alfabet' | 'route' | 'onthouden' | 'verzamelen' | 'leerpad' | 'alvast'
+  | 'ontdekken'
 
 export interface Copy {
   /** Under the title, in the opening card. */
@@ -556,8 +557,78 @@ const ALVAST: Record<string, Copy> = Object.fromEntries(
   }]),
 )
 
+/**
+ * De tiende: de drie dingen die een schermafdruk niet kan laten zien.
+ *
+ * Schrijven met je vinger, de geschiedeniskaart die zichzelf tekent, en
+ * jezelf opnemen en terugluisteren. Alle drie zijn ze beweging of geluid --
+ * precies waarom ze op de winkelbladzijde onzichtbaar blijven, waar alleen
+ * stilstaande beelden staan.
+ *
+ * `bonus` laat de eerste en de derde al zien. Het verschil is de kaart in het
+ * midden, en de lengte: daar twee schermen van bijna vijf seconden, hier drie
+ * van ruim vier. Deze is gemaakt om op Facebook te delen, dus staat het adres
+ * van de site op de slotkaart -- net als bij `alvast`.
+ */
+const ONTDEK_T: Record<string, Pick<Copy, 'sub' | 'lines'>> = {
+  nl: {
+    sub: 'Drie dingen die een schermafdruk niet laat zien',
+    lines: [
+      'De letter schrijf je zelf,\nmet je vinger, van rechts naar links.',
+      'En na elke toets een kaart\ndie zichzelf tekent.',
+      'Spreek het woord in\nen hoor jezelf terug.',
+    ],
+  },
+  fr: {
+    sub: 'Trois choses qu\u2019une capture d\u2019\u00e9cran ne montre pas',
+    lines: [
+      'La lettre, tu l\u2019\u00e9cris toi-m\u00eame,\nau doigt, de droite \u00e0 gauche.',
+      'Et apr\u00e8s chaque test, une carte\nqui se dessine toute seule.',
+      'Enregistre le mot\net \u00e9coute-toi.',
+    ],
+  },
+  de: {
+    sub: 'Drei Dinge, die ein Screenshot nicht zeigt',
+    lines: [
+      'Den Buchstaben schreibst du selbst,\nmit dem Finger, von rechts nach links.',
+      'Und nach jedem Test eine Karte,\ndie sich selbst zeichnet.',
+      'Sprich das Wort ein\nund h\u00f6r dich selbst.',
+    ],
+  },
+  es: {
+    sub: 'Tres cosas que una captura no ense\u00f1a',
+    lines: [
+      'La letra la escribes t\u00fa,\ncon el dedo, de derecha a izquierda.',
+      'Y tras cada prueba, una l\u00e1mina\nque se dibuja sola.',
+      'Graba la palabra\ny escúchate.',
+    ],
+  },
+  it: {
+    sub: 'Tre cose che uno screenshot non mostra',
+    lines: [
+      'La lettera la scrivi tu,\ncon il dito, da destra a sinistra.',
+      'E dopo ogni test una carta\nche si disegna da sola.',
+      'Registra la parola\ne riascoltati.',
+    ],
+  },
+  en: {
+    sub: 'Three things a screenshot cannot show',
+    lines: [
+      'You write the letter yourself,\nwith your finger, right to left.',
+      'And after every test, a card\nthat draws itself.',
+      'Record the word\nand hear yourself back.',
+    ],
+  },
+}
+
+const ONTDEK: Record<string, Copy> = Object.fromEntries(
+  Object.entries(INTRO).map(([taal, c]) => [taal, {
+    ...c, ...(ONTDEK_T[taal] ?? ONTDEK_T.nl!), waar: 'darijaforkids.eu',
+  }]),
+)
+
 export const COPY: Record<FilmId, Record<string, Copy>> = {
   intro: INTRO, bonus: BONUS, spelen: SPEL, weetje: WEET,
   alfabet: ALFA, route: ROUTE, onthouden: ONTHOUD, verzamelen: VERZAMEL,
-  leerpad: LEERPAD, alvast: ALVAST,
+  leerpad: LEERPAD, alvast: ALVAST, ontdekken: ONTDEK,
 }

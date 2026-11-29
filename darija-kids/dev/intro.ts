@@ -129,6 +129,23 @@ const FILMS: Record<FilmId, Film> = {
     shots: ['leren', 'schrijven', 'geschiedenis'],
     titel: 2.4, hold: 4.2, slot: 3.6, deunen: [2, 1, 3],
   },
+  /*
+   * De tiende: schrijven, de geschiedeniskaart en jezelf opnemen.
+   *
+   * Drie schermen in plaats van twee, en daarom dezelfde maat als `alvast`:
+   * iets korter per scherm, zodat het geheel onder de twintig seconden
+   * blijft. Dat is waar een Facebookbezoeker afhaakt.
+   *
+   * Deunen 1, 0 en 4: de woestijn onder het schrijven -- lang en rustig,
+   * want daar wordt een letter getrokken -- de souq onder de kaart, en het
+   * feest onder de opname. Die laatste is de hoogste en snelste van de vijf
+   * en werd door geen enkele film gebruikt; deze eindigt er dus op een klank
+   * die nergens anders staat.
+   */
+  ontdekken: {
+    shots: ['schrijven', 'geschiedenis', 'spreken'],
+    titel: 2.4, hold: 4.2, slot: 3.6, deunen: [1, 0, 4],
+  },
   leerpad: {
     shots: Array.from(PAD, () => 'leerpad' as const),
     vast: Array.from(PAD, (_, i) => i),
