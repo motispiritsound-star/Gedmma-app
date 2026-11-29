@@ -98,6 +98,7 @@ export const PROVIDER_TOKEN = ''
 export const KANALEN = {
   'fb-nl': { source: 'facebook', medium: 'groep', waar: 'Nederlandstalige Facebook-groepen' },
   'fb-fr': { source: 'facebook', medium: 'groep', waar: 'Franstalige Facebook-groepen' },
+  'fb-de': { source: 'facebook', medium: 'groep', waar: 'Duitstalige Facebook-groepen' },
   whatsapp: { source: 'whatsapp', medium: 'kanaal', waar: 'het WhatsApp-kanaal en familiegroepen' },
   instagram: { source: 'instagram', medium: 'bio', waar: 'het linkveld in de Instagram-bio' },
   tiktok: { source: 'tiktok', medium: 'bio', waar: 'het linkveld in de TikTok-bio' },
