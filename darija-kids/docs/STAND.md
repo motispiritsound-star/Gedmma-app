@@ -11,10 +11,11 @@ In deze volgorde, en de eerste maakt de rest pas mogelijk. De stappen zelf
 staan verderop uitgeschreven, met de commando's erbij — dit is alleen de
 volgorde, zodat je er niet naar hoeft te zoeken.
 
-1. **De Developer Program License Agreement accepteren** (stap 1). Die gele
-   balk in App Store Connect houdt twee dingen tegen: het insturen van 1.6 en
-   de aanmelding voor het Small Business Program. Eén handtekening, twee
-   sloten open.
+1. **De Paid Applications Schedule accepteren** (stap 1), in App Store Connect
+   onder **Business**. De Developer Program License Agreement is op
+   30 november getekend; daarmee kwam de tweede pas tevoorschijn. Die houdt
+   nog steeds twee dingen tegen: het insturen van 1.6 en de aanmelding voor
+   het Small Business Program.
 2. **Aanmelden voor het Small Business Program** (stap 13), meteen daarna. De
    verlaagde commissie gaat pas in vijftien dagen na het einde van de fiscale
    maand waarin de aanmelding is goedgekeurd — elke dag wachten is een dag
@@ -86,9 +87,25 @@ stap erna beweert. **De versie die hiermee naar de winkels gaat is 1.6 — bij
 Apple build 12, bij Play versiecode 11.** 1.5 staat sinds 24 oktober live en is
 klaar; de releasetekst voor 1.6 staat in `store/wat-is-nieuw-1.6.md`.
 
-**1. De Apple Developer Program License Agreement accepteren.**
-In App Store Connect, op de hoofdpagina. Zolang die niet geaccepteerd is kan er
-niets ingediend worden. Dit blokkeert alles hieronder.
+**1. De twee Apple-overeenkomsten accepteren — en het zijn er twee.**
+
+| | Waar | Stand |
+|---|---|---|
+| Apple Developer Program License Agreement | `developer.apple.com/account` | **gedaan, 30 november** |
+| Paid Applications Schedule (Schedule 2) | App Store Connect → **Business** | **open** |
+
+Dat de tweede er is, bleek pas toen de eerste getekend was: de gele balk op de
+Apps-pagina verandert dan van tekst. Hij zegt nu dat de Paid Applications
+Schedule geaccepteerd moet worden *in the Business module*, en dat de
+Developer Program License Agreement daarvoor al geaccepteerd moest zijn — dus
+ze zijn ketting, geen keuze.
+
+Zolang Schedule 2 open staat kun je geen versie indienen, geen in-app aankoop
+maken, en je niet aanmelden voor het Small Business Program: Apple eist voor
+die aanmelding letterlijk de laatste Paid Apps-overeenkomst. Dit blokkeert dus
+nog steeds alles hieronder, alleen staat de knop nu ergens anders.
+
+De rol die het mag doen is *Legal* (de accounthouder), en dat ben jij.
 
 **2. De proefperiodes uitzetten.**
 
