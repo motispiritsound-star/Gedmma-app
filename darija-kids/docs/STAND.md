@@ -5,6 +5,30 @@ staat bij de download — maar 1.6 is nog niet ingestuurd, en de eerste
 opzeggingen zijn er. Dit bestand is het antwoord op "wat moet er nog" zonder
 dat je drie andere bestanden hoeft te lezen.
 
+## Als je deze week achter de laptop zit
+
+In deze volgorde, en de eerste maakt de rest pas mogelijk. De stappen zelf
+staan verderop uitgeschreven, met de commando's erbij — dit is alleen de
+volgorde, zodat je er niet naar hoeft te zoeken.
+
+1. **De Developer Program License Agreement accepteren** (stap 1). Die gele
+   balk in App Store Connect houdt twee dingen tegen: het insturen van 1.6 en
+   de aanmelding voor het Small Business Program. Eén handtekening, twee
+   sloten open.
+2. **Aanmelden voor het Small Business Program** (stap 13), meteen daarna. De
+   verlaagde commissie gaat pas in vijftien dagen na het einde van de fiscale
+   maand waarin de aanmelding is goedgekeurd — elke dag wachten is een dag
+   waarop je 30% betaalt in plaats van 15%.
+3. **De proefaanbiedingen uitzetten** (stap 2), vier stuks, twee per winkel.
+4. **1.6 bouwen en insturen** (stap 5 tot en met 9). Pas als die is uitgerold
+   landt een nieuwe gebruiker op de betaalmuur in plaats van op acht gratis
+   lessen.
+5. **Dan pas de campagne** (stap 11), met `npm run aftellen` voor het getal en
+   de film uit `store/lancering/ontdekfilm.md`.
+
+Wat er gebeurt als je 4 en 5 omdraait, staat in de meting van 30 november: de
+trechter waar het verkeer dan in valt haalt 2,4%.
+
 ## 23 november: het gratis deel eruit, de betaalmuur bij de download
 
 Besloten, en ingrijpender dan de proefperiode: **er zijn geen gratis lessen
