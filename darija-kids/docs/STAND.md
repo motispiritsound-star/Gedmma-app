@@ -1,7 +1,8 @@
 # Waar staan we
 
-Bijgewerkt op 24 november 2026: het gratis deel is eruit en de betaalmuur
-staat bij de download; de eerste Apple-afrekening is binnen. Dit bestand is het antwoord op "wat moet er nog" zonder
+Bijgewerkt op 30 november 2026: het gratis deel is eruit en de betaalmuur
+staat bij de download — maar 1.6 is nog niet ingestuurd, en de eerste
+opzeggingen zijn er. Dit bestand is het antwoord op "wat moet er nog" zonder
 dat je drie andere bestanden hoeft te lezen.
 
 ## 23 november: het gratis deel eruit, de betaalmuur bij de download
@@ -507,6 +508,70 @@ zijn dat 23 abonnementen — bij de staande prijs ongeveer € 800 netto, en bij
 betaalmuur bij de download is bedoeld om dat percentage omhoog te krijgen;
 blijft het rond 2,3%, dan is het volume en niet de conversie dat het werk
 moet doen.
+
+## 30 november: zes dagen verder, nul verkopen, drie opzeggingen
+
+Afgelezen uit App Store Connect → Analytics → Overview, stand 28 november.
+Naast de nulmeting van 22 november hieronder.
+
+| | 22 nov | 28 nov | |
+|---|---|---|---|
+| Eerste downloads | 216 | **233** | +17 |
+| Opnieuw gedownload | 8 | 9 | |
+| Vertoningen | 2,52K | 2,79K | |
+| Bezoek aan de productpagina | 344 | 367 | |
+| Updates | 83 | **83** | geen |
+| Opbrengst | $162 | **$162** | **geen** |
+| In-app aankopen | 16 | **16** | **geen** |
+| Actieve plannen | 6 | **4** | −2 |
+| Betaalde plannen | 5 | **4** | −1 |
+| Maandelijks terugkerende omzet | $8 | $8 | |
+| *Day 7 download to paid* | 2,43% | 2,68% | |
+| *Day 35 download to paid* | 3,13% | 3,73% | |
+
+**Lees de deltas met één voorbehoud.** Apple's abonnementsblok rekent over een
+voortschrijdend venster van dertien weken — dat staat in hun eigen
+documentatie, en het klopt met de getallen op het scherm: *net paid plans* 4 is
+precies *plan starts* 1 plus *conversion to paid* 6 min *churned* 3. Of de
+acquisitietegels hetzelfde venster gebruiken staat er niet bij. Een stijging is
+dus zeker een stijging, maar een plus van 17 kan netto zijn.
+
+### Het getal dat niet bewoog
+
+**Zestien in-app aankopen, allebei de keren. $162, allebei de keren.** Wat het
+venster ook is: er is in zes dagen geen aankoop bijgekomen, terwijl er wel
+zeventien downloads bij kwamen. Bij de conversie van 2,68% hoort op zeventien
+downloads ongeveer een halve aankoop, dus statistisch is nul geen schok — maar
+het is ook geen ruis die de andere kant op had kunnen vallen.
+
+### En het getal dat de verkeerde kant op bewoog
+
+**Betaalde plannen van 5 naar 4, actieve van 6 naar 4.** In het venster van
+dertien weken staan 7 aanwinsten (1 start, 6 omzettingen) tegen **3
+opzeggingen**. Dat is ruim veertig procent van alles wat ooit is afgesloten.
+
+Dat is nieuw in dit bestand. Alle aandacht ging tot nu toe naar de trechter
+vóór de aankoop — het gratis deel, de betaalmuur, de winkelbladzijde — en op
+deze schaal is wat er ná de aankoop gebeurt even groot. Vier betalende klanten
+houden en drie verliezen is hetzelfde bedrag als drie nieuwe winnen, en het
+tweede kost een campagne.
+
+Niet overhaasten: drie opzeggingen op zeven is een getal uit een emmer met
+zeven ballen. Maar het hoort vanaf nu bij elke meting, en als het bij de
+volgende aflezing opnieuw rond de veertig procent staat, is het geen toeval
+meer.
+
+### Wat dit betekent voor de volgorde
+
+**1.6 staat nog niet in de winkel.** De betaalmuur bij de download — het hele
+besluit van 23 november — is gebouwd, getest en nooit ingestuurd. Alles wat de
+campagne binnenbrengt landt dus op 1.5, met acht gratis lessen, in precies de
+trechter waarvan op 22 november is vastgesteld dat hij 2,4% haalt.
+
+De keten staat hierboven als punt 1 tot en met 10, maar hij heeft één schakel
+die alles tegenhoudt: **de bijgewerkte Developer Program License Agreement**.
+Die blokkeert het insturen van 1.6 én de aanmelding voor het Small Business
+Program. Een handtekening die twee dingen vrijgeeft, en beide dingen zijn geld.
 
 ## 24 november: het eerste geld, en waar het per winkel staat
 
