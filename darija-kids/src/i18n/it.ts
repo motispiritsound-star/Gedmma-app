@@ -913,7 +913,7 @@ export const it: Strings = {
     alleenInApp: (prijs, jaar, winkel) =>
       `L’abbonamento si sottoscrive nell’app presa ${winkel} (${prijs} ${jaar ? 'all’anno' : 'al mese'}). Su questo sito le prime unità restano gratis.`,
     /** Als de app wél in een winkel staat maar die niet opstart. */
-    winkelWeg: 'Lo store non è raggiungibile in questo momento, quindi l’abbonamento non si può sottoscrivere. Riprova più tardi; le prime unità restano aperte.',
+    winkelWeg: 'Lo store non è raggiungibile in questo momento, quindi l’abbonamento non si può sottoscrivere. Riprova più tardi; finché non funziona non viene addebitato nulla. Se avevi già un abbonamento, usa «Ripristina acquisto».',
     bezig: 'Un attimo…',
     alOpen: 'Il tuo abbonamento è attivo. È tutto aperto — shukran!',
     mislukt: (fout) => `Qualcosa è andato storto: ${fout}`,

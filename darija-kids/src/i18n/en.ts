@@ -913,7 +913,7 @@ export const en: Strings = {
     alleenInApp: (prijs, jaar, winkel) =>
       `Subscribing happens in the app from ${winkel} (${prijs} ${jaar ? 'a year' : 'a month'}). On this website the first units stay free.`,
     /** Als de app wél in een winkel staat maar die niet opstart. */
-    winkelWeg: 'The store cannot be reached right now, so the subscription cannot be taken out. Try again later; the first units stay open.',
+    winkelWeg: 'The store cannot be reached right now, so the subscription cannot be taken out. Try again later; nothing is charged while this does not work. If you already had a subscription, use “Restore purchase”.',
     bezig: 'One moment…',
     alOpen: 'Your subscription is running. Everything is open — shukran!',
     mislukt: (fout) => `Something went wrong: ${fout}`,

@@ -915,7 +915,7 @@ export const de: Strings = {
     alleenInApp: (prijs, jaar, winkel) =>
       `Abgeschlossen wird das Abo in der App aus ${winkel} (${prijs} ${jaar ? 'pro Jahr' : 'pro Monat'}). Auf dieser Website bleiben die ersten Einheiten kostenlos.`,
     /** Als de app wél in een winkel staat maar die niet opstart. */
-    winkelWeg: 'Der Store ist im Moment nicht erreichbar, also lässt sich das Abo gerade nicht abschließen. Versuch es später noch einmal; die ersten Einheiten bleiben offen.',
+    winkelWeg: 'Der Store ist im Moment nicht erreichbar, also lässt sich das Abo gerade nicht abschließen. Versuch es später noch einmal; solange das nicht klappt, wird nichts abgebucht. Hattest du schon ein Abo, nimm „Kauf wiederherstellen“.',
     bezig: 'Einen Moment…',
     alOpen: 'Dein Abo läuft. Alles ist offen — shukran!',
     mislukt: (fout) => `Da ist etwas schiefgegangen: ${fout}`,

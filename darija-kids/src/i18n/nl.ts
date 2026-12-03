@@ -1020,7 +1020,7 @@ export const nl = {
     alleenInApp: (prijs: string, jaar: boolean, winkel: string): string =>
       `Een abonnement afsluiten kan in de app uit ${winkel} (${prijs} ${jaar ? 'per jaar' : 'per maand'}). Op deze website blijven de eerste units gewoon gratis.`,
     /** Als de app wél in een winkel staat maar die niet opstart. */
-    winkelWeg: 'De winkel is nu niet te bereiken, dus afsluiten lukt even niet. Probeer het straks nog eens; de eerste units blijven gewoon open.',
+    winkelWeg: 'De winkel is nu niet te bereiken, dus afsluiten lukt even niet. Probeer het straks nog eens; er wordt niets afgeschreven zolang dit niet lukt. Had je al een abonnement, gebruik dan "Aankoop terugzetten".',
     bezig: 'Bezig…',
     alOpen: 'Je abonnement loopt. Alles staat open — shukran!',
     mislukt: (fout: string): string => `Er ging iets mis: ${fout}`,

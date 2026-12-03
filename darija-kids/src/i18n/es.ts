@@ -913,7 +913,7 @@ export const es: Strings = {
     alleenInApp: (prijs, jaar, winkel) =>
       `La suscripción se contrata en la aplicación de ${winkel} (${prijs} ${jaar ? 'al año' : 'al mes'}). En esta web las primeras unidades siguen siendo gratis.`,
     /** Als de app wél in een winkel staat maar die niet opstart. */
-    winkelWeg: 'La tienda no está disponible ahora mismo, así que la suscripción no se puede contratar. Prueba más tarde; las primeras unidades siguen abiertas.',
+    winkelWeg: 'La tienda no está disponible ahora mismo, así que la suscripción no se puede contratar. Prueba más tarde; no se cobra nada mientras esto no funcione. Si ya tenías una suscripción, usa «Restaurar compra».',
     bezig: 'Un momento…',
     alOpen: 'Tu suscripción está activa. Todo está abierto: ¡shukran!',
     mislukt: (fout) => `Algo ha salido mal: ${fout}`,

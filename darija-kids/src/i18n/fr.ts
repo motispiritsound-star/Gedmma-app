@@ -915,7 +915,7 @@ export const fr: Strings = {
     alleenInApp: (prijs, jaar, winkel) =>
       `L'abonnement se souscrit dans l'application de ${winkel} (${prijs} ${jaar ? 'par an' : 'par mois'}). Sur ce site, les premières unités restent gratuites.`,
     /** Als de app wél in een winkel staat maar die niet opstart. */
-    winkelWeg: 'La boutique est momentanément injoignable, donc l’abonnement ne peut pas être souscrit. Réessaie plus tard ; les premières unités restent ouvertes.',
+    winkelWeg: 'La boutique est momentanément injoignable, donc l’abonnement ne peut pas être souscrit. Réessaie plus tard ; rien n’est facturé tant que cela ne fonctionne pas. Si tu avais déjà un abonnement, utilise « Restaurer l’achat ».',
     bezig: 'En cours…',
     alOpen: 'Ton abonnement est actif. Tout est ouvert — shukran !',
     mislukt: (fout) => `Quelque chose s'est mal passé : ${fout}`,
