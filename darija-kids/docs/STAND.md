@@ -661,6 +661,14 @@ Drie redenen, en de derde is de sterkste:
    aankoopvenster dat nog een proef toont, een herstelknop die hapert — dan
    raakt het tientallen mensen en geen honderden. Dat soort fouten lees je in
    recensies, niet in een conversiecijfer.
+4. **En er is geen Mac voor nodig.** De hele Play-keten — bouwen, de bundel
+   nalopen, uploaden, publiceren — draait op Windows en in de browser.
+   Nagelopen op 3 december: `docs/MAC.md` noemt Play en Android nergens, en
+   het enige Mac-gebonden script is `scripts/ios-plist.mjs`. Apple's 1.6 wacht
+   dus op twéé dingen: de Paid Applications Schedule én een Mac. Wat daar in de
+   browser wél kan — de overeenkomst, het Small Business Program en de twee
+   proefaanbiedingen — staat daar los van en kost geld zolang het blijft liggen.
+
 3. **Play is de enige winkel waar de campagne te meten is.** De Play-links
    dragen `utm_campaign=fb-nl`, `fb-fr` en `fb-de`. De Apple-links zijn het
    kale winkeladres zonder providercode, want daarvoor moet er eerst een
