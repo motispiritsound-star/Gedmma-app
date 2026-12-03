@@ -106,12 +106,30 @@ nog steeds alles hieronder, alleen staat de knop nu ergens anders.
 
 De rol die het mag doen is *Legal* (de accounthouder), en dat ben jij.
 
-**2. De proefperiodes uitzetten.**
+**2. De proefperiodes uitzetten — alle vier.**
+
+Op 3 december bevestigd: **geen proefaanbiedingen, in geen van beide winkels.**
+Installeren is betalen, en daarna gebruiken. Alle vier uit, en niet twee —
+anders verschilt er tussen de winkels tegelijk een betaalmuur én een proef, en
+dan meet de vergelijking van 3 december niets.
 
 | Waar | Wat |
 |---|---|
-| App Store Connect | het abonnement → **View all Subscription Pricing** → **Introductory Offers**. Daar staat *Free for the first 3 days*, 175 landen, *No End Date*. Einddatum erop. Bij **beide** producten: `app.darijaforkids.yearly` én `app.darijaforkids.monthly`. |
+| App Store Connect | het abonnement → **View all Subscription Pricing** → **Introductory Offers**. Daar staat *Free for the first 3 days*, 175 landen, *No End Date*. Einddatum erop; verwijderen kan niet. Bij **beide** producten: `app.darijaforkids.yearly` én `app.darijaforkids.monthly`. |
 | Play Console | het abonnement → basisplan → de aanbieding. `proef-jaar` bij het jaar, `proef-maand` bij de maand. Allebei deactiveren. |
+
+**En in de app hoeft hier niets voor te gebeuren.** Dat is met opzet zo
+gebouwd: `heeftProef` in `src/engine/billing.ts` telt de prijsfasen van het
+product dat de winkel teruggeeft. Eén fase betekent geen proef, en onbekend
+telt ook als geen proef — *beloof niets wat je niet weet*. De schermen rekenen
+dat om naar `proefDagen`, die nul kan zijn, en `geenproef.test.ts` bewaakt in
+zes talen dat geen enkel scherm dan nog gratis dagen noemt. Zet je de
+aanbieding uit, dan verandert de tekst in de app vanzelf mee; de voorwaarden
+zeggen het al onvoorwaardelijk: *there is no free trial, the first charge is
+immediate*.
+
+Het aankoopvenster van de winkel zelf is het bewijs, niet de console — zie
+stap 4.
 
 **3. Geen actie aanzetten.** Op 24 november is besloten de campagne op de
 huidige prijzen te doen, met de aftelling naar de zomer als haak. Er valt hier
