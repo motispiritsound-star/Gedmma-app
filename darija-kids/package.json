@@ -70,6 +70,7 @@
     "playpakket": "node scripts/make-playpakket.mjs",
     "play": "node scripts/play-vermelding.mjs",
     "playstand": "node scripts/play-stand.mjs",
+    "playproef": "node scripts/play-proef.mjs",
     "aftellen": "node scripts/aftellen.mjs",
     "playzip": "cd store && rm -f darijaforkids-play.zip && zip -rq darijaforkids-play.zip play-pakket && ls -lh darijaforkids-play.zip",
     "applepakket": "node scripts/make-applepakket.mjs",

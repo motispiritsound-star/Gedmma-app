@@ -113,10 +113,33 @@ Installeren is betalen, en daarna gebruiken. Alle vier uit, en niet twee —
 anders verschilt er tussen de winkels tegelijk een betaalmuur én een proef, en
 dan meet de vergelijking van 3 december niets.
 
+**Bij Google hoeft dit niet met de muis.** Eerst kijken wat er staat — dit
+leest alleen:
+
+```powershell
+if (-not $p) { $p = (Get-ChildItem $HOME -Recurse -Depth 5 -Filter darija-kids -Directory -ErrorAction SilentlyContinue | Select-Object -First 1).FullName }; if ($p) { npm --prefix $p run playproef } else { "darija-kids niet gevonden onder $HOME" }
+```
+
+En dan uitzetten:
+
+```powershell
+if (-not $p) { $p = (Get-ChildItem $HOME -Recurse -Depth 5 -Filter darija-kids -Directory -ErrorAction SilentlyContinue | Select-Object -First 1).FullName }; if ($p) { npm --prefix $p run playproef -- --uit } else { "darija-kids niet gevonden onder $HOME" }
+```
+
+Hij zoekt de proefperiodes op `free` en niet op de naam `proef-jaar` — een
+aanbieding die `proef` heet kan een korting zijn, en een gratis aanbieding kan
+anders heten. Hij drukt af wat hij gaat doen voordat hij het doet, en
+`--aan` is de terugweg: uitzetten is `INACTIVE` en niet weggooien.
+`src/site/proefvorm.test.ts` rekent het lezen na, want dit script raakt een
+lopend product.
+
+Bij **Apple** blijft het klikwerk: daar ligt geen API-sleutel voor App Store
+Connect, en die aanmaken is meer werk dan deze vier handelingen.
+
 | Waar | Wat |
 |---|---|
+| Play Console | `npm run playproef -- --uit`, of met de hand: het abonnement → basisplan → de aanbieding. `proef-jaar` bij het jaar, `proef-maand` bij de maand. |
 | App Store Connect | het abonnement → **View all Subscription Pricing** → **Introductory Offers**. Daar staat *Free for the first 3 days*, 175 landen, *No End Date*. Einddatum erop; verwijderen kan niet. Bij **beide** producten: `app.darijaforkids.yearly` én `app.darijaforkids.monthly`. |
-| Play Console | het abonnement → basisplan → de aanbieding. `proef-jaar` bij het jaar, `proef-maand` bij de maand. Allebei deactiveren. |
 
 **En in de app hoeft hier niets voor te gebeuren.** Dat is met opzet zo
 gebouwd: `heeftProef` in `src/engine/billing.ts` telt de prijsfasen van het
