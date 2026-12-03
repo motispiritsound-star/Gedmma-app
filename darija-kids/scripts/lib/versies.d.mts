@@ -17,3 +17,4 @@ export function hoogste(wortel: string): number
 export function hoogsteNaam(wortel: string): string | null
 export function naamVan(wortel: string, code: number | string): string | null
 export function schrijfBij(wortel: string, code: number, naam?: string): void
+export function aanDeBeurt(wortel: string, gebouwd: string | null | undefined): string | null

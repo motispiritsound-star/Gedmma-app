@@ -18,7 +18,7 @@
  * er ook niet toe: wat telt is het hoogste, en vanaf hier schrijft de bouw zelf
  * bij. Het veld `waar` is voor een mens -- geen enkel script leest het.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs'
 import path from 'node:path'
 
 const BOEK = (wortel) => path.join(wortel, 'docs', 'versies.json')
@@ -78,4 +78,33 @@ export function schrijfBij(wortel, code, naam) {
   const pad = BOEK(wortel)
   mkdirSync(path.dirname(pad), { recursive: true })
   writeFileSync(pad, `${JSON.stringify(boek, null, 2)}\n`)
+}
+
+
+/**
+ * Welke versienaam is aan de beurt?
+ *
+ * `hoogsteNaam` geeft de naam van de laatste bóuw, en dat is niet hetzelfde.
+ * Op 3 december stond daar 1.5 terwijl 1.6 klaar was om gebouwd te worden, en
+ * `watzitin` stelde daardoor `--naam 1.5` voor: de betaalmuur onder het nummer
+ * van de versie ervoor. Dezelfde soort fout als op 1 oktober, toen `--naam 1.1`
+ * werd geadviseerd terwijl 1.2 live stond.
+ *
+ * De volgorde in dit project is: eerst de releasetekst schrijven, dan bouwen.
+ * `store/wat-is-nieuw-1.6.md` bestaat dus vóór versiecode 11. Dat bestand is
+ * daarmee het enige plekje in de repo dat weét welke naam aan de beurt is.
+ *
+ * Geeft `null` als er geen releasetekst hoger is dan wat er gebouwd is — dan
+ * is er niets aan de beurt en moet de beller zelf iets verzinnen.
+ */
+export function aanDeBeurt(wortel, gebouwd) {
+  const map = path.join(wortel, 'store')
+  if (!existsSync(map)) return null
+  const namen = readdirSync(map)
+    .map((n) => n.match(/^wat-is-nieuw-(\d+\.\d+)\.md$/)?.[1])
+    .filter((n) => n !== undefined)
+  const alsGetal = (n) => n.split('.').map(Number).reduce((a, b) => a * 1000 + b, 0)
+  const hoger = namen.filter((n) => !gebouwd || alsGetal(n) > alsGetal(gebouwd))
+  if (!hoger.length) return null
+  return hoger.sort((a, b) => alsGetal(a) - alsGetal(b))[0]
 }

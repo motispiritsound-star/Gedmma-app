@@ -16,7 +16,7 @@ import { mkdtempSync, readFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import type { Bouw } from '../../scripts/lib/versies.mjs'
-import { gebouwd, hoogste, hoogsteNaam, naamVan, schrijfBij } from '../../scripts/lib/versies.mjs'
+import { aanDeBeurt, gebouwd, hoogste, hoogsteNaam, naamVan, schrijfBij } from '../../scripts/lib/versies.mjs'
 
 const WORTEL = new URL('../../', import.meta.url).pathname
 const lees = (pad: string) => readFileSync(new URL(pad, import.meta.url), 'utf8').replace(/\r\n/g, '\n')
@@ -160,5 +160,47 @@ describe('wie het gebruikt', () => {
         expect(regel).not.toMatch(/<[a-z.]+>/)
       }
     }
+  })
+})
+
+/**
+ * En welke naam is aan de beurt?
+ *
+ * `hoogsteNaam` is de naam van de laatste bóuw. Die twee zijn niet hetzelfde,
+ * en juist daar zit de fout die dit bestand al beschrijft — nu de andere kant
+ * op. Op 3 december stelde `npm run watzitin` voor om te bouwen met
+ * `--versie 11 --naam 1.5`, terwijl 1.6 aan de beurt was: het goede nummer
+ * onder de verkeerde naam, en dat is de betaalmuur die als 1.5 de winkel in
+ * gaat.
+ *
+ * De volgorde in dit project is: eerst de releasetekst, dan bouwen. Dus is
+ * `store/wat-is-nieuw-*.md` de enige plek die weet wat er aankomt.
+ */
+describe('welke versienaam aan de beurt is', () => {
+  const WORTEL = new URL('../../', import.meta.url).pathname
+
+  it('kiest de releasetekst die boven de laatste bouw ligt', () => {
+    expect(aanDeBeurt(WORTEL, '1.5')).toBe('1.6')
+  })
+
+  it('kiest de laagste als er meer dan een boven ligt', () => {
+    expect(aanDeBeurt(WORTEL, '1.3')).toBe('1.4')
+  })
+
+  it('geeft null als er niets hoger is', () => {
+    expect(aanDeBeurt(WORTEL, '9.9')).toBeNull()
+  })
+
+  /*
+   * De toets die ertoe doet: wat `watzitin` vandaag zou voorstellen hoort de
+   * naam te zijn waar een releasetekst voor klaarligt, en niet de naam die al
+   * gebouwd is. Valt dit om, dan is er óf een releasetekst te weinig, óf de
+   * bouw is al verder dan dit bestand denkt.
+   */
+  it('en loopt vooruit op wat er gebouwd is, niet erachteraan', () => {
+    const gebouwdeNaam = hoogsteNaam(WORTEL)
+    const beurt = aanDeBeurt(WORTEL, gebouwdeNaam)
+    expect(beurt, 'geen store/wat-is-nieuw-... boven de laatste bouw').not.toBeNull()
+    expect(beurt, 'de beurt mag nooit de naam van de laatste bouw zijn').not.toBe(gebouwdeNaam)
   })
 })

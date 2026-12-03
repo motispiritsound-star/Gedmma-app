@@ -27,7 +27,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { inflateRawSync } from 'node:zlib'
 import { kwijtInDex, pluginstand, verwachteKlassen } from './lib/plugins.mjs'
-import { hoogste, hoogsteNaam } from './lib/versies.mjs'
+import { aanDeBeurt, hoogste, hoogsteNaam } from './lib/versies.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const STANDAARD = path.join(ROOT, 'android', 'app', 'build', 'outputs', 'bundle', 'release', 'app-release.aab')
@@ -39,6 +39,19 @@ const STANDAARD = path.join(ROOT, 'android', 'app', 'build', 'outputs', 'bundle'
  * dat is hier al een paar keer gebeurd. Play weigert bovendien een versionCode
  * die al eens geüpload is, dus het nummer uit build.gradle plus één is het
  * enige antwoord dat klopt.
+ *
+ * De **naam** is een ander verhaal, en die stond hier fout. `hoogsteNaam()`
+ * geeft de naam van de laatste bóuw -- op 3 december was dat 1.5 -- en dit
+ * script stelde dus `--versie 11 --naam 1.5` voor terwijl 1.6 aan de beurt
+ * was. Wie dat plakt, uploadt de betaalmuur onder het nummer van de versie
+ * ervoor. Precies die fout is op 1 oktober al een keer gemaakt, de andere
+ * kant op.
+ *
+ * De repo weet het antwoord wel, alleen niet in `versies.json`: een release
+ * krijgt eerst zijn tekst (`store/wat-is-nieuw-1.6.md`) en wordt daarna pas
+ * gebouwd. Is er zo'n bestand met een naam boven de laatste bouw, dan is dat
+ * de naam die aan de beurt is. Staat er niets, dan blijft de oude naam staan
+ * met een regel erbij dat hij omhoog moet.
  */
 function volgendeBouw() {
   const gradle = path.join(ROOT, 'android', 'app', 'build.gradle')
@@ -47,9 +60,13 @@ function volgendeBouw() {
   // gebouwd heeft; in docs/versies.json staat wat welke machine dan ook ooit
   // gebouwd heeft. Een verse kloon kent alleen die tweede.
   const code = Math.max(Number(bron.match(/versionCode (\d+)/)?.[1]) || 0, hoogste(ROOT))
-  const naam = hoogsteNaam(ROOT) ?? bron.match(/versionName "([^"]*)"/)?.[1]
+  const gebouwd = hoogsteNaam(ROOT) ?? bron.match(/versionName "([^"]*)"/)?.[1]
+  const naam = aanDeBeurt(ROOT, gebouwd) ?? gebouwd
   if (!code || !naam) return 'npm run aab'
-  return `npm run aab -- --versie ${code + 1} --naam ${naam}`
+  const waarschuwing = naam === gebouwd
+    ? `\n\n  Let op: ${naam} is de naam van de laatste bouw. Hoort hier een nieuwe\n  versie te staan, zet die er dan zelf in -- er is geen store/wat-is-nieuw-...\n  die hoger is.`
+    : ''
+  return `npm run aab -- --versie ${code + 1} --naam ${naam}${waarschuwing}`
 }
 
 const i = process.argv.indexOf('--aab')
