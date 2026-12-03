@@ -55,7 +55,9 @@ function hoogsteTekst() {
 
 const versie = arg('versie') ?? hoogsteTekst()
 if (!versie) {
-  console.error('\nGeen store/wat-is-nieuw-<versie>.md gevonden.\n')
+  console.error(`\nIn ${path.join(ROOT, 'store')} staat geen bestand dat`)
+  console.error('"wat-is-nieuw-" heet met een versienummer erachter, zoals')
+  console.error('wat-is-nieuw-1.6.md. Schrijf die eerst; dit script leest hem.\n')
   process.exit(1)
 }
 

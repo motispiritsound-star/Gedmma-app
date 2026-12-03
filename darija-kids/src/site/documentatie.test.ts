@@ -212,8 +212,22 @@ describe('de commando\'s in de documentatie', () => {
           if (!regel.includes('console.log') && !regel.includes('console.error')) return
           for (const stuk of regel.match(/(['"`])(?:\\.|(?!\1)[^\\])*\1/g) ?? []) {
             if (stuk.includes('gebruik:')) continue
-            // `${...}` is een sjabloonwaarde en geen punthaak-plaatshouder.
-            if (/<[^>$][^>]{1,}>/.test(stuk.split(/\s#/)[0] ?? stuk)) {
+            /*
+             * `${...}` is een sjabloonwaarde en geen punthaak-plaatshouder.
+             *
+             * De `\/?` erbij op 3 december: de regel kende `<${taal}>` wel maar
+             * `</${taal}>` niet, en viel dus om op een script dat Play's
+             * releasetekstblok afdrukt. Dat blok is letterlijk de vorm die Play
+             * vraagt, met echte talen erin -- geen plaatshouder. De bedoeling
+             * stond al in de toelichting hierboven; alleen de sluittag ontbrak.
+             *
+             * De schuine streep staat ook in de eerste tekenklasse, en dat is
+             * geen dubbelop: zonder dat valt `\/?` terug op niets en eet de
+             * klasse de streep alsnog op. `</${taal}>` werd dan nog steeds
+             * gevonden. Een echte sluit-plaatshouder als `</nl-NL>` wordt wel
+             * gevonden, want die begint na de streep met een letter.
+             */
+            if (/<\/?[^>$\/][^>]{1,}>/.test(stuk.split(/\s#/)[0] ?? stuk)) {
               fout.push(`${path.relative(WORTEL, pad)} regel ${i + 1}: ${stuk.trim()}`)
             }
           }
