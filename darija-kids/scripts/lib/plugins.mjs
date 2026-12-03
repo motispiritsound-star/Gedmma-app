@@ -108,6 +108,60 @@ export function pluginklacht(wortel, platform = 'android') {
  *
  * @returns {{wat: string, klasse: string}[]}
  */
+/**
+ * De native klassen van de Cordova-plugins, uit hun eigen `plugin.xml`.
+ *
+ * Capacitor kent twee soorten plugins, en `capacitor.plugins.json` draagt maar
+ * één ervan. Een Cordova-plugin — hier `cordova-plugin-purchase`, waar de hele
+ * betaalmuur op staat — wordt door `cap sync` in een apart project gezet
+ * (`capacitor-cordova-android-plugins`) en in `res/xml/config.xml`
+ * ingeschreven. Hij komt dus in geen van beide lijsten voor waar
+ * `verwachteKlassen` naar keek.
+ *
+ * Gevolg: op 3 december meldde `npm run watzitin` vier vinkjes en geen woord
+ * over de aankoopmodule. Dat is de plugin waar het bij 1.6 om draait — zonder
+ * hem ziet élke gebruiker "de winkel is niet te bereiken" op het eerste scherm,
+ * en met een harde betaalmuur is dat een app die niemand kan gebruiken.
+ *
+ * `android/` staat maar half in de repository, dus `config.xml` is hier niet te
+ * lezen: die wordt door `cap sync` gemaakt. De plugin zelf staat er wél, in
+ * node_modules, en die draagt het antwoord in zijn `plugin.xml`:
+ *
+ *     <platform name="android">
+ *       <feature name="InAppBillingPlugin">
+ *         <param name="android-package" value="cc.fovea.PurchasePlugin" />
+ *
+ * Een Cordova-plugin herken je aan dat bestand; `capacitor`-plugins hebben het
+ * niet. Er wordt met een regex gelezen en niet met een xml-ontleder: het gaat
+ * om één attribuut in een bestand dat door een hulpprogramma is geschreven, en
+ * een ontleder erbij slepen kost meer dan het hier oplevert.
+ */
+export function cordovaKlassen(wortel, platform = 'android') {
+  const pkg = JSON.parse(readFileSync(path.join(wortel, 'package.json'), 'utf8'))
+  const uit = []
+  for (const naam of Object.keys(pkg.dependencies ?? {})) {
+    const xml = path.join(wortel, 'node_modules', naam, 'plugin.xml')
+    if (!existsSync(xml)) continue
+    let bron
+    try {
+      bron = readFileSync(xml, 'utf8')
+    } catch {
+      continue
+    }
+    // Alleen het blok van dit platform; een plugin draagt er vaak meer dan een.
+    const blok = bron.match(new RegExp(`<platform\\s+name="${platform}"[\\s\\S]*?</platform>`))?.[0]
+    if (!blok) continue
+    for (const m of blok.matchAll(/name="android-package"\s*value="([^"]+)"/g)) {
+      uit.push({ wat: naam, klasse: m[1] })
+    }
+    // Sommige plugins schrijven de twee attributen andersom.
+    for (const m of blok.matchAll(/value="([^"]+)"\s*name="android-package"/g)) {
+      uit.push({ wat: naam, klasse: m[1] })
+    }
+  }
+  return uit
+}
+
 export function verwachteKlassen(wortel) {
   const uit = []
 
@@ -126,6 +180,11 @@ export function verwachteKlassen(wortel) {
     } catch {
       /* geen lijst is geen klassen; de aanroeper merkt dat vanzelf */
     }
+  }
+
+  // En de Cordova-plugins, die in geen van beide lijsten staan.
+  for (const k of cordovaKlassen(wortel)) {
+    if (!uit.some((v) => v.klasse === k.klasse)) uit.push(k)
   }
 
   return uit

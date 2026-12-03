@@ -21,7 +21,7 @@
 import { describe, expect, it } from 'vitest'
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { dexNaam, kwijtInDex, pluginklacht, pluginstand, verwachteKlassen } from '../../scripts/lib/plugins.mjs'
+import { cordovaKlassen, dexNaam, kwijtInDex, pluginklacht, pluginstand, verwachteKlassen } from '../../scripts/lib/plugins.mjs'
 
 const WORTEL = new URL('../../', import.meta.url).pathname
 const lees = (pad: string) => readFileSync(new URL(pad, import.meta.url), 'utf8').replace(/\r\n/g, '\n')
@@ -163,5 +163,53 @@ describe('de controle ná het bouwen', () => {
     expect(dex).toBeGreaterThan(0)
     expect(js).toBeGreaterThan(0)
     expect(dex).toBeLessThan(js)
+  })
+})
+
+/**
+ * De Cordova-plugin, die in geen van beide lijsten stond.
+ *
+ * Capacitor kent twee soorten plugins. `capacitor.plugins.json` draagt alleen
+ * de Capacitor-soort; een Cordova-plugin wordt in een apart gradle-project
+ * gezet en in `res/xml/config.xml` ingeschreven, en dat bestand staat niet in
+ * de repository — `cap sync` maakt het.
+ *
+ * Daardoor keek `npm run watzitin` op 3 december langs `cordova-plugin-purchase`
+ * heen: vier vinkjes, en geen woord over de aankoopmodule. Juist die plugin is
+ * waar 1.6 om draait. Zonder hem krijgt élke gebruiker "de winkel is niet te
+ * bereiken" op het eerste scherm, en met een betaalmuur bij de download is dat
+ * een app die niemand kan gebruiken — een bundel die bouwt, installeert, start
+ * en niets doet.
+ *
+ * De plugin draagt zijn eigen antwoord in `node_modules/<naam>/plugin.xml`.
+ */
+describe('de Cordova-plugins', () => {
+  const WORTEL = new URL('../../', import.meta.url).pathname
+
+  it('vindt de aankoopmodule en zijn klasse', () => {
+    const gevonden = cordovaKlassen(WORTEL)
+    expect(gevonden).toContainEqual({ wat: 'cordova-plugin-purchase', klasse: 'cc.fovea.PurchasePlugin' })
+  })
+
+  /*
+   * De toets die ertoe doet: de betaalmuur hangt hieraan, dus de lijst waar
+   * `watzitin` de dex mee afzoekt moet hem bevatten. Valt dit om, dan
+   * controleert de bundelcheck de belangrijkste plugin van de app niet.
+   */
+  it('en die klasse staat in de lijst die de bundel controleert', () => {
+    const klassen = verwachteKlassen(WORTEL).map((v) => v.klasse)
+    expect(klassen, 'de aankoopmodule wordt niet in de bundel gecontroleerd').toContain('cc.fovea.PurchasePlugin')
+  })
+
+  it('zet elke klasse maar een keer in de lijst', () => {
+    const klassen = verwachteKlassen(WORTEL).map((v) => v.klasse)
+    expect(klassen.length).toBe(new Set(klassen).size)
+  })
+
+  it('leest de klasse uit het android-blok en niet uit dat van ios', () => {
+    // De plugin heeft ook een <platform name="ios">; die klasse hoort hier niet.
+    for (const { klasse } of cordovaKlassen(WORTEL)) {
+      expect(klasse, `${klasse} ziet eruit als een iOS-klasse`).not.toMatch(/^[A-Z]/)
+    }
   })
 })

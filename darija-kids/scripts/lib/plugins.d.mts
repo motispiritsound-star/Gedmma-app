@@ -29,6 +29,7 @@ export interface Klasse {
 
 export function pluginstand(wortel: string, platform?: Plugin): Pluginstand
 export function pluginklacht(wortel: string, platform?: Plugin): string | null
+export function cordovaKlassen(wortel: string, platform?: Plugin): Klasse[]
 export function verwachteKlassen(wortel: string): Klasse[]
 export function dexNaam(klasse: string): string
 export function kwijtInDex(dex: Buffer, verwacht: Klasse[]): Klasse[]
