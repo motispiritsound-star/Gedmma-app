@@ -600,6 +600,53 @@ betaalmuur bij de download is bedoeld om dat percentage omhoog te krijgen;
 blijft het rond 2,3%, dan is het volume en niet de conversie dat het werk
 moet doen.
 
+## Nulmeting vóór de betaalmuur — 3 december
+
+De stand op de dag dat 1.6 gebouwd is en vóór hij uitgerold is. Dit is het
+"ervoor" van de vergelijking, en het is de enige die na publicatie niet meer te
+maken is.
+
+### Play — de winkel die verandert
+
+| | | Bron |
+|---|---|---|
+| Vertoningen, 28 dagen tot 23 nov | 13,7K | Grow users |
+| Installaties, 28 dagen tot 23 nov | 32 | Grow users |
+| Eerste keren openen, idem | 15 | Grow users |
+| Maandelijks actieve toestellen | 27 | Grow users |
+| Conversie winkelpagina, 90 dagen | 37,02% | Grow users |
+| Installaties totaal, 22 oktober | 36 | productieweg |
+| Omzet totaal, 22 oktober | € 6,99 — één maandabonnement | console |
+| **Nieuwe gebruikers, november** | *in te vullen* | `npm run downloads` |
+| **Betaalde abonnementen, 3 december** | *in te vullen* | Play Console |
+| **Dag van publiceren** | *in te vullen* | de dag dat je op *Wijzigingen publiceren* drukt |
+
+De twee lege velden zijn de teller en de noemer van de breuk. De rest is
+context.
+
+### Apple — de winkel die niet verandert
+
+Stand 28 november, de controlegroep.
+
+| | |
+|---|---|
+| Eerste downloads | 233 |
+| Betaalde plannen | 4 |
+| Actieve plannen | 4 |
+| Opbrengst | $162 |
+| In-app aankopen | 16 |
+| *Day 7 download to paid* | 2,68% |
+| *Day 35 download to paid* | 3,73% |
+| Opgezegd, 13 weken | 3 van 7 |
+
+### Wat er op deze dag al anders is dan op 23 november
+
+- De twee proefaanbiedingen bij Play staan **uit** sinds 3 december. Bij Apple
+  staan ze nog aan. Zolang dat zo is verschilt er tussen de winkels meer dan
+  alleen de betaalmuur — zie de drie verstoringen hieronder.
+- 1.6 is gebouwd (versiecode 11) en nagemeten, maar nog niet uitgerold. Tot de
+  dag van publiceren meet Play dus nog 1.5 met acht gratis lessen.
+
 ## 3 december: Play eerst, en wat dat van de rest vraagt
 
 Besloten: **1.6 gaat eerst alléén naar Google Play.** Apple blijft voorlopig op
