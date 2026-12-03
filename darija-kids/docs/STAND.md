@@ -19,7 +19,8 @@ volgorde, zodat je er niet naar hoeft te zoeken.
    verlaagde commissie gaat pas in vijftien dagen na het einde van de fiscale
    maand waarin de aanmelding is goedgekeurd — elke dag wachten is een dag
    waarop je 30% betaalt in plaats van 15%.
-3. **De proefaanbiedingen uitzetten** (stap 2), vier stuks, twee per winkel.
+3. **De proefaanbiedingen uitzetten** (stap 2). De twee bij Play zijn op
+   3 december uit; de twee bij Apple staan nog aan.
 4. **1.6 bouwen en insturen** (stap 5 tot en met 9). Pas als die is uitgerold
    landt een nieuwe gebruiker op de betaalmuur in plaats van op acht gratis
    lessen.
@@ -136,10 +137,19 @@ lopend product.
 Bij **Apple** blijft het klikwerk: daar ligt geen API-sleutel voor App Store
 Connect, en die aanmaken is meer werk dan deze vier handelingen.
 
-| Waar | Wat |
-|---|---|
-| Play Console | `npm run playproef -- --uit`, of met de hand: het abonnement → basisplan → de aanbieding. `proef-jaar` bij het jaar, `proef-maand` bij de maand. |
-| App Store Connect | het abonnement → **View all Subscription Pricing** → **Introductory Offers**. Daar staat *Free for the first 3 days*, 175 landen, *No End Date*. Einddatum erop; verwijderen kan niet. Bij **beide** producten: `app.darijaforkids.yearly` én `app.darijaforkids.monthly`. |
+| Waar | Wat | Stand |
+|---|---|---|
+| Play Console | `npm run playproef -- --uit` | **gedaan, 3 december** |
+| App Store Connect | het abonnement → **View all Subscription Pricing** → **Introductory Offers**. Daar staat *Free for the first 3 days*, 175 landen, *No End Date*. Einddatum erop; verwijderen kan niet. Bij **beide** producten: `app.darijaforkids.yearly` én `app.darijaforkids.monthly`. | **open** |
+
+**Wat er bij Play stond, en wat het nu is.** Allebei de producten hadden één
+aanbieding met één fase: `P3D GRATIS ×1`, oftewel drie dagen gratis, één keer.
+`proef-maand` op `app.darijaforkids.monthly` en `proef-jaar` op
+`app.darijaforkids.yearly`, allebei ACTIVE. Na `--uit` staan ze op **INACTIVE**;
+ze zijn niet weggegooid, dus `npm run playproef -- --aan` is de terugweg.
+
+Wie op 3 december al in een proefperiode zat, houdt die: Google past een
+aanbieding toe op het moment van afsluiten, niet elke dag opnieuw.
 
 **En in de app hoeft hier niets voor te gebeuren.** Dat is met opzet zo
 gebouwd: `heeftProef` in `src/engine/billing.ts` telt de prijsfasen van het
@@ -713,7 +723,8 @@ hoort te worden.
 1. Paid Applications Schedule accepteren (stap 1). Blokkeert Apple, niet Play,
    maar hij blokkeert wél de aanmelding voor het Small Business Program.
 2. Small Business Program (stap 13), zodra 1 kan.
-3. De proefaanbiedingen — **alle vier**, zie hierboven.
+3. De proefaanbiedingen — **alle vier**, zie hierboven. Play is op 3 december
+   gedaan; Apple staat nog open.
 4. Beelden: `screenshots`, `playpakket`, `play -- --beelden`. `fr-FR` heeft nul
    telefoonschermen, dus de Franse pagina toont nu de beelden van de
    standaardvermelding. De campagne wijst daarheen.
