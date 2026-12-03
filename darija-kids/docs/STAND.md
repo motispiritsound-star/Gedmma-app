@@ -600,6 +600,37 @@ betaalmuur bij de download is bedoeld om dat percentage omhoog te krijgen;
 blijft het rond 2,3%, dan is het volume en niet de conversie dat het werk
 moet doen.
 
+## 3 december: de winkeltekst wacht op de app, niet andersom
+
+1.6 staat ingestuurd bij Play. Op het publicatieoverzicht stonden tegelijk drie
+dingen klaar om te publiceren, en één daarvan mocht niet mee.
+
+| Wat | Mee? |
+|---|---|
+| fr-FR, telefoonschermen | had gekund — ze tonen de cursus, niet de betaalmuur |
+| fr-FR, volledige beschrijving | **nee** |
+| Trader status | ja, en gedaan — punt 12 is af |
+
+**Waarom die beschrijving niet mee mocht.** Hij zegt *le cours est un
+abonnement, demandé dès le premier écran*. Dat is waar voor 1.6 en onwaar voor
+1.5, en 1.5 is wat Play op dat moment nog serveerde. Een winkelpagina die iets
+anders belooft dan de app doet, is hetzelfde probleem dat op 3 december uit de
+campagneteksten is gehaald — alleen staat het hier op de bladzijde zelf.
+
+Dit is geen nieuwe ontdekking: het staat al in de kop van
+`scripts/play-vermelding.mjs`, als de reden dat `--beelden` bestaat. De
+teksten in `store/listing.*.md` lopen vooruit op de versie in de winkel, de
+beelden niet. Wie alleen de Franse plaatjes wil rechtzetten draait dus
+`npm run play -- --beelden` en niet `npm run play`.
+
+**Het besluit: alles samen publiceren.** Niet de tekst nu en de app later,
+maar één knop op de dag dat 1.6 is goedgekeurd. Managed publishing is daarvoor
+gemaakt — wat klaarstaat blijft staan tot je drukt. Dan gaan de app, de tekst
+en de beelden op hetzelfde moment live en klopt de bladzijde vanaf de eerste
+seconde.
+
+En dat is meteen de dag die in de nulmeting hieronder ingevuld moet worden.
+
 ## Nulmeting vóór de betaalmuur — 3 december
 
 De stand op de dag dat 1.6 gebouwd is en vóór hij uitgerold is. Dit is het
