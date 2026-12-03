@@ -602,7 +602,8 @@ moet doen.
 
 ## 3 december: de winkeltekst wacht op de app, niet andersom
 
-1.6 staat ingestuurd bij Play. Op het publicatieoverzicht stonden tegelijk drie
+**1.6 staat sinds 3 december in beoordeling bij Play** — *Changes in review*,
+Production, 11 (1.6), *Start full rollout*. Op het publicatieoverzicht stonden tegelijk drie
 dingen klaar om te publiceren, en één daarvan mocht niet mee.
 
 | Wat | Mee? |
