@@ -7,6 +7,13 @@ gevraagd wordt. Play staat 500 tekens toe per taal, Apple 4000.
 Bij Apple is dit **build 12**, bij Play **versiecode 11**. Eén nummer voor één
 bundel code, net als bij 1.4 en 1.5.
 
+> **Op 3 december besloten: 1.6 gaat eerst alléén naar Google Play.** Apple is
+> geblokkeerd tot de Paid Applications Schedule getekend is, en Play is de
+> kleinere winkel — dus daar loopt de betaalmuur zijn eerste meters. Deze tekst
+> is daarmee voorlopig alleen de Play-releasetekst; build 12 bij Apple wacht.
+> Zodra Apple wel kan, gaat dezelfde tekst daar ongewijzigd heen: hij beschrijft
+> de app en niet de winkel. Zie `docs/STAND.md`, *3 december: Play eerst*.
+
 Wat 1.6 is: het gratis deel is eruit. De cursus is één abonnement en gaat na
 het betalen in één keer helemaal open. De onderbouwing staat in de aantekening
 boven `magLeren` in `src/engine/store.ts`, en wat er in de consoles bij hoort

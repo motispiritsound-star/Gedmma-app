@@ -20,6 +20,19 @@ Instagram-video.
 Het bericht voor het WhatsApp-kanaal staat apart, in
 `store/lancering/kanaal.md`. Dit zijn Instagram, TikTok, YouTube en Facebook.
 
+**Bijgewerkt op 3 december: "op het eerste scherm" staat niet meer in de
+berichten.** Die zin stond in alle vier de plakbare blokken, en hij werd onwaar
+op het moment dat besloten is 1.6 eerst alleen naar Google Play te sturen. Een
+iPhone-lezer die op dezelfde post klikt, krijgt 1.5 met acht gratis lessen —
+dan belooft het bericht een betaalmuur die hij niet tegenkomt, en dat is het
+soort verschil waar Apple richtlijn 2.3.1 op slaat: een misleidende bewering
+telt ook buiten de App Store.
+
+Wat eruit is, is vier woorden. *De cursus is een abonnement* en *na het betalen
+staat alles in één keer open* zijn allebei waar in beide winkels, en dat is ook
+het argument dat verkoopt — niet het moment waarop de vraag komt. Zodra 1.6 ook
+bij Apple is uitgerold mag de zin terug.
+
 **Wat hieronder over geld staat, is van 24 november.** Er zijn geen gratis
 lessen meer en geen proefperiode: de app is gratis te downloaden, de cursus is
 een abonnement, en dat wordt op het eerste scherm gevraagd. De onderbouwing
@@ -526,8 +539,8 @@ vragen hoe het gaat, zeggen wie wie is in de familie, tellen, en afdingen op de
 souq.
 
 WAT HET KOST
-De app is gratis te downloaden; de cursus is een abonnement, en dat wordt op
-het eerste scherm gevraagd. Na het betalen staat alles in één keer open.
+De app is gratis te downloaden; de cursus is een abonnement. Na het betalen
+staat alles in één keer open.
 € 59,99 per jaar (dat is € 5,00 per maand) met het e-boek erbij, of € 6,99 per
 maand. Opzeggen doe je in de winkel zelf.
 
@@ -584,8 +597,8 @@ Les explications existent en six langues : néerlandais, français, allemand,
 espagnol, italien et anglais.
 
 CE QUE ÇA COÛTE
-L'application se télécharge gratuitement ; le cours est un abonnement, demandé
-dès le premier écran. Après le paiement, tout s'ouvre d'un coup. 59,99 € par an
+L'application se télécharge gratuitement ; le cours est un abonnement. Après le
+paiement, tout s'ouvre d'un coup. 59,99 € par an
 (soit 5,00 € par mois), livre numérique compris, ou 6,99 € par mois. On résilie
 dans la boutique elle-même.
 
@@ -655,9 +668,8 @@ trackers. Alles blijft op het toestel; er gaat niets naar een server. De app
 werkt offline, ook in het vliegtuig en in Marokko.
 
 WAT HET KOST
-De app is gratis te downloaden. De cursus is een abonnement, en dat wordt op
-het eerste scherm gevraagd; na het betalen staat alles in één keer open, geen
-porties. € 59,99 per jaar (dat is € 5,00 per maand) met het e-boek erbij, of
+De app is gratis te downloaden. De cursus is een abonnement; na het betalen
+staat alles in één keer open, geen porties. € 59,99 per jaar (dat is € 5,00 per maand) met het e-boek erbij, of
 € 6,99 per maand. Opzeggen doe je in de winkel zelf. Bij Apple deelt het hele
 gezin één abonnement, tot zes personen. Bij Google niet.
 
@@ -718,9 +730,8 @@ Tout reste sur l'appareil ; rien ne part vers un serveur. L'application
 fonctionne hors ligne, dans l'avion comme au Maroc.
 
 CE QUE ÇA COÛTE
-L'application se télécharge gratuitement. Le cours est un abonnement, demandé
-dès le premier écran ; après le paiement, tout s'ouvre d'un coup, rien au
-compte-gouttes. 59,99 € par an (soit 5,00 € par mois), livre numérique compris,
+L'application se télécharge gratuitement. Le cours est un abonnement ; après le
+paiement, tout s'ouvre d'un coup, rien au compte-gouttes. 59,99 € par an (soit 5,00 € par mois), livre numérique compris,
 ou 6,99 € par mois. On résilie dans la boutique elle-même. Chez Apple, toute la
 famille partage un seul abonnement, jusqu'à six personnes. Chez Google, non.
 

@@ -68,7 +68,7 @@ console.log(`\n  ${waar}, vanaf ${grens} (${DAGEN} dagen)\n`)
 if (!rijen.length) {
   console.log('  Nog niets geteld.\n')
   console.log('  Dat kan twee dingen betekenen. Staat `TELLEN` in')
-  console.log('  src/engine/tellen.ts nog op `false`, dan telt de app met opzet')
+  console.log('  src/engine/telbesluit.ts nog op `false`, dan telt de app met opzet')
   console.log('  niet — zie de toelichting daar: eerst de twee winkelverklaringen.')
   console.log('  Staat hij op `true`, dan is er nog geen versie met de meting erin')
   console.log('  in de winkels, of er is nog niemand langsgekomen.\n')

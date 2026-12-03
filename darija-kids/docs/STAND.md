@@ -1,8 +1,7 @@
 # Waar staan we
 
-Bijgewerkt op 30 november 2026: het gratis deel is eruit en de betaalmuur
-staat bij de download — maar 1.6 is nog niet ingestuurd, en de eerste
-opzeggingen zijn er. Dit bestand is het antwoord op "wat moet er nog" zonder
+Bijgewerkt op 3 december 2026: 1.6 met de betaalmuur gaat eerst alléén naar
+Google Play; Apple blijft tot nader order op 1.5. Dit bestand is het antwoord op "wat moet er nog" zonder
 dat je drie andere bestanden hoeft te lezen.
 
 ## Als je deze week achter de laptop zit
@@ -549,6 +548,137 @@ zijn dat 23 abonnementen — bij de staande prijs ongeveer € 800 netto, en bij
 betaalmuur bij de download is bedoeld om dat percentage omhoog te krijgen;
 blijft het rond 2,3%, dan is het volume en niet de conversie dat het werk
 moet doen.
+
+## 3 december: Play eerst, en wat dat van de rest vraagt
+
+Besloten: **1.6 gaat eerst alléén naar Google Play.** Apple blijft voorlopig op
+1.5, met de acht gratis lessen.
+
+Drie redenen, en de derde is de sterkste:
+
+1. **Apple kan niet.** De Paid Applications Schedule staat nog open, dus daar
+   valt vandaag niets in te dienen. Play-eerst is daarmee nauwelijks een keuze.
+2. **Play is de kleine winkel.** 36 installaties tegen 233 downloads bij Apple.
+   Breekt de betaalmuur iets — een oude gebruiker die lessen kwijtraakt, een
+   aankoopvenster dat nog een proef toont, een herstelknop die hapert — dan
+   raakt het tientallen mensen en geen honderden. Dat soort fouten lees je in
+   recensies, niet in een conversiecijfer.
+3. **Play is de enige winkel waar de campagne te meten is.** De Play-links
+   dragen `utm_campaign=fb-nl`, `fb-fr` en `fb-de`. De Apple-links zijn het
+   kale winkeladres zonder providercode, want daarvoor moet er eerst een
+   ASC-API-sleutel liggen. Wat de campagne bij Apple oplevert, is dus hoe dan
+   ook onzichtbaar.
+
+### Wat dit niet is: een meting
+
+De verleiding is om dit een A/B-test te noemen. Dat is het niet, en de
+rekensom staat al in deze repo: bij zes betaalde plannen verandert één klant de
+conversie met zeventien procent (`growth-audit/03-conversion-audit.md`), en een
+test met twee armen vraagt rond de duizend paginabezoeken per week
+(`docs/WINKELGEREEDSCHAP.md`). Play zit op tientallen. Een verschil van een
+procentpunt of twee tussen de winkels zegt niets.
+
+Er liggen bovendien drie verstoringen overheen:
+
+- **Meer dan de helft van de Play-installaties opent de app nooit** (32 tegen
+  15 eerste keren openen, en op 3 november 39 tegen 17). Bij Apple is dat
+  getal er niet. Een verschil kan dus uit dat lek komen in plaats van uit de
+  betaalmuur.
+- **De vier proefaanbiedingen.** Gaan die bij Play uit en bij Apple niet, dan
+  verschillen er twee dingen tegelijk. Zet ze **alle vier** uit of **alle vier**
+  aan; anders is de vergelijking betekenisloos vóór hij begint.
+- **De commissie.** Google is 15% vanaf de eerste maand, Apple 30% tot het
+  Small Business Program doorwerkt. Vergelijk daarom **plannen** en nooit geld.
+
+### Het getal, en waar elke helft vandaan komt
+
+Eén breuk, en hij staat al in `growth-audit/08-metrics-experiments.md`:
+
+> **betaalde conversie = betaalde plannen / eerste downloads**
+
+| | Teller | Noemer |
+|---|---|---|
+| Apple | ASC → Analytics → *Paid plans* | *First-time downloads* |
+| Play | met de hand uit Play Console, of uit het earnings-rapport | `npm run downloads`, kolom **nieuwe gebruikers** |
+
+Dat laatste staat niet voor niets zo: `downloadcheck.mjs` zegt zelf dat
+*nieuwe gebruikers* het getal is dat naast Apple's *first-time downloads*
+hoort, omdat allebei mensen tellen. *Installaties* telt gebeurtenissen en is
+daarom hoger.
+
+Voor de teller aan de Play-kant bestaat **geen script**. De Play Developer API
+geeft alleen vitals; installaties komen als maandelijkse csv uit een
+Cloud Storage-emmer, en geld en abonnementen staan daar niet in. Dat is
+handwerk, elke keer.
+
+En zet allebei de helften op **hetzelfde kalendervenster**. Apple's
+abonnementsblok rekent over dertien voortschrijdende weken, de Play-tabel over
+achtentwintig dagen; zo naast elkaar gelegd meet je de vensters en niet de app.
+Neem hele kalendermaanden, en wacht een paar dagen — Google schrijft het
+maandbestand achteraf.
+
+### Doe dit vóór je publiceert
+
+**Er is geen Play-nulmeting.** Het jongste geldcijfer voor Play in dit bestand
+is van 22 oktober: één maandabonnement, € 6,99. Dat is zes weken oud en
+onbruikbaar als vertrekpunt.
+
+Zodra 1.6 gepubliceerd is, bestaat het "ervoor" niet meer. Noteer dus eerst,
+op één dag:
+
+| | |
+|---|---|
+| Nieuwe gebruikers bij Play, november | `npm run downloads` |
+| Betaalde abonnementen bij Play, nu | Play Console |
+| De dag dat je op *Wijzigingen publiceren* drukt | managed publishing staat aan, dus goedgekeurd is niet live — die dag is de scheidslijn, niet de goedkeuring |
+
+### De teksten die nu per winkel verschillen
+
+Zolang Apple op 1.5 staat, is elke zin die zegt *het abonnement wordt op het
+eerste scherm gevraagd* onwaar voor een iPhone-lezer. Dat is geen muggenziften:
+Apple's richtlijn 2.3.1 rekent een misleidende bewering ook buiten de App Store
+aan.
+
+**Rechtgezet op 3 december**, in de plakbare blokken die deze week de deur
+uitgaan: vier blokken in `store/lancering/socials.md` en één in
+`store/lancering/kanaal.md`. Wat eruit is, is telkens dezelfde bijzin. *De
+cursus is een abonnement* en *na het betalen gaat alles in één keer open* zijn
+in beide winkels waar, en dat is ook het argument dat verkoopt.
+
+**Niet naar Apple sturen zolang 1.5 daar staat:**
+
+| | |
+|---|---|
+| `store/listing.*.md`, kop *App Store* | beschrijft 1.6 |
+| `store/appstore-eula.md` | idem, tweede plek met dezelfde tekst |
+| `store/appstore-4.2-antwoord.md` | zegt dat er geen gratis les is |
+| `store/keywords.md` | de nieuwe lijst kan alleen mee met een versie |
+| Stap 7, review notes en App access | geldt nu alleen voor Google |
+
+Bij Google is dat allemaal géén probleem: `npm run play` stuurt de
+Play-secties, en die beschrijven de app die er dan ook werkelijk staat.
+
+**Nog open, en het is jouw besluit:** de voorwaarden op darijaforkids.eu
+(`src/i18n/terms.ts`) zeggen onvoorwaardelijk dat er zonder abonnement geen les
+opengaat. Eén pagina, twee winkels. Een iPhone-gebruiker krijgt meer dan daar
+staat, dus het valt de goede kant op — maar het klopt niet. Of daar een zin bij
+moet, is een keuze over een juridische tekst en niet een die hier gemaakt
+hoort te worden.
+
+### De volgorde, bijgesteld
+
+0. **Nulmeting Play** — zie hierboven. Dit is de enige stap die later niet meer
+   kan.
+1. Paid Applications Schedule accepteren (stap 1). Blokkeert Apple, niet Play,
+   maar hij blokkeert wél de aanmelding voor het Small Business Program.
+2. Small Business Program (stap 13), zodra 1 kan.
+3. De proefaanbiedingen — **alle vier**, zie hierboven.
+4. Beelden: `screenshots`, `playpakket`, `play -- --beelden`. `fr-FR` heeft nul
+   telefoonschermen, dus de Franse pagina toont nu de beelden van de
+   standaardvermelding. De campagne wijst daarheen.
+5. Bouwen en insturen bij Play (stap 8 en 9). Apple overslaan.
+6. Wachten tot het uitgerold is, en de dag opschrijven.
+7. Dan de campagne.
 
 ## 30 november: zes dagen verder, nul verkopen, drie opzeggingen
 

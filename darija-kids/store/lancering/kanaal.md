@@ -12,6 +12,14 @@ erin als het antwoord daarop. Wat er wél nieuw moet zijn vóór je plaatst, is 
 versie met de betaalmuur — 1.6, en die staat er nog niet. Dat is het eerste
 punt van de controlelijst onderaan.
 
+**Bijgewerkt op 3 december: "en dat vraagt hij meteen daarna" is eruit.** Op
+3 december is besloten 1.6 eerst alleen naar Google Play te sturen en Apple
+voorlopig op 1.5 te laten staan. Dit bericht draagt twee winkellinks, dus wie
+op de Apple-link tikt krijgt acht gratis lessen en niet de vraag om een
+abonnement. De rest van de alinea — *de cursus is een abonnement*, *alles gaat
+in één keer open* — klopt in allebei de winkels en blijft staan. Terugzetten
+mag zodra 1.6 ook bij Apple is uitgerold.
+
 **Wat hieronder over geld staat, is van 24 november.** Er zijn geen gratis
 lessen meer en geen proefperiode: de app is gratis te downloaden, de cursus is
 een abonnement, en dat wordt op het eerste scherm gevraagd. Na het betalen gaat
@@ -73,8 +81,8 @@ in ons eigen alfabet, of allebei. En hoe het eruitziet: een kleur. Die kleur
 zit daarna op je knoppen, op je voortgang en om je avatar.
 
 Downloaden is gratis: geen account, niets in te vullen, geen advertenties. De
-cursus zelf is een abonnement, en dat vraagt hij meteen daarna. Betaal je, dan
-gaat alles in één keer open — geen porties.
+cursus zelf is een abonnement. Betaal je, dan gaat alles in één keer open —
+geen porties.
 
 En dan ligt de hele route voor je. 17 units, van de letters tot afdingen op de
 souq. 304 woorden en 100 zinnen. 432 opnames, allemaal ingesproken door een
