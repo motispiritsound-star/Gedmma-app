@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+/*
+  Merkpersoonlijkheid: rustig, warm, betrouwbaar. Niet kinderachtig, want het
+  moet ook voor een twaalfjarige kloppen, en niet koel, want een ouder moet het
+  vertrouwen.
+
+  Diep blauw als basis (rust, diepte), warm amber als de vonk. Amber is een
+  accentkleur voor vormen en randen, nooit voor kleine tekst op licht: daar
+  haalt het het contrast niet.
+*/
+@theme {
+  --color-grond: #fbf8f3;
+  --color-grond-2: #f3ece1;
+  --color-diep: #11314a;
+  --color-inkt: #16242d;
+  --color-zacht: #5a6b76;
+  --color-vonk: #e8871e;
+  /*
+    Aparte kleur voor de focusring. De merkkleur hierboven haalt maar 2,5:1 op
+    de achtergrond en voldoet dus niet aan WCAG 1.4.11 (3:1 voor
+    bedieningselementen). Deze haalt 3:1 op de drie achtergronden die we
+    gebruiken: de grond, wit en het diepe blauw van de knoppen.
+    Nagerekend in src/ui/contrast.test.ts.
+  */
+  --color-focus: #c66a08;
+  --color-vonk-diep: #8a4a06;
+  --color-rust: #14505f;
+  --color-rand: #e2d9ca;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+
+  --radius-zacht: 0.875rem;
+}
+
+html {
+  background: var(--color-grond);
+}
+
+body {
+  margin: 0;
+  background: var(--color-grond);
+  color: var(--color-inkt);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-wrap: pretty;
+}
+
+/* Focus moet altijd te zien zijn, ook op gekleurde vlakken. WCAG 2.4.7 */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* WCAG 2.3.3 — wie beweging liever niet heeft, krijgt het niet. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Leesbaar blijven bij 200% zoom en in hoog-contrastmodus. */
+@media (forced-colors: active) {
+  .rand-zichtbaar {
+    border: 1px solid CanvasText;
+  }
+}

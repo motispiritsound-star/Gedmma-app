@@ -1,0 +1,7 @@
+node_modules/
+dist/
+server/data/catalogus.json
+.env
+.env.local
+*.local
+schermafdrukken/

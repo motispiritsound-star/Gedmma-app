@@ -1,0 +1,35 @@
+{
+  "name": "vonk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Vonk (werknaam) - rustig, redactioneel samengesteld videoplatform met langere educatieve video's voor kinderen en jongeren",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "controle": "node scripts/controle.mjs",
+    "democlip": "node scripts/democlip.mjs",
+    "schermafdrukken": "node scripts/schermafdrukken.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router-dom": "^7.18.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "playwright": "^1.63.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0",
+    "vitest": "^5.0.0"
+  }
+}

@@ -1,6 +1,6 @@
 # Gedmma-app
 
-This repository holds two separate things.
+This repository holds three separate things.
 
 **[`bladi/`](bladi/README.md) — Gedmma**, an app and website for learning
 Moroccan Arabic (Darija), aimed at children and teenagers. A single static
@@ -8,8 +8,15 @@ progressive web app: 16 units, 303 words, eight kinds of exercise, spaced
 repetition, stories, games and an Arabic-script module. No account, no server,
 works offline. Start there — `cd gedmma && npm install && npm run dev`.
 
+**[`vonk/`](vonk/README.md) — Vonk** (working name), a calm, editorially
+curated video platform with longer educational videos for children and young
+people. A local demo: React + Vite, with the API running inside the Vite
+server, so `npm run dev` is the only command. No real videos, creators or
+licences are in it. The strategy and the plan behind it are in
+[`vonk/docs/`](vonk/docs/).
+
 The rest of this file describes **Buurklus**, an earlier project that still
-lives in `apps/` and `packages/`. The two share nothing but the repository.
+lives in `apps/` and `packages/`. The three share nothing but the repository.
 
 ---
 
