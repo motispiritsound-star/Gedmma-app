@@ -1,5 +1,7 @@
 import { useSyncExternalStore } from 'react'
-import { getState, setState } from './store'
+import { getState, setState, toegang } from './store'
+import { isBeoordelaarsCode } from './beoordelaar'
+import { platform } from './platform'
 import { tel } from './tellen'
 
 /**
@@ -184,14 +186,22 @@ interface CdvPurchase {
   Platform: { GOOGLE_PLAY: string; APPLE_APPSTORE: string }
 }
 
+/*
+ * `typeof window` en niet `window` zelf: in een toets draait deze module
+ * zonder venster, en dan werpt een kale verwijzing een ReferenceError in
+ * plaats van "geen winkel". Dat kwam aan het licht bij de toetsen op de
+ * beoordelaarscode, die juist het geval zonder winkel nalopen.
+ */
 const plugin = (): CdvPurchase | null =>
-  (window as unknown as { CdvPurchase?: CdvPurchase }).CdvPurchase ?? null
+  typeof window === 'undefined'
+    ? null
+    : ((window as unknown as { CdvPurchase?: CdvPurchase }).CdvPurchase ?? null)
 
 export const billingAvailable = (): boolean => plugin() !== null
 
 /* --------------------------------------------------------- the entitlement */
 
-export const isSubscribed = (): boolean => getState().unlocked
+export const isSubscribed = (): boolean => toegang(getState())
 
 function grant(): void {
   if (getState().unlocked) return
@@ -917,7 +927,21 @@ export function manageSubscription(): void {
  * Alleen in de twee winkel-apps. Op het web verkoopt deze app niets, dus daar
  * is er ook niets om een code op toe te passen.
  */
-export const codeMogelijk = (): boolean => billingAvailable()
+/**
+ * Mag de kaart "Ik heb een code" op het scherm?
+ *
+ * Hier stond `billingAvailable()`, en dat was te krap. Die kaart draagt sinds
+ * de afwijzing van 8 december ook de beoordelaarscode, en de aankoopmodule is
+ * juist in het geval dat ertoe doet weg: op het betaalscherm staat dan "de
+ * winkel is nu niet te bereiken", en vóór deze regel verdween daarmee ook het
+ * invoerveld. Dan is er geen weg meer naar binnen, en dat is precies waar de
+ * vorige inzending op strandde.
+ *
+ * Op een toestel is er altijd een winkel, ook als de module nog niet gestart
+ * is of hapert. Op het web niet, en daar hoort de kaart dus ook niet — de app
+ * verkoopt daar niets en er valt daar ook niets te beoordelen.
+ */
+export const codeMogelijk = (): boolean => billingAvailable() || platform() !== 'web'
 
 /**
  * Een kortingscode inwisselen -- door de winkel, niet door ons.
@@ -951,14 +975,37 @@ export const codeMogelijk = (): boolean => billingAvailable()
  * door de telefoon te bereiken is. Een adres op het web is dat wel.
  */
 export function wisselCodeIn(code?: string): void {
-  const api = plugin()
-  if (!api) return
+  /*
+   * Eerst kijken of het de beoordelaarscode is, vóór er ook maar iets met de
+   * winkel gebeurt. Dit is de omweg die Google op 8 december vroeg toen 1.6
+   * werd afgewezen omdat de beoordelaar nergens binnenkwam; de uitleg staat in
+   * `src/engine/beoordelaar.ts`.
+   *
+   * Hij staat bóven de `plugin()`-controle met opzet. Start de aankoopmodule
+   * niet op — en dat is precies het geval waarin iemand vastloopt — dan werkt
+   * de code nog steeds. Een omweg die een werkende winkel nodig heeft, is geen
+   * omweg.
+   */
+  if (isBeoordelaarsCode(code)) {
+    if (!getState().beoordelaar) setState({ beoordelaar: true })
+    return
+  }
 
-  const apple = api.store.getAdapter?.(api.Platform.APPLE_APPSTORE)
+  /*
+   * Alleen Apple's eigen venster heeft de module nodig. De weg van Android is
+   * een adres op het web, en die werkt ook als de module niet is opgestart --
+   * wat hiervoor niet zo was, want toen stopte een ontbrekende module het hele
+   * inwisselen. Zie `codeMogelijk` hierboven voor waarom dat ertoe doet.
+   */
+  const api = plugin()
+  const apple = api?.store.getAdapter?.(api.Platform.APPLE_APPSTORE)
   if (apple?.presentCodeRedemptionSheet) {
     void apple.presentCodeRedemptionSheet()
     return
   }
+
+  // Op het web is er geen winkel om heen te sturen.
+  if (platform() === 'web') return
 
   const schoon = (code ?? '').trim()
   const naar = schoon

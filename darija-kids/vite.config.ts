@@ -1,6 +1,63 @@
+import { existsSync, readFileSync } from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
 import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+
+/**
+ * De beoordelaarscode, van de schijf en niet uit de repository.
+ *
+ * Google wees 1.6 af omdat de beoordelaar de betaalmuur niet door kwam. Het
+ * antwoord is een code waarmee hij er wél doorheen komt, en die code moet in
+ * de bundel zitten: de app vergelijkt hem offline, zonder server.
+ *
+ * Maar deze repository is openbaar. Een code die hier zou staan is met één
+ * zoekopdracht op GitHub te vinden en staat voor altijd in de geschiedenis —
+ * dat is geen wrijving meer, dat is een gratis cursus voor wie zoekt. In de
+ * bundel is hij alleen te vinden door wie een app-bestand uitpakt, en dat is
+ * de afweging die `docs/BESCHERMING.md` al eerder heeft gemaakt.
+ *
+ * Dus staat hij waar de ondertekensleutel en `play-api.json` ook staan: in
+ * `~/Documents/Darijaforkids-sleutel/`, op de machine die bouwt. Hij hoort
+ * niet in git, en `.gitignore` houdt hem buiten de deur mocht hij ooit in de
+ * projectmap belanden.
+ *
+ * Staat hij er niet, dan is de waarde leeg. Dat laat de bouw doorgaan — de
+ * website en de demo hebben hem niet nodig — en `beoordelaar.ts` weigert een
+ * lege code met opzet, zodat een vergeten bestand nooit tot een app leidt die
+ * met een leeg veld opengaat. Of hij werkelijk in een winkelbundel zit, zegt
+ * `npm run watzitin`.
+ */
+const REVIEWCODE_BESTAND = path.join(os.homedir(), 'Documents', 'Darijaforkids-sleutel', 'reviewcode.txt')
+
+/**
+ * In een toetsronde een vaste, overduidelijk neppe code.
+ *
+ * De toetsen op `beoordelaar.ts` moeten het gedrag kunnen nalopen — opent de
+ * code de cursus, overleeft hij dat de winkel dichtzet — en daar is een code
+ * voor nodig. Op een bouwmachine of in CI staat `reviewcode.txt` niet, en
+ * zonder deze tak zou de helft van die toetsen daar stil overslaan in plaats
+ * van iets te bewaken.
+ *
+ * `VITEST` staat alleen aan als vitest draait. Een winkelbundel krijgt deze
+ * waarde dus nooit, en mocht dat ooit toch gebeuren dan is hij onbruikbaar:
+ * hij staat hieronder leesbaar in een openbare repository.
+ */
+const TOETSCODE = 'VITEST-TOETS-GEEN-ECHTE-CODE'
+
+function leesReviewcode(): string {
+  if (process.env.VITEST) return TOETSCODE
+  for (const plek of [REVIEWCODE_BESTAND, path.resolve('reviewcode.txt')]) {
+    if (!existsSync(plek)) continue
+    try {
+      return readFileSync(plek, 'utf8').trim()
+    } catch {
+      /* onleesbaar is hetzelfde als afwezig */
+    }
+  }
+  return ''
+}
 
 // `vite build --mode demo` reads .env.demo, which sets VITE_DEMO=1 for the app:
 // one chunk, one stylesheet, hash routing, no service worker — everything
@@ -10,6 +67,8 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react(), tailwindcss()],
+    // Zie `leesReviewcode` hierboven: van de schijf, nooit uit de repository.
+    define: { 'import.meta.env.VITE_REVIEWCODE': JSON.stringify(leesReviewcode()) },
     server: { port: 4310, host: true },
     build: {
       /*

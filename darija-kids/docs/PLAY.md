@@ -195,35 +195,83 @@ https://darijaforkids.eu/privacy
 ```
 
 ### App-toegang
-**Niet meer "alle functionaliteit is beschikbaar zonder speciale toegang".**
-Dat stond hier, met de redenering dat de betaalde units geen speciale toegang
-zijn omdat Google afgeschermde delen bedoelt die een reviewer niet kan
-bereiken. Sinds 23 november klopt die redenering niet meer: er is geen gratis
-les, geen gratis woord en geen gratie letter — zonder abonnement is er
-letterlijk niets te bereiken.
 
-Kies **"Alle of een deel van mijn app is beperkt"** en zet in *Overige
-instructies* deze tekst (Google leest dit veld echt, en een leeg veld is een
-afwijzing om niets):
+**Op 8 december is 1.6 hierop afgewezen.** Niet op inhoud — Google kwam er niet
+in. Sinds de betaalmuur opent er zonder abonnement geen les, geen woord en geen
+letter, dus de beoordelaar zag het aankoopscherm en verder niets.
+
+Hier stond toen een tekst die de beoordelaar vroeg een testaankoop te doen,
+*"licence testing, so nothing is charged"*. Die instructie was onuitvoerbaar op
+de dag dat hij geschreven werd: **licentietests werken alleen voor
+Google-accounts die jíj in Play Console opgeeft**, en het account van de
+beoordelaar is onbekend. Hij kon dus niet anders dan vastlopen — en de
+afwijzing zegt bovendien letterlijk dat er van hem géén betaalgegevens en géén
+aankoop gevraagd mogen worden.
+
+Twee andere wegen zijn nagelopen en lopen allebei dood:
+
+| Weg | Waarom niet |
+|---|---|
+| Een testaccount met een lopend abonnement | Deze app heeft geen accounts en geen inlog. Er valt er geen te maken. |
+| Een Play-promocode | Die geeft een gratis proéfperiode, geen gratis abonnement. Google zelf: *"they still need to purchase the subscription (...) A valid form of payment is required."* Dat is precies de betaalgegevens die de afwijzing verbiedt. |
+
+Blijft over wat Google als tweede mogelijkheid noemt: *provide a way to bypass
+all payment gates*. Dat is sinds 1.7 de **beoordelaarscode**.
+
+#### Wat je invult
+
+Kies **"Alle of een deel van mijn app is beperkt"** — nooit "alle
+functionaliteit is beschikbaar zonder speciale toegang" — en zet in *Overige
+instructies* de tekst hieronder. Laat gebruikersnaam en wachtwoord leeg; die
+bestaan hier niet.
+
+Draai `npm run reviewtekst` om hem met de juiste code erin af te drukken, zodat
+je hem niet overtypt.
+
+#### Waar de code staat, en waarom niet hier
+
+**Niet in deze repository — die is openbaar.** Een code die hier zou staan is
+met één zoekopdracht op GitHub te vinden en staat daarna voor altijd in de
+geschiedenis. Dan is het geen wrijving meer maar een gratis cursus voor wie
+zoekt.
+
+Hij staat dus op de schijf van de machine die bouwt, naast de
+ondertekensleutel en `play-api.json`:
 
 ```
-No account and no login is needed. The app is free to download; the course
-itself is a subscription, and the app asks for it on the first screen.
-
-After the four-step welcome screen the app goes straight to the subscription
-screen. There are no free lessons: without a subscription no lesson, word or
-letter opens. The subscription screen has a parental gate -- a multiplication
-you must answer before the purchase opens; any correct answer works. Complete a
-test purchase of app.darijaforkids.yearly there (licence testing, so nothing is
-charged) and the whole course opens at once: 17 units, 83 lessons, 304 words,
-28 letters, the stories and the games. "Restore purchase" at the bottom of the
-same screen brings it back on another device.
+~/Documents/Darijaforkids-sleutel/reviewcode.txt
 ```
 
-Daarvoor moet het Google-account van de beoordelaar een licentietester zijn:
-dat staat in **Play Console > Instellingen > Licentietests**, en dat is een
-instelling van het hele account, niet van deze app. Staat het e-mailadres daar
-niet bij, dan rekent de testaankoop echt af.
+Eén regel, twintig tekens uit A–Z en 2–9. Geen I, O, 0 of 1: die worden bij het
+overtypen verwisseld, en een beoordelaar die daarop vastloopt levert dezelfde
+afwijzing nog een keer op. `vite.config.ts` leest dat bestand bij elke bouw;
+`npm run reviewtekst` leest hetzelfde bestand voor de instructie, zodat de app
+en de console niet uit elkaar kunnen lopen.
+
+In de bundel komt hij alsnog terecht, en dat is onvermijdelijk — de app
+vergelijkt hem offline. Wie een app-bestand uitpakt kan hem vinden. Dat is
+dezelfde afweging die `docs/BESCHERMING.md` eerder maakte, en het verschil met
+een openbare repository is het verschil tussen zoeken en vinden.
+
+**Bewaar dat bestand zoals je `play-api.json` bewaart.** Raak je het kwijt, dan
+moet er een nieuwe code komen én een nieuwe bundel.
+
+#### Na het bouwen: nakijken dat hij erin zit
+
+Een bouw op een machine zonder dat bestand levert een bundel op waarin géén
+enkele code werkt. Die bundel ziet er verder volkomen gezond uit, en je merkt
+het pas aan de volgende afwijzing.
+
+```powershell
+if (-not $p) { $p = (Get-ChildItem $HOME -Recurse -Depth 5 -Filter darija-kids -Directory -ErrorAction SilentlyContinue | Select-Object -First 1).FullName }; if ($p) { npm --prefix $p run watzitin } else { "darija-kids niet gevonden onder $HOME" }
+```
+
+Daar staat nu een regel **Beoordelaarscode**. Een kruisje betekent: niet
+uploaden, opnieuw bouwen.
+
+De app weigert een lege code met opzet, dus een vergeten bestand kan nooit een
+app opleveren die met een leeg veld opengaat. Het kost je een beoordeling, niet
+je product.
 
 ### Advertenties
 **Nee**, de app bevat geen advertenties.

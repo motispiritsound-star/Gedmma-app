@@ -67,8 +67,17 @@ export const MAX_HEARTS = 5
  * Het leest `LESSONS` en niet `Object.keys(s.lessons)`, want daar staat ook
  * `letters` in: de voortgang van het letterspel, dat geen les uit het pad is.
  */
+/**
+ * Staat de cursus open? Door een abonnement, of door de beoordelaarscode.
+ *
+ * Eén plek, want de vijf poorten hieronder stelden alle vijf dezelfde vraag
+ * aan `s.unlocked`. Komt er ooit een derde reden bij, dan staat hij hier en
+ * niet op vijf plaatsen waarvan er één vergeten wordt.
+ */
+export const toegang = (s: State = state): boolean => s.unlocked || s.beoordelaar
+
 export const magLeren = (s: State = state): boolean =>
-  s.unlocked || LESSONS.some((l) => isDone(l.id, s))
+  toegang(s) || LESSONS.some((l) => isDone(l.id, s))
 
 /**
  * Wat er buiten de lessen om te horen is: de woorden en letters uit de lessen
@@ -106,11 +115,11 @@ export function geleerd(s: State = state): { woorden: Set<string>; letters: Set<
 
 /** True als dit woord nog niet geleerd is en er niet is betaald. */
 export const woordOpSlot = (id: string, s: State = state): boolean =>
-  !s.unlocked && !geleerd(s).woorden.has(id)
+  !toegang(s) && !geleerd(s).woorden.has(id)
 
 /** Idem voor een letter van het alfabet. */
 export const letterOpSlot = (id: string, s: State = state): boolean =>
-  !s.unlocked && !geleerd(s).letters.has(id)
+  !toegang(s) && !geleerd(s).letters.has(id)
 
 /** What one right answer is worth, paid out the moment it happens. */
 export const XP_PER_CORRECT = 2
@@ -270,6 +279,20 @@ export interface State {
   /** True once the full course has been bought, in either store. */
   unlocked: boolean
   unlockedAt: number | null
+  /**
+   * Of een winkelbeoordelaar de code heeft ingevoerd.
+   *
+   * Apart van `unlocked`, en dat is geen smaakkwestie. `syncFromStore` in
+   * `billing.ts` zet `unlocked` terug op false zodra de winkel bonnen levert
+   * waar geen abonnement bij zit — dat is zijn werk, want zo gaat een
+   * opgezegd abonnement weer dicht. Een beoordelaarscode die alleen `unlocked`
+   * zou zetten, raakt dus binnen enkele seconden zijn eigen toegang kwijt, op
+   * het moment dat de winkel antwoordt.
+   *
+   * Hier komt de winkel niet aan. Zie `src/engine/beoordelaar.ts` voor wat de
+   * code is en waarom hij bestaat.
+   */
+  beoordelaar: boolean
   /**
    * True once the e-book has been paid for — with the year up front, which has
    * it in the price, or bought on its own.
@@ -518,6 +541,7 @@ const initial = (): State => ({
   badges: [],
   unlocked: false,
   unlockedAt: null,
+  beoordelaar: false,
   ebook: false,
   ebookVanaf: null,
   post: null,
@@ -1132,7 +1156,7 @@ export const isDone = (lessonId: string, s: State = state): boolean => !!s.lesso
  * het abonnement. Zie de aantekening bij `magLeren` hierboven.
  */
 export function lessonBehindPaywall(lessonId: string, s: State = state): boolean {
-  return !s.unlocked && !isDone(lessonId, s)
+  return !toegang(s) && !isDone(lessonId, s)
 }
 
 /**
@@ -1145,7 +1169,7 @@ export function lessonBehindPaywall(lessonId: string, s: State = state): boolean
  * met een hangslot — zijn eigen werk, onzichtbaar geworden door een update.
  */
 export function unitBehindPaywall(unitId: string, s: State = state): boolean {
-  if (s.unlocked) return false
+  if (toegang(s)) return false
   const unit = UNITS.find((u) => u.id === unitId)
   return !unit || !unit.lessons.some((l) => isDone(l.id, s))
 }
@@ -1264,9 +1288,9 @@ export const checkpointsDone = (s: State = state): number =>
   Object.keys(s.lessons).filter((id) => id.endsWith('-toets')).length
 
 export function resetProgress(): void {
-  const { settings, unlocked, unlockedAt, ebook } = state
+  const { settings, unlocked, unlockedAt, ebook, beoordelaar } = state
   // Starting over is about progress, not about the purchase.
-  state = { ...initial(), settings, unlocked, unlockedAt, ebook }
+  state = { ...initial(), settings, unlocked, unlockedAt, ebook, beoordelaar }
   emit()
 }
 
@@ -1309,8 +1333,8 @@ export function importProgress(json: string): boolean {
      * `langPicked` hoort bij hetzelfde: dat is de vraag of het welkomstscherm
      * al geweest is op dit toestel, en niet iets uit een bestand.
      */
-    const { unlocked, unlockedAt, ebook, settings, langPicked } = state
-    state = { ...hydrate(parsed), unlocked, unlockedAt, ebook, settings, langPicked }
+    const { unlocked, unlockedAt, ebook, settings, langPicked, beoordelaar } = state
+    state = { ...hydrate(parsed), unlocked, unlockedAt, ebook, settings, langPicked, beoordelaar }
     emit()
     return true
   } catch {

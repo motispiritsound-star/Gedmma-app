@@ -23,6 +23,7 @@
  */
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { inflateRawSync } from 'node:zlib'
@@ -241,6 +242,42 @@ console.log(`  ??  nullish             ${String(nullish).padStart(5)}x   Chrome 
 console.log(`  async                   ${String(asyncKw).padStart(5)}x`)
 console.log(`  function*               ${String(generator).padStart(5)}x`)
 console.log('')
+
+/*
+ * Zit de beoordelaarscode erin?
+ *
+ * Google wees 1.6 af omdat de beoordelaar de betaalmuur niet door kwam. De
+ * code die dat oplost komt bij het bouwen van de schijf -- hij staat met opzet
+ * niet in deze openbare repository -- en dat betekent dat een bouw op een
+ * machine zonder dat bestand een bundel oplevert waarin geen enkele code
+ * werkt. Die bundel ziet er verder volkomen gezond uit, en je merkt het pas
+ * aan de volgende afwijzing, een week later.
+ *
+ * Vandaar deze controle, en vandaar dat hij hier staat: dit is het script dat
+ * je draait met de bundel in je hand, vlak voor het uploaden.
+ */
+const codeBestanden = [
+  path.join(os.homedir(), 'Documents', 'Darijaforkids-sleutel', 'reviewcode.txt'),
+  path.join(ROOT, 'reviewcode.txt'),
+]
+const codePad = codeBestanden.find((p) => existsSync(p))
+if (!codePad) {
+  console.log('Beoordelaarscode: geen reviewcode.txt op deze machine.')
+  console.log('  Dan kan hier niet nagekeken worden of hij in de bundel zit.')
+  console.log('  Zie `npm run reviewtekst` voor waar het bestand hoort.\n')
+} else {
+  const verwacht = readFileSync(codePad, 'utf8').trim()
+  const erin = verwacht.length > 0 && bron.includes(verwacht)
+  console.log(`Beoordelaarscode: ${erin ? '✓ zit in de bundel' : '✗ ZIT ER NIET IN'}`)
+  if (!erin) {
+    console.log('')
+    console.log('  Deze bundel is gebouwd zonder de code, of met een andere.')
+    console.log('  Een winkelbeoordelaar komt er dan niet in, en dat is precies')
+    console.log('  waarop 1.6 is afgewezen. Bouw opnieuw op de machine waar')
+    console.log(`  ${path.relative(ROOT, codePad)} staat, en kijk het daarna hier na.`)
+  }
+  console.log('')
+}
 
 /* Hetzelfde geteld in wat er nu in dist/ staat, als dat er is. */
 const DIST = path.join(ROOT, 'dist', 'assets')

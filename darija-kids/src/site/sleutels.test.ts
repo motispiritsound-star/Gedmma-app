@@ -102,9 +102,23 @@ describe('en er staat nu niets geheims in', () => {
 
   /**
    * En wat er wél in de app-bundel terechtkomt: alleen `import.meta.env`-
-   * waarden met een `VITE_`-voorvoegsel, en dat zijn er twee. `VITE_DEMO` is
+   * waarden met een `VITE_`-voorvoegsel, en dat zijn er drie. `VITE_DEMO` is
    * een vlag en `VITE_POST` is een adres dat toch in elk netwerkverzoek staat.
-   * Een sleutel hoort daar nooit bij — die blijft op de server.
+   *
+   * `VITE_REVIEWCODE` is sinds 8 december de derde, en hij is van een andere
+   * soort: dat ís een geheim, en het staat er met opzet. Google wees 1.6 af
+   * omdat de beoordelaar de betaalmuur niet door kwam, en de code waarmee hij
+   * dat wél doet moet in de bundel zitten — de app vergelijkt hem offline,
+   * zonder server. In de bundel is hij alleen te vinden door wie een
+   * app-bestand uitpakt.
+   *
+   * Wat deze toets daarom bewaakt is niet "geen geheimen", maar: géén geheim
+   * dat uit deze repository komt. De waarde staat op de schijf van wie bouwt
+   * (`~/Documents/Darijaforkids-sleutel/reviewcode.txt`) en `vite.config.ts`
+   * leest hem daar. De toets hieronder kijkt na dat hij hier nergens
+   * uitgeschreven staat, want deze repository is openbaar.
+   *
+   * Een sleutel die op de server hoort, hoort hier nog steeds nooit bij.
    */
   it('zet geen enkele sleutel in de app-bundel', () => {
     const uit = execFileSync('git', ['grep', '-hoE', 'import\\.meta\\.env\\.[A-Za-z_]+', '--', 'src'],
@@ -115,6 +129,39 @@ describe('en er staat nu niets geheims in', () => {
       'import.meta.env.PROD',
       'import.meta.env.VITE_DEMO',
       'import.meta.env.VITE_POST',
+      'import.meta.env.VITE_REVIEWCODE',
     ])
+  })
+
+  /**
+   * En de beoordelaarscode staat nergens uitgeschreven.
+   *
+   * Dit is de toets die de reden van de hele constructie vasthoudt. Zou de
+   * code ooit terug in de broncode gezet worden — omdat het even makkelijker
+   * is, of omdat iemand hem "even" wil testen — dan staat hij daarna in een
+   * openbare geschiedenis en is hij er niet meer uit te halen.
+   *
+   * Hij zoekt naar de vorm: groepjes hoofdletters en cijfers met streepjes
+   * ertussen, lang genoeg om een code te zijn. Dat vangt ook een code die
+   * anders is dan de huidige.
+   */
+  it('en de beoordelaarscode staat nergens in de repository', () => {
+    /*
+     * `git grep` eindigt met 1 als hij niets vindt, en dat is hier juist het
+     * goede antwoord. `execFileSync` werpt dan, dus de vangst hoort erbij --
+     * zonder die vangst zou deze toets alleen slagen als er wél een code
+     * stond, en dat is het tegenovergestelde van wat hij bedoelt.
+     */
+    let gevonden = ''
+    try {
+      gevonden = execFileSync(
+        'git',
+        ['grep', '-lE', '[A-Z0-9]{5}-[A-Z0-9]{5}-[A-Z0-9]{5}', '--', 'src', 'scripts', 'docs', 'store'],
+        { cwd: WORTEL, encoding: 'utf8' },
+      ).trim()
+    } catch {
+      gevonden = ''
+    }
+    expect(gevonden, 'hier staat iets dat op een beoordelaarscode lijkt').toBe('')
   })
 })

@@ -33,5 +33,11 @@
     "code": 10,
     "naam": "1.5",
     "datum": "2026-10-20"
+  },
+  {
+    "code": 11,
+    "naam": "1.6",
+    "datum": "2026-12-03",
+    "waar": "3 december ingestuurd naar productie, 8 december afgewezen: de beoordelaar kwam de betaalmuur niet door. Dit nummer is verbruikt -- Play neemt een versiecode die ooit geupload is niet opnieuw aan, ook niet na een afwijzing"
   }
 ]

@@ -76,6 +76,13 @@ play-api.json
 *-api.json
 *.serviceaccount.json
 
+# De code waarmee een winkelbeoordelaar langs de betaalmuur komt. Hij hoort op
+# de schijf van wie bouwt (`~/Documents/Darijaforkids-sleutel/reviewcode.txt`)
+# en wordt door `vite.config.ts` ingelezen -- niet hier. Deze repository is
+# openbaar: een code die hier staat is met een zoekopdracht te vinden en staat
+# daarna voor altijd in de geschiedenis. Zie src/engine/beoordelaar.ts.
+reviewcode.txt
+
 # De ondertekening van Apple: certificaten, profielen en de sleutel voor
 # App Store Connect.
 *.p8

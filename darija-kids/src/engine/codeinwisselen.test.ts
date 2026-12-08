@@ -26,7 +26,7 @@ import { codeMogelijk, wisselCodeIn } from './billing'
  */
 let geopend: Array<[string, string]> = []
 
-function zetWinkel(opties: { apple?: boolean; winkel?: boolean } = {}) {
+function zetWinkel(opties: { apple?: boolean; winkel?: boolean; toestel?: 'ios' | 'android' | false } = {}) {
   const sheet = vi.fn(() => Promise.resolve())
   const winkel = opties.winkel === false
     ? undefined
@@ -38,8 +38,18 @@ function zetWinkel(opties: { apple?: boolean; winkel?: boolean } = {}) {
         Platform: { APPLE_APPSTORE: 'APPLE', GOOGLE_PLAY: 'GOOGLE' },
       }
   geopend = []
+  /*
+   * Ook het toestel nabootsen, en niet alleen de winkel. Die twee waren hier
+   * één ding, en dat kon zolang alles aan de aankoopmodule hing. Sinds de kaart
+   * "Ik heb een code" ook zonder module moet verschijnen -- voor de
+   * beoordelaarscode, zie `beoordelaar.ts` -- kijkt `billing.ts` naar
+   * `platform()`, en dat leest `window.Capacitor`. Zonder deze regel is elke
+   * toets hier stilletjes een webtoets.
+   */
+  const toestel = opties.toestel === undefined ? (opties.apple ? 'ios' : 'android') : opties.toestel
   vi.stubGlobal('window', {
     CdvPurchase: winkel,
+    Capacitor: toestel ? { getPlatform: () => toestel } : undefined,
     open: (naar: string, hoe: string) => { geopend.push([naar, hoe]) },
   })
   return sheet
@@ -52,7 +62,7 @@ afterEach(() => {
 
 describe('een code inwisselen', () => {
   it('kan niet op het web, want daar verkoopt de app niets', () => {
-    zetWinkel({ winkel: false })
+    zetWinkel({ winkel: false, toestel: false })
     expect(codeMogelijk()).toBe(false)
     wisselCodeIn('IETS')
     expect(geopend).toEqual([])
@@ -61,6 +71,20 @@ describe('een code inwisselen', () => {
   it('kan wel zodra de winkel er is', () => {
     zetWinkel()
     expect(codeMogelijk()).toBe(true)
+  })
+
+  /**
+   * En ook als de aankoopmodule er níét is, zolang het een toestel is.
+   *
+   * Dit is de regel die op 8 december ontbrak. Hapert de module, dan staat op
+   * het betaalscherm "de winkel is nu niet te bereiken" — en tot nu toe
+   * verdween in datzelfde geval het invoerveld voor een code. Voor een koper
+   * is dat jammer; voor een winkelbeoordelaar is het de reden dat hij de app
+   * niet kan beoordelen, want die code is zijn enige weg naar binnen.
+   */
+  it('en ook zonder aankoopmodule, zolang het een toestel is', () => {
+    zetWinkel({ winkel: false, toestel: 'android' })
+    expect(codeMogelijk(), 'zonder module verdwijnt het invoerveld').toBe(true)
   })
 
   /**
