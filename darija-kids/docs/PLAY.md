@@ -248,6 +248,19 @@ afwijzing nog een keer op. `vite.config.ts` leest dat bestand bij elke bouw;
 `npm run reviewtekst` leest hetzelfde bestand voor de instructie, zodat de app
 en de console niet uit elkaar kunnen lopen.
 
+**Maak hem met een opdracht en niet uit je hoofd.** Deze maakt de map als die
+er nog niet is, trekt twintig tekens uit een versleutelde willekeurbron en
+schrijft het bestand. Hij drukt de code niet af: die lees je straks uit
+`npm run reviewtekst`, op het moment dat je hem nodig hebt.
+
+```powershell
+$m = Join-Path $HOME 'Documents\Darijaforkids-sleutel'; if (-not (Test-Path $m)) { New-Item -ItemType Directory -Path $m | Out-Null }; $a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; $b = New-Object byte[] 20; (New-Object System.Security.Cryptography.RNGCryptoServiceProvider).GetBytes($b); $c = -join ($b | ForEach-Object { $a[$_ % 32] }); Set-Content -Path (Join-Path $m 'reviewcode.txt') -Value ($c.Substring(0,5) + '-' + $c.Substring(5,5) + '-' + $c.Substring(10,5) + '-' + $c.Substring(15,5)) -NoNewline; "Klaar: $m\reviewcode.txt"
+```
+
+Tweehonderdzesenvijftig gedeeld door tweeëndertig is precies acht, dus `% 32`
+geeft hier geen enkel teken een grotere kans dan een ander. Dat klinkt als een
+detail, maar een scheve verdeling maakt een code korter dan hij lijkt.
+
 In de bundel komt hij alsnog terecht, en dat is onvermijdelijk — de app
 vergelijkt hem offline. Wie een app-bestand uitpakt kan hem vinden. Dat is
 dezelfde afweging die `docs/BESCHERMING.md` eerder maakte, en het verschil met

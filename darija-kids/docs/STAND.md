@@ -1,7 +1,8 @@
 # Waar staan we
 
-Bijgewerkt op 3 december 2026: 1.6 met de betaalmuur gaat eerst alléén naar
-Google Play; Apple blijft tot nader order op 1.5. Dit bestand is het antwoord op "wat moet er nog" zonder
+Bijgewerkt op 8 december 2026: 1.6 is door Google afgewezen omdat de
+beoordelaar de betaalmuur niet door kwam. 1.7 lost dat op en wacht op een
+nieuwe bouw. Dit bestand is het antwoord op "wat moet er nog" zonder
 dat je drie andere bestanden hoeft te lezen.
 
 ## Als je deze week achter de laptop zit
@@ -599,6 +600,71 @@ zijn dat 23 abonnementen — bij de staande prijs ongeveer € 800 netto, en bij
 betaalmuur bij de download is bedoeld om dat percentage omhoog te krijgen;
 blijft het rond 2,3%, dan is het volume en niet de conversie dat het werk
 moet doen.
+
+## 8 december: afgewezen, en waarom dat onvermijdelijk was
+
+Google heeft 1.6 afgewezen. **Niet op inhoud** — ze kwamen er niet in:
+
+> *App content is restricted by a paywall. (...) Provide a test account with an
+> active subscription (...) or provide a way to bypass all payment gates.*
+
+1.5 blijft gewoon live. Er is niets kapot bij gebruikers; de inzending is terug
+bij af.
+
+### De instructie die hier klaarstond, kon niet werken
+
+In `docs/PLAY.md` stond een App-toegangstekst die de beoordelaar vroeg een
+testaankoop te doen, *"licence testing, so nothing is charged"*. Licentietests
+werken alleen voor Google-accounts die je **zelf** in Play Console opgeeft, en
+het account van de beoordelaar is onbekend. Die instructie was onuitvoerbaar op
+de dag dat hij geschreven werd.
+
+Niemand merkte dat, want geen enkele toets las die tekst. Dat is de werkelijke
+fout: niet dat er iets verkeerd stond, maar dat er niets meekeek.
+
+### Wat er niet kon, en waarom
+
+| Weg | Waarom niet |
+|---|---|
+| Testaccount met abonnement | Deze app heeft geen accounts en geen inlog |
+| Play-promocode | Geeft een proefperiode en vraagt alsnog een betaalmethode — precies wat de afwijzing verbiedt |
+| Aparte beoordelaarsbouw | Dan beoordeelt Google een andere app dan er in de winkel komt |
+| Licentietests | Alleen voor accounts die je zelf opgeeft |
+
+Blijft over wat Google zelf aandraagt: een omweg om de betaalmuur.
+
+### Wat 1.7 doet
+
+Een code in het bestaande veld *"Ik heb een code"* op het betaalscherm. Hij
+zet een eigen vlag en niet `unlocked`, want `syncFromStore` zou die binnen
+seconden wegvagen zodra de winkel antwoordt. De vijf poorten lezen nu één
+gedeeld `toegang()`.
+
+**De code staat niet in deze repository, want die is openbaar.** Hij komt van
+`~/Documents/Darijaforkids-sleutel/reviewcode.txt` en wordt bij het bouwen
+ingelezen. In de bundel komt hij alsnog terecht — de app vergelijkt offline —
+maar dat is het verschil tussen zoeken en vinden. Zie `docs/PLAY.md` onder
+*App-toegang* voor het hoe, en `src/engine/beoordelaar.ts` voor het waarom.
+
+Drie vangnetten: een lege code opent met opzet niets, `npm run watzitin` zegt
+of de code werkelijk in de bundel zit, en `sleutels.test.ts` valt om zodra er
+ergens in de repo iets staat dat op zo'n code lijkt.
+
+### Twee dingen die hierbij boven water kwamen
+
+- **De codekaart verdween juist als de aankoopmodule hapert**, want hij hing
+  aan `billingAvailable()`. Dat is het scherm waarop "de winkel is nu niet te
+  bereiken" staat — en dan was er geen weg meer naar binnen. Op een toestel
+  staat de kaart er nu altijd.
+- `plugin()` wierp een `ReferenceError` zonder venster in plaats van "geen
+  winkel" terug te geven.
+
+### Wat dit kost
+
+Versiecode 11 is verbruikt: Play neemt een nummer dat ooit geüpload is niet
+opnieuw aan, ook niet na een afwijzing. 1.7 wordt **versiecode 12**. De
+releasetekst is dezelfde als die van 1.6 — die heeft nooit één gebruiker
+bereikt, dus het nieuws is voor een ouder nog steeds hetzelfde nieuws.
 
 ## 3 december: de winkeltekst wacht op de app, niet andersom
 
