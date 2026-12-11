@@ -27,6 +27,7 @@ in [`PROJECT_PLAN.md`](PROJECT_PLAN.md), the running state in
 | QA report | Generated from the live reports, leads with what is not done |
 | Commercial package | Titles, product copy, SEO, landing page, 10 ads, 10 scripts, 5 e-mails, 20 content ideas, launch plan, pricing, channels, rights register |
 | Deliverables | `output/DELIVERABLES.md` indexes every generated file, and lists what was asked for and not produced |
+| Shelf page | A page on darijaforkids.eu, in six languages, generated from this book's own numbers and carrying no buy button while the photography is outstanding |
 
 ## What does not exist, and is not pretended to
 
@@ -56,6 +57,12 @@ in [`PROJECT_PLAN.md`](PROJECT_PLAN.md), the running state in
    or competitor price in it was verified, and each is labelled. Check C30
    fails the build on any marketing claim about sales, awards, ratings,
    endorsements, kitchen testing or photographs.
+8. **The shelf page on darijaforkids.eu is not live.** `make shelf` writes its
+   data into that project and `npm run site` builds the page, but no deploy has
+   been run: that needs the owner's Cloudflare access and his go-ahead. The page
+   itself states, in all six languages, that the photographs and the kitchen
+   tests are missing, and a test in that project fails if the wording is
+   softened.
 
 See [`docs/HONESTY_POLICY.md`](docs/HONESTY_POLICY.md). It is not advisory.
 
@@ -73,6 +80,7 @@ make epub        # reflowable EPUB 3
 make data        # json and csv exports
 make covers      # three cover concepts, back cover, full jacket
 make qa          # regenerates quality-assurance/QA_REPORT.md from the reports
+make shelf       # rewrites the book's shelf data for darijaforkids.eu
 make all         # everything, in order
 ```
 
@@ -95,7 +103,8 @@ content/*.yaml ──► scripts/validation/validate.py   (31 checks, fails the 
        │
        ├────────► scripts/export/epub.py    ──► reflowable EPUB 3
        ├────────► scripts/export/data.py    ──► json / csv
-       └────────► scripts/export/covers.py  ──► covers, jacket, spine arithmetic
+       ├────────► scripts/export/covers.py  ──► covers, jacket, spine arithmetic
+       └────────► scripts/export/site_shelf.py ─► ../darija-kids/src/content/kookboek.ts
 ```
 
 Two things are worth knowing before changing anything:
@@ -120,7 +129,7 @@ styles/       book.css (print) · epub.css (reflowable) · cover.css · tokens �
 scripts/      build/ (index, motifs, prompts, build, paginate, progress)
               validation/ (validate, nutrition, lint_yaml_scalars,
                            lint_marketing, make_qa_report)
-              export/ (epub, data, covers, shoot)
+              export/ (epub, data, covers, shoot, deliverables, site_shelf)
 assets/       fonts/ (OFL, with licences) · illustrations/ (generated SVG)
               image-prompts/ (200 sheets + COVER.md) · images/manifest.json
 research/     bibliography · food-composition · food-safety · unit-weights · SOURCES.md

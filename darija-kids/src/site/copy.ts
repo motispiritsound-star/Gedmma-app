@@ -28,7 +28,7 @@ const nl = {
   boekDeel1: 'Deel 1',
   boekAlleVijf: 'Alle twaalf',
   boekTitel: 'Leesboeken voor onderweg naar huis',
-  boekLead: 'Drie reeksen, van voorlezen tot naslaan, en één bedoeling: dat een kind weet waar het vandaan komt.',
+  boekLead: 'Drie reeksen, van voorlezen tot naslaan, en één bedoeling: dat een kind weet waar het vandaan komt. En één kookboek, voor de keuken thuis.',
   portaal: {
     titel: 'Mijn boeken',
     /**
@@ -148,6 +148,36 @@ const nl = {
   boek360Noot: 'Hiervan is nog geen deel te koop en geen hoofdstuk gepubliceerd. Een hoofdstuk gaat pas open als de bronnen eronder één voor één zijn ingezien — gelezen, niet gevonden. Wat hieronder staat is de voorgenomen indeling, en ook die kan na onderzoek nog schuiven.',
   boek360Omvat: 'Wat dit deel bestrijkt',
   boek360Andalus: 'Al-Andalus',
+
+  /**
+   * De vierde plank: geen reeks maar één boek, en niet voor kinderen.
+   *
+   * Dat laatste staat er met zoveel woorden bij, want het staat naast drie
+   * planken die wél voor een kind zijn. Wie dat pas merkt bij het afrekenen
+   * heeft iets gekocht dat hij niet zocht.
+   *
+   * De aanspreekvorm is `je`, zoals overal op deze site. In het boek zelf is
+   * het `u` — daar is het een kookboek voor volwassenen en hier is het een
+   * bladzijde van Darijaforkids. Niet gelijktrekken.
+   *
+   * En er staat bij wat er nog niet is, zie `boekKeukenNoot`. Dat is geen
+   * bescheidenheid maar de stand: een kookboek zonder foto's is niet af, en
+   * wie er een koopt verwacht ze.
+   */
+  boekKeuken: 'Kookboek · volwassenen',
+  boekKeukenTitel: 'The Moroccan Kitchen',
+  boekKeukenOnder: '200 authentieke recepten uit het hart van Marokko',
+  boekKeukenBody: 'Marokkaans koken is geen stijl maar een plaats. Tweehonderd gerechten uit zestien Marokkaanse streken: het brood dat elke ochtend naar de gemeenschapsoven gaat, de harira die de ramadan opent, de tajines van Fez en Marrakech, de couscous die drie stoombeurten vraagt. Elke stap zegt wat je doet, hoe lang, op welk vuur, en waaraan je ziet dat je verder kunt. Nergens staat "gaar laten worden".',
+  boekKeukenPunten: [
+    'Bij elk gerecht de streek, en waar die niet vaststaat staat dat er ook',
+    'Elke stap met de tijd, het vuur en het teken waaraan je het ziet',
+    'Alles halal, alles metriek, standaard voor vier personen',
+  ],
+  boekKeukenNoot: 'Dit boek is af als tekst en nog niet als boek. Er is geen enkele foto gemaakt: in het boek staat op elke plek waar beeld hoort een leeg vlak met de opdracht erin. En geen recept is in een testkeuken bereid. Dat staat ook in het boek zelf, op de colofonbladzijde. Het komt pas te koop als dat niet meer waar is.',
+  boekKeukenKop: 'De hoofdstukken',
+  boekKeukenTaal: 'Het boek is Nederlandstalig. De hoofdstukken hieronder staan daarom in het Nederlands, ook op deze bladzijde.',
+  boekKeukenMeta: (recepten: number, hoofdstukken: number): string => `${recepten} recepten · ${hoofdstukken} hoofdstukken`,
+  boekKeukenRecepten: (n: number): string => `${n} recepten`,
   boekDeelWoord: 'Deel',
   boekKoop: 'Kopen',
   boekActie: 'Openingsactie',
@@ -340,7 +370,7 @@ const fr: SiteCopy = {
   boekDeel1: 'Tome 1',
   boekAlleVijf: 'Les douze',
   boekTitel: 'Des livres pour le chemin du retour',
-  boekLead: 'Trois séries, de la lecture du soir à l’ouvrage de référence, une seule idée : qu’un enfant sache d’où il vient.',
+  boekLead: 'Trois séries, de la lecture du soir à l’ouvrage de référence, une seule idée : qu’un enfant sache d’où il vient. Et un livre de cuisine, pour la maison.',
   portaal: {
     titel: 'Mes livres',
     alGekocht: 'Vous avez acheté une série de livres ? Lisez-la ici.',
@@ -418,6 +448,21 @@ const fr: SiteCopy = {
   boek360Noot: 'Aucun tome n’est encore en vente et aucun chapitre n’est publié. Un chapitre ne s’ouvre que lorsque ses sources ont été consultées une à une — lues, pas seulement trouvées. Ce qui suit est le découpage envisagé, et il peut encore bouger après les recherches.',
   boek360Omvat: 'Ce que couvre ce tome',
   boek360Andalus: 'Al-Andalus',
+
+  boekKeuken: 'Livre de cuisine · adultes',
+  boekKeukenTitel: 'The Moroccan Kitchen',
+  boekKeukenOnder: '200 recettes authentiques du cœur du Maroc',
+  boekKeukenBody: 'La cuisine marocaine n’est pas un style, c’est un lieu. Deux cents plats venus de seize régions du Maroc : le pain qui part chaque matin au four du quartier, la harira qui ouvre le ramadan, les tajines de Fès et de Marrakech, le couscous qui demande trois passages à la vapeur. Chaque étape dit ce que tu fais, combien de temps, sur quel feu, et à quoi tu vois que tu peux continuer. Nulle part « laisser cuire ».',
+  boekKeukenPunten: [
+    'Pour chaque plat sa région — et quand elle n’est pas établie, c’est écrit',
+    'Chaque étape avec le temps, le feu et le signe auquel tu le vois',
+    'Tout est halal, tout est en grammes, pour quatre personnes par défaut',
+  ],
+  boekKeukenNoot: 'Ce livre est achevé comme texte, pas encore comme livre. Aucune photo n’a été faite : à chaque emplacement d’image, le livre montre un cadre vide avec la commande à l’intérieur. Et aucune recette n’a été cuisinée dans une cuisine d’essai. C’est écrit dans le livre lui-même, à la page des mentions. Il ne sera en vente que lorsque ce ne sera plus vrai.',
+  boekKeukenKop: 'Les chapitres',
+  boekKeukenTaal: 'Le livre est en néerlandais. Les chapitres ci-dessous sont donc en néerlandais, sur cette page aussi.',
+  boekKeukenMeta: (recepten: number, hoofdstukken: number): string => `${recepten} recettes · ${hoofdstukken} chapitres`,
+  boekKeukenRecepten: (n: number): string => `${n} recettes`,
   boekDeelWoord: 'Tome',
   boekKoop: 'Acheter',
   boekActie: 'Offre de lancement',
@@ -595,7 +640,7 @@ const de: SiteCopy = {
   boekDeel1: 'Band 1',
   boekAlleVijf: 'Alle zwölf',
   boekTitel: 'Lesebücher für den Weg nach Hause',
-  boekLead: 'Drei Reihen, vom Vorlesen bis zum Nachschlagen, eine Absicht: dass ein Kind weiß, wo es herkommt.',
+  boekLead: 'Drei Reihen, vom Vorlesen bis zum Nachschlagen, eine Absicht: dass ein Kind weiß, wo es herkommt. Und ein Kochbuch, für die Küche zu Hause.',
   portaal: {
     titel: 'Meine Bücher',
     alGekocht: 'Eine Buchreihe gekauft? Hier liest du sie.',
@@ -673,6 +718,21 @@ const de: SiteCopy = {
   boek360Noot: 'Davon ist noch kein Band zu kaufen und kein Kapitel veröffentlicht. Ein Kapitel wird erst freigegeben, wenn seine Quellen einzeln eingesehen wurden — gelesen, nicht gefunden. Was unten steht, ist die geplante Einteilung, und auch die kann sich nach der Recherche noch verschieben.',
   boek360Omvat: 'Was dieser Band abdeckt',
   boek360Andalus: 'Al-Andalus',
+
+  boekKeuken: 'Kochbuch · Erwachsene',
+  boekKeukenTitel: 'The Moroccan Kitchen',
+  boekKeukenOnder: '200 authentische Rezepte aus dem Herzen Marokkos',
+  boekKeukenBody: 'Marokkanisch kochen ist kein Stil, sondern ein Ort. Zweihundert Gerichte aus sechzehn marokkanischen Gegenden: das Brot, das jeden Morgen zum Gemeinschaftsofen geht, die Harira, die den Ramadan eröffnet, die Tajines aus Fès und Marrakesch, der Couscous, der dreimal gedämpft wird. Jeder Schritt sagt, was du tust, wie lange, auf welcher Hitze und woran du siehst, dass du weitermachen kannst. Nirgends steht „garen lassen“.',
+  boekKeukenPunten: [
+    'Zu jedem Gericht die Gegend — und wo sie nicht feststeht, steht auch das da',
+    'Jeder Schritt mit Zeit, Hitze und dem Zeichen, woran du es siehst',
+    'Alles halal, alles in Gramm, standardmäßig für vier Personen',
+  ],
+  boekKeukenNoot: 'Dieses Buch ist als Text fertig, als Buch noch nicht. Es gibt keine einzige Aufnahme: Wo ein Bild hingehört, zeigt das Buch eine leere Fläche mit dem Auftrag darin. Und kein Rezept wurde in einer Testküche gekocht. Das steht auch im Buch selbst, im Impressum. Verkauft wird es erst, wenn das nicht mehr stimmt.',
+  boekKeukenKop: 'Die Kapitel',
+  boekKeukenTaal: 'Das Buch ist niederländisch. Die Kapitel unten stehen deshalb auf Niederländisch, auch auf dieser Seite.',
+  boekKeukenMeta: (recepten: number, hoofdstukken: number): string => `${recepten} Rezepte · ${hoofdstukken} Kapitel`,
+  boekKeukenRecepten: (n: number): string => `${n} Rezepte`,
   boekDeelWoord: 'Band',
   boekKoop: 'Kaufen',
   boekActie: 'Eröffnungsangebot',
@@ -850,7 +910,7 @@ const es: SiteCopy = {
   boekDeel1: 'Tomo 1',
   boekAlleVijf: 'Los doce',
   boekTitel: 'Libros para el camino a casa',
-  boekLead: 'Tres series, de la lectura en voz alta a la obra de consulta, y una sola intención: que un niño sepa de dónde viene.',
+  boekLead: 'Tres series, de la lectura en voz alta a la obra de consulta, y una sola intención: que un niño sepa de dónde viene. Y un libro de cocina, para casa.',
   portaal: {
     titel: 'Mis libros',
     alGekocht: '¿Has comprado una serie de libros? Léela aquí.',
@@ -928,6 +988,21 @@ const es: SiteCopy = {
   boek360Noot: 'Todavía no hay ningún tomo en venta ni ningún capítulo publicado. Un capítulo solo se abre cuando sus fuentes se han consultado una a una: leídas, no solo encontradas. Lo que sigue es la división prevista, y también puede cambiar después de la investigación.',
   boek360Omvat: 'Lo que abarca este tomo',
   boek360Andalus: 'Al-Ándalus',
+
+  boekKeuken: 'Libro de cocina · adultos',
+  boekKeukenTitel: 'The Moroccan Kitchen',
+  boekKeukenOnder: '200 recetas auténticas del corazón de Marruecos',
+  boekKeukenBody: 'Cocinar marroquí no es un estilo, es un lugar. Doscientos platos de dieciséis regiones de Marruecos: el pan que cada mañana va al horno del barrio, la harira que abre el ramadán, los tayines de Fez y Marrakech, el cuscús que pide tres vaporizaciones. Cada paso dice qué haces, cuánto tiempo, a qué fuego y en qué notas que puedes seguir. En ninguna parte pone «dejar cocer».',
+  boekKeukenPunten: [
+    'En cada plato su región — y cuando no está clara, también lo dice',
+    'Cada paso con el tiempo, el fuego y la señal en la que lo notas',
+    'Todo halal, todo en gramos, para cuatro personas por defecto',
+  ],
+  boekKeukenNoot: 'Este libro está terminado como texto, todavía no como libro. No se ha hecho ni una sola fotografía: donde va una imagen, el libro muestra un recuadro vacío con el encargo dentro. Y ninguna receta se ha cocinado en una cocina de pruebas. También lo dice el propio libro, en los créditos. No se pondrá a la venta hasta que eso deje de ser cierto.',
+  boekKeukenKop: 'Los capítulos',
+  boekKeukenTaal: 'El libro está en neerlandés. Por eso los capítulos de abajo están en neerlandés, también en esta página.',
+  boekKeukenMeta: (recepten: number, hoofdstukken: number): string => `${recepten} recetas · ${hoofdstukken} capítulos`,
+  boekKeukenRecepten: (n: number): string => `${n} recetas`,
   boekDeelWoord: 'Tomo',
   boekKoop: 'Comprar',
   boekActie: 'Oferta de lanzamiento',
@@ -1105,7 +1180,7 @@ const it: SiteCopy = {
   boekDeel1: 'Volume 1',
   boekAlleVijf: 'Tutti e dodici',
   boekTitel: 'Libri per la strada di casa',
-  boekLead: 'Tre collane, dalla lettura ad alta voce all’opera di consultazione, e una sola intenzione: che un bambino sappia da dove viene.',
+  boekLead: 'Tre collane, dalla lettura ad alta voce all’opera di consultazione, e una sola intenzione: che un bambino sappia da dove viene. E un libro di cucina, per la casa.',
   portaal: {
     titel: 'I miei libri',
     alGekocht: 'Hai comprato una serie di libri? Leggila qui.',
@@ -1183,6 +1258,21 @@ const it: SiteCopy = {
   boek360Noot: 'Di questa collana non c’è ancora nessun volume in vendita né nessun capitolo pubblicato. Un capitolo si apre solo quando le sue fonti sono state consultate una per una: lette, non soltanto trovate. Quella che segue è la suddivisione prevista, e anche quella può cambiare dopo la ricerca.',
   boek360Omvat: 'Cosa copre questo volume',
   boek360Andalus: 'Al-Andalus',
+
+  boekKeuken: 'Libro di cucina · adulti',
+  boekKeukenTitel: 'The Moroccan Kitchen',
+  boekKeukenOnder: '200 ricette autentiche dal cuore del Marocco',
+  boekKeukenBody: 'Cucinare marocchino non è uno stile, è un luogo. Duecento piatti da sedici regioni del Marocco: il pane che ogni mattina va al forno del quartiere, la harira che apre il ramadan, i tajine di Fès e Marrakech, il cuscus che vuole tre cotture a vapore. Ogni passaggio dice che cosa fai, per quanto tempo, su quale fuoco e da che cosa vedi che puoi andare avanti. Da nessuna parte c’è scritto «lasciar cuocere».',
+  boekKeukenPunten: [
+    'Per ogni piatto la sua regione — e dove non è certa, c’è scritto anche quello',
+    'Ogni passaggio con il tempo, il fuoco e il segno da cui lo vedi',
+    'Tutto halal, tutto in grammi, per quattro persone come standard',
+  ],
+  boekKeukenNoot: 'Questo libro è finito come testo, non ancora come libro. Non è stata scattata nemmeno una fotografia: dove va un’immagine, il libro mostra uno spazio vuoto con dentro la commissione. E nessuna ricetta è stata cucinata in una cucina di prova. Lo dice anche il libro stesso, nel colophon. Sarà in vendita solo quando questo non sarà più vero.',
+  boekKeukenKop: 'I capitoli',
+  boekKeukenTaal: 'Il libro è in olandese. Per questo i capitoli qui sotto sono in olandese, anche su questa pagina.',
+  boekKeukenMeta: (recepten: number, hoofdstukken: number): string => `${recepten} ricette · ${hoofdstukken} capitoli`,
+  boekKeukenRecepten: (n: number): string => `${n} ricette`,
   boekDeelWoord: 'Volume',
   boekKoop: 'Acquista',
   boekActie: 'Offerta di lancio',
@@ -1360,7 +1450,7 @@ const en: SiteCopy = {
   boekDeel1: 'Book 1',
   boekAlleVijf: 'All twelve',
   boekTitel: 'Books for the way home',
-  boekLead: 'Three series, from bedtime reading to looking things up, one intention: that a child knows where they come from.',
+  boekLead: 'Three series, from bedtime reading to looking things up, one intention: that a child knows where they come from. And one cookbook, for the kitchen at home.',
   portaal: {
     titel: 'My books',
     alGekocht: 'Bought a book series? Read it here.',
@@ -1438,6 +1528,21 @@ const en: SiteCopy = {
   boek360Noot: 'Not one volume of this is for sale and not one chapter is published. A chapter only opens once its sources have been consulted one by one — read, not merely found. What follows is the intended division, and that too may shift once the research is done.',
   boek360Omvat: 'What this volume covers',
   boek360Andalus: 'Al-Andalus',
+
+  boekKeuken: 'Cookbook · grown-ups',
+  boekKeukenTitel: 'The Moroccan Kitchen',
+  boekKeukenOnder: '200 authentic recipes from the heart of Morocco',
+  boekKeukenBody: 'Moroccan cooking is not a style but a place. Two hundred dishes from sixteen Moroccan regions: the bread that goes to the neighbourhood oven every morning, the harira that opens Ramadan, the tagines of Fez and Marrakech, the couscous that wants three steamings. Every step says what you do, for how long, over what heat, and how you can tell you may go on. Nowhere does it say "cook until done".',
+  boekKeukenPunten: [
+    'Every dish with its region — and where that is not settled, it says so',
+    'Every step with the time, the heat and the sign you can see it by',
+    'All halal, all metric, four servings by default',
+  ],
+  boekKeukenNoot: 'This book is finished as a text and not yet as a book. Not one photograph has been taken: wherever an image belongs, the book shows an empty frame with the brief printed inside it. And no recipe has been cooked in a test kitchen. The book says so itself, on its colophon page. It goes on sale when that is no longer true.',
+  boekKeukenKop: 'The chapters',
+  boekKeukenTaal: 'The book is in Dutch. The chapters below are therefore in Dutch, on this page too.',
+  boekKeukenMeta: (recepten: number, hoofdstukken: number): string => `${recepten} recipes · ${hoofdstukken} chapters`,
+  boekKeukenRecepten: (n: number): string => `${n} recipes`,
   boekDeelWoord: 'Book',
   boekKoop: 'Buy',
   boekActie: 'Launch offer',

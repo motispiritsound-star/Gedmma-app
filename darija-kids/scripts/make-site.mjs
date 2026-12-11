@@ -80,6 +80,7 @@ const [
   { flapIn: prentenflapIn },
   { DELEN: ENC_DELEN },
   { encdeelIn },
+  { KOOKHOOFDSTUKKEN, KOOKCIJFERS, KOOKBOEK_KLAAR },
   ...packs
 ] = await Promise.all([
   load('/src/i18n/languages.ts'),
@@ -104,6 +105,7 @@ const [
   load('/src/content/prentenboek-talen.ts'),
   load('/src/content/encyclopedie/delen.ts'),
   load('/src/content/encyclopedie/delen-talen.ts'),
+  load('/src/content/kookboek.ts'),
   load('/src/i18n/nl.ts'),
   load('/src/i18n/fr.ts'),
   load('/src/i18n/de.ts'),
@@ -1087,6 +1089,31 @@ const enctekening = (lang) => `<svg viewBox="0 0 300 230" aria-hidden="true">
   </svg>`
 
 /**
+ * Het kookboek, zolang er geen omslag is.
+ *
+ * Dezelfde khatam als op de andere drie planken, want hij bindt ze aan
+ * elkaar, maar in de kleuren van het boek zelf: het diepe groen en het
+ * saffraan uit `styles/tokens.css` van het kookboek. Daaronder de kegel van
+ * een tajine, want dat is de vorm die iedereen herkent zonder bijschrift.
+ *
+ * Geen foto. Het boek heeft er geen, en een gefotografeerde tajine op de
+ * plank zou beloven wat er binnenin niet staat.
+ */
+const KEUKENTEKENING = `<svg viewBox="0 0 300 230" aria-hidden="true">
+    <rect width="300" height="230" fill="#0F4D3A"/>
+    <g transform="translate(150 100)">
+      <circle r="74" fill="none" stroke="#D99A2B" stroke-width="2" opacity=".5"/>
+      <path d="M-62 46 h124 a62 62 0 0 0 -124 0 z" fill="none" stroke="#D99A2B"
+        stroke-width="3" stroke-linejoin="round" opacity=".85"/>
+      <path d="M-74 50 h148" stroke="#D99A2B" stroke-width="4" stroke-linecap="round"/>
+      <g transform="translate(0 -14)">${khatam(23, '#D99A2B')}${khatam(9, '#0F4D3A')}</g>
+    </g>
+    <text x="150" y="207" text-anchor="middle" fill="#F7F1E3"
+      font-family="'Baloo 2', system-ui, sans-serif" font-size="22" font-weight="800"
+      >The Moroccan Kitchen</text>
+  </svg>`
+
+/**
  * De omslag van een reeks, de tekening erbij die erop lijkt.
  *
  * `sba.webp` en `sleutel.webp` bestaan als schilderij; de encyclopedie heeft
@@ -1102,6 +1129,7 @@ const reeksomslag = (lang, id) => {
       c.boekKleinTitel)
   }
   if (id === 'sleutels') return kunstwerk(lang, 'sleutel.webp', SLEUTELTEKENING, c.boekGrootTitel)
+  if (id === 'keuken') return kunstwerk(lang, 'keuken.webp', KEUKENTEKENING, c.boekKeukenTitel)
   return enctekening(lang)
 }
 
@@ -1124,6 +1152,7 @@ const reeksinfo = (lang, plek) => {
       body: c.boekKleinBody,
       punten: c.boekKleinPunten,
       delen: d.sba.length,
+      meta: c.biebDelen(d.sba.length),
     }
   }
   if (plek.id === 'sleutels') {
@@ -1134,15 +1163,35 @@ const reeksinfo = (lang, plek) => {
       body: c.boekGrootBody,
       punten: c.boekGrootPunten,
       delen: d.sleutels.length,
+      meta: c.biebDelen(d.sleutels.length),
     }
   }
+  /**
+   * Het kookboek telt geen delen maar hoofdstukken, en op de plank staat dus
+   * niet "15 delen" maar wat er werkelijk in zit. Dezelfde vorm, ander boek:
+   * daarom draagt elke plank sinds deze vierde zijn eigen `meta`-regel in
+   * plaats van dat de kast er zelf een maakt.
+   */
+  if (plek.id === 'keuken') {
+    return {
+      badge: c.boekKeuken,
+      titel: c.boekKeukenTitel,
+      onder: c.boekKeukenOnder,
+      body: c.boekKeukenBody,
+      punten: c.boekKeukenPunten,
+      delen: KOOKHOOFDSTUKKEN.length,
+      meta: c.boekKeukenMeta(KOOKCIJFERS.recepten, KOOKCIJFERS.hoofdstukken),
+    }
+  }
+  const encDelenAantal = ENC_DELEN.filter((x) => x.reeks === 'marokko').length
   return {
     badge: c.boek360,
     titel: c.boek360Titel,
     onder: c.boek360Onder,
     body: c.boek360Body,
     punten: c.boek360Punten,
-    delen: ENC_DELEN.filter((x) => x.reeks === 'marokko').length,
+    delen: encDelenAantal,
+    meta: c.biebDelen(encDelenAantal),
   }
 }
 
@@ -1255,7 +1304,7 @@ const biebPage = (lang) => {
           </span>
           <b class="titel">${esc(i.titel)}</b>
           ${i.onder ? `<i class="onder">${esc(i.onder)}</i>` : ''}
-          <span class="meta">${esc(c.biebDelen(i.delen))} · ${prijs}</span>
+          <span class="meta">${esc(i.meta)} · ${prijs}</span>
           <span class="meer">${esc(c.biebBekijk)}</span>
         </span>
       </a>
@@ -1370,8 +1419,29 @@ const reeksPage = (lang, plek) => {
       </div>
     </li>`).join('\n    ')
 
+  /**
+   * De vijftien hoofdstukken van het kookboek.
+   *
+   * Geen flaptekst eronder, want een hoofdstuk heeft er geen: wat er staat is
+   * hoeveel recepten erin zitten, en dat is precies wat iemand wil weten die
+   * overweegt het te kopen. De titels staan in het Nederlands, ook hier — zie
+   * `boekKeukenTaal`, en `src/content/kookboek.ts` legt uit waarom.
+   *
+   * De lijst komt uit het boek zelf en is niet overgeschreven. Dat is dezelfde
+   * les als in `delen.ts`, en hij geldt hier dubbel: de hoofdstukindeling van
+   * het kookboek wordt bij elke bouw van dat boek gecontroleerd.
+   */
+  const kookDelen = () => KOOKHOOFDSTUKKEN.map((hoofdstuk) => `<li class="deel">
+      <div class="over">
+        <span class="nr">${esc(c.boekDeelWoord)} ${hoofdstuk.nummer}</span>
+        <h3>${esc(hoofdstuk.titel)}</h3>
+        <p class="plek">${esc(c.boekKeukenRecepten(hoofdstuk.recepten))}</p>
+      </div>
+    </li>`).join('\n    ')
+
   const delen = plek.id === 'sba' ? sbaDelen()
     : plek.id === 'sleutels' ? sleutelDelen()
+    : plek.id === 'keuken' ? kookDelen()
     : encDelen('marokko')
 
   const koopbaar = plek.koop && SHOP[plek.koop]?.link
@@ -1404,8 +1474,10 @@ const reeksPage = (lang, plek) => {
   </article>
 
   ${plek.id === 'marokko360' ? `<p class="eerlijk">${esc(c.boek360Noot)}</p>` : ''}
+  ${plek.id === 'keuken' && !KOOKBOEK_KLAAR ? `<p class="eerlijk">${esc(c.boekKeukenNoot)}</p>` : ''}
 
-  <h2>${esc(c.reeksDelenKop)}</h2>
+  <h2>${esc(plek.id === 'keuken' ? c.boekKeukenKop : c.reeksDelenKop)}</h2>
+  ${plek.id === 'keuken' ? `<p class="kastlead">${esc(c.boekKeukenTaal)}</p>` : ''}
   <ol class="delen">
     ${delen}
   </ol>

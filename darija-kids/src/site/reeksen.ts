@@ -16,9 +16,15 @@
  * Nederlands, en het pad ervóór is al vertaald (`/leesboeken`, `/fr/livres`,
  * `/de/buecher`). Een vertaalde slug zou alleen de adressen uit elkaar laten
  * lopen zonder dat een lezer er iets aan heeft.
+ *
+ * Daarom heet de vierde plank `moroccan-kitchen` en niet `marokkaanse-keuken`:
+ * dat is de titel van het boek, en een titel vertaal je niet. Het kookboek is
+ * ook de eerste plank die geen reeks is maar één boek. De bladzijde toont dan
+ * de vijftien hoofdstukken waar bij de andere de delen staan — zelfde vorm,
+ * ander boek.
  */
 
-export type ReeksId = 'sba' | 'sleutels' | 'marokko360'
+export type ReeksId = 'sba' | 'sleutels' | 'marokko360' | 'keuken'
 
 /** Welke sleutel in `shop.ts` bij deze reeks hoort. `null` = niets te koop. */
 export type Koopsleutel = 'sbaReeks' | 'sleutelsReeks' | null
@@ -40,6 +46,7 @@ export const REEKSEN: Reeksplek[] = [
   { id: 'sba', slug: 'sba', koop: 'sbaReeks', platen: 'sba' },
   { id: 'sleutels', slug: 'sleutels', koop: 'sleutelsReeks', platen: 'sleutels' },
   { id: 'marokko360', slug: 'marokko-360', koop: null, platen: null },
+  { id: 'keuken', slug: 'moroccan-kitchen', koop: null, platen: null },
 ]
 
 export const reeksVan = (id: string): Reeksplek | undefined =>

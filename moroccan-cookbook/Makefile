@@ -6,9 +6,9 @@ OUT     := output
 QA      := quality-assurance
 HTML    := $(OUT)/html/book.html
 
-.PHONY: all install index motifs html validate pdf mobile print compact epub data covers prompts preview progress qa deliverables clean check
+.PHONY: all install index motifs html validate pdf mobile print compact epub data covers prompts preview progress qa deliverables shelf clean check
 
-all: index motifs prompts html validate pdf mobile print compact preview epub data covers progress qa deliverables
+all: index motifs prompts html validate pdf mobile print compact preview epub data covers progress qa deliverables shelf
 
 # The only target that touches the network. Fonts are vendored, so this is
 # Python packages and nothing else; Playwright and Chromium come from the
@@ -72,6 +72,11 @@ epub:   ; $(PY) scripts/export/epub.py
 data:   ; $(PY) scripts/export/data.py
 covers: ; $(PY) scripts/export/covers.py
 deliverables: ; $(PY) scripts/export/deliverables.py
+
+# The book's shelf on darijaforkids.eu reads its chapters and figures from
+# a generated file in that project. Rewritten here so the shelf cannot
+# promise what this book does not have. Silent when the site is not there.
+shelf:  ; $(PY) scripts/export/site_shelf.py
 
 check: validate
 	@$(PY) -c "import json,sys; r=json.load(open('$(QA)/validation-report.json')); \

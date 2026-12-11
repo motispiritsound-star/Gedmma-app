@@ -31,6 +31,55 @@ volgorde, zodat je er niet naar hoeft te zoeken.
 Wat er gebeurt als je 4 en 5 omdraait, staat in de meting van 30 november: de
 trechter waar het verkeer dan in valt haalt 2,4%.
 
+## 11 december: het kookboek heeft een plank, en staat nog niet te koop
+
+Er staat sinds vandaag een vierde plank in de boekenkast:
+**The Moroccan Kitchen**, tweehonderd Marokkaanse recepten in het Nederlands.
+De bladzijde staat in alle zes de talen op `/leesboeken/moroccan-kitchen`
+(`/fr/livres/moroccan-kitchen`, en zo verder) en is gebouwd, nagelopen en
+getest. Hij staat **nog niet online**: daarvoor is een uitrol nodig, en die is
+met opzet niet gedaan.
+
+Waarom niet: het boek is af als tekst en niet als boek. Er is geen enkele foto
+gemaakt — in het boek staat op elke plek waar beeld hoort een leeg vlak met de
+opdracht erin — en geen recept is in een testkeuken bereid. De bladzijde zegt
+dat zelf, en er staat geen koopknop op (`koop: null` in `src/site/reeksen.ts`,
+net als bij de encyclopedie).
+
+**Niets op die bladzijde is met de hand overgetikt.** De vijftien hoofdstukken,
+het aantal recepten, het aantal bladzijden en de beeldstand komen uit het boek
+zelf, via `src/content/kookboek.ts`. Dat bestand is gegenereerd: het wordt
+geschreven door `scripts/export/site_shelf.py` in het kookboekproject, en wie
+het met de hand bijwerkt is het bij de volgende bouw weer kwijt. Zo kan de
+plank niet gaan beloven wat het boek niet heeft — dezelfde les als in
+`src/site/delen.ts`, en de reden dat `src/site/kookboek.test.ts` erop let.
+
+Wat er moet gebeuren voordat dit live kan:
+
+1. **De fotografie laten maken.** 354 beelden, allemaal beschreven en op ware
+   grootte vrijgehouden in het boek.
+2. **Een testkeuken** door de recepten, en wat eruit komt opschrijven.
+3. Het kookboek opnieuw bouwen. Dan schrijft `site_shelf.py` andere cijfers,
+   verdwijnt de voorbehoudsregel vanzelf, en mag er een prijs bij.
+4. De site opnieuw bouwen en uitrollen.
+
+Stap 4, als het zover is, in twee regels — elke regel op zichzelf te plakken:
+
+```powershell
+if (-not $p) { $p = (Get-ChildItem $HOME -Recurse -Depth 5 -Filter darija-kids -Directory -ErrorAction SilentlyContinue | Select-Object -First 1).FullName }; if ($p) { npm --prefix $p run site } else { "darija-kids niet gevonden onder $HOME" }
+```
+
+```powershell
+if (-not $p) { $p = (Get-ChildItem $HOME -Recurse -Depth 5 -Filter darija-kids -Directory -ErrorAction SilentlyContinue | Select-Object -First 1).FullName }; if ($p) { npm --prefix $p run deploy } else { "darija-kids niet gevonden onder $HOME" }
+```
+
+**En één vraag die nog openstaat, voor jou en niet voor een script:** of een
+kookboek voor volwassenen thuishoort in een kast die voor kinderen van vier tot
+twaalf is gebouwd. De plank zegt nu met zoveel woorden "Kookboek ·
+volwassenen", en de inleiding van de kast noemt het apart. Dat is het eerlijke
+minimum. Een eigen bladzijde buiten de kast, of een eigen adres, is ook een
+antwoord — maar dat is jouw keuze en geen technische.
+
 ## 23 november: het gratis deel eruit, de betaalmuur bij de download
 
 Besloten, en ingrijpender dan de proefperiode: **er zijn geen gratis lessen
