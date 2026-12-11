@@ -1,0 +1,233 @@
+id: R083
+slug: vleestajine-met-seizoensgroenten
+chapter: tajine-vlees
+title_nl: Vleestajine met seizoensgroenten
+name_darija: tajine lham bel khodra
+name_ar: طاجين لحم بالخضرة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 120, rest: 0}
+intro: >-
+  Geen gerecht staat vaker op een Marokkaanse tafel, en geen ander maakt zo
+  zichtbaar gebruik van de vorm van de schaal: de groenten worden rechtopstaand
+  tegen elkaar geschikt tot een kegel onder de deksel, zodat de stoom erlangs
+  omhoog gaat en terugdruipt. Welke groenten erin gaan hangt af van het seizoen
+  en van wat de markt die ochtend had. De volgorde van toevoegen staat wel
+  vast, want een wortel heeft drie keer zo lang nodig als een courgette.
+equipment:
+  - item: conische aardewerken tajine
+    alt: >-
+      een brede pan met een hoog deksel; schik de groenten dan toch als een
+      kegel
+    safety: >-
+      Zet een aardewerken tajine nooit op een hete plaat of direct op een
+      gasvlam zonder vlamverdeler; de bodem barst door plaatselijke hitte.
+  - item: vlamverdeler
+    alt: alleen nodig bij aardewerk op gas
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: lamsschouder
+        note: in vier stukken met bot
+        substitute: rundvlees in blokjes, een half uur langer stoven
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in ringen
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange kwarten
+      - qty: "2"
+        unit: stuk
+        item: witte rapen
+        note: in parten
+      - qty: "3"
+        unit: stuk
+        item: aardappelen
+        note: in lange kwarten
+      - qty: "2"
+        unit: stuk
+        item: courgette
+        note: in lange kwarten
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: in parten
+      - qty: "150"
+        unit: g
+        item: groene bonen
+      - qty: "10"
+        unit: stuk
+        item: groene olijven
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kurkuma, de komijn,
+      de peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, gemalen komijn, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is geeloranje en ruikt warm en aards.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Leg de uienringen als een bed op de bodem van de tajine, giet de olijfolie
+      erover en strooi een derde van het kruidenmengsel erop.
+    uses: [uien, olijfolie]
+    time: 5 minuten
+    sense: De ringen liggen in een dubbele laag en bedekken de hele bodem.
+    done_when: De bodem is volledig bedekt met ui.
+    mistake: >-
+      Vlees dat direct op het aardewerk ligt bakt aan; de ui is de buffer.
+  - do: >-
+      Wrijf het vlees met nog een derde van het kruidenmengsel in en leg het
+      midden op het uienbed.
+    uses: [lamsschouder]
+    time: 6 minuten
+    sense: De stukken liggen tegen elkaar in het midden, niet tegen de rand.
+    done_when: Het vlees ligt gekruid in het midden van de schaal.
+  - do: >-
+      Giet het water langs de rand erbij, leg het deksel erop en laat het vlees
+      alleen stoven.
+    uses: [water]
+    time: 55-60 minuten
+    heat: laag vuur met vlamverdeler
+    sense: >-
+      Uit de deksel komt gelijkmatig stoom; de pan pruttelt zacht en de bodem
+      wordt geel van de saffraan.
+    done_when: Het vlees geeft onder een vork mee maar valt nog niet uiteen.
+  - do: >-
+      Schik de wortelen en de rapen rechtop tegen het vlees, met de punten naar
+      boven, en strooi de rest van het kruidenmengsel erover.
+    uses: [wortelen, witte rapen]
+    time: 8 minuten
+    sense: De stukken staan als een kring tegen het vlees aan en leunen naar binnen.
+    done_when: Wortel en raap staan rechtop rond het vlees.
+  - do: >-
+      Leg de aardappelen ertussen, sluit de deksel en laat alles verder stoven.
+    uses: [aardappelen]
+    time: 25 minuten
+    heat: laag vuur
+    sense: De groenten zakken iets in en kleuren geel van de saus.
+    done_when: Een mespunt gaat halverwege in een wortel.
+  - do: >-
+      Zet de courgette en de groene bonen als buitenste laag tegen de kegel en
+      leg de tomaatparten bovenop.
+    uses: [courgette, groene bonen, tomaten]
+    time: 6 minuten
+    sense: De kegel is nu compleet en reikt tot net onder de deksel.
+    done_when: Alle groenten staan geschikt en de deksel sluit.
+    mistake: >-
+      Courgette die van het begin af mee stooft valt tot moes uiteen.
+  - do: >-
+      Laat de tajine met de deksel erop verder stoven tot alle groenten gaar zijn.
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De tomaten zijn ingezakt en vormen een rode saus; de courgette is zacht
+      maar heel.
+    done_when: Een mespunt gaat zonder weerstand door wortel en aardappel.
+  - do: >-
+      Leg de olijven erbij, laat de saus met de deksel eraf vijf minuten inkoken
+      en strooi de kruiden erover.
+    uses: [groene olijven, verse koriander, verse peterselie]
+    time: 7 minuten
+    heat: middellaag vuur
+    sense: De saus staat als een dunne, glanzende laag tussen de groenten.
+    done_when: Er staat geen waterige saus meer op de bodem.
+  - do: >-
+      Zet de tajine met de deksel erop op tafel en haal hem daar pas van de
+      schaal.
+    time: 2 minuten
+    sense: De kegel staat nog overeind en de stoom komt bij het openen vrij.
+    done_when: De tajine staat heet en gesloten op tafel.
+chefs_secrets:
+  - >-
+    Schik de groenten rechtop, niet plat. Zo raken ze minder saus en garen ze
+    in de stoom; dat is waar de conische deksel voor is.
+  - >-
+    Voeg toe op volgorde van hardheid: wortel en raap, dan aardappel, dan
+    courgette en bonen, tomaat als laatste.
+  - >-
+    Niet roeren. Een tajine met groenten wordt van begin tot eind niet omgeroerd,
+    anders valt de kegel in elkaar.
+  - >-
+    Het uienbed op de bodem is geen ingrediënt maar bescherming tegen aanbranden
+    én de basis van de saus.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het voorjaar met artisjok en verse erwtjes, in de winter met pompoen en
+      kool; de methode blijft dezelfde.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees en met een extra laag aardappel en kikkererwten; de stooftijd
+      zakt dan naar vijftig minuten.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een brede pan met hoog deksel; schik de groenten toch als kegel, de
+      werking blijft gelijk.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met minder vlees en meer groenten; dit gerecht is van huis uit een manier
+      om een halve kilo vlees over vier mensen te verdelen.
+serving: >-
+  Met de deksel erop naar tafel en daar geopend, met khobz om saus en groenten
+  uit de schaal te scheppen. Niets erbij nodig.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: >-
+    Niet aan te raden; courgette en aardappel worden week. Vries liever vlees
+    met saus in.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R061, R087, R160]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R083-hero, status: outstanding}
+  steps:
+    - {id: R083-step-schikken, status: outstanding, caption: De groenten die rechtop als kegel rond het vlees worden geschikt}

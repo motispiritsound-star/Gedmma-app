@@ -1,0 +1,196 @@
+id: R191
+slug: roz-bel-halib
+chapter: desserts
+title_nl: Roz bel halib — rijstpudding met kaneel
+name_darija: roz bel halib
+name_ar: رز بالحليب
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 45, rest: 60, rest_label: laten afkoelen tot lauw}
+intro: >-
+  Rijst in melk is het eenvoudigste nagerecht van de Marokkaanse keuken en
+  tegelijk het meest geliefde: rijst die zo lang in melk staat dat de korrels
+  uiteenvallen en de melk romig wordt, met kaneel en oranjebloesemwater en een
+  klontje boter aan het eind. Het geheim is laag vuur en roeren. Te hard koken
+  laat de melk op de bodem aanbranden en dat is in de hele pan te ruiken.
+equipment:
+  - item: zware pan met dikke bodem
+    alt: een pan met een vlamverdeler eronder
+  - item: houten spatel
+  - item: vier schaaltjes of één platte schaal
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "150"
+        unit: g
+        item: rijst
+        note: rondkorrelig
+        substitute: langkorrelige rijst; dan blijft de pudding losser
+      - qty: "1"
+        unit: l
+        item: volle melk
+      - qty: "100"
+        unit: g
+        item: kristalsuiker
+        note: naar smaak
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "1"
+        unit: snuf
+        item: zout
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "30"
+        unit: g
+        item: ongezouten boter
+      - qty: "200"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+        note: om te bestrooien
+      - qty: "2"
+        unit: el
+        item: geblancheerde amandelen
+        note: grof gehakt
+        optional: true
+steps:
+  - do: >-
+      Was de rijst twee keer en laat hem uitlekken.
+    uses: [rijst]
+    time: 3 minuten
+    sense: >-
+      Het water loopt de eerste keer wit en de tweede keer bijna helder weg.
+    done_when: Het waswater is bijna helder.
+  - do: >-
+      Kook de rijst met het water en het zout tot het water bijna op is.
+    uses: [water, zout]
+    time: 10 minuten
+    heat: middelhoog
+    sense: >-
+      De korrels zijn gezwollen maar nog stevig en er staat nauwelijks water
+      meer in de pan.
+    done_when: Het water is bijna verdampt en de korrels zijn gezwollen.
+  - do: >-
+      Giet de melk erbij, leg het kaneelstokje erin en breng alles net aan de
+      kook.
+    uses: [volle melk, kaneelstokje]
+    time: 6 minuten
+    heat: middelzacht
+    sense: >-
+      De melk begint aan de rand te trillen en er stijgt damp op; zij mag niet
+      doorkoken.
+    done_when: De melk trilt aan de rand zonder door te koken.
+    safety: >-
+      Blijf bij de pan zodra de melk warm wordt; melk kookt in seconden over de
+      rand.
+  - do: >-
+      Laat alles dertig minuten op laag vuur staan en roer elke paar minuten
+      langs de bodem.
+    time: 30 minuten
+    heat: laag
+    sense: >-
+      De korrels vallen uiteen en de melk wordt dikker; de spatel laat een
+      spoor achter dat langzaam dichtloopt.
+    done_when: De melk is dik en de rijst is volledig zacht.
+    mistake: >-
+      Niet langs de bodem roeren laat de melk aanbranden en dat ruikt de hele
+      pan door.
+  - do: >-
+      Roer de suiker erdoor en laat de pudding nog vijf minuten staan.
+    uses: [kristalsuiker]
+    time: 6 minuten
+    heat: laag
+    sense: >-
+      De pudding wordt glanzend en iets dunner door de suiker en dikt daarna
+      weer aan.
+    done_when: De suiker is opgelost en de pudding is weer dik.
+  - do: >-
+      Haal de pan van het vuur, vis het kaneelstokje eruit en roer de boter en
+      het oranjebloesemwater erdoor.
+    uses: [ongezouten boter, oranjebloesemwater]
+    time: 4 minuten
+    sense: >-
+      De boter smelt direct en geeft de pudding een glans; de keuken ruikt naar
+      oranjebloesem.
+    done_when: De boter is opgenomen en de pudding glanst.
+    mistake: >-
+      Oranjebloesemwater op het vuur toevoegen laat het aroma verdampen; het
+      gaat er pas af van het vuur in.
+  - do: >-
+      Verdeel de pudding over de schaaltjes en laat haar een uur tot lauw
+      afkoelen.
+    time: 60 minuten
+    sense: >-
+      Op het oppervlak vormt zich een vel; eronder is de pudding dik en romig.
+    done_when: De pudding is lauw en opgesteven.
+  - do: >-
+      Bestrooi de schaaltjes met kaneel en de gehakte amandel.
+    uses: [kaneel, geblancheerde amandelen]
+    time: 3 minuten
+    sense: De kaneel ligt als een bruine laag op het witte oppervlak.
+    done_when: Alle schaaltjes zijn bestrooid.
+chefs_secrets:
+  - >-
+    Kook de rijst eerst in water en pas daarna in melk. In melk gaar koken
+    duurt twee keer zo lang en de melk brandt eerder aan.
+  - >-
+    Roer altijd langs de bodem, niet door het midden. Daar begint het
+    aanbranden.
+  - >-
+    Suiker pas als de rijst gaar is. Suiker in het begin houdt de korrels hard.
+  - >-
+    De pudding dikt bij afkoelen flink aan; haal haar van het vuur als zij nog
+    iets te dun lijkt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gemalen amandel door de pudding, wat haar romiger en voller maakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater, in de helft van de
+      hoeveelheid.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met plantaardige drank in plaats van melk; dan wordt de pudding minder
+      romig en moet er maizena bij.
+serving: >-
+  Lauw of koud in schaaltjes, na een maaltijd of bij het verbreken van de
+  vasten. In veel huizen staat één grote schaal op tafel.
+storage:
+  fridge: >-
+    Gedekt in de koelkast twee dagen; de pudding dikt verder aan, roer er een
+    scheut melk door.
+  freezer: Niet aanbevolen; de rijst wordt na ontdooien korrelig en waterig.
+  reheat: >-
+    Op laag vuur met een scheut melk, onder roeren; niet laten koken.
+  safety: >-
+    Melkgerechten koelen snel af tot onder 5 °C en gaan binnen twee dagen op;
+    laat de pudding niet urenlang op kamertemperatuur staan.
+allergens: [melk, noten]
+cross_refs: [R192, R166, R167]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De verhouding honderdvijftig gram rijst op een liter melk geeft een dikke
+      pudding. Marokkaanse huizen maken haar ook veel dunner, om te drinken; een
+      testkeuken moet bepalen welke dikte dit boek als standaard neemt.
+sources: [model-knowledge]
+images:
+  hero: {id: R191-hero, status: outstanding}
+  steps:
+    - {id: R191-step-roeren, status: outstanding, caption: "De spatel die een spoor door de dikke pudding trekt"}

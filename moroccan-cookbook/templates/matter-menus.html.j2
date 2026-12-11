@@ -1,0 +1,37 @@
+{#- Eleven menus. One card per block: occasion, the courses with their page
+    numbers, and the timeline for cooking them. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering) }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{%- if d.intro %}
+<div class="blk prose" data-kind="intro"><p class="lead">{{ d.intro|para|md|refs }}</p></div>
+{%- endif %}
+{%- for mu in d.menus %}
+<div class="blk" data-kind="menu-{{ mu.key }}">
+<div class="menu">
+<div class="menu__t">{{ mu.title_nl }}</div>
+<div class="menu__meta">{{ mu.occasion }} &middot; {{ mu.serves }} personen</div>
+{%- if mu.note %}<div class="menu__note">{{ mu.note|para|refs }}</div>{% endif %}
+<div class="menu__body">
+<div>
+{%- for c in mu.courses %}
+<div class="menu__c">
+<div class="menu__cl">{{ c.label }}</div>
+{%- for rid in c['items'] %}
+<div class="menu__i"><span>{{ title_of(rid) }}</span><b>{{ page_of(rid) }}</b></div>
+{%- endfor %}
+</div>
+{%- endfor %}
+</div>
+<div class="menu__plan">
+<div class="menu__cl">Werkplan</div>
+{%- for p in mu.plan %}
+<div class="menu__p"><div class="menu__pw">{{ p.when }}</div><div>{{ p['do']|para|refs }}</div></div>
+{%- endfor %}
+</div>
+</div>
+</div>
+</div>
+{%- endfor %}
+{{ m.closing(d.closing) }}
+</section>

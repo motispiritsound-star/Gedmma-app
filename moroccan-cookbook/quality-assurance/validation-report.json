@@ -1,0 +1,165 @@
+{
+ "run_at": "2026-12-11T03:54:39",
+ "recipes_checked": 200,
+ "errors": 0,
+ "warnings": 0,
+ "checks": [
+  {
+   "name": "Exactly 200 unique recipes",
+   "status": "pass",
+   "detail": "200 recipes present"
+  },
+  {
+   "name": "All chapters present with planned counts",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Kitchen-test claims backed by the log",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "No unintended duplicates",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Every ingredient used in a step",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Units from the allowed set",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Quantities plausible",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Step count, mandatory fields, times consistent",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "No required field missing",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "All recipes halal",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Regional claims and sources supported",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Darija and Arabic names verified or flagged",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Food-safety figures traceable",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Allergens documented",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Nutrition computed and labelled an estimate",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Image references valid",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Cross-references resolve",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "No clipped text or images",
+   "status": "pass",
+   "detail": "no sheet overflows"
+  },
+  {
+   "name": "No unintended blank pages",
+   "status": "pass",
+   "detail": "no unintended blank pages"
+  },
+  {
+   "name": "Fonts embedded and licensed",
+   "status": "pass",
+   "detail": "34 font files, 4 licences"
+  },
+  {
+   "name": "EPUB validates",
+   "status": "pass",
+   "detail": "239 documents, 200 recipes, 1311 KB; structural checks pass. epubcheck itself has not been run."
+  },
+  {
+   "name": "Editorial budgets",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "No filler or repeated openings",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Commercial rights documented",
+   "status": "pass",
+   "detail": "rights register present"
+  },
+  {
+   "name": "No unknown keys in a recipe file",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "name": "Arabic glyphs present in the font",
+   "status": "pass",
+   "detail": "31 Arabic characters, all present in 2 font files"
+  },
+  {
+   "name": "Image manifest matches the recipes",
+   "status": "pass",
+   "detail": "354 images specified, 354 outstanding, manifest matches the recipes"
+  },
+  {
+   "name": "Index agrees with the recipe files",
+   "status": "pass",
+   "detail": "200 recipes agree with the index"
+  },
+  {
+   "name": "Every region lands in the register",
+   "status": "pass",
+   "detail": "all 200 regions map to the 16 headings in the register"
+  },
+  {
+   "name": "Front and back matter complete and resolving",
+   "status": "pass",
+   "detail": "16 matter files, 8 registers, every cross-reference resolves"
+  },
+  {
+   "name": "Marketing claims supportable",
+   "status": "pass",
+   "detail": "14 marketing files, no claim about sales, reviews, awards, testing or photography that the project cannot support; 14 denials of such claims, which is the point"
+  }
+ ],
+ "error_list": [],
+ "warning_list": []
+}

@@ -1,0 +1,167 @@
+id: R032
+slug: hssoua-bel-zraa
+chapter: soepen
+title_nl: Hssoua bel zraa — tarwesoep uit de Rif
+name_darija: hssoua bel zraa
+name_ar: null
+region: Rif
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 50, rest: 0}
+intro: >-
+  Deze soep is de tarwevariant van hssoua: gebroken tarwe in plaats van gerst,
+  gekookt tot een gladde, licht zoete crème en afgemaakt met olijfolie en
+  kruiden. In het Rif wordt tarwe meer gebruikt dan gerst, en de soep is daar
+  bekend onder verschillende namen. Over de precieze benaming en de spelling
+  geven we geen zekerheid; de bereiding is wel breed gedeeld. Het resultaat is
+  milder en zoeter dan de gerstesoep.
+equipment:
+  - item: pan met dikke bodem
+  - item: garde
+  - item: staafmixer
+    alt: niet nodig als u de soep met korrel wilt houden
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "160"
+        unit: g
+        item: frik (groene tarwe)
+        note: of gebroken tarwe
+        where: Bij Marokkaanse en Turkse winkels; frik is gerookte groene tarwe.
+        substitute: bulgur geeft een snellere maar minder volle soep
+      - qty: "1,2"
+        unit: l
+        item: water
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "300"
+        unit: ml
+        item: volle melk
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+steps:
+  - do: >-
+      Verhit de olijfolie en bak de ui zacht zonder hem te laten kleuren.
+    uses: [olijfolie, uien]
+    time: 7 minuten
+    heat: middellaag vuur
+    sense: De ui wordt doorschijnend en ruikt zoet.
+    done_when: De ui is glazig en nergens bruin.
+  - do: >-
+      Roer de komijn en de kurkuma erdoor en voeg de tarwe toe. Laat de korrels
+      kort meebakken in de olie.
+    uses: [gemalen komijn, kurkuma, frik (groene tarwe)]
+    time: 3 minuten
+    heat: middellaag vuur
+    sense: De korrels glanzen van de olie en ruiken geroosterd en licht rokerig.
+    done_when: Alle korrels zijn bevet en de specerijen geuren.
+  - do: >-
+      Giet het water erbij met het zout, breng alles aan de kook en schep het
+      schuim eraf.
+    uses: [water, zout]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: Het water wordt troebel en er komt grijs schuim op.
+    done_when: De soep kookt en het schuim is verwijderd.
+  - do: >-
+      Draai het vuur laag en laat de tarwe zachtjes koken tot de korrels
+      uiteenvallen. Roer af en toe.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De korrels zwellen op, barsten open en de soep wordt dik en samenhangend.
+    done_when: De korrels zijn zacht en de soep dekt de achterkant van een lepel.
+    mistake: >-
+      Niet roeren laat de tarwe op de bodem aanbranden, en dan ruikt de hele pan
+      verbrand.
+  - do: >-
+      Maak de soep met de staafmixer glad, of laat haar grof als u korrel wilt.
+    time: 2 minuten
+    sense: De soep wordt egaal lichtbruin en zijdeachtig.
+    done_when: De dikte en de structuur zijn zoals u ze wilt.
+  - do: >-
+      Giet de melk erbij en laat de soep doorwarmen zonder te koken. Controleer
+      het zout.
+    uses: [volle melk]
+    time: 7 minuten
+    heat: laag vuur
+    sense: De soep wordt lichter en romiger en loopt weer soepel van de lepel.
+    done_when: De soep is heet en glad en op smaak.
+  - do: >-
+      Schep de soep in schalen, schenk olijfolie erover en strooi peterselie en
+      zwarte peper erop.
+    uses: [olijfolie, verse peterselie, zwarte peper]
+    time: 2 minuten
+    sense: De olie drijft in glanzende plekken op het oppervlak.
+    done_when: De schalen staan heet op tafel.
+chefs_secrets:
+  - >-
+    Frik is gerookte groene tarwe en geeft de soep een rokerige toon die gewone
+    tarwe mist. Als u hem vindt, gebruik hem.
+  - >-
+    Het kort meebakken van de korrels in olie voordat het water erbij gaat is de
+    stap die de soep van vlak naar vol brengt.
+  - >-
+    Houd de soep dunner dan u denkt nodig te hebben. Tarwe dikt na het vuur nog
+    aanzienlijk na.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Met water in plaats van melk is de soep plantaardig; voeg dan een extra
+      scheut olijfolie toe voor de volheid.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een handvol linzen of kikkererwten erbij wordt het een stevige
+      avondsoep in plaats van een ontbijtsoep.
+serving: >-
+  In diepe schalen met brood en olijven, of in bekers als ontbijt. Een scheut
+  olijfolie op tafel hoort erbij.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C, bij voorkeur zonder de melk.
+  reheat: Met water of melk op laag vuur tot 75 °C.
+allergens: [gluten, melk]
+cross_refs: [R031, R014, R034]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Darija-naam en de Arabische spelling van deze soep zijn niet eenduidig
+      vast te stellen. Het veld voor Arabisch schrift is leeg gelaten.
+    - >-
+      De toeschrijving aan het Rif is niet met een geverifieerde bron bevestigd.
+      Een Marokkaanse culinaire consulent moet dit nalopen.
+sources: [model-knowledge]
+images:
+  hero: {id: R032-hero, status: outstanding}
+  steps: []

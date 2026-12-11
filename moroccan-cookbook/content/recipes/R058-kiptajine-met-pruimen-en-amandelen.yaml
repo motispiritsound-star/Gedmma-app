@@ -1,0 +1,199 @@
+id: R058
+slug: kiptajine-met-pruimen-en-amandelen
+chapter: tajine-kip
+title_nl: Kiptajine met pruimen en amandelen
+name_darija: tajine djaj bel barkouk wa louz
+name_ar: طاجين دجاج بالبرقوق واللوز
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 80, rest: 0}
+intro: >-
+  Gedroogde pruimen met kaneel en honing, geroosterde amandelen erover: dit is de
+  tajine die het vaakst op feesttafels staat naast de versie met citroen en
+  olijven. De pruimen worden apart gestoofd zodat ze heel blijven en hun siroop
+  pas op het eind bij de kip komt. Dat is belangrijk, want pruimen die een uur
+  meekoken vallen uiteen en maken de hele saus zwaar en zoet.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: klein pannetje voor de pruimen
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: siroop
+    items:
+      - qty: "250"
+        unit: g
+        item: gedroogde pruimen
+        note: ontpit
+      - qty: "250"
+        unit: ml
+        item: water
+      - qty: "2"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de kaneel, de
+      zwarte peper en het zout, en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geel en de specerijen plakken aan het vel.
+    done_when: Alle stukken zijn gelijkmatig bedekt.
+  - do: >-
+      Verhit de olijfolie in de tagine en leg de kipstukken erin met het vel naar
+      beneden. Schroei ze licht aan.
+    uses: [olijfolie]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de pan ruikt naar saffraan.
+    done_when: Het vel is lichtgoud.
+  - do: >-
+      Voeg de geraspte ui, de knoflook en het kaneelstokje toe en laat alles een
+      paar minuten bakken.
+    uses: [uien, knoflook, kaneelstokje]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De ui verliest zijn water en de pan wordt dikker en geler.
+    done_when: De ui is geslonken en glanst.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en laat de kip gaar stoven met
+      het deksel erop.
+    uses: [water]
+    time: 45-50 minuten
+    heat: laag vuur
+    sense: De ui valt uiteen en bindt de saus; het vlees trekt van het bot terug.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Stoof de pruimen apart in het water met de honing en de kaneel tot ze zacht
+      zijn en het vocht stroperig wordt.
+    uses: [gedroogde pruimen, water, honing, kaneel]
+    time: 15 minuten
+    heat: laag vuur
+    sense: >-
+      De pruimen zwellen op en glanzen; het water wordt donkerbruin en dik.
+    done_when: >-
+      De pruimen zijn zacht maar heel en de siroop loopt traag van de lepel.
+    mistake: >-
+      Pruimen in de tajine meekoken laat ze uiteenvallen en maakt de saus
+      overdadig zoet.
+  - do: >-
+      Roer het oranjebloesemwater door de pruimen, van het vuur af.
+    uses: [oranjebloesemwater]
+    time: 1 minuut
+    sense: De bloesemgeur komt direct los boven het pannetje.
+    done_when: De siroop ruikt naar bloesem en pruim.
+  - do: >-
+      Haal het deksel van de tagine en laat de saus inkoken tot ze dik is. Schep
+      daarna de pruimen met hun siroop erover.
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donker en glanzend en de pruimensiroop trekt er donkere
+      strepen door.
+    done_when: De saus dekt de kip en de pruimen liggen er bovenop.
+  - do: >-
+      Rooster de amandelen en het sesamzaad en strooi ze over de tajine.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De amandelen zijn goudbruin en kraken tegen de zachte pruimen.
+    done_when: De tagine staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Stoof de pruimen apart. Dat is de enige stap die deze tajine van een zoete
+    bende onderscheidt.
+  - >-
+    Honing gaat bij de pruimen, niet bij de kip. Honing die een uur in de tajine
+    meekookt wordt bitter en kleeft aan de bodem.
+  - >-
+    Blancheer de amandelen zelf en rooster ze droog. Amandelen uit een zak zijn
+    vaak al oud en smaken dan vlak.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde abrikozen naast de pruimen wordt de tajine lichter en
+      zuurder; dat komt in het zuiden vaker voor.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip is dit een van de klassiekste feesttajines;
+      reken op twee uur stoven.
+  - kind: budget
+    traditional: false
+    text: >-
+      Zonder amandelen blijft de tajine goed; strooi dan wat extra sesamzaad voor
+      de knapperigheid.
+serving: >-
+  In de tagine met brood. Een scherpe of zure salade ernaast houdt de zoetheid
+  in balans.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten, sesam, sulfiet]
+cross_refs: [R057, R092, R055]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R058-hero, status: outstanding}
+  steps: []

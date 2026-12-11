@@ -1,0 +1,227 @@
+id: R120
+slug: vegetarische-tajine-met-zeven-groenten
+chapter: vegetarisch
+title_nl: Vegetarische tajine met zeven groenten
+name_darija: tajine sebaa khodra
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 35, cook: 70, rest: 0}
+intro: >-
+  Zeven groenten zonder vlees is in Marokko geen moderne keuze maar een oude
+  gewoonte: op dagen waarop er geen vlees was, en in veel huizen op de meeste
+  dagen, stond precies dit op tafel. Het verschil met de vleesversie zit niet
+  alleen in wat ontbreekt. Zonder bot en vet moet de bodem meer werk doen, en
+  daarom gaan er hier meer ui, meer olijfolie en een handvol kikkererwten in,
+  die het gerecht zijn volte geven.
+equipment:
+  - item: conische aardewerken tajine
+    alt: een brede pan met een hoog deksel
+    safety: >-
+      Zet aardewerk nooit zonder vlamverdeler op gas; plaatselijke hitte doet de
+      bodem barsten.
+  - item: vlamverdeler
+    alt: alleen nodig bij aardewerk op gas
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: in ringen
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "7"
+        unit: el
+        item: olijfolie
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "300"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange kwarten
+      - qty: "2"
+        unit: stuk
+        item: witte rapen
+        note: in parten
+      - qty: "3"
+        unit: stuk
+        item: aardappelen
+        note: in lange kwarten
+      - qty: "300"
+        unit: g
+        item: pompoen
+        note: in grove blokken
+      - qty: "2"
+        unit: stuk
+        item: courgette
+        note: in lange kwarten
+      - qty: "200"
+        unit: g
+        item: groene bonen
+      - qty: "3"
+        unit: stuk
+        item: tomaten
+        note: in parten
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kurkuma, de komijn,
+      de peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, gemalen komijn, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is geeloranje en ruikt warm en aards.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Leg de uienringen in een dubbele laag op de bodem, strooi de knoflook en de
+      helft van het kruidenmengsel erover en giet de olijfolie erbij.
+    uses: [uien, knoflook, olijfolie]
+    time: 8 minuten
+    sense: De bodem is volledig bedekt en de olie staat tussen de ringen.
+    done_when: De bodem is bedekt met ui, knoflook en olie.
+    mistake: >-
+      Zonder vlees is dit uienbed de hele smaakbasis; neem er niet minder dan
+      drie uien voor.
+  - do: >-
+      Giet het water erbij, dek de tajine af en laat de ui zacht worden.
+    uses: [water]
+    time: 15 minuten
+    heat: laag vuur met vlamverdeler
+    sense: De ui zakt in en de bodem wordt geel van de saffraan.
+    done_when: De ui is doorschijnend en geslonken.
+  - do: >-
+      Schik de wortelen en de rapen rechtop tegen elkaar in het midden en strooi
+      de rest van het kruidenmengsel erover.
+    uses: [wortelen, witte rapen]
+    time: 8 minuten
+    sense: De stukken staan als een kring tegen elkaar en leunen naar binnen.
+    done_when: Wortel en raap staan rechtop in de schaal.
+  - do: >-
+      Leg de aardappelen ertussen, sluit de deksel en laat alles stoven.
+    uses: [aardappelen]
+    time: 20 minuten
+    heat: laag vuur
+    sense: De groenten zakken iets in en kleuren geel van de saus.
+    done_when: Een mespunt gaat halverwege in een wortel.
+  - do: >-
+      Zet de pompoen, de courgette en de groene bonen als buitenste laag tegen de
+      kegel en leg de tomaatparten en de kikkererwten bovenop.
+    uses: [pompoen, courgette, groene bonen, tomaten, kikkererwten uit pot]
+    time: 8 minuten
+    sense: De kegel is compleet en reikt tot net onder de deksel.
+    done_when: Alle groenten staan geschikt en de deksel sluit.
+  - do: >-
+      Laat de tajine afgedekt verder stoven tot alles gaar is, zonder te roeren.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De tomaten zijn ingezakt tot een rode saus en de pompoen is zacht aan de
+      randen.
+    done_when: Een mespunt gaat zonder weerstand door aardappel en pompoen.
+    mistake: >-
+      Omscheppen laat de kegel in elkaar zakken en maakt van alles een stoofpot.
+  - do: >-
+      Haal de deksel eraf en laat de saus vijf minuten inkoken.
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus staat als een dunne, glanzende laag tussen de groenten.
+    done_when: Er staat geen waterige saus meer op de bodem.
+  - do: >-
+      Strooi de koriander en de peterselie erover en zet de tajine met de deksel
+      erop op tafel.
+    uses: [verse koriander, verse peterselie]
+    time: 3 minuten
+    sense: Het groen ligt fel op de gele en oranje groenten.
+    done_when: De tajine staat heet en gesloten op tafel.
+chefs_secrets:
+  - >-
+    Zeven eetlepels olijfolie klinkt veel en is nodig. Zonder vet uit vlees moet
+    de olie het lichaam van de saus geven.
+  - >-
+    Kikkererwten zijn hier geen bijzaak: zij brengen het eiwit en de volte die
+    het gerecht anders mist.
+  - >-
+    Voeg toe op volgorde van hardheid en roer niet. Dat geldt voor elke tajine
+    met groenten, en bij een vegetarische nog sterker omdat niets de structuur
+    opvangt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het voorjaar met artisjok en verse erwtjes, in de winter met kool en
+      extra pompoen; zeven blijft het richtgetal.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gedroogde, geweekte kikkererwten in plaats van uit de pot; die gaan
+      dan van het begin af mee.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met vier groenten in plaats van zeven; wortel, aardappel, courgette en
+      tomaat zijn de goedkope basis.
+serving: >-
+  Met de deksel erop naar tafel en daar geopend, met khobz om saus en groenten
+  uit de schaal te scheppen. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C; bereide groenten zonder vlees houden langer dan met.
+  freezer: >-
+    Niet aan te raden; courgette en aardappel worden week na ontdooien.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R083, R108, R126]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Vlees weglaten uit een tajine met zeven groenten is in Marokko gewoon,
+      maar wij hebben geen bron voor een vaste naam voor de vegetarische versie;
+      de aanduiding tajine sebaa khodra is onze eigen, beschrijvende weergave en
+      de Arabische naam is daarom weggelaten. Laat een Marokkaanse kok nagaan of
+      er een gangbare naam bestaat.
+sources: [model-knowledge]
+images:
+  hero: {id: R120-hero, status: outstanding}
+  steps: []

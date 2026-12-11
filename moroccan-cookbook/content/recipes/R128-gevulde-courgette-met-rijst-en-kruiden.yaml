@@ -1,0 +1,262 @@
+id: R128
+slug: gevulde-courgette-met-rijst-en-kruiden
+chapter: vegetarisch
+title_nl: Gevulde courgette met rijst en kruiden
+name_darija: qar3a m3ammra
+name_ar: قرعة معمرة
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 45, cook: 55, rest: 0}
+intro: >-
+  Gevulde groenten horen bij het soort koken waarin niets wordt weggegooid: het
+  uitgeholde courgettevlees gaat in de saus waarin de courgettes vervolgens
+  gaar stoven. De rijst in de vulling is nog hard wanneer hij erin gaat en
+  neemt tijdens het stoven precies zoveel vocht op als nodig is. Dat is de hele
+  techniek, en ook de reden waarom de vulling niet te vast mag worden
+  aangedrukt.
+equipment:
+  - item: appelboor of smal mesje
+    alt: een theelepel met een scherpe rand
+    safety: >-
+      Uithollen gaat met het mes van u af en de courgette op een snijplank,
+      nooit in uw hand.
+  - item: brede pan met deksel
+    alt: een lage braadpan
+  - item: schuimspaan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "8"
+        unit: stuk
+        item: courgette
+        note: kort en recht, 150 g
+      - qty: "4"
+        unit: el
+        item: olijfolie
+  - group: vulling
+    items:
+      - qty: "150"
+        unit: g
+        item: rijst
+        note: rondkorrel, ongekookt
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "2"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "6"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: olijfolie
+  - group: saus
+    items:
+      - qty: "5"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Snijd de kroontjes van de courgettes, hol ze met de boor uit tot een wand
+      van een halve centimeter en bewaar het vruchtvlees.
+    uses: [courgette]
+    time: 20 minuten
+    sense: >-
+      De wand voelt stevig en veert licht; het uitgehaalde vlees is bleekgroen
+      en nat.
+    done_when: Acht holle courgettes staan klaar en het vruchtvlees ligt apart.
+    mistake: >-
+      Te dun uithollen scheurt de wand tijdens het stoven en de vulling valt
+      eruit.
+  - do: >-
+      Hak het uitgehaalde vruchtvlees fijn en knijp het in uw handen uit boven
+      de gootsteen.
+    time: 6 minuten
+    sense: Er loopt duidelijk waterig sap weg en het vlees wordt compacter.
+    done_when: Het gehakte vruchtvlees is vochtig maar niet nat.
+  - do: >-
+      Meng voor de vulling de rijst met de ui, de knoflook, de peterselie, de
+      koriander, de specerijen, het zout en twee eetlepels olijfolie.
+    uses: [rijst, uien, knoflook, verse peterselie, verse koriander, gemalen komijn, zoete paprikapoeder, zwarte peper, zout, olijfolie]
+    time: 8 minuten
+    sense: >-
+      De korrels glanzen van de olie en zijn groen gekleurd door de kruiden; de
+      massa is los en kruimelig.
+    done_when: De rijst is overal met kruiden en olie bedekt.
+  - do: >-
+      Vul de courgettes voor driekwart met het rijstmengsel en druk het losjes
+      aan.
+    time: 10 minuten
+    sense: >-
+      U kunt de vulling met een vingertop nog indrukken; er blijft een vinger
+      ruimte aan de open kant.
+    done_when: Alle courgettes zijn voor driekwart gevuld.
+    mistake: >-
+      Volledig vullen en aandrukken laat de rijst tijdens het zwellen de
+      courgette openbreken.
+  - do: >-
+      Verhit vier eetlepels olijfolie in de pan en laat de ui en de knoflook
+      voor de saus zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Roer de specerijen, het zout, de geraspte tomaat, de tomatenpuree en het
+      gehakte vruchtvlees erdoor en laat alles inkoken.
+    uses: [zoete paprikapoeder, gemalen komijn, zout, tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt dieprood, het vruchtvlees lost er bijna in op en het vet
+      scheidt zich aan de rand af.
+    done_when: Er staat geen waterig sap meer in de pan.
+  - do: >-
+      Giet het water erbij en leg de gevulde courgettes liggend in de saus, met
+      de open kant omhoog.
+    uses: [water]
+    time: 5 minuten
+    sense: >-
+      De saus komt tot halverwege de courgettes en borrelt rustig langs de
+      randen.
+    done_when: Alle courgettes liggen in één laag met de opening boven de saus.
+  - do: >-
+      Dek de pan af en laat de courgettes op laag vuur garen zonder ze te
+      verplaatsen.
+    time: 35-40 minuten
+    heat: laag vuur
+    sense: >-
+      De courgettes worden olijfgroen en zakken iets in; de rijst aan de
+      bovenkant zwelt zichtbaar op en kleurt rood van de saus.
+    done_when: Een korrel rijst bovenaan is zacht en de wand geeft onder een lepel mee.
+    mistake: >-
+      Verplaatsen tijdens het stoven breekt de wanden; schud de pan hoogstens
+      aan het handvat.
+  - do: >-
+      Schep met een lepel wat saus over de open kant en laat het geheel met het
+      deksel eraf inkoken.
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De saus wordt dik en glanzend en kleeft aan de courgettes.
+    done_when: De saus is dik genoeg om op een bord te blijven liggen.
+  - do: >-
+      Druppel het citroensap erover, strooi de peterselie erop en dien op.
+    uses: [citroensap, verse peterselie]
+    time: 3 minuten
+    sense: Het zuur komt scherp boven de zware tomatensaus uit.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Rauwe rijst in de vulling, niet voorgekookte. Hij neemt tijdens het stoven
+    precies het vocht uit de saus op.
+  - >-
+    Vul voor driekwart. Rijst zet ongeveer een derde uit en moet ruimte hebben
+    om dat te doen.
+  - >-
+    Knijp het uitgehaalde vruchtvlees uit voordat het in de saus gaat; anders
+    wordt de saus waterig en kookt zij nooit in.
+  - >-
+    Kies korte, rechte courgettes van ongeveer honderdvijftig gram; grote zijn
+    waterig en hebben harde zaden.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gehakt door de rijst, zoals in veel huizen gebeurt; dan is het geen
+      vegetarisch gerecht meer en gaart het tien minuten langer.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met tomaten of paprika's in plaats van courgette, of de drie door elkaar
+      in één pan.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Rechtopstaand in een ovenschaal met de saus eromheen, een uur afgedekt in
+      een oven van 180 °C.
+serving: >-
+  Twee courgettes per persoon met de saus eromheen en khobz ernaast. Lauw ook
+  goed, wat dit gerecht geschikt maakt voor een tafel met meerdere schalen.
+storage:
+  fridge: Drie dagen bij 4 °C; de rijst neemt in die tijd nog saus op.
+  freezer: >-
+    Twee maanden bij -18 °C, maar de courgettewand wordt na ontdooien slap.
+  reheat: Afgedekt op laag vuur met wat water tot 75 °C in de kern.
+  safety: >-
+    Gekookte rijst koelt snel af tot onder 4 °C vanwege Bacillus cereus; koel
+    restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R129, R124, R042]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Gevulde courgette is in Marokko bekend, maar de verhouding tussen de
+      vleesloze en de gehaktversie en de spelling van qar3a m3ammra verschillen
+      per streek. Laat een Marokkaanse kok de naam en de regionale verdeling
+      nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R128-hero, status: outstanding}
+  steps:
+    - {id: R128-step-uithollen, status: outstanding, caption: De courgette die met de boor wordt uitgehold}
+    - {id: R128-step-vullen, status: outstanding, caption: De rijstvulling die voor driekwart in de courgette wordt geschept}

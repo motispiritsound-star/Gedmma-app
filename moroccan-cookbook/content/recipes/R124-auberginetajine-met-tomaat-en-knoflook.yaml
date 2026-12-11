@@ -1,0 +1,215 @@
+id: R124
+slug: auberginetajine-met-tomaat-en-knoflook
+chapter: vegetarisch
+title_nl: Auberginetajine met tomaat en knoflook
+name_darija: tajine badenjal bel matisha
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 50, rest: 30, rest_label: aubergine ontwateren met zout}
+intro: >-
+  Aubergine wordt in Marokko het vaakst gebakken en stukgestampt, maar in deze
+  tajine blijft zij in hele parten liggen en stooft zij zacht in een dikke saus
+  van tomaat en veel knoflook. Dat geeft een heel ander gerecht dan zaalouk:
+  minder rokerig, met een structuur die nog iets te bijten geeft. Het zout
+  waarmee de parten worden ontwaterd is geen formaliteit maar bepaalt hoeveel
+  olie zij opnemen.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: vergiet
+  - item: koekenpan
+    safety: >-
+      Aubergine neemt veel olie op en die olie is heet. Leg de parten met een
+      tang in de pan, nooit met uw vingers.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: aubergine
+        note: in parten van 3 cm
+      - qty: "2"
+        unit: tl
+        item: zout
+        note: om te ontwateren
+      - qty: "8"
+        unit: el
+        item: olijfolie
+      - qty: "6"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "8"
+        unit: teen
+        item: knoflook
+        note: in dunne plakjes
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "10"
+        unit: stuk
+        item: zwarte olijven
+steps:
+  - do: >-
+      Bestrooi de auberginesparten met het zout, leg ze in een vergiet en laat ze
+      uitlekken.
+    uses: [aubergine, zout]
+    time: 30 minuten
+    sense: >-
+      Er vormen zich druppels op de parten en er loopt bruin vocht in de
+      gootsteen.
+    done_when: De parten voelen slap aan en er loopt geen vocht meer uit.
+    mistake: >-
+      Niet ontwaterde aubergine neemt twee keer zo veel olie op en wordt bitter.
+  - do: >-
+      Dep de parten droog en bak ze in porties in vijf eetlepels olijfolie tot ze
+      rondom goudbruin zijn.
+    uses: [olijfolie]
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De parten kleuren goudbruin, krimpen en worden zacht en glazig in het
+      midden.
+    done_when: Elke part is rondom bruin en voelt zacht aan.
+  - do: >-
+      Laat de parten op keukenpapier uitlekken.
+    time: 4 minuten
+    sense: Het papier zuigt een duidelijke plas olie op.
+    done_when: De parten zijn uitgelekt.
+  - do: >-
+      Verhit de rest van de olijfolie in de pan en laat de ui met de knoflook
+      zacht worden.
+    uses: [uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet in plaats van scherp.
+    done_when: De ui is doorschijnend en de knoflook is bleek.
+    mistake: >-
+      Knoflook in plakjes verbrandt snel; houd het vuur laag en roer regelmatig.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [zoete paprikapoeder, gemalen komijn, paprikapoeder (scherp), zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat de saus inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Leg de gebakken parten in de saus, giet het water erbij en laat alles
+      afgedekt samen stoven.
+    uses: [water]
+    time: 18-20 minuten
+    heat: laag vuur
+    sense: >-
+      De parten nemen de saus op en worden dieprood; zij blijven heel maar
+      geven onder een vork mee.
+    done_when: De parten zijn zacht en volledig doordrenkt met saus.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot zij dik om de parten
+      staat.
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De saus is dieprood, dik en glanzend.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Roer het citroensap en de koriander erdoor, leg de olijven erop en dien op.
+    uses: [citroensap, verse koriander, zwarte olijven]
+    time: 4 minuten
+    sense: Het zuur komt scherp boven de zware rode saus uit.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Acht tenen knoflook in plakjes, niet geplet. Plakjes blijven zichtbaar en
+    geven de saus hun eigen zoete beet.
+  - >-
+    Bak de parten eerst en stoof ze daarna. Direct stoven geeft waterige
+    aubergine zonder enige kleur.
+  - >-
+    Laat de parten grof. Dit gerecht onderscheidt zich van zaalouk precies
+    doordat de aubergine herkenbaar blijft.
+  - >-
+    Een dag later is het beter, zoals bij alle aubergine met knoflook.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met geroosterde groene paprika erbij, wat de saus dichter bij taktouka
+      brengt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met courgette naast de aubergine in de zomer; die hoeft maar tien minuten
+      mee te stoven.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      De parten op een bakplaat met olie in een oven van 220 °C in plaats van in
+      de pan; minder olie, iets drogere smaak.
+serving: >-
+  In een platte schaal met khobz, als hoofdgerecht of als een van meerdere
+  schalen op tafel. Warm of lauw even goed.
+storage:
+  fridge: Vier dagen bij 4 °C; de smaak wordt duidelijk beter van staan.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R038, R090, R049]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Aubergine met tomaat en knoflook is in heel Marokko gewoon, maar meestal
+      als zaalouk met gestampte aubergine. Voor de versie met hele parten
+      hebben wij geen vaste naam gevonden; de Arabische naam is daarom
+      weggelaten. Laat een Marokkaanse kok nagaan of hiervoor een eigen
+      benaming bestaat.
+sources: [model-knowledge]
+images:
+  hero: {id: R124-hero, status: outstanding}
+  steps: []

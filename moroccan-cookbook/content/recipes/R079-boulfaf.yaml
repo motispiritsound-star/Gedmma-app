@@ -1,0 +1,195 @@
+id: R079
+slug: boulfaf
+chapter: tajine-vlees
+title_nl: Boulfaf — leverspiesjes in netvet
+name_darija: boulfaf
+name_ar: بولفاف
+region: heel Marokko, Eid al-Adha
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 50, cook: 12, rest: 20, rest_label: kruiden laten intrekken}
+intro: >-
+  Boulfaf hoort bij de ochtend van het offerfeest. Terwijl het grootste deel van
+  het geslachte dier nog verwerkt wordt, gaat de lever meteen de kolen op,
+  gewikkeld in het dunne netvet dat om de ingewanden zit. Dat vet smelt tijdens
+  het roosteren en houdt de lever van binnen zacht, iets wat met lever alleen
+  niet lukt. Het is het eerste warme gerecht van de feestdag en wordt
+  staand gegeten, met brood, komijn en zoete muntthee erbij.
+equipment:
+  - item: metalen spiezen
+    alt: houten spiezen die u een half uur in water laat weken
+    safety: >-
+      Metalen spiezen worden gloeiend heet; pak ze alleen met een doek of tang
+      beet.
+  - item: barbecue met houtskool
+    alt: een gietijzeren grillpan op hoog vuur
+    safety: >-
+      Druipend vet kan opvlammen. Houd een deksel binnen bereik en blus nooit
+      met water.
+  - item: scherp mes
+    safety: >-
+      Lever is glad en glibberig. Snijd op een stabiele plank en houd het stuk
+      met een vochtige doek vast in plaats van met uw vingers.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: lamslever
+        note: in één stuk, vers
+      - qty: "250"
+        unit: g
+        item: lamsnetvet
+        substitute: dunne reepjes buikvet, minder mooi maar werkbaar
+  - group: kruidenmengsel
+    items:
+      - qty: "2,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: olijfolie
+  - group: topping
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        note: apart op tafel
+steps:
+  - do: >-
+      Leg het netvet een kwartier in lauw water zodat het soepel wordt en spreid
+      het daarna voorzichtig uit op de plank.
+    uses: [lamsnetvet]
+    time: 15 minuten
+    sense: >-
+      Het vet is een dun, wit netwerk dat zich zonder scheuren laat uitvouwen.
+    done_when: Het netvet ligt open en voelt soepel aan.
+    mistake: >-
+      Koud netvet scheurt bij het uitvouwen en laat zich niet om de lever wikkelen.
+  - do: >-
+      Verwijder de taaie buitenste huid van de lever en snijd haar in blokjes van
+      ongeveer drie centimeter.
+    uses: [lamslever]
+    time: 12 minuten
+    sense: De blokjes zijn diep roodbruin en glanzen; ze voelen stevig, niet pappig.
+    done_when: Alle blokjes zijn even groot en de huid is eraf.
+  - do: >-
+      Meng de komijn, beide soorten paprika, de zwarte peper, het zout en de
+      olijfolie en schep dit door de leverblokjes.
+    uses: [gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), zwarte peper, zout, olijfolie]
+    time: 5 minuten
+    sense: De blokjes zijn donkerrood met een rossige kruidenlaag.
+    done_when: Alle blokjes zijn bedekt met het kruidenmengsel.
+  - do: >-
+      Laat de lever op een koele plek staan zodat de kruiden intrekken.
+    time: 20 minuten
+    sense: Er vormt zich een dun, donker laagje vocht op de blokjes.
+    done_when: De blokjes hebben twintig minuten gestaan.
+    mistake: >-
+      Langer dan een half uur zouten maakt lever stevig en korrelig.
+  - do: >-
+      Snijd het netvet in lappen van ongeveer tien bij tien centimeter en wikkel
+      elk leverblokje er los in.
+    time: 12 minuten
+    sense: Elk pakketje is wit omhuld met het rode blokje er vaag door te zien.
+    done_when: Alle blokjes zijn ingepakt.
+  - do: >-
+      Rijg vier of vijf pakketjes per spies en druk ze tegen elkaar aan.
+    time: 8 minuten
+    sense: De pakketjes zitten strak tegen elkaar en vallen niet om de spies.
+    done_when: Alle spiezen zijn gevuld.
+  - do: >-
+      Stook de houtskool tot ze wit beslagen is en geen vlam meer geeft.
+    time: 25 minuten
+    heat: hete kolen zonder vlam
+    sense: De kolen gloeien oranje onder grijze as en geven droge, gelijkmatige hitte.
+    done_when: Er slaat geen vlam meer op uit de kolen.
+  - do: >-
+      Rooster de spiesjes en draai ze elke twee minuten; het netvet smelt weg en
+      de lever krijgt kleur.
+    time: 10-12 minuten
+    heat: hete kolen
+    sense: >-
+      Het netvet wordt doorschijnend en verdwijnt bijna; de lever wordt
+      donkerbruin en stevig.
+    done_when: >-
+      Het netvet is weggesmolten en de lever geeft bij een prik geen rood vocht.
+    mistake: >-
+      Doorgeroosterde lever wordt droog en korrelig; haal haar eraf zodra het
+      vocht helder is.
+  - do: >-
+      Meng de komijn met het zout, strooi de helft over de hete spiesjes en zet de
+      rest op tafel.
+    uses: [gemalen komijn, zout]
+    time: 2 minuten
+    sense: Het komijnzout springt op het hete vet en ruikt sterk.
+    done_when: De spiesjes zijn bestrooid en staan heet op tafel.
+chefs_secrets:
+  - >-
+    Het netvet is niet optioneel. Zonder dat laagje droogt lever boven kolen
+    binnen enkele minuten uit; met dat laagje blijft ze zacht.
+  - >-
+    Kruid de lever kort voor het grillen. Zout dat te lang staat trekt vocht uit
+    het orgaan en maakt het stevig.
+  - >-
+    Lever gaart snel. Tien minuten boven goede kolen is genoeg; op het randje
+    gaar is hier beter dan doorbakken.
+  - >-
+    Vraag uw slager om netvet als u geen heel dier verwerkt; het is zelden in de
+    winkel te koop maar meestal op bestelling te krijgen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken gaat er ook hart en milt aan de spies, afgewisseld met
+      de lever.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder netvet met dunne reepjes buikvet om elk blokje gewonden; minder
+      elegant, maar het beschermt de lever ook.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een gietijzeren grillpan op hoog vuur, in twee ronden; het vet spettert
+      meer dan boven kolen.
+serving: >-
+  Direct van de kolen, in een half brood met komijn en zout, met zoete muntthee
+  erbij. Staand gegeten, tussen het werk van de feestdag door.
+storage:
+  fridge: >-
+    Rauwe lever hoort dezelfde dag te worden bereid en mag maximaal één dag bij
+    4 °C staan; geroosterde spiesjes twee dagen.
+  freezer: >-
+    Rauwe lever niet opnieuw invriezen als zij al bevroren was; verse lever drie
+    maanden bij -18 °C.
+  reheat: Kort in een hete pan tot 75 °C in de kern; lever wordt bij opwarmen snel droog.
+  safety: >-
+    Orgaanvlees is bederfelijker dan spiervlees. Houd het gekoeld tot het
+    moment van bereiden, rooster het door en gebruik een schone schaal voor de
+    gegaarde spiesjes.
+allergens: []
+cross_refs: [R078, R080, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R079-hero, status: outstanding}
+  steps:
+    - {id: R079-step-wikkelen, status: outstanding, caption: Een leverblokje dat in een lap netvet wordt gewikkeld}

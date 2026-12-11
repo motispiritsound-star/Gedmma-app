@@ -1,0 +1,203 @@
+id: R089
+slug: lamstajine-met-abrikozen-en-amandelen
+chapter: tajine-vlees
+title_nl: Lamstajine met abrikozen en amandelen
+name_darija: tajine lham bel mechmach wa louz
+name_ar: طاجين لحم بالمشماش واللوز
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 130, rest: 20, rest_label: abrikozen wellen}
+intro: >-
+  Gedroogde abrikozen brengen iets wat pruimen en dadels niet hebben: zuur.
+  Daardoor wordt deze tajine zoet zonder zwaar te worden, en daardoor hoort hij
+  bij de toegankelijkste van de zoete vleesgerechten. De abrikozen wellen eerst
+  in warm water en gaan pas aan het einde in de pan, zodat ze heel blijven en
+  hun fruitige zuurtje niet volledig wegkookt. Oranjebloesemwater op het laatst
+  maakt het verschil tussen een zoete stoofpot en een Marokkaanse tajine.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: kom voor het wellen
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: rundvlees in blokjes, een half uur langer stoven
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: garnering
+    items:
+      - qty: "250"
+        unit: g
+        item: gedroogde abrikozen
+      - qty: "40"
+        unit: g
+        item: honing
+      - qty: "100"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Leg de abrikozen in een kom met warm water zodat zij net onder staan en
+      laat ze wellen.
+    uses: [gedroogde abrikozen]
+    time: 20 minuten
+    sense: De abrikozen zwellen op, worden zachter en het water kleurt oranje.
+    done_when: De abrikozen zijn buigzaam en bijna dubbel in omvang.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kaneel, de peper en
+      het zout.
+    uses: [saffraandraadjes, gemalen gember, kaneel, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is goudbruin en ruikt warm naar kaneel en gember.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf het mengsel door het vlees.
+    uses: [lamsschouder]
+    time: 5 minuten
+    sense: De stukken zijn overal goudbruin gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie met de smen, laat de geraspte ui slinken en leg het
+      vlees met het kaneelstokje erbij.
+    uses: [olijfolie, smen, uien, kaneelstokje]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: >-
+      De geraspte ui valt tot een dikke papje uiteen en het vlees verliest zijn
+      rode kleur.
+    done_when: De ui is doorschijnend en het vlees is rondom verkleurd.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 95-105 minuten
+    heat: laag vuur
+    sense: De saus wordt donkergoud en dikker; het vlees trekt samen van het bot.
+    done_when: Het vlees laat bij een vork van het bot los.
+  - do: >-
+      Laat de abrikozen uitlekken, vang het welwater op en giet honderd
+      milliliter daarvan bij de saus.
+    time: 4 minuten
+    sense: De saus wordt lichter van kleur en ruikt fruitig.
+    done_when: Het welwater is toegevoegd en de abrikozen liggen klaar.
+  - do: >-
+      Roer de honing door de saus en laat haar met het deksel eraf inkoken.
+    uses: [honing]
+    time: 12-15 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerder, dikker en glanzend.
+    done_when: De saus loopt dik van een lepel.
+    mistake: >-
+      Honing die van het begin af meekookt verliest zijn geur en wordt bitter.
+  - do: >-
+      Leg de abrikozen in de pan en laat ze net doorwarmen.
+    time: 8-10 minuten
+    heat: laag vuur
+    sense: De abrikozen worden dieporanje en glanzen, maar houden hun vorm.
+    done_when: De abrikozen zijn heet en zacht maar nog heel.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Sprenkel het oranjebloesemwater over de pan, van het vuur af, en laat het
+      een minuut staan.
+    uses: [oranjebloesemwater]
+    time: 2 minuten
+    sense: De bloesem komt fris en bloemig boven de zoete saus uit.
+    done_when: De pan ruikt naar bloesem en kaneel.
+    mistake: >-
+      Bloesemwater dat meekookt verdampt volledig; het hoort er na het vuur in.
+  - do: >-
+      Schik het vlees met de abrikozen in de schaal en strooi de amandelen en het
+      sesamzaad erover.
+    time: 4 minuten
+    sense: De oranje vruchten liggen glanzend rond het donkere vlees.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Koop ongezwavelde abrikozen als u ze kunt vinden: donkerbruin in plaats van
+    fel oranje, met veel meer smaak en een dieper zuur.
+  - >-
+    Het welwater gaat in de saus. Dat is geen zuinigheid; daarin zit het zuur
+    dat dit gerecht licht houdt.
+  - >-
+    Veertig gram honing is genoeg. De abrikozen brengen zelf zoet mee en het
+    gerecht moet aan de frisse kant blijven.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een helft pruimen en een helft abrikozen; zo wordt deze tajine in
+      sommige streken opgediend.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rundvlees in blokjes; dezelfde methode, een half uur langer stoven.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek en honderdvijftig gram abrikozen; de amandelen kunt u
+      vervangen door geroosterde sesam alleen.
+serving: >-
+  Uit de tajine met khobz, vaak bij een feestelijke maaltijd. Een zure salade
+  met ingemaakte citroen ernaast geeft tegenwicht. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten, sesam, melk, sulfiet]
+cross_refs: [R071, R081, R088]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R089-hero, status: outstanding}
+  steps: []

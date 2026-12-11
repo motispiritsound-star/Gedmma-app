@@ -1,0 +1,215 @@
+id: R122
+slug: artisjokharten-in-chermoula
+chapter: vegetarisch
+title_nl: Artisjokharten in chermoula
+name_darija: kharchouf mcharmel
+name_ar: خرشوف مشرمل
+region: Rabat, lente
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 35, rest: 0}
+intro: >-
+  Verse artisjokken zijn in Marokko een lentegroente met een korte markt, en
+  een van de eenvoudigste bereidingen is ook de beste: de harten zacht garen in
+  een chermoula van koriander, knoflook, komijn en citroen, en lauw opdienen.
+  Het bittere van de artisjok en het zure van de citroen houden elkaar in
+  evenwicht. Het werk zit volledig in het schoonmaken; wie dat eenmaal onder de
+  knie heeft, maakt dit gerecht in een half uur.
+equipment:
+  - item: brede pan met deksel
+  - item: kom met citroenwater
+  - item: klein scherp mes
+    safety: >-
+      Artisjokbladen eindigen in een stevige punt. Snijd de bovenkant er in één
+      keer af voordat u verder werkt.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "8"
+        unit: stuk
+        item: artisjokharten
+        note: vers, schoongemaakt
+        substitute: >-
+          harten uit de pot; spoel ze goed af en halveer de gaartijd
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "300"
+        unit: ml
+        item: water
+      - qty: "2"
+        unit: el
+        item: citroensap
+        note: voor het citroenwater
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "0,5"
+        unit: bos
+        item: verse peterselie
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "7"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in reepjes
+      - qty: "12"
+        unit: stuk
+        item: groene olijven
+        note: ontpit
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Vul een kom met koud water en twee eetlepels citroensap.
+    uses: [water, citroensap]
+    time: 2 minuten
+    sense: Het water is licht troebel van het sap.
+    done_when: Het citroenwater staat klaar naast uw plank.
+  - do: >-
+      Snijd de bovenkant van elke artisjok af, breek de harde buitenbladen eruit
+      en snijd de steel kort.
+    uses: [artisjokharten]
+    time: 15 minuten
+    sense: >-
+      De buitenbladen breken met een droge knak; wat overblijft is bleekgroen en
+      zachter.
+    done_when: Alleen de bleekgroene binnenbladen zitten er nog aan.
+  - do: >-
+      Schraap het harige hart en de taaie binnenblaadjes eruit, halveer het hart
+      en leg het meteen in het citroenwater.
+    time: 12 minuten
+    sense: >-
+      Het snijvlak kleurt binnen een minuut bruin als het niet onder water komt.
+    done_when: Alle harten liggen schoon onder het citroenwater.
+    mistake: >-
+      Het harige hart laten zitten geeft een onaangename, draderige beet.
+  - do: >-
+      Wrijf de koriander, de peterselie en de knoflook met het zout fijn en roer
+      de komijn, de paprika, de fijngewreven saffraan, het citroensap en de
+      olijfolie erdoor.
+    uses: [verse koriander, verse peterselie, knoflook, zout, gemalen komijn, zoete paprikapoeder, saffraandraadjes, citroensap, olijfolie]
+    time: 10 minuten
+    sense: De chermoula is diepgroen, dik en ruikt scherp naar knoflook en komijn.
+    done_when: Er zijn geen hele blaadjes meer te zien.
+  - do: >-
+      Leg de ui in de pan, schep de helft van de chermoula erdoor en laat de ui
+      zacht worden.
+    uses: [uien]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de pan ruikt sterk naar de chermoula.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Laat de harten uitlekken, leg ze in de pan en schep de rest van de
+      chermoula eroverheen.
+    time: 5 minuten
+    sense: De harten liggen in één laag met het snijvlak naar beneden.
+    done_when: Alle harten liggen in de pan met chermoula erop.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat de harten zachtjes garen.
+    uses: [water]
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De harten worden mat en lichtgeel en nemen de saus op; de saus wordt
+      dikker.
+    done_when: Een mespunt gaat zonder weerstand door een hart.
+  - do: >-
+      Leg de reepjes ingemaakte citroen en de olijven erbij en laat de saus
+      onbedekt inkoken.
+    uses: [ingemaakte citroen, groene olijven]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De saus ruikt zilt en staat dik om de harten.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Laat het gerecht tot lauw afkoelen, strooi de koriander erover en dien het
+      op.
+    uses: [verse koriander]
+    time: 15 minuten
+    sense: >-
+      Bij kamertemperatuur komen de komijn en de olijfolie duidelijker naar
+      voren dan heet.
+    done_when: Het gerecht is lauw en gegarneerd.
+chefs_secrets:
+  - >-
+    Citroenwater naast de plank, voordat u begint. Artisjok kleurt binnen een
+    minuut bruin en dat is niet terug te draaien.
+  - >-
+    Dien lauw op, niet heet. Dit gerecht is op kamertemperatuur op zijn best,
+    zoals de meeste Marokkaanse groentesalades.
+  - >-
+    Harten uit de pot werken, maar spoel ze goed af. Het zuur uit de pot
+    verstoort anders de balans van de chermoula.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kardoen in plaats van artisjokharten, zoals in Fez; die heeft tien
+      minuten langer nodig.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met verse erwtjes erbij in de laatste tien minuten, een gangbare
+      lentecombinatie.
+  - kind: budget
+    traditional: false
+    text: >-
+      Met harten uit de pot buiten het seizoen; de structuur is zachter maar de
+      chermoula draagt het gerecht.
+serving: >-
+  Lauw in een platte schaal, als voorgerecht of als een van meerdere salades op
+  tafel, met khobz. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C; de smaak wordt sterker van staan.
+  freezer: Niet aan te raden; artisjok wordt na ontdooien week.
+  reheat: Lauw opdienen; kort opwarmen tot 75 °C in de kern als u het warm wilt.
+  safety: >-
+    Laat het gerecht niet langer dan twee uur op kamertemperatuur staan, ook al
+    wordt het lauw gegeten.
+allergens: []
+cross_refs: [R072, R101, R047]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Artisjok in chermoula is een bekende lentebereiding; de toeschrijving aan
+      Rabat volgt uit het lenteseizoen aan de Atlantische kust en is door ons
+      niet met een eenduidige bron vastgesteld. Laat een Marokkaanse kok de
+      streek en de naam bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R122-hero, status: outstanding}
+  steps:
+    - {id: R122-step-schoonmaken, status: outstanding, caption: Het schoongemaakte hart naast de verwijderde bladen}

@@ -1,0 +1,104 @@
+# The regions the register on 'Register op streek' groups by.
+#
+# A recipe records its region as free text, because that is how an attribution
+# honestly reads: 'Fez / Marrakech', 'heel Marokko, winter', 'Taounate en het
+# Rif'. This file turns those strings into sixteen headings a reader can look
+# under, by matching place names. A recipe whose region names two places is
+# listed under both -- that is what the attribution says.
+#
+# These are the sixteen regions the two hundred recipes in this book are
+# attributed to. They are not an administrative division of Morocco, and they
+# are not a claim that Moroccan cooking has sixteen regional schools.
+#
+# Validator check C28 fails the build if any recipe's region matches none of
+# them, so a typo cannot quietly drop a recipe out of the register.
+id: regions
+regions:
+  - key: heel-marokko
+    name_nl: "Heel Marokko"
+    match: ["heel marokko"]
+  - key: fez-meknes
+    name_nl: "Fez en Meknes"
+    match: ["fez", "meknes"]
+  - key: rabat-kenitra
+    name_nl: "Rabat en Kenitra"
+    match: ["rabat", "kenitra"]
+  - key: casablanca-chaouia
+    name_nl: "Casablanca en de Chaouia"
+    match: ["casablanca", "chaouia"]
+  - key: doukkala
+    name_nl: "Doukkala en El Jadida"
+    match: ["doukkala", "el jadida"]
+  - key: marrakech-haouz
+    name_nl: "Marrakech en de Haouz"
+    match: ["marrakech", "haouz"]
+  - key: essaouira-safi
+    name_nl: "Essaouira en Safi"
+    match: ["essaouira", "safi"]
+  - key: atlantische-kust
+    name_nl: "De Atlantische kust"
+    match: ["de kust", "marokkaanse kust"]
+  - key: souss-anti-atlas
+    name_nl: "Agadir, de Souss en de Anti-Atlas"
+    match: ["agadir", "souss", "anti-atlas"]
+  - key: hoge-atlas
+    name_nl: "De Hoge Atlas"
+    match: ["hoge atlas"]
+  - key: midden-atlas
+    name_nl: "De Midden-Atlas"
+    match: ["midden-atlas"]
+  - key: rif
+    name_nl: "De Rif en Chefchaouen"
+    match: ["rif", "chefchaouen", "taounate"]
+  - key: tanger-tetouan
+    name_nl: "Tanger en Tetouan"
+    match: ["tanger", "tetouan"]
+  - key: oosten-oujda
+    name_nl: "Het oosten en Oujda"
+    match: ["oujda", "oosten"]
+  - key: tafilalet
+    name_nl: "Tafilalet en Rissani"
+    match: ["tafilalet", "rissani", "erfoud"]
+  - key: dakhla
+    name_nl: "Dakhla en de Sahara"
+    match: ["dakhla", "laayoune", "sahara"]
+# Words that appear in a region field but say something other than where the
+# dish is from. They are stripped before matching and printed as a note beside
+# the entry instead.
+qualifiers:
+  - match: "amazigh keuken"
+    note: "Amazigh keuken"
+  - match: "andalusisch"
+    note: "Andalusische invloed"
+  - match: "vooral het platteland"
+    note: "platteland"
+  - match: "stedelijk"
+    note: "stedelijk"
+  - match: "eid al-adha"
+    note: "Eid al-Adha"
+  - match: "eid en bruiloften"
+    note: "Eid en bruiloften"
+  - match: "bruiloften"
+    note: "bruiloften"
+  - match: "ramadan"
+    note: "ramadan"
+  - match: "vrijdag"
+    note: "vrijdag"
+  - match: "najaarsgerecht"
+    note: "najaar"
+  - match: "najaar"
+    note: "najaar"
+  - match: "wintergerecht"
+    note: "winter"
+  - match: "winter"
+    note: "winter"
+  - match: "voorjaarsgerecht"
+    note: "voorjaar"
+  - match: "lentegerecht"
+    note: "lente"
+  - match: "lente"
+    note: "lente"
+  - match: "nazomer"
+    note: "nazomer"
+  - match: "zomer"
+    note: "zomer"

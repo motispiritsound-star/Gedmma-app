@@ -1,0 +1,67 @@
+# English furniture for The Moroccan Kitchen.
+#
+# WHAT THIS FILE IS: the words the book prints around the recipes -- headings,
+# labels, units of apparatus. Nothing else. It is a translation of
+# translations/nl/strings.yaml, key for key.
+#
+# WHAT IT IS NOT: a English edition. The two hundred recipes, the essays, the
+# menus, the glossary and the eight registers are written in Dutch and are not
+# translated. Building with --lang en produces Dutch content inside English
+# furniture, which is useful for proofing the layout and for nothing else. A
+# real edition needs a human translator who cooks, and the build warns about it.
+#
+# See docs/TECHNICAL_SPEC.md on how a language edition is added.
+status: furniture_only
+lang: en
+dir: ltr
+difficulty: Level
+prep: Preparation
+cook: Cooking
+rest: Resting
+total: Total
+servings: Serves
+persons: servings
+ingredients: Ingredients
+equipment: Equipment
+method: Method
+secrets: The cook's secrets
+serving: Serving
+variations: Variations
+storage: Storage
+fridge: Refrigerator
+freezer: Freezer
+reheat: Reheating
+safety: Caution
+pitfall: Pitfall
+instead: Instead
+or_use: or
+protein: protein
+carbs: carbohydrate
+fat: fat
+fibre: fibre
+allergens: Allergens
+no_allergens: none of the fourteen allergens named in law
+image_todo: Photograph still to be made
+nutrition_disclaimer: Estimated values per serving, calculated from a general food composition
+  table. Not a laboratory analysis. See 'About the nutrition figures' in the front matter.
+allergen_note: If you have an allergy, always check the label on your own ingredients; shared
+  frying oil and shared utensils can carry traces.
+not_traditional: not traditional
+variation_kind:
+  regionaal: Regional
+  budget: Less expensive
+  vegetarisch: Vegetarian
+  apparatuur: Different equipment
+  vervanging: Substitution outside Morocco
+region_prefix: Region
+region_all: Made throughout Morocco
+region_hedge: Chiefly associated with
+region_unsure: Made throughout Morocco; no single documented regional origin
+# The second half of region_unsure on its own: the hedge that
+# follows a named region. Code must never split a sentence on
+# punctuation -- Arabic uses a different semicolon.
+region_unsure_tail: "no single documented regional origin"
+contents: Contents
+chapter: Chapter
+recipes_in_chapter: recipes
+page: Page

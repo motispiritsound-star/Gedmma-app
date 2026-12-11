@@ -1,0 +1,191 @@
+id: R095
+slug: sardines-mchwiya
+chapter: vis
+title_nl: Sardines mchwiya — gegrilde sardines
+name_darija: sardines mchwiya
+name_ar: سردين مشوي
+region: Essaouira en de kust
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 12, rest: 45, rest_label: sardines marineren}
+intro: >-
+  Bij de vissershaven van Essaouira staan grills waar de vangst van die ochtend
+  binnen een uur wordt gegeten. Sardines hebben daar niets anders nodig dan
+  chermoula, hete kolen en citroen. Omdat ze vet zijn, verdragen ze de directe
+  hitte van houtskool beter dan magere vis: het vet druipt, vat vlam en geeft
+  de huid juist die rokerige smaak. Het enige dat verkeerd kan gaan is te lang
+  grillen; acht minuten is vaak genoeg.
+equipment:
+  - item: barbecue met houtskool
+    alt: een gietijzeren grillpan op hoog vuur
+    safety: >-
+      Vet van sardines druipt en vlamt op. Houd een deksel binnen bereik, blus
+      nooit met water en laat de grill niet onbeheerd.
+  - item: visklem
+    alt: twee spatels om de vis in één beweging te keren
+  - item: grillborstel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "16"
+        unit: stuk
+        item: sardines
+        note: vers, ongeveer 1 kg
+        substitute: makreel in moten, die twee minuten langer nodig heeft
+      - qty: "2"
+        unit: el
+        item: olijfolie
+        note: om de grill in te vetten
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        note: apart op tafel
+steps:
+  - do: >-
+      Schraap de schubben van de sardines af, haal de ingewanden eruit en spoel
+      ze koud af. Laat kop en staart zitten.
+    uses: [sardines]
+    time: 15 minuten
+    sense: De huid is glad en zilverglanzend en de buikholte is leeg en schoon.
+    done_when: Alle sardines zijn schoongemaakt en afgespoeld.
+  - do: >-
+      Kerf elke sardine aan beide zijden twee keer diagonaal in, tot net op de
+      graat.
+    time: 5 minuten
+    sense: De kerven staan open en laten het witte vlees zien.
+    done_when: Elke sardine heeft vier kerven.
+    mistake: >-
+      Zonder kerven gaart de binnenkant later dan de huid en barst de vis open.
+  - do: >-
+      Hak de koriander en de knoflook fijn, wrijf ze met het zout fijn en roer de
+      komijn, de paprika, het citroensap en de olijfolie erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, zoete paprikapoeder, citroensap, olijfolie]
+    time: 8 minuten
+    sense: De chermoula is diepgroen, dun genoeg om te strijken en ruikt scherp.
+    done_when: De marinade is glad en gelijkmatig van kleur.
+  - do: >-
+      Wrijf de chermoula over de sardines en in de kerven, dek ze af en laat ze
+      in de koelkast staan.
+    time: 45 minuten
+    sense: De vis is overal groen bedekt en het vlees voelt iets vaster aan.
+    done_when: De sardines hebben drie kwartier gekoeld gemarineerd.
+    mistake: >-
+      Langer dan twee uur in citroen maakt het vlees korrelig voordat het de
+      grill raakt.
+  - do: >-
+      Stook de houtskool tot ze wit beslagen is en geen vlam meer geeft, en vet
+      het rooster met olijfolie in.
+    uses: [olijfolie]
+    time: 25 minuten
+    heat: hete kolen zonder vlam
+    sense: De kolen gloeien oranje onder grijze as en geven droge hitte.
+    done_when: Er slaat geen vlam meer op en het rooster is ingevet.
+  - do: >-
+      Leg de sardines naast elkaar op het hete rooster en laat ze liggen zonder
+      ze aan te raken.
+    time: 4-5 minuten
+    heat: hete kolen
+    sense: >-
+      De huid trekt samen, wordt bruin en begint te blisteren; het vet druipt
+      sissend in de kolen.
+    done_when: De huid laat van het rooster los als u de vis optilt.
+    mistake: >-
+      Te vroeg keren laat de huid aan het rooster achter en scheurt de vis.
+  - do: >-
+      Keer de sardines in één beweging met de klem en gril de tweede zijde.
+    time: 4-5 minuten
+    heat: hete kolen
+    sense: >-
+      De tweede zijde kleurt bruin en de kerven gaan open; het vlees in de
+      kerven wordt wit.
+    done_when: >-
+      Het vlees is ondoorzichtig, laat van de graat los en is 63 °C in de kern.
+  - do: >-
+      Stapel de sardines op een warme schaal, besprenkel ze met citroensap en zet
+      komijn en zout apart op tafel.
+    uses: [citroensap, gemalen komijn, zout]
+    time: 3 minuten
+    sense: De huid is krokant en gebarsten en het citroensap sist op de hete vis.
+    done_when: De schaal staat heet op tafel met komijnzout ernaast.
+chefs_secrets:
+  - >-
+    Kerf de vis in. Dat laat de hitte binnen, houdt de huid heel en geeft de
+    chermoula een plek om in te trekken.
+  - >-
+    Keer één keer, niet meer. Elke extra beweging kost huid, en de huid is bij
+    gegrilde sardines het beste deel.
+  - >-
+    Acht tot tien minuten in totaal. Sardines zijn klein; wie ze een kwartier
+    grilt houdt droge draden over.
+  - >-
+    Koop ze met heldere, bolle ogen en rode kieuwen. Een sardine met ingezakte
+    ogen is twee dagen oud en dat merkt u direct.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Zonder chermoula, alleen met grof zout bestrooid, zoals de grills bij de
+      haven ze het liefst doen.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een gietijzeren grillpan op hoog vuur, in twee ronden; de rokerige
+      smaak van kolen ontbreekt dan.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met makreel in moten in plaats van hele sardines; reken twee minuten per
+      zijde extra.
+serving: >-
+  Van de grill op een schaal, met khobz, komijnzout, citroen en een tomaten- of
+  komkommersalade. Met de hand gegeten, graten op de rand van het bord.
+storage:
+  fridge: >-
+    Bereide vis één dag bij 4 °C, en gegrilde sardines zijn koud geen genoegen;
+    maak er niet meer dan u opeet.
+  freezer: Niet aan te raden; gegrilde sardine wordt na ontdooien droog en papperig.
+  reheat: Kort onder de grill tot 75 °C in de kern, maar bij voorkeur niet.
+  safety: >-
+    Sardines bederven snel. Koop ze dezelfde dag, houd ze gekoeld en marineer
+    ze in de koelkast. Gebruik een schone schaal voor de gegrilde vis.
+allergens: [vis]
+cross_refs: [R094, R107, R197]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R095-hero, status: outstanding}
+  steps:
+    - {id: R095-step-kerven, status: outstanding, caption: De diagonale kerven tot op de graat}

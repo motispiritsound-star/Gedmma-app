@@ -1,0 +1,189 @@
+id: R066
+slug: kiptajine-met-witte-bonen
+chapter: tajine-kip
+title_nl: Kiptajine met witte bonen
+name_darija: tajine djaj bel loubia
+name_ar: طاجين دجاج باللوبيا
+region: Rif
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 95, rest: 480, rest_label: weken}
+intro: >-
+  Witte bonen in tomatensaus zijn in Marokko een gerecht op zichzelf, maar met
+  kip erbij wordt het een volledige maaltijd uit één pan. Dit is een mchermel-
+  tajine: rood van tomaat en paprikapoeder, met komijn in plaats van kaneel. De
+  bonen worden eerst apart gaar gekookt, want samen met de kip komen ze nooit op
+  hetzelfde moment klaar. De toeschrijving aan het Rif is niet met een bron
+  bevestigd.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: pan om de bonen te koken
+  - item: kom om te weken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "250"
+        unit: g
+        item: gedroogde witte bonen
+        note: een nacht geweekt
+        substitute: twee potten witte bonen, goed afgespoeld; voeg ze pas op het eind toe
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "500"
+        unit: g
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Laat de bonen een nacht weken, giet ze af en kook ze in ruim ongezouten
+      water tot ze bijna zacht zijn.
+    uses: [gedroogde witte bonen, water]
+    time: 45-55 minuten
+    heat: middellaag vuur
+    sense: De bonen zwellen op en de schil wordt doorschijnend.
+    done_when: Een boon is zacht met nog een lichte beet in de kern.
+    mistake: >-
+      Zout of tomaat in het kookwater houdt de schil hard; bonen koken altijd
+      eerst in schoon water.
+  - do: >-
+      Wrijf de komijn, het paprikapoeder, de gember, de chili, de zwarte peper en
+      het zout door de kipstukken.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen gember, gemalen chili, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep rood en ruiken scherp naar komijn.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie en schroei de kipstukken aan. Voeg de ui en de knoflook
+      toe en laat ze meebakken.
+    uses: [olijfolie, uien, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vel kleurt roodbruin en de ui wordt glazig.
+    done_when: De kip is gekleurd en de ui doorschijnend.
+  - do: >-
+      Roer de geraspte tomaten en de tomatenpuree erdoor en laat alles inkoken
+      tot de olie weer vrijkomt.
+    uses: [tomaten, tomatenpuree]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en dik en aan de randen komt olie vrij.
+    done_when: Er staat geen tomatenwater meer in de pan.
+  - do: >-
+      Giet het water erbij, voeg de voorgekookte bonen toe en laat alles samen
+      stoven met het deksel erop.
+    time: 35-40 minuten
+    heat: laag vuur
+    sense: >-
+      De bonen nemen de rode saus op en worden romig; een deel valt uiteen en
+      bindt de saus.
+    done_when: >-
+      De bonen zijn volledig zacht en de kip meet 75 °C bij het dijbeen.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot ze dik is.
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De saus wordt dik en donkerrood en de bonen liggen er half in.
+    done_when: De saus dekt de bodem met een dikke laag.
+  - do: >-
+      Controleer het zout, strooi de koriander erover en besprenkel met
+      olijfolie.
+    uses: [verse koriander, olijfolie]
+    time: 3 minuten
+    sense: De koriander staat fel groen tegen het donkerrood.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Kook de bonen altijd apart voor. Bonen en kip hebben verschillende tijden en
+    samen vanaf nul betekent of harde bonen of uiteengevallen kip.
+  - >-
+    Bewaar een kop bonenkookwater. Dat bindt de saus beter dan gewoon water als
+    hij te dun blijkt.
+  - >-
+    Dit is een mchermel-tajine, dus komijn en paprikapoeder en geen kaneel.
+    Houd die twee basissen gescheiden.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Zonder kip, met alleen bonen in dezelfde saus, is dit loubia: een
+      zelfstandig gerecht dat in heel Marokko wordt gegeten.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      De bonenversie zonder kip is volledig plantaardig en even gangbaar.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met alleen kippenbouten en een extra portie bonen voedt dit gerecht zes
+      personen voor weinig geld.
+serving: >-
+  In de tagine met brood. Dit is een complete maaltijd; een eenvoudige
+  tomatensalade is genoeg erbij.
+storage:
+  fridge: Vier dagen bij 4 °C; de saus dikt na.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: []
+cross_refs: [R138, R062, R034]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De toeschrijving aan het Rif is niet met een bron bevestigd; witte bonen
+      met kip komen in heel Marokko voor.
+sources: [model-knowledge]
+images:
+  hero: {id: R066-hero, status: outstanding}
+  steps: []

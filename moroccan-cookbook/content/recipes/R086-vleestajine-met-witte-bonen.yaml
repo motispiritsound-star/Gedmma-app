@@ -1,0 +1,219 @@
+id: R086
+slug: vleestajine-met-witte-bonen
+chapter: tajine-vlees
+title_nl: Vleestajine met witte bonen
+name_darija: tajine lham bel loubia
+name_ar: طاجين لحم باللوبيا
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 150, rest: 720, rest_label: "bonen weken, de nacht ervoor"}
+intro: >-
+  Loubia is een van de weinige Marokkaanse gerechten waarvan bijna elk gezin de
+  eigen versie kent, en bijna altijd met vlees erbij: een schenkel, een stuk
+  nek of wat restvlees van de dag ervoor. De bonen trekken het merg en het vet
+  naar zich toe en worden daardoor romig zonder dat er iets aan toegevoegd
+  wordt. De saus is mchermel van opzet, met tomaat, paprika en komijn, maar
+  dikker dan bij een gewone tajine omdat de bonen zetmeel afgeven.
+equipment:
+  - item: brede pan met deksel
+    alt: een snelkookpan, die de kooktijd ongeveer halveert
+    safety: >-
+      Open een snelkookpan nooit onder druk; laat hem eerst volledig afblazen
+      volgens de handleiding van de fabrikant.
+  - item: ruime kom om te weken
+  - item: zeef
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "350"
+        unit: g
+        item: gedroogde witte bonen
+        substitute: >-
+          twee potten witte bonen; voeg ze dan pas de laatste twintig minuten toe
+      - qty: "600"
+        unit: g
+        item: runderschenkel
+        note: in dikke schijven
+        substitute: lamsnek, die een half uur korter nodig heeft
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "1,5"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Laat de bonen een nacht in ruim koud water staan; zij nemen ongeveer het
+      dubbele van hun volume op.
+    uses: [gedroogde witte bonen]
+    time: 12 uur
+    sense: De bonen zijn opgezwollen, glad en bijna twee keer zo groot.
+    done_when: Geen boon heeft nog een gerimpelde huid.
+    mistake: >-
+      Bonen die niet geweekt zijn hebben twee uur extra nodig en blijven
+      ongelijk gaar.
+  - do: >-
+      Giet het weekwater weg en spoel de bonen in een zeef na.
+    time: 3 minuten
+    sense: Het weekwater is troebel en schuimig; het spoelwater loopt helder weg.
+    done_when: De bonen zijn afgespoeld en uitgelekt.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook verliest zijn scherpte.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Leg de schijven schenkel erbij en laat ze aan beide zijden kleuren.
+    uses: [runderschenkel]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vlees sist en krijgt een bruine korst; het merg in het bot wordt glazig.
+    done_when: De schijven zijn aan beide kanten bruin.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het twee minuten door.
+    uses: [zoete paprikapoeder, gemalen komijn, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat het inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Doe de bonen erbij met het water, breng alles aan de kook en schep het
+      schuim eraf.
+    uses: [water]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Er vormt zich grijs schuim dat u met een lepel verwijdert.
+    done_when: Het schuim is weg en de pan kookt gelijkmatig.
+  - do: >-
+      Laat alles afgedekt op laag vuur koken tot de bonen zacht zijn.
+    time: 90-100 minuten
+    heat: laag vuur
+    sense: >-
+      De bonen worden romig en sommige vallen open; het kookvocht wordt troebel
+      en dik.
+    done_when: >-
+      Een boon laat zich tegen de pan platdrukken zonder weerstand.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot zij dik om de bonen staat.
+    time: 15-20 minuten
+    heat: middellaag vuur
+    sense: De saus is dieprood, dik en glanzend en loopt niet meer uit elkaar.
+    done_when: Een lepel laat een spoor achter dat langzaam dichtloopt.
+    mistake: >-
+      Roer in deze fase voorzichtig; bonen zakken naar de bodem en branden
+      gemakkelijk aan.
+  - do: >-
+      Roer de koriander erdoor en dien op met een scheut olijfolie over elk bord.
+    uses: [verse koriander, olijfolie]
+    time: 4 minuten
+    sense: De olie glanst op het dieprode oppervlak.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Gooi het weekwater weg. Het bevat de stoffen die loubia zwaar op de maag
+    maken, en vers water geeft een schonere saus.
+  - >-
+    Zout mag hier van het begin af mee. Bij deze hoeveelheid vocht en kooktijd
+    blijven de bonen zacht; het verhaal dat zout bonen hard houdt geldt vooral
+    bij korte kooktijden.
+  - >-
+    Een schenkel met merg is beter dan mooi vlees zonder bot. Het merg geeft de
+    saus de volte waarvoor dit gerecht bekend is.
+  - >-
+    Laat een paar bonen opzettelijk openvallen en druk ze plat tegen de pan. Dat
+    bindt de saus zonder enig toevoegsel.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met merguez of met stukken gedroogd vlees in plaats van schenkel, in het
+      noorden gebruikelijk.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees, met een extra ui, meer olijfolie en een halve theelepel
+      extra komijn; zo wordt loubia op vastendagen gegeten.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan: veertig minuten onder druk na het toevoegen van de
+      bonen, daarna onbedekt inkoken.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met alleen een bot met merg en zonder vleesstukken; de bonen nemen genoeg
+      smaak op om er een maaltijd van te maken.
+serving: >-
+  In diepe borden met veel khobz, vaak als middagmaal. Een schaal ingemaakte
+  olijven en een scherpe tomatensalade ernaast maken het compleet.
+storage:
+  fridge: Vier dagen bij 4 °C; de saus dikt op en moet met water verdund worden.
+  freezer: Drie maanden bij -18 °C.
+  reheat: >-
+    Op laag vuur met een scheut water tot 75 °C in de kern, met regelmatig
+    roeren want de bonen zakken en branden aan.
+  safety: >-
+    Koel restanten binnen twee uur tot koelkasttemperatuur. Week bonen in de
+    koelkast als de keuken warmer is dan twintig graden.
+allergens: []
+cross_refs: [R066, R085, R048]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R086-hero, status: outstanding}
+  steps: []

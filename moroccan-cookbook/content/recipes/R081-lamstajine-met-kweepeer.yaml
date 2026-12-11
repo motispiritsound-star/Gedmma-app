@@ -1,0 +1,213 @@
+id: R081
+slug: lamstajine-met-kweepeer
+chapter: tajine-vlees
+title_nl: Lamstajine met kweepeer
+name_darija: tajine lham bel sfarjel
+name_ar: طاجين لحم بالسفرجل
+region: Fez, najaar
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 135, rest: 0}
+intro: >-
+  De kweepeer is een vrucht die rauw niet te eten is: hard, droog en wrang. Pas
+  na lang stoven wordt hij zacht, diep oranje en geurig, en dan hoort hij bij
+  het beste wat de Marokkaanse keuken met fruit en vlees doet. In Fez komt deze
+  tajine in het najaar op tafel, wanneer de sfarjel kort op de markt ligt. De
+  vrucht wordt apart gebakken in boter met kaneel en pas aan het einde bij het
+  vlees gelegd, zodat hij niet uit elkaar valt.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: koekenpan
+  - item: stevig koksmes
+    safety: >-
+      Kweepeer is zeer hard. Snijd de vrucht eerst in de lengte doormidden op een
+      stabiele plank en houd uw vingers achter het mes.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsnek, iets vetter en even geschikt
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: kweeperen
+        note: ongeschild, in parten
+      - qty: "40"
+        unit: g
+        item: ongezouten boter
+      - qty: "1"
+        unit: el
+        item: honing
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kaneel, de peper, de
+      kurkuma en het zout.
+    uses: [saffraandraadjes, gemalen gember, kaneel, zwarte peper, kurkuma, zout]
+    time: 3 minuten
+    sense: Het poeder is goudbruin en ruikt warm naar kaneel en gember.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf het mengsel door het vlees en laat het even staan.
+    uses: [lamsschouder]
+    time: 5 minuten
+    sense: De stukken zijn overal goudbruin gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie met de smen, laat de ui zacht worden en leg daarna het
+      vlees met het kaneelstokje erbij.
+    uses: [olijfolie, smen, uien, kaneelstokje]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: De ui is glazig en het vlees verliest zijn rode kleur.
+    done_when: De ui is doorschijnend en het vlees is rondom verkleurd.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het lamsvlees zachtjes stoven.
+    uses: [water]
+    time: 95-105 minuten
+    heat: laag vuur
+    sense: >-
+      De pan pruttelt nauwelijks hoorbaar; de saus wordt donkergoud en dikker.
+    done_when: Het vlees laat bij een vork gemakkelijk van het bot los.
+  - do: >-
+      Halveer de kweeperen, verwijder het harde klokhuis en snijd ze in parten van
+      ongeveer twee centimeter. Schil ze niet.
+    uses: [kweeperen]
+    time: 12 minuten
+    sense: >-
+      Het vruchtvlees is bleekgeel, hard en droog; het snijvlak kleurt langzaam
+      rozebruin.
+    done_when: Alle parten zijn gesneden en het klokhuis is verwijderd.
+    mistake: >-
+      Geschilde kweepeer valt bij het stoven uiteen; de schil houdt de parten
+      heel.
+  - do: >-
+      Smelt de boter in de koekenpan, leg de parten erin met de honing en de
+      kaneel en bak ze op beide kanten.
+    uses: [ongezouten boter, honing, kaneel]
+    time: 15-18 minuten
+    heat: middellaag vuur
+    sense: >-
+      De parten kleuren oranjebruin, worden glanzend en gaan sterk naar appel en
+      kaneel ruiken.
+    done_when: De parten zijn goudbruin en een mespunt gaat er net in.
+  - do: >-
+      Leg de gebakken parten in de tajine, schep saus eroverheen en laat ze mee
+      gaarkoken.
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: De parten worden dieporanje en nemen de saus op, maar houden hun vorm.
+    done_when: Een mespunt gaat zonder weerstand door een part.
+  - do: >-
+      Laat de saus met het deksel eraf inkoken tot zij stroperig is.
+    time: 10-12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerbruin en loopt dik van een lepel.
+    done_when: De saus bedekt de bodem in een dikke laag.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Schik het vlees in het midden, leg de kweeperen eromheen en strooi de
+      amandelen en het sesamzaad erover.
+    time: 4 minuten
+    sense: De oranje parten liggen glanzend rond het donkere vlees.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Bak de kweeperen apart. Wie ze meteen bij het vlees legt, krijgt na twee uur
+    moes in plaats van parten.
+  - >-
+    Laat de schil eraan. Zij houdt de part heel en geeft de saus een geur die
+    het vruchtvlees alleen niet heeft.
+  - >-
+    Een harde, groengele kweepeer is goed; een zachte, gevlekte is overrijp en
+    valt uiteen. Koop ze zwaar en stevig.
+  - >-
+    Slechts één eetlepel honing. De vrucht brengt zelf al zoet mee als hij lang
+    genoeg bakt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Fez wordt deze tajine ook met rundvlees gemaakt; dat vraagt een half
+      uur extra stoven.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Buiten het kweepeerseizoen met stevige handappels, maar dan is het een
+      ander gerecht; noem het geen sfarjel.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek in plaats van schouder; vetter, goedkoper en minstens zo goed.
+serving: >-
+  Uit de tajine op tafel met warm khobz. Een scherpe salade van rauwe wortel of
+  bakoula houdt het zoete in balans. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C in een gesloten bak.
+  freezer: Twee maanden bij -18 °C; de kweeperen worden week maar blijven goed.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten, sesam, melk]
+cross_refs: [R059, R071, R089]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R081-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,187 @@
+id: R026
+slug: krachel
+chapter: brood
+title_nl: Krachel — zoete broodjes met anijs en sesam
+name_darija: krachel
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 20, rest: 120, rest_label: rijzen}
+intro: >-
+  Krachel zijn zachte, licht zoete broodjes met anijs, sesam en vaak
+  oranjebloesemwater, en ze horen bij de theetafel en bij het ontbijt. Ze zijn
+  rijker dan khobz, met melk, boter en ei in het deeg, en daardoor pluizig van
+  kruim. Over de spelling en de precieze herkomst van de naam bestaat geen
+  eenduidigheid; de broodjes zelf zijn in heel Marokko bekend. Ze worden warm
+  gegeten met boter, of koud bij een glas thee.
+equipment:
+  - item: grote kom
+  - item: bakplaat met bakpapier
+  - item: oven
+  - item: kwastje
+    alt: een vinger werkt ook
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "10"
+        unit: g
+        item: gedroogde gist
+      - qty: "80"
+        unit: g
+        item: kristalsuiker
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: el
+        item: anijszaad
+      - qty: "1"
+        unit: tl
+        item: gemalen anijs
+      - qty: "200"
+        unit: ml
+        item: volle melk
+        note: lauw
+      - qty: "80"
+        unit: g
+        item: boter
+        note: zacht
+      - qty: "1"
+        unit: stuk
+        item: eieren
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "60"
+        unit: g
+        item: rozijnen
+        note: optioneel
+  - group: topping
+    items:
+      - qty: "1"
+        unit: stuk
+        item: eigeel
+      - qty: "3"
+        unit: el
+        item: sesamzaad
+      - qty: "1"
+        unit: el
+        item: volle melk
+        note: voor het bestrijken
+steps:
+  - do: >-
+      Los de gist met een theelepel van de suiker op in de lauwe melk en laat het
+      staan tot het schuimt.
+    uses: [gedroogde gist, kristalsuiker, volle melk]
+    time: 10 minuten
+    heat: kamertemperatuur
+    sense: Er komt een schuimlaag op de melk.
+    done_when: De melk schuimt duidelijk op.
+  - do: >-
+      Meng de bloem, de rest van de suiker, het zout, het anijszaad en de gemalen
+      anijs in een kom.
+    uses: [tarwebloem, zout, anijszaad, gemalen anijs]
+    time: 3 minuten
+    sense: Het meel ruikt al naar anijs als u erin roert.
+    done_when: Alles is gelijkmatig gemengd.
+  - do: >-
+      Voeg het gistmengsel, het ei en het oranjebloesemwater toe en kneed tot een
+      samenhangend deeg. Werk daarna de zachte boter er in stukjes door.
+    uses: [eieren, oranjebloesemwater, boter]
+    time: 15 minuten
+    sense: >-
+      Het deeg is eerst vettig en glibberig en wordt daarna glad, zacht en
+      elastisch.
+    done_when: Het deeg laat de kom schoon achter en veert terug bij indrukken.
+    mistake: >-
+      Boter vanaf het begin meekneden remt de glutenvorming; voeg haar toe als
+      het deeg al samenhangt.
+  - do: >-
+      Kneed de rozijnen er kort door, dek de kom af en laat het deeg rijzen tot
+      het verdubbeld is.
+    uses: [rozijnen]
+    time: 75 minuten
+    heat: 25-30 °C
+    sense: Het deeg verdubbelt en ruikt zoet naar anijs en gist.
+    done_when: Een kuiltje van uw vinger loopt langzaam terug.
+  - do: >-
+      Verdeel het deeg in twaalf stukken, bol ze strak op en leg ze met ruimte op
+      de bakplaat.
+    time: 10 minuten
+    sense: De bollen zijn glad en gespannen aan het oppervlak.
+    done_when: Er liggen twaalf gelijke bollen op de plaat.
+    mistake: >-
+      Te los opgebolde broodjes zakken tijdens de tweede rijs uit tot platte
+      koeken.
+  - do: Dek de plaat af en laat de broodjes een tweede keer rijzen.
+    time: 45 minuten
+    heat: 25-30 °C
+    sense: De bollen worden duidelijk hoger en raken elkaar bijna.
+    done_when: De broodjes zijn ongeveer anderhalf keer zo groot.
+  - do: >-
+      Klop het eigeel met de melk los, bestrijk de broodjes ermee en strooi het
+      sesamzaad erover.
+    uses: [eigeel, volle melk, sesamzaad]
+    time: 5 minuten
+    sense: Het oppervlak wordt glanzend en het sesamzaad blijft liggen.
+    done_when: Alle broodjes zijn bestreken en bestrooid.
+  - do: Bak de broodjes in de voorverwarmde oven.
+    time: 18-20 minuten
+    heat: 180 °C
+    sense: >-
+      De broodjes lopen op, worden diep goudbruin en het sesamzaad kleurt licht
+      goud; de keuken ruikt naar anijs.
+    done_when: De broodjes zijn goudbruin en klinken hol bij kloppen.
+  - do: Laat de broodjes op een rooster afkoelen tot ze handwarm zijn.
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: De korst blijft zacht; krachel hoort niet krokant te zijn.
+    done_when: De broodjes zijn handwarm en zacht.
+chefs_secrets:
+  - >-
+    Gebruik zowel heel anijszaad als gemalen anijs. Het zaad geeft knisper en de
+    gemalen anijs geeft de smaak die door het hele broodje trekt.
+  - >-
+    Melk in plaats van water maakt de kruim pluizig en houdt de broodjes een dag
+    langer zacht.
+  - >-
+    Bestrijk met eigeel en melk, niet met heel ei. Heel ei geeft een korst die
+    hard wordt bij afkoelen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde vijgen in plaats van rozijnen krijgt u een rijkere variant
+      die in het zuiden voorkomt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater wordt het aroma bloemiger
+      en minder citrusachtig.
+serving: >-
+  Bij de thee in de namiddag, of bij het ontbijt met boter en jam. Ook populair
+  om mee te geven naar school.
+storage:
+  fridge: Niet aanraden; de kruim wordt droog en stug.
+  freezer: Twee maanden bij -18 °C, in een zak per stuk.
+  reheat: Tien minuten in een oven van 160 °C, of kort in de magnetron.
+allergens: [gluten, melk, ei, sesam, sulfiet]
+cross_refs: [R018, R187, R191]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Arabische spelling van krachel is niet eenduidig vast te stellen; de
+      naam wordt in verschillende vormen geschreven. Het veld is leeg gelaten.
+sources: [model-knowledge]
+images:
+  hero: {id: R026-hero, status: outstanding}
+  steps: []

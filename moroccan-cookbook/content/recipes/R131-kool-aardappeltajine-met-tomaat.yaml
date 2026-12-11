@@ -1,0 +1,204 @@
+id: R131
+slug: kool-aardappeltajine-met-tomaat
+chapter: vegetarisch
+title_nl: Kool-aardappeltajine met tomaat
+name_darija: tajine kroumb bel batata
+name_ar: null
+region: de Rif
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 50, rest: 0}
+intro: >-
+  Witte kool en aardappel zijn twee goedkope, lang houdbare winterproducten en
+  in de bergstreken van het noorden horen zij vaak in één pan. De kool slinkt
+  tot een fractie van haar volume en wordt daarbij zoet; de aardappel bindt de
+  saus doordat hij zetmeel verliest. Wat eruit komt is dik, warm en
+  onmiskenbaar eenvoudig voedsel, bedoeld om met brood op te nemen.
+equipment:
+  - item: brede pan met deksel
+  - item: scherp mes
+  - item: houten spatel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: witte kool
+        note: in repen van 1 cm
+      - qty: "600"
+        unit: g
+        item: aardappelen
+        note: in parten van 4 cm
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in halve ringen
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Snijd de kool in repen van een centimeter en verwijder de harde kern.
+    uses: [witte kool]
+    time: 10 minuten
+    sense: >-
+      De repen zijn stevig en kraken; de kern is bleek en voelt houtachtig
+      aan.
+    done_when: De kool ligt in losse repen zonder stukken kern.
+    mistake: >-
+      De kern meekoken geeft harde brokken die ook na een uur niet zacht worden.
+  - do: >-
+      Verhit zes eetlepels olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook verliest zijn scherpte.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [zoete paprikapoeder, gemalen komijn, gemalen gember, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Schep de kool door de saus en laat haar afgedekt slinken.
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: >-
+      De kool zakt tot ongeveer de helft in, kleurt rood en laat vocht los dat
+      in de pan blijft.
+    done_when: De kool is geslonken en past ruim in de pan.
+  - do: >-
+      Leg de aardappelparten erbij, giet het water erbij en breng het aan de
+      kook.
+    uses: [aardappelen, water]
+    time: 5 minuten
+    heat: hoog vuur
+    sense: De saus komt tot aan de bovenkant van de aardappelen.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat alles samen stoven.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De aardappel verliest zijn scherpe kanten, de saus wordt dikker en
+      troebel van het zetmeel en de kool wordt donker en zoet.
+    done_when: Een mespunt gaat zonder weerstand door een aardappelpart.
+  - do: >-
+      Haal het deksel eraf, druk twee aardappelparten tegen de bodem fijn en
+      roer ze door de saus.
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus wordt duidelijk dikker en romiger zonder dat er vet bij komt.
+    done_when: De saus blijft op een lepel liggen.
+  - do: >-
+      Roer het citroensap erdoor, strooi de peterselie erover en dien op met een
+      scheut olijfolie over elk bord.
+    uses: [citroensap, verse peterselie, olijfolie]
+    time: 3 minuten
+    sense: De rauwe olie glanst op de dieprode saus.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Laat de kool eerst alleen slinken. Zij neemt anders alle ruimte in en u kunt
+    niet roeren zonder de aardappel te breken.
+  - >-
+    Twee aardappelparten fijnprakken bindt de saus zonder bloem of room; het is
+    de goedkoopste bindmethode die er is.
+  - >-
+    Snijd de kool dun, in repen van een centimeter. Grove stukken blijven taai.
+  - >-
+    Een scheut rauwe olijfolie op het bord is hier wat vlees elders doet: het
+    maakt het gerecht af.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met wortel en rapen erbij, zoals in de bergen gebeurt wanneer die er zijn.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met savooiekool in plaats van witte kool; die heeft tien minuten minder
+      nodig.
+  - kind: budget
+    traditional: true
+    text: >-
+      Dit is een van de goedkoopste warme gerechten in dit boek en voedt zes
+      personen met tweehonderd gram extra aardappel.
+serving: >-
+  In diepe borden met khobz en olijven ernaast. Als enige gerecht een maaltijd,
+  naast andere schalen een bijgerecht.
+storage:
+  fridge: Drie dagen bij 4 °C; de saus dikt verder op.
+  freezer: Niet aan te raden; de aardappel wordt na ontdooien korrelig.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R130, R121, R085]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Kool met aardappel is in het noorden van Marokko een alledaags gerecht,
+      maar wij hebben de toeschrijving aan de Rif niet met een eenduidige bron
+      kunnen vaststellen en geen vaste naam gevonden; de Arabische naam is
+      daarom weggelaten. Laat een kok uit het noorden dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R131-hero, status: outstanding}
+  steps: []

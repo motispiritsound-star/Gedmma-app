@@ -1,0 +1,232 @@
+id: R148
+slug: kedra-touimiya
+chapter: feest
+title_nl: Kedra touimiya — kip met amandelen en kikkererwten
+name_darija: kedra touimiya
+name_ar: قدرة توميّة
+region: Fez
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 30, cook: 110, rest: 720, rest_label: "kikkererwten weken, de nacht ervoor"}
+intro: >-
+  Kedra is de bleke tajine: geen tomaat, geen paprikapoeder en geen aanbraden,
+  alleen ui, saffraan, witte peper en smen die samen een lichte, bijna
+  doorschijnende saus vormen. Touimiya verwijst naar de knoflook die erin gaat,
+  en de amandelen koken zo lang mee dat zij zacht worden als boter. Het is
+  gerechtskeuken uit Fez: weinig onderdelen, lang koken, en alles valt op bij
+  afwezigheid van kleur.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: zeef
+  - item: vleesthermometer
+    alt: het sap bij het bot moet helder zijn, niet roze
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: kippenbouten
+        note: in vier stukken
+        substitute: een hele kip in stukken; de borst gaat er 20 minuten later in
+      - qty: "200"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "150"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "8"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "3"
+        unit: el
+        item: smen
+        substitute: 3 el boter; de saus wordt dan ronder en minder scherp
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "900"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "0,5"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "1,5"
+        unit: tl
+        item: witte peper
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: stuk
+        item: kaneelstokjes
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Laat de kikkererwten een nacht in ruim koud water weken en wrijf daarna de
+      huiden eraf.
+    uses: [gedroogde kikkererwten]
+    time: 12 uur
+    sense: >-
+      De huiden laten onder uw handen los en drijven boven; de erwten eronder
+      zijn geel en glad.
+    done_when: De meeste kikkererwten zijn gepeld.
+    mistake: >-
+      Huiden in de saus maken kedra troebel; dit is het enige recept waarin
+      pellen de moeite is.
+  - do: >-
+      Smelt de smen met de olijfolie en laat de ui met de knoflook zacht worden
+      zonder enige kleur.
+    uses: [smen, olijfolie, uien, knoflook]
+    time: 20 minuten
+    heat: laag vuur
+    sense: >-
+      De ui zakt in tot een kwart, wordt doorschijnend en blijft wit; er klinkt
+      geen gesis maar een zacht pruttelen.
+    done_when: De ui is volledig zacht en nergens goudkleurig.
+    mistake: >-
+      Eén bruine rand verandert de kleur van de hele saus; houd het vuur laag en
+      roer vaak.
+  - do: >-
+      Strooi de saffraan, de witte peper, de gember en het zout erover en leg
+      het kaneelstokje erbij.
+    uses: [saffraandraadjes, witte peper, gemalen gember, kaneelstokjes, zout]
+    time: 3 minuten
+    heat: laag vuur
+    sense: Het vet kleurt lichtgeel en ruikt naar saffraan en peper.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Leg de kippenbouten erin en schep ze om zonder ze te laten kleuren.
+    uses: [kippenbouten]
+    time: 6 minuten
+    heat: laag vuur
+    sense: >-
+      Het vel kleurt lichtgeel van de saffraan maar blijft slap; er ontstaat
+      geen korst.
+    done_when: De stukken zijn overal met het gele vet bedekt.
+  - do: >-
+      Giet het water erbij, doe de gepelde kikkererwten erin en breng alles aan
+      de kook.
+    uses: [water]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Het vocht is lichtgeel en troebel en komt tot over de kip.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat alles samen koken.
+    time: 55-65 minuten
+    heat: laag vuur
+    sense: >-
+      De kikkererwten worden zacht en de saus dikt op van hun zetmeel; het
+      vlees trekt van het bot weg.
+    done_when: >-
+      De kikkererwten zijn zacht en de kip is 75 °C in de kern.
+  - do: >-
+      Doe de amandelen erbij en laat ze meekoken tot zij zacht zijn.
+    uses: [geblancheerde amandelen]
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De amandelen zwellen op, verliezen hun krokante breuk en worden zacht als
+      boter tussen de tanden.
+    done_when: Een amandel laat zich met een vork platdrukken.
+    mistake: >-
+      Amandelen te laat toevoegen laat ze hard blijven; zij hebben een half uur
+      nodig.
+  - do: >-
+      Haal de kip eruit en laat de saus met het deksel eraf inkoken.
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt dik, romig en bleekgeel; een lepel laat een spoor achter dat
+      langzaam dichtloopt.
+    done_when: De saus is dik en blijft op een lepel liggen.
+  - do: >-
+      Leg de kip terug, warm alles door en roer het citroensap erdoor.
+    uses: [citroensap]
+    time: 6 minuten
+    heat: laag vuur
+    sense: Het zuur maakt de zware, bleke saus helder van smaak.
+    done_when: De kip is door en door warm en de saus staat eromheen.
+  - do: >-
+      Strooi de peterselie erover en dien op.
+    uses: [verse peterselie]
+    time: 2 minuten
+    sense: Het groen tekent scherp af tegen de bleke saus.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Niets mag kleuren. Kedra herkent u aan een bleke saus; aanbraden maakt er
+    een gewone tajine van.
+  - >-
+    Pel de kikkererwten. Het is vijf minuten werk en het verschil tussen een
+    heldere en een troebele saus.
+  - >-
+    Witte peper in plaats van zwarte; zwarte peper geeft donkere spikkels in een
+    gerecht dat juist bleek hoort te zijn.
+  - >-
+    De amandelen moeten zacht worden, niet knapperig blijven. Dat is wat
+    touimiya onderscheidt van een tajine met amandelgarnering.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip, wat anderhalf uur langer stoven vraagt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met kikkererwten uit pot; voeg die het laatste half uur toe en houd de
+      saus langer op het vuur om te binden.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rozijnen bij de amandelen, zoals in sommige huizen in Fez; de saus
+      wordt dan merkbaar zoeter.
+serving: >-
+  In een diepe schaal met veel saus, met khobz om de saus op te nemen. Als
+  hoofdgerecht van een feestelijke tafel, na de pastilla.
+storage:
+  fridge: Twee dagen bij 4 °C; de saus dikt verder op.
+  freezer: Twee maanden bij -18 °C; de amandelen worden iets zachter.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: >-
+    Gevogelte moet 75 °C in de kern bereiken; koel restanten binnen twee uur en
+    warm ze maar één keer op.
+allergens: [noten, melk]
+cross_refs: [R056, R058, R147]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Kedra touimiya wordt in Fez genoemd, maar de betekenis van touimiya wordt
+      verschillend uitgelegd: als verwijzing naar knoflook (toum) en als
+      verwijzing naar de hoeveelheid. Laat een Marokkaanse kok of taalkundige de
+      naam en de toeschrijving aan Fez nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R148-hero, status: outstanding}
+  steps: []

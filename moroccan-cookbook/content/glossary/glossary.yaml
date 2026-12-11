@@ -1,0 +1,85 @@
+id: glossary
+title_nl: Woordenlijst
+standfirst: >-
+  Marokkaanse keukentermen in het Darija, met de Arabische schrijfwijze waar
+  die vaststaat. Waar zij ontbreekt, staat er niets: een spelling die wij niet
+  kunnen verantwoorden, drukken wij niet af.
+intro: >-
+  Darija is een gesproken taal. Veel keukenwoorden hebben daarom geen vaste
+  schrijfwijze, en wat in Fez anders klinkt dan in Agadir wordt ook anders
+  geschreven. Deze lijst geeft de vorm die dit boek gebruikt en, waar wij
+  zeker genoeg zijn, de Arabische letters erbij.
+entries:
+- {term: amlou, arabic: أملو, nl: "pasta van amandel, arganolie en honing"}
+- {term: argan, arabic: أركان, nl: "boom en olie uit de Souss"}
+- {term: atay, arabic: أتاي, nl: "thee", note: "Muntthee staat in R187"}
+- {term: baddaz, arabic: بدّاز, nl: "couscous van maïs"}
+- {term: baghrir, arabic: بغرير, nl: "pannenkoek met duizend gaatjes"}
+- {term: beid, arabic: بيض, nl: "ei"}
+- {term: belboula, arabic: بلبولة, nl: "gerst, als meel of als couscous"}
+- {term: beldi, arabic: بلدي, nl: "van het land, ambachtelijk, niet uit de fabriek"}
+- {term: berrad, arabic: براد, nl: "metalen theepot met gebogen tuit"}
+- {term: bhar, arabic: بهار, nl: "specerij"}
+- {term: bissara, arabic: بيصارة, nl: "puree van gespleten tuinbonen"}
+- {term: briouat, arabic: بريوات, nl: "gevouwen pakketje van warqa, hartig of zoet"}
+- {term: chermoula, arabic: شرمولة, nl: "kruidenmarinade van knoflook, komijn en koriander"}
+- {term: chiba, arabic: شيبة, nl: "absintkruid, voor winterthee"}
+- {term: chlada, arabic: شلادة, nl: "salade"}
+- {term: chorba, arabic: شربة, nl: "soep, meestal dunner dan harira"}
+- {term: dersa, arabic: درسة, nl: "gestampte pasta van knoflook"}
+- {term: djaj, arabic: دجاج, nl: "kip"}
+- {term: fekkas, arabic: فقاص, nl: "tweemaal gebakken koekje"}
+- {term: felfla, arabic: فلفلة, nl: "paprika of peper"}
+- {term: ferran, arabic: فران, nl: "de gemeenschapsoven van een wijk"}
+- {term: frik, arabic: فريك, nl: "groene tarwe, geroosterd en gebroken"}
+- {term: ghriba, arabic: غريبة, nl: "kruimelig koekje"}
+- {term: gsaa, arabic: قصعة, nl: "brede lage schaal om in te kneden"}
+- {term: hamd marqad, arabic: الحامض المرقد, nl: "ingemaakte citroen"}
+- {term: harcha, arabic: حرشة, nl: "griesmeelbrood uit de pan"}
+- {term: harira, arabic: حريرة, nl: "de dikke soep van de ramadan"}
+- {term: hout, arabic: حوت, nl: "vis"}
+- {term: hssoua, arabic: حسوة, nl: "dunne pap of gebonden soep"}
+- {term: jben, arabic: جبن, nl: "verse kaas"}
+- {term: kamoun, arabic: كمون, nl: "komijn"}
+- {term: kasbour, arabic: قصبور, nl: "verse koriander"}
+- {term: kedra, arabic: قدرة, nl: "bleke tajinebodem met smen en ui, zonder kleurstof"}
+- {term: kefta, arabic: كفتة, nl: "gekruid gehakt"}
+- {term: keskes, arabic: كسكاس, nl: "couscoussier, de zeefinzet erop"}
+- {term: khlii, arabic: خليع, nl: "in vet geconserveerd vlees"}
+- {term: khobz, arabic: خبز, nl: "brood"}
+- {term: lben, arabic: لبن, nl: "karnemelk, gedronken bij couscous"}
+- {term: lham, arabic: لحم, nl: "vlees, meestal lam of rund"}
+- {term: louz, arabic: لوز, nl: "amandel"}
+- {term: m'hammer, arabic: محمر, nl: "geroosterd of gebraden, met paprika en komijn"}
+- {term: m'qualli, arabic: مقلي, nl: "gele tajinebodem met gember en saffraan"}
+- {term: maakouda, arabic: معقودة, nl: "gefrituurd aardappelkoekje"}
+- {term: mahchi, arabic: محشي, nl: "gevuld"}
+- {term: mchermel, arabic: مشرمل, nl: "in chermoula bereid, rode tajinebodem"}
+- {term: mchwi, arabic: مشوي, nl: "gegrild of geroosterd"}
+- {term: medfouna, arabic: مدفونة, nl: "begraven, van een vulling onder deeg of couscous"}
+- {term: mehraz, arabic: مهراز, nl: "zware vijzel van brons of steen"}
+- {term: mijmar, arabic: مجمر, nl: "kleipot met houtskool om op te grillen"}
+- {term: mrouzia, arabic: مروزية, nl: "zoete lamsstoof met honing en rozijnen"}
+- {term: msemen, arabic: مسمن, nl: "vierkant gelaagd pannenbrood"}
+- {term: na3na3, arabic: النعناع, nl: "munt"}
+- {term: nafaa, arabic: نافع, nl: "anijszaad"}
+- {term: pastilla, arabic: بسطيلة, nl: "gelaagde taart van warqa, zoet en hartig tegelijk"}
+- {term: qahwa, arabic: قهوة, nl: "koffie"}
+- {term: ras el hanout, arabic: رأس الحانوت, nl: "het mengsel van de kruidenhandelaar"}
+- {term: rfissa, arabic: رفيسة, nl: "kip met gescheurd msemen, linzen en fenegriek"}
+- {term: seffa, arabic: سفة, nl: "zoete couscous of vermicelli met kaneel en suiker"}
+- {term: sfenj, arabic: سفنج, nl: "gefrituurde deegring"}
+- {term: smen, arabic: سمن, nl: "gezouten boter die weken of jaren rijpt"}
+- {term: smida, arabic: سميدة, nl: "griesmeel"}
+- {term: tajine, arabic: طاجين, nl: "zowel de schaal als het gerecht"}
+- {term: tanjia, arabic: طنجية, nl: "aardewerken kruik en het gerecht eruit, uit Marrakech"}
+- {term: tanjra, arabic: طنجرة, nl: "gewone kookpan"}
+- {term: tfaya, arabic: تفاية, nl: "zoete uien met rozijnen en kaneel, over couscous"}
+- {term: tmer, arabic: تمر, nl: "dadel"}
+- {term: warqa, arabic: ورقة, nl: "flinterdun deegvel, dunner dan filo"}
+- {term: zaafran hor, arabic: زعفران حر, nl: "echte saffraan, tegenover kurkuma"}
+- {term: zaalouk, arabic: زعلوك, nl: "gestoofde salade van aubergine en tomaat"}
+- {term: zitoun, arabic: زيتون, nl: "olijf"}
+closing: >-
+  Wie deze zeventig woorden kent, kan in een Marokkaanse winkel vragen wat hij
+  zoekt en de meeste recepten in dit boek lezen zonder terug te bladeren.

@@ -1,0 +1,68 @@
+# French furniture for The Moroccan Kitchen.
+#
+# WHAT THIS FILE IS: the words the book prints around the recipes -- headings,
+# labels, units of apparatus. Nothing else. It is a translation of
+# translations/nl/strings.yaml, key for key.
+#
+# WHAT IT IS NOT: a French edition. The two hundred recipes, the essays, the
+# menus, the glossary and the eight registers are written in Dutch and are not
+# translated. Building with --lang fr produces Dutch content inside French
+# furniture, which is useful for proofing the layout and for nothing else. A
+# real edition needs a human translator who cooks, and the build warns about it.
+#
+# See docs/TECHNICAL_SPEC.md on how a language edition is added.
+status: furniture_only
+lang: fr
+dir: ltr
+difficulty: Niveau
+prep: Préparation
+cook: Cuisson
+rest: Repos
+total: Total
+servings: Personnes
+persons: pers.
+ingredients: Ingrédients
+equipment: Matériel
+method: Préparation
+secrets: Les secrets du cuisinier
+serving: Service
+variations: Variantes
+storage: Conservation
+fridge: Réfrigérateur
+freezer: Congélateur
+reheat: Réchauffage
+safety: Attention
+pitfall: Piège
+instead: À la place
+or_use: ou
+protein: protéines
+carbs: glucides
+fat: lipides
+fibre: fibres
+allergens: Allergènes
+no_allergens: aucun des quatorze allergènes désignés par la loi
+image_todo: Photographie à réaliser
+nutrition_disclaimer: Valeurs estimées par portion, calculées à partir d'une table de composition
+  générale des aliments. Il ne s'agit pas d'une analyse de laboratoire. Voir « À propos des
+  valeurs nutritionnelles » au début du livre.
+allergen_note: En cas d'allergie, vérifiez toujours l'étiquette de vos propres ingrédients
+  ; une huile de friture ou des ustensiles partagés peuvent transporter des traces.
+not_traditional: non traditionnel
+variation_kind:
+  regionaal: Régionale
+  budget: Plus économique
+  vegetarisch: Végétarienne
+  apparatuur: Autre matériel
+  vervanging: Substitution hors du Maroc
+region_prefix: Région
+region_all: Préparé dans tout le Maroc
+region_hedge: Surtout associé à
+region_unsure: Préparé dans tout le Maroc ; aucune origine régionale clairement documentée
+# The second half of region_unsure on its own: the hedge that
+# follows a named region. Code must never split a sentence on
+# punctuation -- Arabic uses a different semicolon.
+region_unsure_tail: "aucune origine régionale clairement documentée"
+contents: Sommaire
+chapter: Chapitre
+recipes_in_chapter: recettes
+page: Page

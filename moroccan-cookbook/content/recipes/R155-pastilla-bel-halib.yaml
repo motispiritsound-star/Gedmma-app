@@ -1,0 +1,217 @@
+id: R155
+slug: pastilla-bel-halib
+chapter: feest
+title_nl: Pastilla bel halib — melk-amandelpastilla
+name_darija: pastilla bel halib
+name_ar: بسطيلة بالحليب
+region: Fez / Marrakech
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 25, rest: 120, rest_label: melkcrème koelen}
+intro: >-
+  Dit is de zoete pastilla, en anders dan de hartige wordt zij niet gebakken
+  maar opgebouwd: losse rondjes warqa worden knapperig gefrituurd en op het
+  bord gestapeld met een koude melkcrème met amandelen en oranjebloesem
+  ertussen. Zij moet op het laatste moment worden samengesteld, want warqa en
+  vochtige crème verdragen elkaar maar enkele minuten. Dat is geen gebrek maar
+  het hele idee: knisperen tegen koude room.
+equipment:
+  - item: koekenpan met zware bodem
+    alt: een kleine pan met een laag olie van twee centimeter
+    safety: >-
+      Warqa verkleurt binnen seconden; houd een schuimspaan en een bord met
+      keukenpapier klaar voordat u begint.
+  - item: steelpan
+  - item: garde
+  - item: rond uitsnijvormpje van 10 cm
+    alt: een glas of een theeschoteltje als mal
+ingredients:
+  - group: deeg
+    items:
+      - qty: "8"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg; frituur dat enkel, niet dubbel
+      - qty: "500"
+        unit: ml
+        item: frituurolie
+  - group: saus
+    items:
+      - qty: "700"
+        unit: ml
+        item: volle melk
+      - qty: "80"
+        unit: g
+        item: kristalsuiker
+      - qty: "40"
+        unit: g
+        item: maizena
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokjes
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: garnering
+    items:
+      - qty: "120"
+        unit: g
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+      - qty: "3"
+        unit: el
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "2"
+        unit: el
+        item: honing
+        optional: true
+steps:
+  - do: >-
+      Verwarm zeshonderd milliliter van de melk met de suiker, het zout en het
+      kaneelstokje tot het net kookt.
+    uses: [volle melk, kristalsuiker, zout, kaneelstokjes]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: >-
+      Aan de rand van de pan komen kleine belletjes en de melk ruikt naar
+      kaneel; zij kookt niet over.
+    done_when: De melk damp en er vormen zich belletjes aan de rand.
+    mistake: >-
+      Melk op hoog vuur kookt over en zet aan op de bodem; houd het vuur laag en
+      roer.
+  - do: >-
+      Klop de maizena glad met de resterende melk en roer dat in een straal
+      door de hete melk.
+    uses: [maizena]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: >-
+      De melk dikt binnen een minuut op en de garde laat sporen achter die
+      langzaam dichtlopen.
+    done_when: De crème is dik als yoghurt en bedekt de garde.
+  - do: >-
+      Laat de crème twee minuten doorkoken, haal het kaneelstokje eruit en roer
+      het oranjebloesemwater erdoor.
+    uses: [oranjebloesemwater]
+    time: 4 minuten
+    heat: laag vuur
+    sense: >-
+      De crème glanst en de maizenasmaak verdwijnt; de oranjebloesem komt
+      meteen boven de kaneel uit.
+    done_when: De crème is glanzend en smaakt niet meer naar bloem.
+  - do: >-
+      Giet de crème in een schaal, dek haar af met folie op het oppervlak en
+      koel haar twee uur.
+    time: 120 minuten
+    sense: >-
+      De folie voorkomt een vel op de crème; na twee uur is zij koud en stevig
+      maar nog schepbaar.
+    done_when: De crème is koud en houdt de vorm van een lepel.
+  - do: >-
+      Snijd uit de warqa-vellen zestien rondjes van tien centimeter.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    sense: >-
+      De rondjes zijn soepel en doorschijnend; de restanten laten zich
+      gemakkelijk afbreken.
+    done_when: Er liggen zestien gelijke rondjes onder een doek.
+  - do: >-
+      Verhit de olie tot 170 °C.
+    uses: [frituurolie]
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Een snipper warqa blaast meteen op en kleurt binnen vijftien seconden
+      goud.
+    done_when: De olie staat op 170 °C.
+  - do: >-
+      Frituur de rondjes twee aan twee tot zij goudbruin en knapperig zijn en
+      laat ze uitlekken.
+    time: 12 minuten
+    heat: 170 °C
+    sense: >-
+      De rondjes blazen op, krullen aan de rand en kleuren binnen twintig
+      seconden; het borrelen stopt zodra zij droog zijn.
+    done_when: Alle rondjes zijn goudbruin, hard en droog.
+    mistake: >-
+      Een seconde te lang maakt warqa bitter; haal de rondjes eruit zodra zij
+      goud zijn.
+  - do: >-
+      Stapel op elk bord drie rondjes met telkens een laag crème en een deel
+      van de amandelen ertussen.
+    uses: [geblancheerde amandelen]
+    time: 8 minuten
+    sense: >-
+      Het rondje kraakt onder de lepel crème; de stapel staat recht en zakt
+      niet in.
+    done_when: Elk bord heeft drie rondjes met twee lagen crème ertussen.
+  - do: >-
+      Leg het vierde rondje erbovenop, zeef poedersuiker en kaneel erover en
+      dien direct op, eventueel met honing.
+    uses: [poedersuiker, gemalen kaneel, honing]
+    time: 4 minuten
+    sense: >-
+      De bovenste laag is wit met bruine kaneelstrepen en knispert bij het
+      aansnijden.
+    done_when: De borden staan op tafel en worden onmiddellijk gegeten.
+chefs_secrets:
+  - >-
+    Stapel pas bij het opdienen. Na vijf minuten is het knisperen weg en blijft
+    er een natte stapel over.
+  - >-
+    De crème moet koud zijn en de warqa warm. Dat contrast is het hele gerecht.
+  - >-
+    Folie direct op de crème, niet over de schaal; anders vormt zich een vel dat
+    u er later uit moet vissen.
+  - >-
+    Frituur in kleine porties van twee rondjes; warqa kleurt sneller dan u drie
+    rondjes uit de pan haalt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met geroosterde sesam naast de amandelen, of met gehakte walnoten, naar
+      de stad.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater, in een kleinere
+      hoeveelheid want het is sterker.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      De rondjes bestreken met gesmolten boter en in een oven van 200 °C
+      gebakken; droger, en minder bladerig dan gefrituurd.
+serving: >-
+  Direct na het opbouwen, op platte borden, aan het einde van een feestelijke
+  maaltijd. Met muntthee erbij.
+storage:
+  fridge: >-
+    De crème drie dagen bij 4 °C met folie op het oppervlak; de gefrituurde
+    rondjes niet in de koelkast.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: >-
+    Niet van toepassing; de rondjes worden vers gefrituurd en de crème blijft
+    koud.
+  safety: >-
+    Melkcrème blijft onder 4 °C en wordt binnen drie dagen gebruikt; laat haar
+    niet langer dan twee uur buiten de koelkast staan.
+allergens: [gluten, melk, noten]
+cross_refs: [R147, R024, R186]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R155-hero, status: outstanding}
+  steps: []

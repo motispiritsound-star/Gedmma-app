@@ -1,0 +1,1662 @@
+{
+ "schema": 1,
+ "note": "Per 100 g (or 100 ml) approximate values for generic foods, of the kind published in public food-composition tables. Rounded on purpose: the output is an estimate and false precision would be dishonest. Not transcribed from any one proprietary database. See research/SOURCES.md.",
+ "per_100g_fields": [
+  "kcal",
+  "protein_g",
+  "carb_g",
+  "fat_g",
+  "fibre_g"
+ ],
+ "foods": {
+  "aardappelen": [
+   75,
+   2.0,
+   16.0,
+   0.1,
+   2.0
+  ],
+  "aardbeien": [
+   32,
+   0.7,
+   7.7,
+   0.3,
+   2.0
+  ],
+  "amandelen": [
+   600,
+   21.0,
+   22.0,
+   50.0,
+   12.5
+  ],
+  "amandelpoeder": [
+   610,
+   21.0,
+   20.0,
+   52.0,
+   11.0
+  ],
+  "anijszaad": [
+   340,
+   18.0,
+   50.0,
+   16.0,
+   15.0
+  ],
+  "ansjovis": [
+   131,
+   20.4,
+   0.0,
+   4.8,
+   0.0
+  ],
+  "appels": [
+   52,
+   0.3,
+   14.0,
+   0.2,
+   2.4
+  ],
+  "arabische gom": [
+   350,
+   0,
+   90.0,
+   0,
+   0
+  ],
+  "arganolie": [
+   885,
+   0,
+   0,
+   100.0,
+   0
+  ],
+  "artisjokharten": [
+   47,
+   3.0,
+   10.0,
+   0.2,
+   5.0
+  ],
+  "aubergine": [
+   25,
+   1.0,
+   5.0,
+   0.2,
+   3.0
+  ],
+  "aubergineschijven": [
+   25,
+   1.0,
+   5.9,
+   0.2,
+   3.0
+  ],
+  "avocado": [
+   160,
+   2.0,
+   9.0,
+   15.0,
+   7.0
+  ],
+  "azijn": [
+   20,
+   0,
+   0.6,
+   0,
+   0
+  ],
+  "bakpoeder": [
+   100,
+   0,
+   25.0,
+   0,
+   0
+  ],
+  "baksoda": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "bananen": [
+   89,
+   1.1,
+   23.0,
+   0.3,
+   2.6
+  ],
+  "batbout": [
+   265,
+   8.5,
+   52.0,
+   1.5,
+   2.5
+  ],
+  "berkoukes (perlpasta)": [
+   376,
+   12.8,
+   72.4,
+   1.2,
+   5.0
+  ],
+  "bieten": [
+   43,
+   1.6,
+   10.0,
+   0.2,
+   2.8
+  ],
+  "bleekselderij": [
+   16,
+   0.7,
+   3.0,
+   0.2,
+   1.6
+  ],
+  "bloemkool": [
+   25,
+   1.9,
+   4.0,
+   0.3,
+   2.0
+  ],
+  "bloemkoolroosjes": [
+   25,
+   1.9,
+   5.0,
+   0.3,
+   2.0
+  ],
+  "boter": [
+   740,
+   0.6,
+   0.6,
+   82.0,
+   0
+  ],
+  "brood": [
+   265,
+   9.0,
+   49.0,
+   3.0,
+   2.7
+  ],
+  "bruine basterdsuiker": [
+   380,
+   0,
+   97.0,
+   0,
+   0
+  ],
+  "bruine linzen": [
+   340,
+   24.0,
+   56.0,
+   1.5,
+   25.0
+  ],
+  "citroenen": [
+   29,
+   1.1,
+   9.0,
+   0.3,
+   2.8
+  ],
+  "citroensap": [
+   22,
+   0.4,
+   6.9,
+   0.2,
+   0.3
+  ],
+  "courgette": [
+   17,
+   1.2,
+   2.0,
+   0.3,
+   1.0
+  ],
+  "dadelpasta": [
+   282,
+   2.5,
+   68.0,
+   0.4,
+   8.0
+  ],
+  "dadels": [
+   280,
+   2.5,
+   70.0,
+   0.4,
+   7.0
+  ],
+  "duif": [
+   215,
+   18.0,
+   0,
+   15.0,
+   0
+  ],
+  "eieren": [
+   140,
+   12.5,
+   0.7,
+   9.5,
+   0
+  ],
+  "eigeel": [
+   320,
+   16.0,
+   3.6,
+   27.0,
+   0
+  ],
+  "eiwit": [
+   52,
+   11.0,
+   0.7,
+   0.2,
+   0
+  ],
+  "elft": [
+   200,
+   19.0,
+   0,
+   13.0,
+   0
+  ],
+  "erwtjes": [
+   80,
+   5.0,
+   11.0,
+   0.4,
+   5.0
+  ],
+  "fenegriek (helba)": [
+   323,
+   23.0,
+   58.0,
+   6.4,
+   24.6
+  ],
+  "fijne couscous": [
+   355,
+   12.0,
+   72.0,
+   0.6,
+   5.0
+  ],
+  "fijne griesmeel (smida)": [
+   350,
+   12.0,
+   72.0,
+   1.0,
+   3.9
+  ],
+  "filodeeg": [
+   300,
+   8.0,
+   58.0,
+   3.0,
+   2.0
+  ],
+  "frik (groene tarwe)": [
+   345,
+   13.0,
+   68.0,
+   2.5,
+   13.0
+  ],
+  "frituurolie": [
+   885,
+   0,
+   0,
+   100.0,
+   0
+  ],
+  "garnalen": [
+   85,
+   18.0,
+   0.5,
+   1.0,
+   0
+  ],
+  "geblancheerde amandelen": [
+   610,
+   21.0,
+   20.0,
+   52.0,
+   11.0
+  ],
+  "gedroogde abrikozen": [
+   240,
+   3.4,
+   63.0,
+   0.5,
+   7.0
+  ],
+  "gedroogde absintkruid (chiba)": [
+   280,
+   8.0,
+   50.0,
+   5.0,
+   25.0
+  ],
+  "gedroogde dadels": [
+   282,
+   2.5,
+   75.0,
+   0.4,
+   8.0
+  ],
+  "gedroogde gemberwortel": [
+   335,
+   9.0,
+   72.0,
+   4.0,
+   14.0
+  ],
+  "gedroogde gist": [
+   325,
+   40.0,
+   41.0,
+   7.6,
+   0
+  ],
+  "gedroogde kikkererwten": [
+   345,
+   19.0,
+   55.0,
+   6.0,
+   17.0
+  ],
+  "gedroogde kokos": [
+   650,
+   7.0,
+   24.0,
+   62.0,
+   16.0
+  ],
+  "gedroogde munt": [
+   285,
+   19.9,
+   52.0,
+   6.0,
+   30.0
+  ],
+  "gedroogde oregano": [
+   265,
+   9.0,
+   68.9,
+   4.3,
+   42.5
+  ],
+  "gedroogde pruimen": [
+   240,
+   2.2,
+   64.0,
+   0.4,
+   7.0
+  ],
+  "gedroogde rozenknoppen": [
+   280,
+   5.0,
+   60.0,
+   3.0,
+   30.0
+  ],
+  "gedroogde tijm": [
+   276,
+   9.1,
+   64.0,
+   7.4,
+   37.0
+  ],
+  "gedroogde tuinbonen": [
+   340,
+   26.0,
+   55.0,
+   1.5,
+   22.0
+  ],
+  "gedroogde vijgen": [
+   250,
+   3.3,
+   64.0,
+   0.9,
+   9.8
+  ],
+  "gedroogde witte bonen": [
+   335,
+   22.0,
+   58.0,
+   1.5,
+   20.0
+  ],
+  "gemalen anijs": [
+   340,
+   18.0,
+   50.0,
+   16.0,
+   15.0
+  ],
+  "gemalen chili": [
+   320,
+   13.0,
+   50.0,
+   14.0,
+   28.0
+  ],
+  "gemalen gember": [
+   335,
+   9.0,
+   72.0,
+   4.0,
+   14.0
+  ],
+  "gemalen komijn": [
+   375,
+   18.0,
+   44.0,
+   22.0,
+   10.0
+  ],
+  "gemalen koriander": [
+   300,
+   12.0,
+   55.0,
+   18.0,
+   42.0
+  ],
+  "gemalen nootmuskaat": [
+   525,
+   6.0,
+   49.0,
+   36.0,
+   21.0
+  ],
+  "gepelde gerst": [
+   350,
+   10.0,
+   73.0,
+   1.5,
+   15.0
+  ],
+  "geraspte kaas": [
+   356,
+   25.0,
+   2.0,
+   27.0,
+   0
+  ],
+  "gerstecouscous (belboula)": [
+   350,
+   11.0,
+   72.0,
+   1.5,
+   10.0
+  ],
+  "gerstemeel": [
+   345,
+   10.0,
+   73.0,
+   1.7,
+   10.0
+  ],
+  "gespleten tuinbonen": [
+   340,
+   26.0,
+   55.0,
+   1.5,
+   22.0
+  ],
+  "gomwater": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "granaatappel": [
+   83,
+   1.7,
+   19.0,
+   1.2,
+   4.0
+  ],
+  "groene bonen": [
+   31,
+   1.8,
+   7.1,
+   0.1,
+   3.4
+  ],
+  "groene olijven": [
+   145,
+   1.0,
+   4.0,
+   15.0,
+   3.3
+  ],
+  "groene paprika": [
+   25,
+   0.9,
+   4.6,
+   0.2,
+   1.7
+  ],
+  "groene thee (gunpowder)": [
+   1,
+   0,
+   0.2,
+   0,
+   0
+  ],
+  "groentebouillon": [
+   4,
+   0.2,
+   0.5,
+   0,
+   0
+  ],
+  "grof zeezout": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "grove griesmeel": [
+   350,
+   12.0,
+   72.0,
+   1.0,
+   3.9
+  ],
+  "harissa": [
+   100,
+   3.0,
+   10.0,
+   5.0,
+   3.0
+  ],
+  "heek": [
+   90,
+   18.0,
+   0,
+   1.5,
+   0
+  ],
+  "hele kip": [
+   215,
+   18.0,
+   0,
+   15.0,
+   0
+  ],
+  "honing": [
+   310,
+   0.3,
+   80.0,
+   0,
+   0
+  ],
+  "ijsblokjes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ingemaakte citroen": [
+   25,
+   1.0,
+   6.0,
+   0.2,
+   3.0
+  ],
+  "jben (verse kaas)": [
+   160,
+   13.0,
+   3.0,
+   10.0,
+   0
+  ],
+  "kabeljauw": [
+   82,
+   17.8,
+   0.0,
+   0.7,
+   0.0
+  ],
+  "kalfsvlees in blokjes": [
+   172,
+   20.4,
+   0.0,
+   9.5,
+   0.0
+  ],
+  "kalkoen": [
+   150,
+   20.0,
+   0,
+   7.0,
+   0
+  ],
+  "kaneel": [
+   250,
+   4.0,
+   81.0,
+   1.2,
+   53.0
+  ],
+  "kaneelstokje": [
+   250,
+   4.0,
+   81.0,
+   1.2,
+   53.0
+  ],
+  "khlii": [
+   350,
+   30.0,
+   0,
+   25.0,
+   0
+  ],
+  "kikkererwten uit pot": [
+   140,
+   8.0,
+   20.0,
+   2.5,
+   7.0
+  ],
+  "kipfilet": [
+   110,
+   23.0,
+   0,
+   1.5,
+   0
+  ],
+  "kippenbouillon": [
+   6,
+   0.8,
+   0.4,
+   0.1,
+   0
+  ],
+  "kippenbouten": [
+   180,
+   17.0,
+   0,
+   12.0,
+   0
+  ],
+  "kippenbouten zonder vel": [
+   120,
+   19.5,
+   0,
+   4.3,
+   0
+  ],
+  "kippenlever": [
+   120,
+   17.0,
+   1.0,
+   5.0,
+   0
+  ],
+  "knoflook": [
+   130,
+   6.0,
+   28.0,
+   0.5,
+   2.0
+  ],
+  "koffie (gemalen)": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "komijnzaad": [
+   375,
+   18.0,
+   44.0,
+   22.0,
+   10.0
+  ],
+  "komkommer": [
+   15,
+   0.7,
+   3.0,
+   0.1,
+   0.5
+  ],
+  "krab": [
+   87,
+   18.1,
+   0.0,
+   1.1,
+   0.0
+  ],
+  "kristalsuiker": [
+   400,
+   0,
+   100.0,
+   0,
+   0
+  ],
+  "kruidnagel": [
+   275,
+   6.0,
+   66.0,
+   13.0,
+   34.0
+  ],
+  "kurkuma": [
+   310,
+   10.0,
+   65.0,
+   3.0,
+   21.0
+  ],
+  "kweeperen": [
+   57,
+   0.4,
+   15.0,
+   0.1,
+   1.9
+  ],
+  "lamsbout": [
+   180,
+   18.0,
+   0,
+   12.0,
+   0
+  ],
+  "lamsgehakt": [
+   240,
+   17.0,
+   0,
+   19.0,
+   0
+  ],
+  "lamshart": [
+   120,
+   17.0,
+   0,
+   6.0,
+   0
+  ],
+  "lamskarbonade": [
+   282,
+   17.9,
+   0.0,
+   23.4,
+   0.0
+  ],
+  "lamslever": [
+   135,
+   20.0,
+   2.0,
+   5.0,
+   0
+  ],
+  "lamsnek": [
+   250,
+   16.0,
+   0,
+   21.0,
+   0
+  ],
+  "lamsnetvet": [
+   650,
+   3.0,
+   0,
+   71.0,
+   0
+  ],
+  "lamsniertjes": [
+   100,
+   17.0,
+   0.8,
+   3.0,
+   0
+  ],
+  "lamspootjes": [
+   200,
+   19.0,
+   0,
+   13.0,
+   0
+  ],
+  "lamsribben": [
+   290,
+   18.0,
+   0,
+   24.0,
+   0
+  ],
+  "lamsschouder": [
+   235,
+   17.0,
+   0,
+   18.0,
+   0
+  ],
+  "lamsvet (buikvet)": [
+   700,
+   2.0,
+   0,
+   77.0,
+   0
+  ],
+  "lamsvlees in blokjes": [
+   215,
+   17.5,
+   0,
+   16.0,
+   0
+  ],
+  "lben (karnemelk)": [
+   40,
+   3.3,
+   4.5,
+   0.9,
+   0
+  ],
+  "lente-ui": [
+   32,
+   1.8,
+   7.0,
+   0.2,
+   2.6
+  ],
+  "maiskolf": [
+   86,
+   3.2,
+   19.0,
+   1.2,
+   2.7
+  ],
+  "maismeel": [
+   360,
+   8.0,
+   76.0,
+   1.5,
+   7.0
+  ],
+  "maizena": [
+   380,
+   0.3,
+   91.0,
+   0.1,
+   0.9
+  ],
+  "makreel": [
+   205,
+   19.0,
+   0,
+   14.0,
+   0
+  ],
+  "malva (bakoula)": [
+   35,
+   3.0,
+   5.0,
+   0.4,
+   3.5
+  ],
+  "mastiek (gum arabic)": [
+   350,
+   0,
+   90.0,
+   0,
+   0
+  ],
+  "medjouldadels": [
+   280,
+   1.8,
+   75.0,
+   0.2,
+   6.7
+  ],
+  "meloen": [
+   34,
+   0.8,
+   8.2,
+   0.2,
+   0.9
+  ],
+  "merguez": [
+   290,
+   15.0,
+   2.0,
+   25.0,
+   0.0
+  ],
+  "middelgrove couscous": [
+   355,
+   12.0,
+   72.0,
+   0.6,
+   5.0
+  ],
+  "mosselen": [
+   85,
+   12.0,
+   3.0,
+   2.0,
+   0
+  ],
+  "nigellazaad": [
+   400,
+   18.0,
+   45.0,
+   22.0,
+   12.0
+  ],
+  "octopus": [
+   82,
+   15.0,
+   2.0,
+   1.0,
+   0
+  ],
+  "okra": [
+   33,
+   2.0,
+   7.0,
+   0.2,
+   3.2
+  ],
+  "olijfolie": [
+   885,
+   0,
+   0,
+   100.0,
+   0
+  ],
+  "ongezouten boter": [
+   740,
+   0.6,
+   0.6,
+   82.0,
+   0
+  ],
+  "oranjebloesemwater": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "paneermeel": [
+   350,
+   12.0,
+   70.0,
+   4.0,
+   4.0
+  ],
+  "paprikapoeder (scherp)": [
+   282,
+   14.1,
+   54.0,
+   13.0,
+   34.9
+  ],
+  "pens": [
+   85,
+   12.0,
+   0,
+   4.0,
+   0
+  ],
+  "peren": [
+   57,
+   0.4,
+   15.0,
+   0.1,
+   3.1
+  ],
+  "pijlinktvis": [
+   92,
+   16.0,
+   3.0,
+   1.4,
+   0
+  ],
+  "pijnboomkernen": [
+   670,
+   14.0,
+   13.0,
+   68.0,
+   3.7
+  ],
+  "pinda's": [
+   580,
+   26.0,
+   16.0,
+   49.0,
+   8.5
+  ],
+  "poedermelk": [
+   500,
+   26.0,
+   39.0,
+   27.0,
+   0
+  ],
+  "poedersuiker": [
+   400,
+   0,
+   100.0,
+   0,
+   0
+  ],
+  "pompoen": [
+   26,
+   1.0,
+   6.0,
+   0.1,
+   1.3
+  ],
+  "ras el hanout": [
+   300,
+   11.0,
+   50.0,
+   9.0,
+   25.0
+  ],
+  "rijst": [
+   350,
+   7.0,
+   78.0,
+   0.7,
+   1.4
+  ],
+  "rode linzen": [
+   340,
+   24.0,
+   56.0,
+   1.5,
+   22.0
+  ],
+  "rode mul": [
+   117,
+   19.4,
+   0.0,
+   3.8,
+   0.0
+  ],
+  "rode olijven": [
+   130,
+   1.0,
+   5.0,
+   13.0,
+   3.2
+  ],
+  "rode paprika": [
+   30,
+   1.0,
+   6.0,
+   0.3,
+   1.7
+  ],
+  "rode ui": [
+   40,
+   1.1,
+   8.0,
+   0.1,
+   1.7
+  ],
+  "roomkaas": [
+   250,
+   8.0,
+   6.0,
+   22.0,
+   0
+  ],
+  "roze zeebrasem": [
+   105,
+   20.5,
+   0.0,
+   2.1,
+   0.0
+  ],
+  "rozenwater": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "rozijnen": [
+   300,
+   3.0,
+   79.0,
+   0.5,
+   4.0
+  ],
+  "rundergehakt": [
+   215,
+   18.0,
+   0,
+   15.0,
+   0
+  ],
+  "runderpoten": [
+   215,
+   23.0,
+   0,
+   13.0,
+   0
+  ],
+  "runderschenkel": [
+   160,
+   20.0,
+   0,
+   8.0,
+   0
+  ],
+  "rundvlees in blokjes": [
+   190,
+   19.0,
+   0,
+   12.0,
+   0
+  ],
+  "saffraandraadjes": [
+   310,
+   11.0,
+   65.0,
+   6.0,
+   4.0
+  ],
+  "sardinefilet": [
+   208,
+   24.6,
+   0.0,
+   11.5,
+   0.0
+  ],
+  "sardines": [
+   165,
+   19.0,
+   0,
+   9.0,
+   0
+  ],
+  "schapenkop": [
+   210,
+   18.0,
+   0,
+   15.0,
+   0
+  ],
+  "sesampasta": [
+   595,
+   17.0,
+   21.0,
+   53.0,
+   9.0
+  ],
+  "sesamzaad": [
+   575,
+   17.0,
+   23.0,
+   50.0,
+   12.0
+  ],
+  "sinaasappels": [
+   47,
+   0.9,
+   12.0,
+   0.1,
+   2.4
+  ],
+  "sjalotten": [
+   72,
+   2.5,
+   17.0,
+   0.1,
+   3.2
+  ],
+  "slagroom": [
+   340,
+   2.0,
+   3.0,
+   35.0,
+   0
+  ],
+  "slakken": [
+   90,
+   16.0,
+   2.0,
+   1.4,
+   0
+  ],
+  "smen": [
+   740,
+   0.5,
+   0.5,
+   82.0,
+   0
+  ],
+  "snijbiet (selk)": [
+   20,
+   1.8,
+   3.0,
+   0.2,
+   1.6
+  ],
+  "spinazie": [
+   23,
+   2.9,
+   3.6,
+   0.4,
+   2.2
+  ],
+  "stremsel": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarwebloem": [
+   345,
+   10.0,
+   71.0,
+   1.2,
+   2.7
+  ],
+  "tarwekorrels": [
+   340,
+   12.0,
+   71.0,
+   2.0,
+   12.0
+  ],
+  "tilapia": [
+   96,
+   20.1,
+   0.0,
+   1.7,
+   0.0
+  ],
+  "tomaten": [
+   20,
+   0.9,
+   3.5,
+   0.2,
+   1.2
+  ],
+  "tomaten uit blik": [
+   22,
+   1.0,
+   3.8,
+   0.2,
+   1.3
+  ],
+  "tomatenpuree": [
+   82,
+   4.0,
+   16.0,
+   0.5,
+   3.5
+  ],
+  "tonijn uit blik": [
+   190,
+   25.0,
+   0,
+   9.0,
+   0
+  ],
+  "uien": [
+   40,
+   1.1,
+   8.0,
+   0.1,
+   1.7
+  ],
+  "venkelzaad": [
+   345,
+   16.0,
+   52.0,
+   15.0,
+   40.0
+  ],
+  "verbena (louiza)": [
+   280,
+   8.0,
+   50.0,
+   5.0,
+   25.0
+  ],
+  "vermicelli (sh'ria)": [
+   355,
+   12.0,
+   72.0,
+   1.0,
+   2.5
+  ],
+  "verse erwtjes": [
+   81,
+   5.4,
+   14.5,
+   0.4,
+   5.1
+  ],
+  "verse gist": [
+   105,
+   8.4,
+   18.0,
+   1.9,
+   0
+  ],
+  "verse koriander": [
+   30,
+   2.5,
+   4.0,
+   0.5,
+   3.0
+  ],
+  "verse munt": [
+   45,
+   3.3,
+   8.0,
+   0.7,
+   6.8
+  ],
+  "verse peterselie": [
+   33,
+   3.0,
+   4.0,
+   0.8,
+   3.3
+  ],
+  "verse rode peper": [
+   40,
+   1.9,
+   8.0,
+   0.4,
+   1.5
+  ],
+  "verse tonijn": [
+   144,
+   23.3,
+   0.0,
+   4.9,
+   0.0
+  ],
+  "verse tuinbonen": [
+   90,
+   8.0,
+   12.0,
+   0.6,
+   5.0
+  ],
+  "verse vijgen": [
+   74,
+   0.8,
+   19.0,
+   0.3,
+   2.9
+  ],
+  "verse witte vis": [
+   100,
+   20.0,
+   0,
+   2.5,
+   0
+  ],
+  "volkorenmeel": [
+   330,
+   13.0,
+   61.0,
+   2.0,
+   10.7
+  ],
+  "volle melk": [
+   64,
+   3.4,
+   4.7,
+   3.5,
+   0
+  ],
+  "volle yoghurt": [
+   61,
+   3.5,
+   4.7,
+   3.3,
+   0
+  ],
+  "walnoten": [
+   690,
+   15.0,
+   14.0,
+   68.0,
+   6.7
+  ],
+  "warqa-vellen": [
+   300,
+   8.0,
+   58.0,
+   3.0,
+   2.0
+  ],
+  "water": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "witte kool": [
+   25,
+   1.3,
+   5.0,
+   0.1,
+   2.5
+  ],
+  "witte peper": [
+   296,
+   10.4,
+   69.0,
+   2.1,
+   26.0
+  ],
+  "witte rapen": [
+   28,
+   0.9,
+   6.0,
+   0.1,
+   1.8
+  ],
+  "wortelen": [
+   36,
+   0.8,
+   7.0,
+   0.2,
+   2.8
+  ],
+  "zalm": [
+   208,
+   20.4,
+   0.0,
+   13.4,
+   0.0
+  ],
+  "zeebaars": [
+   100,
+   20.0,
+   0,
+   2.5,
+   0
+  ],
+  "zeebrasem": [
+   105,
+   20.0,
+   0,
+   2.8,
+   0
+  ],
+  "zeeduivel": [
+   76,
+   16.0,
+   0.0,
+   1.5,
+   0.0
+  ],
+  "zeewolf": [
+   96,
+   18.0,
+   0.0,
+   2.3,
+   0.0
+  ],
+  "zoete aardappel": [
+   86,
+   1.6,
+   20.0,
+   0.1,
+   3.0
+  ],
+  "zoete paprikapoeder": [
+   280,
+   14.0,
+   54.0,
+   13.0,
+   35.0
+  ],
+  "zonnebloemolie": [
+   885,
+   0,
+   0,
+   100.0,
+   0
+  ],
+  "zout": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "zwarte olijven": [
+   115,
+   0.8,
+   6.0,
+   11.0,
+   3.2
+  ],
+  "zwarte peper": [
+   250,
+   10.0,
+   64.0,
+   3.0,
+   25.0
+  ]
+ },
+ "allergen_markers": {
+  "gluten": [
+   "griesmeel",
+   "smida",
+   "tarwebloem",
+   "volkorenmeel",
+   "gerstemeel",
+   "gepelde gerst",
+   "couscous",
+   "vermicelli",
+   "frik",
+   "tarwekorrels",
+   "warqa",
+   "filodeeg",
+   "brood",
+   "paneermeel",
+   "gerstecouscous"
+  ],
+  "noten": [
+   "amandel",
+   "walnoten",
+   "pijnboomkernen",
+   "geblancheerde amandelen",
+   "amandelpoeder"
+  ],
+  "pinda": [
+   "pinda"
+  ],
+  "sesam": [
+   "sesamzaad",
+   "sesampasta"
+  ],
+  "melk": [
+   "melk",
+   "boter",
+   "smen",
+   "yoghurt",
+   "jben",
+   "kaas",
+   "roomkaas",
+   "slagroom",
+   "lben",
+   "poedermelk"
+  ],
+  "ei": [
+   "eieren",
+   "eigeel",
+   "eiwit"
+  ],
+  "vis": [
+   "verse witte vis",
+   "sardines",
+   "sardinefilet",
+   "ansjovis",
+   "zeebrasem",
+   "zeebaars",
+   "zeewolf",
+   "zeeduivel",
+   "rode mul",
+   "kabeljauw",
+   "zalm",
+   "tilapia",
+   "tonijn",
+   "heek",
+   "elft",
+   "makreel"
+  ],
+  "schaaldieren": [
+   "garnalen",
+   "krab"
+  ],
+  "weekdieren": [
+   "mosselen",
+   "pijlinktvis",
+   "octopus",
+   "slakken"
+  ],
+  "selderij": [
+   "bleekselderij"
+  ],
+  "sulfiet": [
+   "gedroogde abrikozen",
+   "rozijnen"
+  ]
+ },
+ "yield_model": {
+  "note": "Crude cooking-yield model. Applied by scripts/validation/nutrition.py. Deliberately simple and explicitly an estimate.",
+  "frituren_opname_g_per_100g_deeg": 8,
+  "frituren_opname_g_per_100g_groente": 6,
+  "bakken_in_pan_opname_fractie_van_vet": 0.75,
+  "vocht_verlies_sudderen_fractie": 0.25,
+  "afgegoten_kookvloeistof_fractie_meegerekend": 0.5,
+  "marinade_opname_fractie": 0.5,
+  "frituurolie_in_pan_niet_meegerekend_fractie": 0.9
+ }
+}

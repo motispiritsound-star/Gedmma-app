@@ -1,0 +1,173 @@
+id: R141
+slug: hommos-bel-kamoun
+chapter: streetfood
+title_nl: Hommos bel kamoun — warme kikkererwten met komijn
+name_darija: hommos bel kamoun
+name_ar: حمص بالكمون
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 75, rest: 720, rest_label: "kikkererwten weken, de nacht ervoor"}
+intro: >-
+  Dit is het eenvoudigste straatgerecht van Marokko en misschien het meest
+  gegeten: gekookte kikkererwten, warm uit het vat geschept in een papieren
+  puntzak, met komijn en zout erover. Het wordt verkocht bij scholen, bij
+  bushaltes en op markten, voor een bedrag waarvoor elders niets te koop is.
+  Het hele vak zit in het kookwater, dat gezouten wordt pas wanneer de erwten
+  al zacht zijn.
+equipment:
+  - item: ruime pan met deksel
+    alt: een snelkookpan, dan 25 minuten in plaats van een uur
+  - item: schuimspaan
+  - item: vergiet
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "400"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+        substitute: 2 potten kikkererwten uit pot; verwarm die 10 minuten in water
+      - qty: "2"
+        unit: l
+        item: water
+      - qty: "2"
+        unit: tl
+        item: zout
+        note: pas aan het eind
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: stuk
+        item: citroen
+        note: in parten
+steps:
+  - do: >-
+      Laat de kikkererwten een nacht in ruim koud water weken; zij moeten drie
+      vingers onder water staan.
+    uses: [gedroogde kikkererwten]
+    time: 12 uur
+    sense: >-
+      De erwten verdubbelen in volume en hun huid trekt glad; het water zakt
+      merkbaar.
+    done_when: Een erwt laat zich met een nagel doorklieven.
+    mistake: >-
+      Te weinig weekwater laat de bovenste laag hard blijven, en die wordt
+      nooit meer zacht.
+  - do: >-
+      Giet de kikkererwten af en spoel ze schoon.
+    time: 3 minuten
+    sense: Het spoelwater schuimt eerst en loopt daarna helder weg.
+    done_when: Het spoelwater is helder.
+  - do: >-
+      Zet ze op met twee liter koud water en breng dat aan de kook.
+    uses: [water]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt wit schuim boven zodra het water begint te koken.
+    done_when: De pan kookt.
+  - do: >-
+      Schep het schuim eraf en draai het vuur laag.
+    time: 5 minuten
+    heat: middelhoog vuur
+    sense: Het schuim is wit en grof en wordt bij elke schep minder.
+    done_when: Er komt geen wit schuim meer boven.
+  - do: >-
+      Laat de kikkererwten afgedekt koken tot zij zacht zijn.
+    time: 55-65 minuten
+    heat: laag vuur
+    sense: >-
+      De erwten zwellen verder, een deel van de huiden laat los en drijft
+      boven; het water wordt licht melkachtig.
+    done_when: Een erwt is tot in de kern zacht maar valt niet uiteen.
+    mistake: >-
+      Zout in deze fase houdt de huid hard; het gaat er pas aan het eind in.
+  - do: >-
+      Roer het zout erdoor en laat de erwten vijf minuten in het gezouten water
+      staan.
+    uses: [zout]
+    time: 6 minuten
+    heat: laag vuur
+    sense: Het water wordt troebel en de erwten nemen het zout op.
+    done_when: Een erwt smaakt door en door gezouten.
+  - do: >-
+      Schep de kikkererwten met een schuimspaan uit het water in kommen of
+      papieren zakjes, met een lepel kookwater erbij.
+    time: 4 minuten
+    sense: >-
+      De erwten dampen en glanzen; het kookwater houdt ze warm en voorkomt dat
+      zij uitdrogen.
+    done_when: Elke portie is warm en vochtig, niet nat.
+  - do: >-
+      Strooi de komijn, het zout en het paprikapoeder erover, besprenkel met
+      olijfolie en dien direct op met de citroenparten.
+    uses: [gemalen komijn, zout, paprikapoeder (scherp), olijfolie, citroen]
+    time: 2 minuten
+    sense: >-
+      De komijn blijft op de vochtige erwten kleven en de damp ruikt onmiddellijk
+      scherp.
+    done_when: De porties staan dampend op tafel.
+chefs_secrets:
+  - >-
+    Zout pas aan het eind. Dat is bij deze erwten geen bijgeloof maar het
+    verschil tussen zachte en harde huid.
+  - >-
+    Schep een lepel kookwater mee in elke portie; zonder dat vocht drogen de
+    erwten binnen twee minuten uit.
+  - >-
+    Meer komijn dan u verwacht. Op straat gaat er een volle theelepel per
+    portie over, niet een snuf.
+  - >-
+    Bewaar het overgebleven kookwater; het bindt soepen en is de basis van een
+    dikke bissara.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een scheut harissa en azijn in de noordelijke steden, in het zuiden
+      met uitsluitend komijn en zout.
+  - kind: budget
+    traditional: true
+    text: >-
+      Vierhonderd gram gedroogde kikkererwten leveren vier ruime porties; dit is
+      het goedkoopste recept in dit boek.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan vijfentwintig minuten na het weken; zout daarna
+      toevoegen en vijf minuten laten staan.
+serving: >-
+  Warm uit een kom of een papieren zakje, met komijn, zout en citroen. Als
+  tussendoortje, bij de thee of als eerste hap van een iftar.
+storage:
+  fridge: >-
+    Drie dagen bij 4 °C in hun kookwater; buiten het water worden zij droog en
+    rimpelig.
+  freezer: Drie maanden bij -18 °C in hun kookwater.
+  reheat: In hun kookwater tot 75 °C in de kern en daarna afgieten.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R126, R142, R033]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R141-hero, status: outstanding}
+  steps: []

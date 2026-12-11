@@ -1,0 +1,205 @@
+id: R035
+slug: chorba-lhout
+chapter: soepen
+title_nl: Chorba l'hout — vissoep van de kust
+name_darija: chorba l'hout
+name_ar: شربة الحوت
+region: Essaouira en Safi
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 45, rest: 0}
+intro: >-
+  Aan de Atlantische kust is vis geen luxe maar dagelijkse kost, en de vissoep
+  die er gemaakt wordt leunt zwaar op chermoula: koriander, knoflook, komijn,
+  paprika en citroen. De bouillon wordt getrokken van koppen en graten, de vis
+  gaat er pas op het eind in. Dat is het hele geheim: vis die meekookt met de
+  bouillon valt uiteen en wordt droog. In Essaouira staat de soep met een part
+  citroen en een scheut harissa op tafel.
+equipment:
+  - item: soeppan
+  - item: zeef
+    alt: een vergiet met een doek erin
+  - item: schuimspaan
+ingredients:
+  - group: bouillon
+    items:
+      - qty: "500"
+        unit: g
+        item: verse witte vis
+        note: koppen en graten
+        where: Vraag de visboer om graten en koppen; die zijn vaak gratis.
+      - qty: "1,5"
+        unit: l
+        item: water
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: in vieren
+      - qty: "1"
+        unit: stuk
+        item: bleekselderij
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in schijven
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: heek
+        note: in blokken van 4 cm
+        substitute: zeebrasem, zeebaars of kabeljauw
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: stuk
+        item: wortelen
+        note: in dunne schijfjes
+      - qty: "1"
+        unit: stuk
+        item: aardappelen
+        note: in blokjes
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: marinade
+    items:
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: harissa
+        note: apart op tafel
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Meng de koriander, de knoflook, de komijn, het paprikapoeder, het
+      citroensap en de chili tot een chermoula en wrijf de helft door de
+      visblokken. Zet ze koud.
+    uses: [verse koriander, knoflook, gemalen komijn, zoete paprikapoeder, citroensap, gemalen chili, heek]
+    time: 10 minuten
+    heat: koelkast, 4 °C
+    sense: De chermoula is dik en groen en plakt aan de vis.
+    done_when: Alle blokken zijn bedekt en staan in de koelkast.
+  - do: >-
+      Zet de graten en koppen met het water, de ui, de bleekselderij en de
+      citroenschijven op en breng alles langzaam aan de kook.
+    uses: [verse witte vis, water, uien, bleekselderij, citroenen]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: Er komt grijs schuim op dat u er zorgvuldig afschept.
+    done_when: Het schuim is weg en de bouillon trekt zonder te koken.
+    mistake: >-
+      Hard koken maakt visbouillon troebel en bitter. Hij hoort nooit meer dan te
+      trillen.
+  - do: Laat de bouillon zachtjes trekken en zeef hem daarna.
+    time: 20 minuten
+    heat: laag vuur
+    sense: De bouillon wordt lichtgoud en ruikt naar zee, niet naar vis.
+    done_when: De bouillon is helder en geurig; de graten zijn eruit.
+  - do: >-
+      Verhit de olijfolie in de schone pan, bak de rest van de chermoula kort en
+      voeg de tomaten en de tomatenpuree toe.
+    uses: [olijfolie, tomaten, tomatenpuree]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De chermoula slaat fel uit en de tomaat kookt in tot een dikke saus.
+    done_when: De olie komt aan de randen van de saus weer vrij.
+  - do: >-
+      Giet de gezeefde bouillon erbij, voeg de wortel, de aardappel en het zout
+      toe en laat alles koken tot de groenten zacht zijn.
+    uses: [wortelen, aardappelen, zout]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De soep wordt oranjerood en de aardappel laat licht zetmeel los.
+    done_when: Een aardappelblokje valt van de vork.
+  - do: >-
+      Leg de gemarineerde visblokken voorzichtig in de soep en laat ze op heel
+      laag vuur gaar trekken. Roer niet meer.
+    time: 6-8 minuten
+    heat: laag vuur
+    sense: >-
+      De vis wordt van doorschijnend naar dekkend wit en de schilfers beginnen
+      los te komen.
+    done_when: >-
+      De vis is wit en deelt zich in schilfers; 63 °C in de kern.
+    mistake: >-
+      Doorkoken of roeren breekt de vis tot draden en maakt de soep melkachtig.
+  - do: >-
+      Schep de soep voorzichtig in schalen met de visblokken heel, en geef
+      harissa en citroen apart erbij.
+    uses: [harissa]
+    time: 3 minuten
+    sense: De blokken liggen heel in de heldere, rode soep.
+    done_when: De schalen staan op tafel met harissa en citroen ernaast.
+chefs_secrets:
+  - >-
+    De bouillon mag niet koken. Een trillende pan geeft een heldere, zoete
+    visbouillon; een kokende pan geeft troebele bitterheid.
+  - >-
+    Marineer de vis apart en voeg hem als laatste toe. Vis die meekookt met de
+    groenten is altijd te gaar.
+  - >-
+    Gebruik vaste witte vis. Zachte vissoorten vallen in de soep uiteen, hoe
+    voorzichtig u ook werkt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met mosselen en garnalen erbij in de laatste minuten wordt het een
+      kustversie met meer zeesmaak.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met visbouillon uit een pak gaat het ook, maar reken op een vlakkere soep;
+      gebruik dan meer chermoula.
+serving: >-
+  In diepe schalen met brood, harissa en citroen. Als voorgerecht of als
+  hoofdgerecht met extra brood.
+storage:
+  fridge: >-
+    Eén dag bij 4 °C; vissoep gaat snel achteruit en de vis wordt droog.
+  freezer: Niet aanraden; de vis verliest na ontdooien zijn structuur.
+  reheat: >-
+    Heel voorzichtig op laag vuur tot 75 °C zonder te roeren.
+  safety: >-
+    Verse vis bewaart u maximaal twee dagen bij 4 °C of lager. Vis moet een
+    kerntemperatuur van 63 °C bereiken.
+allergens: [vis, selderij]
+cross_refs: [R111, R033, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R035-hero, status: outstanding}
+  steps: []

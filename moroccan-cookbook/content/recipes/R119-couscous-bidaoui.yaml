@@ -1,0 +1,275 @@
+id: R119
+slug: couscous-bidaoui
+chapter: couscous
+title_nl: Couscous bidaoui — couscous op Casablancase wijze
+name_darija: couscous bidaoui
+name_ar: null
+region: Casablanca
+region_confidence: low
+difficulty: uitdagend
+servings: 4
+times: {prep: 45, cook: 135, rest: 0}
+intro: >-
+  Bidaoui betekent simpelweg uit Casablanca, en het is geen vastgelegd recept
+  maar een manier van opdienen die de restaurants van de stad gemeen hebben:
+  twee soorten vlees in dezelfde bouillon, royaal veel groenten, de bouillon
+  apart in een kan en harissa in een schaaltje ernaast, zodat iedereen zijn
+  eigen portie op smaak brengt. Het is de stedelijke, gastvrije variant van de
+  vrijdagse couscous, bedoeld om een volle tafel te vullen.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: houten lepel met lange steel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "500"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+      - qty: "600"
+        unit: g
+        item: hele kip
+        note: in vier stukken
+        substitute: alleen lamsvlees, in totaal 900 g
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "60"
+        unit: g
+        item: boter
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+        note: samengebonden
+      - qty: "1"
+        unit: bos
+        item: verse peterselie
+        note: samengebonden
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: stuk
+        item: wortelen
+        note: in lange stukken
+      - qty: "2"
+        unit: stuk
+        item: witte rapen
+        note: in parten
+      - qty: "400"
+        unit: g
+        item: pompoen
+        note: in grove blokken
+      - qty: "3"
+        unit: stuk
+        item: courgette
+        note: in lange stukken
+      - qty: "300"
+        unit: g
+        item: witte kool
+        note: in grove parten
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: in parten
+      - qty: "3"
+        unit: el
+        item: harissa
+        note: apart in een schaaltje
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier en bak het lamsvlees met de ui
+      aan; voeg de fijngewreven saffraan, de gember, de kurkuma, de peper en het
+      zout toe.
+    uses: [olijfolie, lamsschouder, uien, saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 14 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt bruin en de pan wordt geel van de specerijen.
+    done_when: Het lamsvlees is rondom gekleurd.
+  - do: >-
+      Giet het water erbij, leg de bossen koriander en peterselie erin, breng
+      alles aan de kook en schep het schuim eraf.
+    uses: [water, verse koriander, verse peterselie]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert.
+    done_when: Het schuim is weg en de bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stoom de couscous een eerste keer.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Voeg de stukken kip en de wortelen en rapen aan de bouillon toe en stoom de
+      couscous een tweede keer.
+    uses: [hele kip, wortelen, witte rapen]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De bouillon wordt voller van geur en de wortel kleurt feller oranje.
+    done_when: De kip is wit aan de buitenkant en de wortel is halfgaar.
+    mistake: >-
+      Kip die van het begin af meekookt valt na twee uur volledig uiteen; zij
+      komt een uur later dan het lamsvlees.
+  - do: >-
+      Voeg de kool, de pompoen, de courgette, de tomaten en de kikkererwten toe
+      en laat alles samen verder koken.
+    uses: [witte kool, pompoen, courgette, tomaten, kikkererwten uit pot]
+    time: 25 minuten
+    heat: middellaag vuur
+    sense: >-
+      De pompoen kleurt dieporanje, de tomaten zakken in en de bouillon wordt
+      dikker en zoeter.
+    done_when: Een mespunt gaat zonder weerstand door wortel en pompoen.
+  - do: >-
+      Stort de couscous een derde keer in de schaal, besprenkel hem met honderd
+      milliliter warme bouillon, wrijf hem los en stoom hem af.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De korrels kleuren licht geel en zijn volledig gezwollen.
+    done_when: Een korrel is zacht tot in de kern, zonder harde kern.
+  - do: >-
+      Controleer of beide soorten vlees gaar zijn en til ze met de groenten uit
+      de bouillon.
+    time: 8 minuten
+    sense: >-
+      Het lamsvlees laat van het bot los; bij de kip loopt helder sap uit het
+      dijbeen.
+    done_when: >-
+      De kip is 75 °C in de kern en het lamsvlees valt van het bot.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door.
+    uses: [boter]
+    time: 6 minuten
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een hoge berg met een brede kuil, leg beide soorten
+      vlees in het midden en de groenten in secties eromheen.
+    time: 10 minuten
+    sense: >-
+      De groenten liggen per soort gegroepeerd rond het vlees, niet door elkaar
+      geschept.
+    done_when: De schaal is in duidelijke secties opgemaakt.
+  - do: >-
+      Schep een paar lepels bouillon over de couscous en zet de rest in een kan
+      op tafel, met de harissa in een schaaltje ernaast.
+    uses: [harissa]
+    time: 4 minuten
+    sense: De bouillon zakt zichtbaar in de berg weg.
+    done_when: De schaal staat op tafel met bouillon en harissa ernaast.
+chefs_secrets:
+  - >-
+    Twee soorten vlees, maar niet gelijktijdig. Lamsvlees heeft twee uur nodig,
+    kip vijftig minuten; dat verschil bepaalt de hele werkorde.
+  - >-
+    Schik de groenten in secties, niet door elkaar. Dat is wat deze manier van
+    opdienen kenmerkt en het maakt opscheppen voor gasten eenvoudiger.
+  - >-
+    Harissa hoort apart. In de bouillon zelf maakt zij het hele gerecht scherp;
+    in een schaaltje kiest iedereen voor zichzelf.
+  - >-
+    Reken op twee liter vocht. Een tafel met gasten vraagt meer bouillon dan u
+    denkt, want die wordt ook gedronken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met merguez naast lamsvlees en kip, zoals sommige restaurants het
+      opdienen; die gaan de laatste tien minuten in de bouillon.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met alleen lamsvlees, in totaal negenhonderd gram; dan is het een gewone
+      vrijdagse couscous.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met alleen kip; de bouillon is dan in vijftig minuten klaar en het gerecht
+      kost de helft.
+serving: >-
+  Uit één grote schaal, in secties opgemaakt, met de bouillon in een kan en
+  harissa apart. Een gastentafel; iedereen schept van de schaal.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C, apart van vlees en bouillon bewaard.
+  freezer: >-
+    Vlees en bouillon drie maanden bij -18 °C; gestoomde couscous wordt na
+    ontdooien korrelig.
+  reheat: >-
+    Couscous tien minuten boven stoom, vlees en bouillon tot 75 °C in de kern.
+  safety: >-
+    Gekookte couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid hem uit om snel af te koelen, bewaar hem niet langer dan een
+    dag en warm hem maar één keer op.
+allergens: [gluten, melk]
+cross_refs: [R108, R110, R113]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Bidaoui is een algemene aanduiding voor iets uit Casablanca en geen
+      vastgelegd recept. Wij hebben geen eenduidige bron gevonden die
+      voorschrijft welke vlees- en groentecombinatie couscous bidaoui is, en de
+      hier beschreven manier van opdienen is daarom een samenvatting van wat in
+      de stad gangbaar is, niet een canonieke versie. De Arabische naam is
+      weggelaten. Laat een kok uit Casablanca vaststellen of de naam voor een
+      specifieke bereiding staat; zo niet, overweeg dan deze titel te vervangen.
+sources: [model-knowledge]
+images:
+  hero: {id: R119-hero, status: outstanding}
+  steps: []

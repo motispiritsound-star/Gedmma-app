@@ -1,0 +1,202 @@
+id: R037
+slug: hssoua-bel-hommos-wa-selk
+chapter: soepen
+title_nl: Hssoua bel hommos wa selk — kikkererwten-snijbietsoep
+name_darija: hssoua bel hommos wa selk
+name_ar: null
+region: Doukkala
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 75, rest: 480, rest_label: weken}
+intro: >-
+  Kikkererwten en snijbiet zijn een vast paar in de Marokkaanse keuken: de een
+  geeft stevigheid, de ander een lichte aardse bitterheid die daar tegenop kan.
+  In deze soep koken ze samen tot een dikke, groen-gouden massa met komijn,
+  knoflook en veel olijfolie. De toeschrijving aan de Doukkala-vlakte is niet
+  met zekerheid vast te stellen; de combinatie is in heel Marokko gangbaar. Een
+  scheut citroen op het bord maakt het gerecht af.
+equipment:
+  - item: pan met dikke bodem
+  - item: vergiet
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "250"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+        substitute: twee potten kikkererwten uit pot; begin dan bij stap vier
+      - qty: "500"
+        unit: g
+        item: snijbiet (selk)
+        note: bladeren en stelen apart
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1,3"
+        unit: l
+        item: water
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        note: naar smaak
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Laat de kikkererwten een nacht in ruim koud water weken en giet ze af.
+    uses: [gedroogde kikkererwten]
+    time: 8 uur
+    heat: kamertemperatuur
+    sense: De kikkererwten verdubbelen in volume en voelen glad aan.
+    done_when: Een kikkererwt laat zich met de nagel indrukken.
+  - do: >-
+      Kook de kikkererwten in ruim water tot ze bijna zacht zijn en giet ze af.
+    uses: [water]
+    time: 40-45 minuten
+    heat: middellaag vuur
+    sense: Er komt schuim op dat u afschept; de velletjes komen deels los.
+    done_when: >-
+      Een kikkererwt is zacht met nog een lichte beet in de kern.
+    mistake: >-
+      Zout in het kookwater kan bij oude kikkererwten de schil hard houden. Zout
+      pas later.
+  - do: >-
+      Snijd de snijbietstelen in stukjes van een centimeter en de bladeren grof.
+      Houd ze apart; de stelen hebben langer nodig.
+    uses: [snijbiet (selk)]
+    time: 8 minuten
+    sense: De stelen zijn stevig en vezelig, de bladeren slap en donkergroen.
+    done_when: Stelen en bladeren liggen in twee aparte stapels.
+  - do: >-
+      Verhit de olijfolie en bak de ui zacht. Voeg de knoflook, de komijn, het
+      paprikapoeder, de kurkuma, de zwarte peper en de chili toe.
+    uses: [olijfolie, uien, knoflook, gemalen komijn, zoete paprikapoeder, kurkuma, zwarte peper, gemalen chili]
+    time: 9 minuten
+    heat: middellaag vuur
+    sense: De ui is glazig en de olie kleurt diep rood van de specerijen.
+    done_when: De specerijen geuren vol en de knoflook is nergens bruin.
+  - do: >-
+      Roer de tomaten erdoor, voeg de kikkererwten, de snijbietstelen, het water
+      en het zout toe en breng alles aan de kook.
+    uses: [tomaten, water, zout]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: De soep wordt roodbruin en de stelen worden doorschijnend.
+    done_when: De stelen zijn zacht en de kikkererwten vallen bijna uiteen.
+  - do: >-
+      Voeg de snijbietbladeren toe en laat ze kort meekoken.
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: >-
+      De bladeren slinken in tot een fractie van hun volume en worden diep
+      donkergroen.
+    done_when: De bladeren zijn zacht en hun kleur is gezet.
+    mistake: >-
+      Bladeren te lang meekoken maakt ze grijs en geeft de soep een flauwe,
+      zware toon.
+  - do: >-
+      Prak een deel van de kikkererwten tegen de panwand zodat de soep bindt, en
+      controleer het zout.
+    time: 3 minuten
+    heat: laag vuur
+    sense: De soep wordt dikker en samenhangend zonder dat alles tot puree wordt.
+    done_when: De soep is dik maar nog schepbaar en op smaak.
+  - do: >-
+      Schep de soep in schalen, schenk olijfolie erover en geef koriander en
+      citroen erbij.
+    uses: [olijfolie, verse koriander, citroenen]
+    time: 2 minuten
+    sense: De olie drijft in glanzende ogen op het groene oppervlak.
+    done_when: De schalen staan heet op tafel met citroen ernaast.
+chefs_secrets:
+  - >-
+    Houd stelen en bladeren gescheiden. Stelen hebben twintig minuten nodig,
+    bladeren vijf; samen toegevoegd wordt één van de twee verkeerd gegaard.
+  - >-
+    Snijbiet heeft een aardse bitterheid die komijn en citroen nodig heeft om in
+    balans te komen. Beide royaal gebruiken.
+  - >-
+    Bewaar een kopje kikkererwtenkookwater. Dat bindt de soep beter dan gewoon
+    water als hij te dun blijkt.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig en wordt in Marokko zo gegeten.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met spinazie of malva in plaats van snijbiet krijgt u een zachtere versie
+      die in het noorden gangbaar is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met kikkererwten uit pot staat de soep in een half uur op tafel; de
+      structuur is iets zachter.
+serving: >-
+  In diepe schalen met brood en olijven, als avondmaaltijd of als eerste gang.
+  Citroen op tafel is onmisbaar.
+storage:
+  fridge: Vier dagen bij 4 °C; de soep dikt na.
+  freezer: Drie maanden bij -18 °C in porties.
+  reheat: Met water op laag vuur tot 75 °C.
+allergens: []
+cross_refs: [R034, R041, R138]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Darija-naam en de Arabische spelling zijn niet eenduidig vast te
+      stellen; het veld voor Arabisch schrift is leeg gelaten.
+    - >-
+      De toeschrijving aan de Doukkala is niet met een bron bevestigd. De
+      combinatie kikkererwten en snijbiet is landelijk gangbaar.
+sources: [model-knowledge]
+images:
+  hero: {id: R037-hero, status: outstanding}
+  steps: []

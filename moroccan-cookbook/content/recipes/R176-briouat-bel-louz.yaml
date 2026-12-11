@@ -1,0 +1,242 @@
+id: R176
+slug: briouat-bel-louz
+chapter: gebak
+title_nl: Briouat bel louz — amandeldriehoekjes in honing
+name_darija: briouat bel louz
+name_ar: بريوات باللوز
+region: Fez / Marrakech
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 50, cook: 30, rest: 30, rest_label: spijs laten rusten}
+intro: >-
+  Dit is de zoete tweelingbroer van de hartige briouat: hetzelfde warqa, dezelfde
+  driehoek, maar gevuld met amandelspijs en na het frituren onder in warme honing
+  gedompeld. Het bakje honing is waar de bereiding om draait. Honing die te heet
+  is maakt het deeg bruin en bitter, honing die te koud is blijft er dik op
+  liggen in plaats van in te trekken. Op Marokkaanse feesttafels staan zij
+  gestapeld, glanzend en bestrooid met sesam.
+equipment:
+  - item: brede koekenpan of frituurpan
+    safety: >-
+      Vul de pan maximaal tot de helft en laat hem nooit zonder toezicht;
+      heet vet is het grootste risico in dit kapittel.
+  - item: steelpan voor de honing
+  - item: schuimspaan
+  - item: rooster boven een bord
+ingredients:
+  - group: vulling
+    items:
+      - qty: "350"
+        unit: g
+        item: amandelpoeder
+        substitute: geblancheerde amandelen, zelf gemalen en daarna gezeefd
+      - qty: "120"
+        unit: g
+        item: poedersuiker
+      - qty: "50"
+        unit: g
+        item: ongezouten boter
+        note: zacht
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: alleen het geel
+      - qty: "1"
+        unit: tl
+        item: mastiek (gum arabic)
+        note: fijngestampt met suiker
+        optional: true
+  - group: deeg
+    items:
+      - qty: "12"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, twee vellen op elkaar; dat is dikker en knapperiger
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+        note: met water tot lijm geroerd
+      - qty: "2"
+        unit: el
+        item: water
+  - group: siroop
+    items:
+      - qty: "400"
+        unit: g
+        item: honing
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "600"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+steps:
+  - do: >-
+      Kneed het amandelpoeder met de poedersuiker, de kaneel, de boter, de
+      dooier en het oranjebloesemwater tot een stevige spijs.
+    uses: [amandelpoeder, poedersuiker, kaneel, ongezouten boter, eieren, oranjebloesemwater, mastiek (gum arabic)]
+    time: 12 minuten
+    sense: >-
+      De spijs is samenhangend en licht vettig en laat zich tot een rol draaien
+      die niet breekt.
+    done_when: De spijs plakt aan zichzelf en niet aan uw handen.
+  - do: >-
+      Laat de spijs een half uur rusten en rol daarna staafjes van een vinger
+      dik.
+    time: 32 minuten
+    sense: De staafjes houden hun vorm en voelen koel en stevig aan.
+    done_when: Er liggen ongeveer vierentwintig staafjes klaar.
+  - do: >-
+      Roer de bloem met het water tot een dunne lijm om de driehoekjes te
+      sluiten.
+    uses: [tarwebloem, water]
+    time: 3 minuten
+    sense: De lijm is glad en loopt traag van de lepel.
+    done_when: Er zitten geen klontjes in de lijm.
+  - do: >-
+      Snijd elk warqa-vel in banen van zes centimeter breed en houd ze onder
+      een doek.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    sense: >-
+      De banen zijn soepel en buigen zonder te scheuren; onbedekt worden zij
+      binnen enkele minuten bros.
+    done_when: Alle banen zijn gesneden en afgedekt.
+    mistake: >-
+      Onbedekt warqa droogt uit en scheurt tijdens het vouwen.
+  - do: >-
+      Leg een staafje spijs op het uiteinde van een baan en vouw hem in
+      driehoeken op tot het eind.
+    time: 15 minuten
+    sense: >-
+      De driehoek wordt strak en vlak; de spijs zit volledig ingesloten.
+    done_when: Elke driehoek is dicht en de vulling is nergens te zien.
+  - do: >-
+      Strijk de laatste punt in met de lijm en druk hem vast.
+    time: 5 minuten
+    sense: De punt plakt direct en komt bij een lichte trek niet los.
+    done_when: Alle driehoekjes zijn gesloten.
+    mistake: >-
+      Een open hoek laat de spijs in de olie lopen en doet het vet schuimen.
+  - do: >-
+      Verhit de olie tot 170 °C en frituur de driehoekjes in porties tot zij
+      goudbruin zijn.
+    uses: [frituurolie]
+    time: 12 minuten
+    heat: olie 170 °C
+    sense: >-
+      Zij komen na een halve minuut bovendrijven, borrelen rustig en worden
+      gelijkmatig goudbruin; het borrelen neemt af als zij gaar zijn.
+    done_when: De driehoekjes zijn goudbruin en het borrelen is bijna gestopt.
+    safety: >-
+      Laat de gevulde driehoekjes voorzichtig in de olie zakken en gooi ze niet;
+      spatten van heet vet veroorzaken ernstige brandwonden.
+  - do: >-
+      Warm de honing met het oranjebloesemwater tot hij net vloeibaar is, niet
+      heter.
+    uses: [honing, oranjebloesemwater]
+    time: 5 minuten
+    heat: zacht, 60 tot 70 °C
+    sense: >-
+      De honing wordt dun en helder en begint aan de rand te glanzen; hij mag
+      niet schuimen of ruiken naar karamel.
+    done_when: De honing loopt dun van de lepel zonder te schuimen.
+    mistake: >-
+      Kokende honing wordt bitter en maakt het deeg donker in plaats van
+      glanzend.
+  - do: >-
+      Dompel de hete driehoekjes twee minuten in de warme honing en laat ze
+      uitlekken op een rooster.
+    time: 10 minuten
+    sense: >-
+      U hoort het deeg sissen als het de honing raakt; dat sissen betekent dat
+      de honing naar binnen trekt.
+    done_when: De driehoekjes zijn overal glanzend en zwaar van honing.
+  - do: >-
+      Bestrooi ze nog kleverig met de geroosterde sesam en laat ze afkoelen.
+    uses: [sesamzaad]
+    time: 20 minuten
+    sense: >-
+      De sesam blijft hangen in de nog warme honing; koud is het deeg knapperig
+      onder een dunne glanslaag.
+    done_when: De briouat zijn koud en de honing is niet meer vloeibaar.
+chefs_secrets:
+  - >-
+    Honing op zestig tot zeventig graden, nooit kokend. Op dat punt trekt hij in
+    en blijft het deeg knapperig.
+  - >-
+    Dompel heet gebakken briouat in warme honing. Twee koude of twee hete
+    onderdelen werken niet; het verschil in temperatuur trekt de honing naar
+    binnen.
+  - >-
+    Houd gesneden warqa altijd onder een vochtige doek; droog warqa is niet meer
+    te vouwen.
+  - >-
+    Vouw strak en plat. Lucht in de driehoek zet in de olie uit en breekt het
+    vel open.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de oven op 180 °C gebakken en daarna gedompeld; minder vet maar ook
+      minder bladerig.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in de spijs en gedroogde rozenknoppen over de honing.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met de helft walnoot in plaats van amandel, zoals in het noorden
+      voorkomt.
+serving: >-
+  Koud of lauw bij muntthee, op een platte schaal naast kaab el ghazal. Twee per
+  persoon is genoeg; zij zijn zwaar van honing.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten doos bij kamertemperatuur acht dagen, in één
+    laag met papier ertussen.
+  freezer: >-
+    Ongefrituurd twee maanden bij -18 °C; frituur ze bevroren en dompel daarna.
+  reheat: >-
+    Vijf minuten op 160 °C maakt zacht geworden briouat weer knapperig.
+  safety: >-
+    De spijs bevat rauwe dooier en wordt in de olie doorgebakken; frituur op
+    170 °C tot het borrelen stopt.
+allergens: [gluten, noten, ei, melk, sesam]
+cross_refs: [R177, R171, R179]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De honingtemperatuur van zestig tot zeventig graden is beredeneerd uit het
+      gedrag van honing en niet aan een gemeten bron ontleend. Laat een
+      patissier het venster vaststellen waarin de honing intrekt zonder bitter
+      te worden.
+    - >-
+      Mastiek is in dit recept optioneel omdat de hoeveelheid die Marokkaanse
+      bakkers gebruiken sterk uiteenloopt. Een Marokkaanse patissier moet
+      bevestigen of een theelepel op deze hoeveelheid spijs juist is.
+sources: [model-knowledge]
+images:
+  hero: {id: R176-hero, status: outstanding}
+  steps:
+    - {id: R176-step-vouwen, status: outstanding, caption: "De baan warqa in driehoeken opgevouwen om het staafje spijs"}
+    - {id: R176-step-frituren, status: outstanding, caption: "De driehoekjes goudbruin in de olie, het borrelen bijna gestopt"}
+    - {id: R176-step-honing, status: outstanding, caption: "De hete briouat gedompeld in de warme, dunne honing"}

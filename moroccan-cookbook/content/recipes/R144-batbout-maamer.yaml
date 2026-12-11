@@ -1,0 +1,248 @@
+id: R144
+slug: batbout-maamer
+chapter: streetfood
+title_nl: Batbout m3ammer — gevuld pannenbrood
+name_darija: batbout m3ammer
+name_ar: بطبوط معمر
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 30, rest: 95, rest_label: deeg laten rijzen en narijzen}
+intro: >-
+  Batbout is het brood dat in de pan wordt gebakken in plaats van in de oven,
+  en dat daarbij vanzelf hol wordt. Die holte maakt het bruikbaar als zak, en
+  in de gevulde versie wordt de vulling al voor het bakken ingesloten: deeg om
+  gekruid gehakt met ui en tomaat, dicht geknepen en op een droge plaat gebakken
+  tot beide kanten gevlekt zijn. Het is marktvoedsel dat warm uit de hand wordt
+  gegeten.
+equipment:
+  - item: zware koekenpan
+    alt: een gietijzeren bakplaat of een tajineschotel zonder deksel
+  - item: deegschraper
+  - item: schone theedoek
+  - item: vleesthermometer
+    alt: het vlees moet door en door grijsbruin zijn, zonder roze kern
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+      - qty: "150"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "320"
+        unit: ml
+        item: water
+        note: lauw, 35 °C
+      - qty: "2"
+        unit: el
+        item: zonnebloemolie
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: rundergehakt
+        substitute: 400 g fijngesneden champignons voor een vegetarische vulling
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: zonder zaad, in blokjes
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+steps:
+  - do: >-
+      Meng de bloem, de griesmeel, de gist, het zout en de suiker en kneed er
+      het lauwe water en de olie door.
+    uses: [tarwebloem, fijne griesmeel (smida), gedroogde gist, zout, kristalsuiker, water, zonnebloemolie]
+    time: 12 minuten
+    sense: >-
+      Het deeg is zacht en licht plakkend en laat na tien minuten kneden de kom
+      los in één bal.
+    done_when: Het deeg is glad, elastisch en plakt niet meer aan uw handen.
+    mistake: >-
+      Water boven 40 °C doodt de gist; lauw betekent handwarm, niet heet.
+  - do: >-
+      Dek de kom af met de theedoek en laat het deeg op een warme plek rijzen.
+    time: 60 minuten
+    sense: >-
+      Het deeg verdubbelt, is luchtig en vol gaatjes en zakt in zodra u erop
+      drukt.
+    done_when: Het deeg is verdubbeld in volume.
+  - do: >-
+      Bak de ui en de knoflook in de olijfolie tot zij zacht zijn.
+    uses: [uien, knoflook, olijfolie]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Voeg het gehakt met de specerijen en het zout toe en bak het rul.
+    uses: [rundergehakt, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), zwarte peper, zout]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het gehakt kleurt van roze naar grijsbruin, valt in korrels uiteen en de
+      specerijen kleuren het vet rood.
+    done_when: >-
+      Het gehakt is door en door grijsbruin en de kern is 71 °C.
+  - do: >-
+      Roer de tomaat en de peterselie erdoor en laat het vocht volledig
+      verdampen.
+    uses: [tomaten, verse peterselie]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De blokjes vallen uiteen en het vocht verdwijnt; de vulling laat de bodem
+      van de pan droog achter.
+    done_when: Er staat geen vrij vocht meer in de pan.
+    mistake: >-
+      Een vochtige vulling weekt het deeg van binnenuit en het brood scheurt in
+      de pan.
+  - do: >-
+      Laat de vulling tot kamertemperatuur afkoelen.
+    time: 20 minuten
+    sense: De vulling is lauw en plakt licht aan elkaar.
+    done_when: De vulling is niet warmer dan uw hand.
+  - do: >-
+      Verdeel het deeg in acht bollen, druk ze plat tot schijven van tien
+      centimeter en leg op elke schijf een eetlepel vulling.
+    time: 12 minuten
+    sense: >-
+      Het deeg is zacht en rekt zonder te scheuren; de rand blijft dikker dan
+      het midden.
+    done_when: Acht schijven liggen gevuld op een bebloemde plaat.
+  - do: >-
+      Trek de rand over de vulling, knijp hem dicht en druk het pakketje
+      voorzichtig plat.
+    time: 10 minuten
+    sense: >-
+      De naad sluit volledig en er komt geen vulling door; het pakketje is
+      ongeveer anderhalve centimeter dik.
+    done_when: Alle acht pakketjes zijn dicht en plat.
+  - do: >-
+      Laat ze onder de theedoek vijfendertig minuten narijzen.
+    time: 35 minuten
+    sense: De pakketjes worden duidelijk boller en voelen luchtig aan.
+    done_when: De pakketjes zijn zichtbaar gerezen.
+  - do: >-
+      Bak ze op een droge, matig hete pan aan beide kanten.
+    time: 16 minuten
+    heat: middellaag vuur
+    sense: >-
+      Het deeg bolt op en krijgt bruine vlekken; de naadkant wordt het eerst
+      droog en stevig.
+    done_when: Beide kanten zijn gevlekt bruin en het brood klinkt hol.
+    mistake: >-
+      Een te hete pan verbrandt de buitenkant terwijl het deeg bij de naad nog
+      deegachtig is.
+  - do: >-
+      Laat ze vijf minuten onder de theedoek staan en dien ze warm op.
+    time: 5 minuten
+    sense: De korst wordt zacht onder de doek en de stoom blijft binnen.
+    done_when: De broden zijn warm en zacht van korst.
+chefs_secrets:
+  - >-
+    De vulling moet koud en droog zijn. Dat zijn de twee voorwaarden waarop
+    gevuld brood lukt of mislukt.
+  - >-
+    Griesmeel naast bloem geeft batbout zijn structuur; met alleen bloem is het
+    een gewoon pannenbrood.
+  - >-
+    Bak droog, zonder olie in de pan. Batbout is geen msemen en hoort niet te
+    bakken in vet.
+  - >-
+    Knijp de naad dicht en leg het pakketje met de naad naar beneden in de pan;
+    het gewicht houdt hem dicht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een vulling van gebakken ui, tomaat en gekookt ei in plaats van
+      gehakt, zoals bij marktkramen gebeurt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Met champignons, ui en peterselie; bak die extra droog, want zij laten
+      veel vocht los.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een oven van 230 °C, tien minuten op een voorverwarmde plaat; de korst
+      wordt dan droger en minder zacht.
+serving: >-
+  Warm uit de hand, in twee gesneden, met harissa of een schaal olijven ernaast.
+  Als lunch of als warme hap op de markt.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C in een gesloten bak; de korst wordt daarna stug.
+  freezer: >-
+    Twee maanden bij -18 °C, gebakken en afgekoeld; ontdooien in de koelkast.
+  reheat: >-
+    Afgedekt in een oven van 180 °C tot 75 °C in de kern, of in een droge pan
+    onder een deksel.
+  safety: >-
+    Het gehakt moet 71 °C bereiken voordat het in het deeg gaat; koel de
+    vulling binnen twee uur en bak het brood dezelfde dag.
+allergens: [gluten]
+cross_refs: [R016, R021, R140]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Batbout wordt in heel Marokko gebakken, maar of de gevulde variant een
+      vast gerecht is of per kraam wordt bedacht, hebben wij niet kunnen
+      vaststellen. Laat een Marokkaanse bakker nagaan of batbout m3ammer als
+      benaming gangbaar is en welke vulling daarbij hoort.
+    - >-
+      De hydratatie van het deeg (320 ml op 450 g droge stof) is beredeneerd en
+      niet in een keuken getest; batbout is gevoelig voor te slap deeg en dit
+      moet een testbakker vaststellen.
+sources: [model-knowledge]
+images:
+  hero: {id: R144-hero, status: outstanding}
+  steps:
+    - {id: R144-step-vullen, status: outstanding, caption: De eetlepel vulling op de platgedrukte deegschijf}
+    - {id: R144-step-sluiten, status: outstanding, caption: De rand die over de vulling wordt getrokken en dichtgeknepen}
+    - {id: R144-step-bakken, status: outstanding, caption: De gevlekte bruine korst op de droge pan}

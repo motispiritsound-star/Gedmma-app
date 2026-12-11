@@ -1,0 +1,280 @@
+id: R154
+slug: medfouna
+chapter: feest
+title_nl: Medfouna — gevuld brood uit Rissani
+name_darija: medfouna
+name_ar: مدفونة
+region: Rissani / Tafilalet
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 60, cook: 45, rest: 110, rest_label: deeg laten rijzen en narijzen}
+intro: >-
+  In Rissani, aan de rand van de woestijn, wordt medfouna gebakken: een plat
+  rond brood met gekruid vlees, ui, amandelen en veel peterselie erin
+  verborgen. De naam betekent begraven, en in de oorspronkelijke bereiding is
+  dat letterlijk, want het brood werd in hete as en zand gegaard. Het wordt
+  heet in punten gesneden en in het midden van de tafel gezet; wie het kent
+  wacht tot de stoom eruit is.
+equipment:
+  - item: bakplaat
+    alt: een pizzasteen of een omgekeerde gietijzeren pan
+  - item: deegroller
+    alt: de handen en een bebloemde werkplek
+  - item: schone theedoek
+  - item: vleesthermometer
+    alt: het vlees moet door en door grijsbruin zijn, zonder roze kern
+ingredients:
+  - group: deeg
+    items:
+      - qty: "450"
+        unit: g
+        item: tarwebloem
+      - qty: "100"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "340"
+        unit: ml
+        item: water
+        note: lauw, 35 °C
+      - qty: "3"
+        unit: el
+        item: olijfolie
+  - group: vulling
+    items:
+      - qty: "450"
+        unit: g
+        item: lamsgehakt
+        substitute: rundergehakt; voeg dan 1 el olijfolie extra toe
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "8"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+        note: grof gehakt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: stuk
+        item: eieren
+        note: hardgekookt, in stukken
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+        note: om in te strijken
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+steps:
+  - do: >-
+      Kneed de bloem, de griesmeel, de gist, het zout en de suiker met het
+      lauwe water en de olijfolie tot een soepel deeg.
+    uses: [tarwebloem, fijne griesmeel (smida), gedroogde gist, zout, kristalsuiker, water, olijfolie]
+    time: 15 minuten
+    sense: >-
+      Het deeg is zacht, elastisch en laat na tien minuten kneden de kom los in
+      één bal.
+    done_when: Het deeg is glad en veert terug onder uw vinger.
+    mistake: >-
+      Water boven 40 °C doodt de gist; lauw betekent handwarm.
+  - do: >-
+      Dek de kom af en laat het deeg op een warme plek rijzen.
+    time: 75 minuten
+    sense: Het deeg verdubbelt en is vol gaatjes; het zakt in als u erop drukt.
+    done_when: Het deeg is verdubbeld in volume.
+  - do: >-
+      Bak de ui en de knoflook in de olijfolie tot zij zacht zijn.
+    uses: [uien, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui zakt in tot een derde en wordt glazig en zoet van geur.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Voeg het gehakt met de specerijen en het zout toe en bak het rul.
+    uses: [lamsgehakt, gemalen komijn, zoete paprikapoeder, gemalen kaneel, paprikapoeder (scherp), zwarte peper, zout]
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het gehakt gaat van roze naar grijsbruin en valt in korrels uiteen; het
+      vet kleurt rood van de specerijen.
+    done_when: >-
+      Het gehakt is door en door grijsbruin en de kern is 71 °C.
+  - do: >-
+      Roer de peterselie, de koriander en de amandelen erdoor en laat het vocht
+      volledig verdampen.
+    uses: [verse peterselie, verse koriander, geblancheerde amandelen]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De kruiden slinken tot een fractie en de bodem van de pan blijft droog
+      als u er een pad door trekt.
+    done_when: Er staat geen vrij vocht meer in de pan.
+    mistake: >-
+      Een vochtige vulling weekt het brood van binnenuit en de bodem wordt
+      nooit gaar.
+  - do: >-
+      Laat de vulling afkoelen en schep de hardgekookte eieren erdoor.
+    uses: [eieren]
+    time: 20 minuten
+    sense: De vulling is lauw en de eieren blijven in herkenbare stukken zichtbaar.
+    done_when: De vulling is niet warmer dan uw hand.
+  - do: >-
+      Verdeel het deeg in twee gelijke delen en rol ze uit tot schijven van
+      ongeveer dertig centimeter.
+    time: 12 minuten
+    sense: >-
+      Het deeg rekt gemakkelijk en veert licht terug; de schijven zijn een
+      halve centimeter dik.
+    done_when: Twee gelijke schijven liggen op de bebloemde werkplek.
+  - do: >-
+      Verdeel de vulling over één schijf, laat een rand van drie centimeter
+      vrij en leg de tweede schijf erop.
+    time: 8 minuten
+    sense: >-
+      De vulling ligt in een gelijkmatige laag van anderhalve centimeter en de
+      vrije rand is schoon.
+    done_when: De vulling ligt vlak tussen de twee schijven.
+  - do: >-
+      Druk de randen rondom goed aan, rol ze naar binnen om en prik de
+      bovenkant op vijf plaatsen in.
+    time: 10 minuten
+    sense: >-
+      De naad is dik en gesloten; uit de prikgaatjes komt geen vulling, alleen
+      lucht.
+    done_when: Het brood is rondom dicht en heeft vijf gaatjes.
+    mistake: >-
+      Zonder gaatjes blaast de stoom het brood open en scheurt de naad.
+  - do: >-
+      Dek het brood af en laat het vijfendertig minuten narijzen; verwarm
+      intussen de oven voor op 220 °C.
+    time: 35 minuten
+    heat: oven 220 °C
+    sense: Het brood wordt boller en de randen voelen luchtig aan.
+    done_when: Het brood is zichtbaar gerezen en de oven is heet.
+  - do: >-
+      Bak het brood op de hete plaat tot het goudbruin is.
+    time: 30-35 minuten
+    heat: oven 220 °C
+    sense: >-
+      Het brood kleurt goudbruin, de bovenkant barst licht bij de gaatjes en
+      het klinkt hol als u op de onderkant tikt.
+    done_when: Het brood is goudbruin en klinkt hol.
+  - do: >-
+      Strijk het heet in met olijfolie, strooi het sesamzaad erover en laat het
+      vijf minuten onder de theedoek staan.
+    uses: [olijfolie, sesamzaad]
+    time: 6 minuten
+    sense: >-
+      De korst wordt glanzend en iets zachter onder de doek en het sesamzaad
+      blijft kleven.
+    done_when: De korst glanst en het brood is nog heet.
+chefs_secrets:
+  - >-
+    Acht eetlepels peterselie is geen vergissing. Het groen slinkt tot een
+    fractie en vormt de smaak van de vulling.
+  - >-
+    De vulling moet koud en droog zijn. Dat zijn dezelfde twee voorwaarden als
+    bij elk gevuld brood, en hier wegen zij het zwaarst.
+  - >-
+    Prik de bovenkant in. De stoom moet eruit kunnen, anders scheurt het brood
+    langs de naad open.
+  - >-
+    Snijd niet direct aan; vijf minuten onder een doek laat de stoom ontsnappen
+    zonder dat de vulling uitloopt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Rissani in hete as gebakken in plaats van in een oven, waardoor de
+      korst rokerig en ongelijk van kleur wordt.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Met een vulling van ui, peterselie, amandelen en gekookt ei zonder vlees;
+      bak die extra droog.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een koekenpan met deksel op laag vuur, twintig minuten per kant; de
+      korst blijft dan bleker.
+serving: >-
+  Heet, in punten gesneden, in het midden van de tafel. Met een schaal olijven
+  en muntthee erbij, zonder verdere bijgerechten.
+storage:
+  fridge: Drie dagen bij 4 °C in een gesloten bak.
+  freezer: >-
+    Twee maanden bij -18 °C, gebakken en afgekoeld, in punten gesneden.
+  reheat: >-
+    Afgedekt in een oven van 180 °C tot 75 °C in de kern; de korst wordt dan
+    weer knapperig.
+  safety: >-
+    Het gehakt moet 71 °C bereiken voordat het in het deeg gaat; koel de
+    vulling binnen twee uur en bak het brood dezelfde dag.
+allergens: [gluten, ei, noten, sesam]
+cross_refs: [R144, R013, R145]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De vulling van medfouna verschilt sterk per familie: met of zonder ei,
+      met of zonder amandelen, met gehakt of met in stukjes gesneden vlees.
+      Deze samenstelling is aannemelijk maar niet als de standaard vastgesteld.
+      Laat een kok uit het Tafilalet de gangbare vulling nagaan.
+    - >-
+      De hydratatie van het deeg (340 ml op 550 g droge stof) is beredeneerd en
+      niet getest; dit brood wordt met een vaster deeg gebakken dan khobz en de
+      juiste verhouding vraagt een testbakker.
+sources: [model-knowledge]
+images:
+  hero: {id: R154-hero, status: outstanding}
+  steps:
+    - {id: R154-step-vullen, status: outstanding, caption: De vulling op de onderste deegschijf met de vrije rand}
+    - {id: R154-step-sluiten, status: outstanding, caption: De naad die naar binnen wordt omgerold}

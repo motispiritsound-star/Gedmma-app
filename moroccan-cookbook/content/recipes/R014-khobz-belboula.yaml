@@ -1,0 +1,150 @@
+id: R014
+slug: khobz-belboula
+chapter: brood
+title_nl: Khobz belboula — gerstebrood
+name_darija: khobz belboula
+name_ar: خبز بلبولة
+region: Hoge Atlas
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 30, rest: 100, rest_label: rijzen}
+intro: >-
+  Gerst groeit waar tarwe het moeilijk heeft, en in de Atlas is gerstebrood
+  daarom eeuwenlang het dagelijkse brood geweest. Het is donkerder, dichter en
+  nootachtiger dan khobz van tarwe, en het houdt langer vol. Omdat gerst weinig
+  gluten bevat, gaat er altijd wat tarwebloem door het deeg; zonder die bloem
+  blijft het brood plat. Gerstebrood vraagt een langere rijs en een iets lagere
+  oven, en wordt gegeten met olijfolie, honing of een stevige stoof.
+equipment:
+  - item: grote kom
+  - item: bakplaat
+    alt: een gietijzeren pan met deksel
+  - item: oven
+  - item: vork
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: gerstemeel
+        where: Bij Marokkaanse winkels als belboula of dqiq chaer; ook bij natuurwinkels.
+      - qty: "200"
+        unit: g
+        item: tarwebloem
+        note: onmisbaar voor de structuur
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: honing
+      - qty: "350"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: fijne griesmeel (smida)
+        note: om te bestuiven
+steps:
+  - do: >-
+      Los de gist en de honing op in het lauwe water en laat het mengsel staan
+      tot het schuimt.
+    uses: [gedroogde gist, honing, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Er komt een beige schuimkraag op het water.
+    done_when: Het oppervlak is volledig bedekt met schuim.
+  - do: >-
+      Meng het gerstemeel, de tarwebloem en het zout en giet het gistwater met de
+      olijfolie erbij.
+    uses: [gerstemeel, tarwebloem, zout, olijfolie]
+    time: 5 minuten
+    sense: Het deeg is grover en dorstiger dan tarwedeeg en voelt zanderig aan.
+    done_when: Al het meel is vochtig en er ligt niets droog meer in de kom.
+    mistake: >-
+      Gerstemeel neemt meer water op dan tarwebloem. Een te stijf deeg geeft een
+      brood als een steen.
+  - do: >-
+      Kneed het deeg met rustige, lange halen. Het wordt nooit zo elastisch als
+      tarwedeeg; dat hoort bij gerst.
+    time: 10 minuten
+    sense: Het deeg wordt samenhangend en glad maar blijft iets korrelig aanvoelen.
+    done_when: Het deeg laat de kom schoon achter en scheurt niet meer bij het vouwen.
+  - do: Dek de kom af en laat het deeg op een warme plek rijzen.
+    time: 60 minuten
+    heat: 25-30 °C
+    sense: Het deeg wordt hoger maar verdubbelt niet zoals tarwedeeg.
+    done_when: Het deeg is ongeveer de helft gegroeid en voelt luchtig aan.
+    mistake: >-
+      Wachten tot verdubbeling laat het deeg inzakken; gerst heeft die kracht
+      niet.
+  - do: >-
+      Verdeel het deeg in twee stukken, bol ze op en druk ze plat tot schijven
+      van zestien centimeter en ruim twee centimeter dik. Leg ze op een met
+      griesmeel bestoven plaat.
+    uses: [fijne griesmeel (smida)]
+    time: 8 minuten
+    sense: Het deeg geeft mee zonder terug te veren.
+    done_when: De schijven liggen rond en gelijk dik op de plaat.
+  - do: Dek af en laat de schijven nog een keer rijzen.
+    time: 40 minuten
+    heat: 25-30 °C
+    sense: De randen worden boller en het oppervlak wordt mat.
+    done_when: Een kuiltje van uw vinger loopt half terug.
+  - do: >-
+      Prik de broden met een vork door en bak ze in de voorverwarmde oven.
+    time: 25-30 minuten
+    heat: 210 °C
+    sense: >-
+      De korst wordt donker goudbruin, bijna kastanjekleurig, en het brood ruikt
+      naar geroosterd graan.
+    done_when: Het brood klinkt hol bij kloppen op de onderkant.
+    mistake: Te hoge oven verbrandt de buitenkant terwijl het midden klef blijft.
+  - do: Laat de broden op een rooster volledig afkoelen voordat u ze snijdt.
+    time: 25 minuten
+    heat: kamertemperatuur
+    sense: Het brood voelt zwaar aan voor zijn formaat.
+    done_when: Het brood is op kamertemperatuur.
+chefs_secrets:
+  - >-
+    Gerstemeel wordt snel ranzig door zijn vetgehalte. Koop kleine zakken en
+    bewaar het meel koel en donker.
+  - >-
+    De verhouding van drie delen gerst op twee delen tarwe is het punt waar het
+    brood nog gerstig smaakt maar wel rijst. Meer gerst betekent platter brood.
+  - >-
+    Bak het brood iets langer dan u bij tarwe zou doen. Gerstebrood met een
+    bleke korst smaakt vlak en meelachtig.
+variations:
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In een gietijzeren pan met deksel op laag vuur bakt u het brood in ongeveer
+      vijftien minuten per kant, zoals boven een houtvuur.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige dorpen gaat er een handvol nigellazaad of anijszaad door het
+      deeg, wat de nootachtige toon versterkt.
+serving: >-
+  Bij een stevige tagine of harira, of simpelweg met olijfolie en zout. Ook goed
+  bij verse jben en honing bij het ontbijt.
+storage:
+  fridge: Niet aanraden; het brood droogt uit en wordt hard.
+  freezer: Drie maanden bij -18 °C, gesneden en in een zak.
+  reheat: Besprenkel met water en vijf minuten in een oven van 180 °C.
+allergens: [gluten]
+cross_refs: [R013, R010, R022]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R014-hero, status: outstanding}
+  steps: []

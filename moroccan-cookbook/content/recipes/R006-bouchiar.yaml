@@ -1,0 +1,150 @@
+id: R006
+slug: bouchiar
+chapter: ontbijt
+title_nl: Bouchiar — dunne pannenkoek met honing en boter
+name_darija: bouchiar
+name_ar: null
+region: Oujda en het oosten
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 15, cook: 25, rest: 30, rest_label: rijzen}
+intro: >-
+  Bouchiar is een zeer dunne, poreuze pannenkoek die aan één kant gebakken wordt
+  en daarna in gesmolten boter en honing wordt gedoopt. Hij is groter en dunner
+  dan baghrir en heeft minder uitgesproken gaatjes. Het gerecht wordt vooral in
+  het oosten van Marokko gemaakt en bij ons naam en herkomst is voorzichtigheid
+  op zijn plaats: de benaming wisselt per streek en soms per familie. Wat
+  onveranderlijk is, is het beslag: zo dun dat u door de pannenkoek heen kijkt.
+equipment:
+  - item: grote koekenpan of plaat, 26 cm
+    alt: een crêpepan
+  - item: blender of garde
+  - item: brede spatel
+ingredients:
+  - group: deeg
+    items:
+      - qty: "250"
+        unit: g
+        item: tarwebloem
+      - qty: "50"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "5"
+        unit: g
+        item: gedroogde gist
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "750"
+        unit: ml
+        item: water
+        note: lauw
+  - group: siroop
+    items:
+      - qty: "80"
+        unit: g
+        item: boter
+      - qty: "120"
+        unit: g
+        item: honing
+steps:
+  - do: >-
+      Klop de bloem, griesmeel, gist, zout en suiker met het lauwe water tot een
+      zeer dun beslag, dunner dan dat voor gewone pannenkoeken.
+    uses: [tarwebloem, fijne griesmeel (smida), gedroogde gist, zout, kristalsuiker, water]
+    time: 5 minuten
+    sense: Het beslag loopt van de lepel als room en laat geen laagje achter.
+    done_when: Er zitten geen klontjes meer in en het beslag is volkomen glad.
+  - do: Laat het beslag afgedekt op een warme plek staan.
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: Er komt fijn schuim op het oppervlak en het beslag ruikt licht naar gist.
+    done_when: Het oppervlak is over de hele breedte bedekt met kleine belletjes.
+  - do: Verhit de droge pan en test met een paar druppels beslag.
+    time: 3 minuten
+    heat: middelhoog vuur
+    sense: De druppels zetten meteen vast zonder bruin te worden.
+    done_when: Een druppel is binnen vier seconden dof.
+  - do: >-
+      Giet een pollepel beslag in de pan en kantel de pan direct rond zodat het
+      beslag zich zo dun mogelijk uitspreidt.
+    time: 15 seconden
+    heat: middelhoog vuur
+    sense: Het beslag loopt tot bijna aan de rand en is zo dun dat u de pan erdoor ziet.
+    done_when: De hele bodem is bedekt met een vlies zonder gaten.
+    mistake: >-
+      Te veel beslag maakt een dikke, taaie koek. Begin met minder dan u denkt
+      nodig te hebben.
+  - do: Bak de pannenkoek aan één kant, zonder keren.
+    time: 1,5-2 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Er openen zich kleine belletjes over het hele oppervlak en de kleur gaat van
+      wit naar bleekgeel.
+    done_when: De bovenkant is droog en de rand komt los van de pan.
+    mistake: Keren maakt bouchiar hard; hij hoort aan één kant zacht te blijven.
+  - do: >-
+      Smelt de boter met de honing tot een warme siroop in een wijde schaal.
+    uses: [boter, honing]
+    time: 4 minuten
+    heat: laag vuur
+    sense: De twee lopen in elkaar over tot een egale, dunne stroop.
+    done_when: De siroop is vloeibaar genoeg om een pannenkoek erdoor te halen.
+  - do: >-
+      Haal elke warme pannenkoek door de siroop, vouw hem in vieren en stapel de
+      pakketjes op een schaal.
+    time: 5 minuten
+    sense: De pannenkoek zuigt de siroop zichtbaar op en wordt donkerder en glanzend.
+    done_when: Alle pannenkoeken zijn gedompeld en de schaal is nog warm.
+chefs_secrets:
+  - >-
+    Houd het beslag tijdens het bakken losjes omgeroerd. Het zakt uit en de
+    laatste pannenkoeken worden anders dikker dan de eerste.
+  - >-
+    Dompel direct na het bakken, zolang de pannenkoek warm is. Koud neemt hij
+    nauwelijks siroop op.
+  - >-
+    Een droge pan is belangrijker dan een hete pan. Vet laat het beslag
+    samentrekken in plaats van uitlopen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige families wordt alleen smen gebruikt in plaats van boter, wat een
+      scherpere, zoutere smaak geeft.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met de helft volkorenmeel wordt de pannenkoek hartiger en steviger, maar
+      minder dun.
+serving: >-
+  Warm, met munthee, aan het begin van de ochtend of bij de thee in de
+  namiddag. Reken op twee per persoon.
+storage:
+  fridge: Twee dagen, zonder siroop, gescheiden door bakpapier.
+  freezer: Twee maanden bij -18 °C, ongedompeld.
+  reheat: Kort in een droge pan, daarna pas door de siroop halen.
+allergens: [gluten, melk]
+cross_refs: [R001, R019]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Arabische spelling van bouchiar is niet met zekerheid vast te stellen;
+      de naam komt in verschillende transcripties voor. Het veld is daarom leeg
+      gelaten in plaats van gevuld met een vermoeden.
+    - >-
+      De toeschrijving aan Oujda en het oosten is gebaseerd op algemene kennis en
+      niet op een geverifieerde regionale bron. Een Marokkaanse culinaire
+      consulent moet dit bevestigen of corrigeren.
+sources: [model-knowledge]
+images:
+  hero: {id: R006-hero, status: outstanding}
+  steps: []

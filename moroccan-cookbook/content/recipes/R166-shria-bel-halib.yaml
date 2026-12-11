@@ -1,0 +1,181 @@
+id: R166
+slug: shria-bel-halib
+chapter: ramadan
+title_nl: Sh'ria bel halib — vermicelli in zoete melk
+name_darija: sh'ria bel halib
+name_ar: شعرية بالحليب
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 35, rest: 0}
+intro: >-
+  Dit is het gerecht waarmee in veel huizen de ramadanavond eindigt, lang na de
+  harira: gestoomde vermicelli in warme, gezoete melk met oranjebloesemwater en
+  kaneel. Het wordt uit diepe kommen gegeten met een lepel en is bedoeld om
+  licht te zijn, en toch vult het. Het stomen is geen omweg maar de hele kunst,
+  want vermicelli die in melk wordt gekookt, wordt een klont.
+equipment:
+  - item: couscoussier
+    alt: een stoommandje in een pan met een deksel dat sluit
+  - item: steelpan
+  - item: diepe kommen
+  - item: vochtige theedoek
+    alt: een strook aluminiumfolie om de naad af te dichten
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "250"
+        unit: g
+        item: vermicelli (sh'ria)
+      - qty: "40"
+        unit: g
+        item: boter
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: l
+        item: volle melk
+      - qty: "70"
+        unit: g
+        item: kristalsuiker
+        substitute: 3 el honing; roer die pas van het vuur erdoor
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokjes
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+        optional: true
+steps:
+  - do: >-
+      Meng de vermicelli met de helft van de boter en het zout.
+    uses: [vermicelli (sh'ria), boter, zout]
+    time: 5 minuten
+    sense: >-
+      De draden glanzen licht van de boter en kleven niet aan elkaar.
+    done_when: Alle draden zijn met boter bedekt.
+  - do: >-
+      Breng water in het onderste deel van de couscoussier aan de kook en zet
+      de mand erop met de theedoek om de naad.
+    time: 10 minuten
+    heat: hoog vuur
+    sense: >-
+      Er slaat stoom door de mand omhoog en langs de naad ontsnapt niets.
+    done_when: De stoom komt door de bodem van de mand.
+  - do: >-
+      Stoom de vermicelli twintig minuten, haal hem eruit en roer hem los met
+      een vork.
+    time: 22 minuten
+    heat: hoog vuur
+    sense: >-
+      De draden worden soepel en doorschijnend en breken niet meer; zij vallen
+      los van elkaar als u erin prikt.
+    done_when: Een draad is zacht tot in de kern.
+    mistake: >-
+      Vermicelli in melk koken geeft een plakkende klont; stomen houdt de
+      draden los.
+  - do: >-
+      Verwarm de melk met de suiker en het kaneelstokje tot zij net dampt.
+    uses: [volle melk, kristalsuiker, kaneelstokjes]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      Aan de rand komen kleine belletjes en de melk ruikt naar kaneel; zij kookt
+      niet over.
+    done_when: De melk damp en de suiker is opgelost.
+    mistake: >-
+      Melk op hoog vuur kookt over en zet aan op de bodem; houd het vuur laag.
+  - do: >-
+      Haal het kaneelstokje eruit en roer het oranjebloesemwater en de rest van
+      de boter door de melk.
+    uses: [oranjebloesemwater]
+    time: 3 minuten
+    heat: laag vuur
+    sense: >-
+      De boter smelt in een laagje op de melk en de oranjebloesem komt boven de
+      kaneel uit.
+    done_when: De boter is opgenomen en de melk ruikt naar oranjebloesem.
+  - do: >-
+      Verdeel de vermicelli over de kommen en schep de warme melk erover.
+    time: 5 minuten
+    sense: >-
+      De draden nemen de melk op en zakken; er staat ongeveer een vinger melk
+      boven de vermicelli.
+    done_when: Elke kom bevat vermicelli met melk erover.
+  - do: >-
+      Strooi de amandelen, de kaneel en eventueel poedersuiker erover en dien
+      direct op.
+    uses: [geblancheerde amandelen, gemalen kaneel, poedersuiker]
+    time: 3 minuten
+    sense: >-
+      De kaneel tekent bruin af op het witte oppervlak en de amandelen blijven
+      boven liggen.
+    done_when: De kommen staan warm op tafel.
+chefs_secrets:
+  - >-
+    Stomen, niet koken. Dat is bij vermicelli in melk het enige verschil tussen
+    losse draden en een klont.
+  - >-
+    Schep de melk pas op het laatste moment over de vermicelli; eerder
+    samengevoegd zuigt zij alles op.
+  - >-
+    Een halve theelepel zout in de vermicelli, ook al is het gerecht zoet.
+    Zonder dat zout smaakt het vlak.
+  - >-
+    Dit gerecht wordt warm gegeten, niet heet; laat het twee minuten staan
+    voordat u het opdient.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gestoomde couscous in plaats van vermicelli, wat hetzelfde gerecht
+      geeft onder de naam seffa bel halib.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met honing in plaats van suiker, van het vuur toegevoegd zodat de smaak
+      blijft.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met halfvolle melk en zonder amandelen; de vermicelli en de kaneel
+      dragen het gerecht.
+serving: >-
+  Warm in diepe kommen, laat op de avond na de iftar, of als ontbijt vóór het
+  aanbreken van de dag.
+storage:
+  fridge: >-
+    Eén dag bij 4 °C, vermicelli en melk apart; samen bewaard zuigt de
+    vermicelli alles op.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: >-
+    De melk opnieuw tot 75 °C verwarmen en de vermicelli vijf minuten stomen.
+  safety: >-
+    Melk met vermicelli is een voedingsbodem voor bacteriën; koel restanten
+    binnen twee uur tot onder 4 °C en warm ze maar één keer op.
+allergens: [gluten, melk, noten]
+cross_refs: [R167, R116, R151]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R166-hero, status: outstanding}
+  steps: []

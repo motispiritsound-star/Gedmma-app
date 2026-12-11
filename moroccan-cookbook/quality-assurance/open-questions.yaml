@@ -1,0 +1,24 @@
+# Questions production could not answer. Each one is a thing the book either
+# flags to the reader or leaves out, never guesses at.
+questions:
+  - id: Q001
+    recipe: general
+    question: >-
+      37 of 200 dish names have no Arabic script in the index, because the
+      production model was not confident of the dialect spelling. A native
+      Darija/Arabic speaker should supply or confirm them. The field is null
+      rather than wrong.
+  - id: Q002
+    recipe: general
+    question: >-
+      28 of 200 recipes carry region_confidence "low": the dish is real and
+      widely cooked, but the production model could not place it in one region
+      with confidence, so the printed text says "wordt in heel Marokko bereid"
+      or names the region with a hedge. These are the attributions a Moroccan
+      culinary consultant should sharpen first. A further 73 are "medium".
+      Nothing is asserted as documented regional origin unless it is "high".
+  - id: Q003
+    recipe: general
+    question: >-
+      The eight designated reference cookbooks were not available in this
+      environment. The manuscript has not been read against any of them.

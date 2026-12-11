@@ -1,0 +1,199 @@
+id: R123
+slug: pompoentajine-met-dadels-en-kaneel
+chapter: vegetarisch
+title_nl: Pompoentajine met dadels en kaneel
+name_darija: tajine qar3a bel tmer
+name_ar: null
+region: de Souss
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 40, rest: 0}
+intro: >-
+  Een tajine die bijna een nagerecht is, en in het zuiden ook zo op tafel komt:
+  als zoet bijgerecht naast iets hartigs, of met brood als eenvoudige maaltijd.
+  Pompoen heeft weinig nodig om goed te zijn, maar wel een tegenwicht, en dat
+  is hier de gember die scherp onder het zoete door loopt. De dadels blijven
+  heel als ze pas aan het einde in de pan gaan; eerder toegevoegd lossen zij
+  volledig op.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: stevig koksmes
+    safety: >-
+      Pompoen is hard en rolt weg. Snijd eerst een vlak kantje zodat de vrucht
+      stabiel ligt.
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: pompoen
+        note: geschild, in grove blokken
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in dunne ringen
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: ongezouten boter
+      - qty: "200"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "200"
+        unit: g
+        item: gedroogde dadels
+        note: ontpit
+      - qty: "1"
+        unit: el
+        item: honing
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+        note: om te bestrooien
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kaneel, de peper en
+      het zout.
+    uses: [saffraandraadjes, gemalen gember, kaneel, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is goudbruin en ruikt scherp naar gember en kaneel.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Verhit de olijfolie met de boter en laat de uienringen zacht worden.
+    uses: [olijfolie, ongezouten boter, uien]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ringen worden glazig en beginnen zoet te ruiken.
+    done_when: De ui is doorschijnend en geslonken.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De pan wordt goudbruin en de kaneel komt sterk naar voren.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Leg de blokken pompoen erin, schep ze door de ui en giet het water erbij.
+    uses: [pompoen, water]
+    time: 5 minuten
+    heat: middelhoog vuur
+    sense: De blokken zijn goudbruin gekleurd en staan tot een derde in vocht.
+    done_when: Het water kookt en de blokken liggen in één laag.
+  - do: >-
+      Dek de pan af en laat de pompoen zachtjes garen.
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: >-
+      De blokken worden dieporanje, de randen worden rond en de saus wordt
+      dikker en zoeter.
+    done_when: Een mespunt gaat zonder weerstand door een blok.
+    mistake: >-
+      Roeren breekt de blokken; schud desnoods alleen de pan.
+  - do: >-
+      Leg de dadels erbij met de honing, dek af en laat ze net zacht worden.
+    uses: [gedroogde dadels, honing]
+    time: 8-10 minuten
+    heat: laag vuur
+    sense: De dadels zwellen op en worden glanzend, maar houden hun vorm.
+    done_when: De dadels zijn zacht en nog heel.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Laat de saus met het deksel eraf inkoken tot zij stroperig om de pompoen
+      staat.
+    time: 6-8 minuten
+    heat: middellaag vuur
+    sense: De saus is dieporanje en loopt dik van een lepel.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Schik de pompoen met de dadels in een schaal en strooi de amandelen, het
+      sesamzaad en de kaneel erover.
+    uses: [kaneel]
+    time: 5 minuten
+    sense: De oranje blokken liggen tussen donkere dadels met lichte amandelen erop.
+    done_when: De schaal staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Twee theelepels gember op een kilo pompoen. Dat is wat dit gerecht van een
+    nagerecht onderscheidt.
+  - >-
+    Grove blokken van vier centimeter. Kleiner en de pompoen verdwijnt volledig
+    in de saus.
+  - >-
+    Eén eetlepel honing is genoeg; pompoen en dadels brengen samen al meer dan
+    voldoende zoet mee.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een scheut arganolie in plaats van een deel van de olijfolie, zoals in
+      de Souss gebruikelijk.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met zoete aardappel in plaats van pompoen; vaster van structuur en nog
+      iets zoeter.
+  - kind: budget
+    traditional: true
+    text: >-
+      Zonder amandelen, met alleen geroosterde sesam; de rest van het gerecht
+      blijft onveranderd.
+serving: >-
+  Als zoet bijgerecht naast gegrild vlees of een hartige tajine, of met khobz
+  als lichte maaltijd. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C; de smaak wordt ronder van staan.
+  freezer: Twee maanden bij -18 °C; de pompoen wordt week maar blijft goed.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten, sesam, melk]
+cross_refs: [R084, R063, R117]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Pompoen met dadels als vleesloze tajine is aannemelijk in de zuidelijke
+      keuken, maar wij hebben geen bron voor een vaste naam of een afgebakende
+      streek; de Arabische naam is daarom weggelaten. Laat een kok uit de Souss
+      nagaan of dit gerecht daar onder een eigen naam bestaat.
+sources: [model-knowledge]
+images:
+  hero: {id: R123-hero, status: outstanding}
+  steps: []

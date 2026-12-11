@@ -1,0 +1,170 @@
+id: R049
+slug: badenjal-mcharmel
+chapter: salades
+title_nl: Badenjal mcharmel — gefrituurde aubergine in chermoula
+name_darija: badenjal mcharmel
+name_ar: باذنجال مشرمل
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 25, rest: 30, rest_label: marineren}
+intro: >-
+  Aubergineschijven worden goudbruin gefrituurd en daarna warm in chermoula
+  gelegd, waar ze de marinade opzuigen als een spons. Het verschil met zaalouk is
+  dat de schijven hun vorm houden: u eet ze met de vork of op brood, niet als
+  massa. Het zouten en uitlekken vooraf is hier geen optie maar noodzaak, anders
+  nemen de schijven dubbel zo veel olie op. Het gerecht wordt lauw of koud
+  gegeten en is de volgende dag beter.
+equipment:
+  - item: vergiet
+  - item: koekenpan met hoge rand
+    safety: Werk met een ruime pan en droge schijven; vochtige aubergine laat olie spetteren.
+  - item: rooster of schaal met keukenpapier
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: aubergine
+        note: in schijven van 1 cm
+      - qty: "1"
+        unit: el
+        item: zout
+        note: om vocht te trekken
+      - qty: "300"
+        unit: ml
+        item: frituurolie
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "4"
+        unit: el
+        item: citroensap
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Leg de aubergineschijven in een vergiet, strooi het zout erover en laat ze
+      uitlekken.
+    uses: [aubergine, zout]
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: Er vormen zich druppels op de schijven en er loopt bruin vocht weg.
+    done_when: De schijven zijn zichtbaar slapper en vochtig aan het oppervlak.
+    mistake: >-
+      Deze stap overslaan laat de schijven dubbel zo veel olie opnemen en bitter
+      blijven.
+  - do: >-
+      Dep de schijven met een doek volledig droog aan beide kanten.
+    time: 5 minuten
+    sense: De doek wordt nat en de schijven voelen droog aan.
+    done_when: Er glanst geen vocht meer op de schijven.
+  - do: >-
+      Verhit de olie en bak de schijven in porties goudbruin aan beide kanten.
+    uses: [frituurolie]
+    time: 3-4 minuten per kant
+    heat: 175 °C
+    sense: >-
+      De schijven sissen, worden goudbruin en krijgen een glanzend, zacht
+      vruchtvlees.
+    done_when: >-
+      De schijven zijn goudbruin en laten zich zonder weerstand doorprikken.
+    mistake: >-
+      Te veel schijven tegelijk laat de olie afkoelen; dan koken ze in de olie
+      in plaats van te bakken.
+  - do: >-
+      Laat de schijven uitlekken op een rooster, niet op elkaar gestapeld.
+    time: 5 minuten
+    sense: De olie druppelt eraf en de schijven blijven stevig.
+    done_when: Er druppelt geen olie meer van de schijven.
+  - do: >-
+      Plet de knoflook met het zout en meng hem met de koriander, de komijn, het
+      paprikapoeder, de chili, het citroensap en de olijfolie tot een chermoula.
+    uses: [knoflook, verse koriander, gemalen komijn, zoete paprikapoeder, gemalen chili, citroensap, olijfolie]
+    time: 6 minuten
+    sense: De chermoula is dik, diepgroen en scherp van geur.
+    done_when: De marinade is gebonden en het zout is opgelost.
+  - do: >-
+      Leg de nog warme schijven laag voor laag in een schaal met chermoula
+      ertussen.
+    time: 5 minuten
+    sense: De schijven nemen de marinade direct op en worden donkerder.
+    done_when: Alle lagen zijn bedekt met chermoula.
+  - do: >-
+      Laat het gerecht minstens een half uur marineren en maak het af met
+      olijfolie en peterselie.
+    uses: [verse peterselie]
+    time: 30 minuten
+    heat: kamertemperatuur of koelkast
+    sense: De chermoula trekt in en de schijven worden zacht en doortrokken.
+    done_when: De schijven zijn op smaak tot in het midden.
+chefs_secrets:
+  - >-
+    Marineer warm. Een koude schijf aubergine neemt bijna niets op; een warme
+    zuigt de chermoula naar binnen.
+  - >-
+    Gebruik een rooster in plaats van keukenpapier. Papier houdt de stoom vast en
+    maakt de schijven slap.
+  - >-
+    Dit gerecht is de volgende dag beter dan de eerste dag. Maak het vooruit.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met tomatensaus tussen de lagen in plaats van alleen chermoula krijgt u een
+      vollere versie die in het noorden gangbaar is.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In de oven op 220 °C met olijfolie bestreken worden de schijven in twintig
+      minuten goudbruin, met veel minder olie.
+serving: >-
+  Lauw of koud met brood als voorgerecht, of als bijgerecht bij gegrild vlees.
+  Onderdeel van een mezze naast zaalouk en taktouka.
+storage:
+  fridge: Vier dagen in een gesloten bak bij 4 °C.
+  freezer: Niet aanraden; de schijven worden na ontdooien waterig.
+  reheat: Niet nodig; dit gerecht wordt lauw of koud gegeten.
+  safety: >-
+    Laat de frituurolie volledig afkoelen voor u haar weggooit, en nooit door de
+    gootsteen.
+allergens: []
+cross_refs: [R038, R048, R052]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R049-hero, status: outstanding}
+  steps: []

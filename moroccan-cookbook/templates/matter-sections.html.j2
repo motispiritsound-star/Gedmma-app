@@ -1,0 +1,13 @@
+{#- Boodschappen en weekplanning: headed sections of running prose. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering, 'sheet--essay') }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{%- if d.intro %}
+<div class="blk prose" data-kind="intro"><p class="lead">{{ d.intro|para|md|refs }}</p></div>
+{%- endif %}
+{%- for s in d.sections %}
+<div class="blk prose" data-with-next="1" data-kind="sec-{{ loop.index }}-h"><h2>{{ s.heading }}</h2></div>
+<div class="blk prose" data-kind="sec-{{ loop.index }}"><p>{{ s.body|para|md|refs }}</p></div>
+{%- endfor %}
+{{ m.closing(d.closing) }}
+</section>

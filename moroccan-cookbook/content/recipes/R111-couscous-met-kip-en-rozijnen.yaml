@@ -1,0 +1,240 @@
+id: R111
+slug: couscous-met-kip-en-rozijnen
+chapter: couscous
+title_nl: Couscous met kip en rozijnen
+name_darija: couscous bel djaj wa zbib
+name_ar: كسكس بالدجاج والزبيب
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 90, rest: 0}
+intro: >-
+  Waar tfaya een halve middag vraagt, is dit de huiselijke versie van dezelfde
+  gedachte: rozijnen die in de bouillon zelf meekoken en daar zoet en kaneel
+  aan afgeven, zonder dat er apart een uienjam gemaakt wordt. Met kip in plaats
+  van lamsvlees is de bouillon in vijftig minuten klaar, en daardoor past dit
+  gerecht op een gewone dag. Het is zoeter dan de meeste couscous, maar minder
+  zwaar dan de feestelijke varianten.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "1,2"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+        substitute: kippenbouten, die sappiger blijven dan filet
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "40"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "1,6"
+        unit: l
+        item: water
+      - qty: "60"
+        unit: g
+        item: boter
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: garnering
+    items:
+      - qty: "200"
+        unit: g
+        item: rozijnen
+      - qty: "100"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+        note: om te bestrooien
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Verhit de olijfolie met de smen onderin de couscoussier, laat de geraspte
+      ui slinken en voeg de fijngewreven saffraan, de gember, de kurkuma, de
+      kaneel, de peper, het zout en het kaneelstokje toe.
+    uses: [olijfolie, smen, uien, saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, kaneelstokje]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui valt uiteen tot een papje en de pan ruikt sterk naar kaneel.
+    done_when: De ui is doorschijnend en de specerijen zijn opgenomen.
+  - do: >-
+      Leg de stukken kip erin, draai ze door de uienmassa en giet het water erbij.
+    uses: [hele kip, water]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: De kip is geel gekleurd en de bouillon komt aan de kook.
+    done_when: De bouillon kookt en het schuim is eraf geschept.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stort de couscous erin zonder aan te
+      drukken. Stoom met het deksel erop.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem opnieuw los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Voeg de rozijnen en de honing aan de bouillon toe en zet de zeef er weer op
+      voor de tweede stoomronde.
+    uses: [rozijnen, honing]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De rozijnen zwellen op tot het dubbele en de bouillon wordt donker en
+      zoet van geur.
+    done_when: De rozijnen zijn dik en zacht.
+    mistake: >-
+      Rozijnen die van het begin af meekoken vallen uiteen en maken de bouillon
+      stroperig.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Stort de couscous een derde keer in de schaal, besprenkel hem met honderd
+      milliliter warme bouillon, wrijf hem los en stoom hem af.
+    time: 18 minuten
+    heat: middelhoog vuur
+    sense: De korrels kleuren licht geel en zijn volledig gezwollen.
+    done_when: Een korrel is zacht tot in de kern, zonder harde kern.
+  - do: >-
+      Controleer of de kip gaar is en til haar met de rozijnen uit de bouillon.
+    time: 5 minuten
+    sense: >-
+      Het vlees laat bij het dijbeen los en het sap dat eruit loopt is helder,
+      niet roze.
+    done_when: >-
+      De kip is 75 °C in de kern en het sap bij het bot is helder.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door.
+    uses: [boter]
+    time: 6 minuten
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een berg met een kuil, leg de kip erin, schep de
+      rozijnen eroverheen en strooi de amandelen, het sesamzaad en de kaneel
+      erover.
+    uses: [kaneel]
+    time: 8 minuten
+    sense: De donkere rozijnen en lichte amandelen liggen over de gele berg.
+    done_when: De schaal is opgemaakt.
+  - do: >-
+      Zet de rest van de bouillon in een kan op tafel.
+    time: 2 minuten
+    sense: De bouillon is donker, zoet en licht stroperig.
+    done_when: De schaal staat op tafel met de bouillon ernaast.
+chefs_secrets:
+  - >-
+    De rozijnen koken hier in de bouillon mee en niet apart. Dat is precies wat
+    deze versie onderscheidt van couscous met tfaya.
+  - >-
+    Twee eetlepels honing en niet meer. De rozijnen brengen zelf veel zoet mee
+    en de bouillon moet drinkbaar blijven.
+  - >-
+    Neem bouten in plaats van filet. Kipfilet is na vijftig minuten in bouillon
+    droog, een bout niet.
+  - >-
+    Een halve theelepel kaneel over de opgemaakte schaal is geen garnering maar
+    de afwerking; strooi haar pas op tafel.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde abrikozen naast de rozijnen; dat komt in het zuiden voor en
+      geeft een frisser zuur.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip; de bouillon heeft dan twee uur nodig in
+      plaats van vijftig minuten.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder kip, met kikkererwten en pompoen in de bouillon; de rozijnen en de
+      kaneel dragen het gerecht dan.
+serving: >-
+  Uit één grote schaal, gedeeld, met de bouillon apart in een kan. Een scherpe
+  salade met ingemaakte citroen ernaast geeft tegenwicht aan het zoete.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C, apart van kip en bouillon bewaard.
+  freezer: >-
+    Kip en bouillon drie maanden bij -18 °C; gestoomde couscous wordt na
+    ontdooien korrelig.
+  reheat: >-
+    Couscous tien minuten boven stoom, kip en bouillon tot 75 °C in de kern.
+  safety: >-
+    Gekookte couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid hem uit om snel af te koelen, bewaar hem niet langer dan een
+    dag en warm hem maar één keer op.
+allergens: [gluten, noten, sesam, melk, sulfiet]
+cross_refs: [R108, R109, R057]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R111-hero, status: outstanding}
+  steps: []

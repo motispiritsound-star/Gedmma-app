@@ -1,0 +1,158 @@
+id: R042
+slug: chlada-lkhizzou
+chapter: salades
+title_nl: Chlada l'khizzou — wortelsalade met komijn
+name_darija: chlada l'khizzou
+name_ar: شلادة الخيزو
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 12, rest: 30, rest_label: marineren}
+intro: >-
+  Deze wortelsalade bestaat in twee gedaantes: rauw en geraspt, of kort gekookt
+  en in schijven. De gekookte versie is de meest gegeten, en die geven we hier.
+  De wortels worden net gaar gekookt, nog warm in een dressing van knoflook,
+  komijn, paprikapoeder en citroen gelegd, en daarna koud weggezet. Warm
+  marineren is het hele punt: de wortel neemt de dressing dan op in plaats van
+  haar af te stoten.
+equipment:
+  - item: pan
+  - item: vergiet
+  - item: kom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: wortelen
+        note: in schijven van een halve centimeter
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: voor het kookwater
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "3"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,25"
+        unit: tl
+        item: gemalen chili
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Kook de wortelschijven in het gezouten water tot ze net gaar zijn.
+    uses: [wortelen, zout, water]
+    time: 8-10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De schijven worden feller oranje en het mes gaat erin zonder dat ze
+      uiteenvallen.
+    done_when: >-
+      Een schijf laat zich doorprikken maar houdt nog beet in de kern.
+    mistake: >-
+      Doorgekookte wortel valt in de dressing uiteen tot moes; houd ze stevig.
+  - do: >-
+      Giet de wortels af en laat ze kort uitlekken in het vergiet.
+    time: 2 minuten
+    sense: De damp slaat van de schijven af en ze blijven warm.
+    done_when: Er staat geen water meer onder de schijven.
+  - do: >-
+      Plet de knoflook met het zout en roer hem met de komijn, het
+      paprikapoeder, de chili, het citroensap en de olijfolie tot een dressing.
+    uses: [knoflook, zout, gemalen komijn, zoete paprikapoeder, gemalen chili, citroensap, olijfolie]
+    time: 4 minuten
+    sense: De dressing wordt troebel oranjerood en ruikt fel naar komijn en citroen.
+    done_when: De dressing is gebonden en het zout is opgelost.
+  - do: >-
+      Schep de dressing door de nog warme wortels.
+    time: 2 minuten
+    sense: De schijven nemen de kleur van de dressing over en glanzen.
+    done_when: Alle schijven zijn bedekt met dressing.
+    mistake: >-
+      Koude wortels nemen de marinade niet op. Dit moet warm gebeuren.
+  - do: >-
+      Laat de salade minstens een half uur marineren, bij voorkeur in de
+      koelkast.
+    time: 30 minuten
+    heat: koelkast, 4 °C
+    sense: De dressing trekt in en er zakt wat vocht naar de bodem van de kom.
+    done_when: De wortels zijn doortrokken en koud.
+  - do: >-
+      Controleer het zout en het zuur, schep de salade om en strooi de peterselie
+      erover.
+    uses: [verse peterselie]
+    time: 3 minuten
+    sense: De salade ruikt naar komijn met citroen eronder.
+    done_when: De salade is op smaak en de peterselie is verdeeld.
+  - do: >-
+      Schik de salade op een platte schaal en besprenkel haar met olijfolie.
+    uses: [olijfolie]
+    time: 2 minuten
+    sense: De schijven liggen glanzend in een laag met dressing eronder.
+    done_when: De schaal staat op tafel.
+chefs_secrets:
+  - >-
+    Marineer warm, dien koud op. Dat is de hele kunst van deze salade.
+  - >-
+    Kook de wortel in weinig water. Veel water verdunt de smaak en wast de
+    zoetheid eruit.
+  - >-
+    Maak de salade een paar uur vooruit. De komijn heeft tijd nodig om door de
+    wortel te trekken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      De rauwe versie met geraspte wortel, sinaasappelsap en kaneel is in heel
+      Marokko even bekend en staat vaak naast deze op tafel.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met een handvol groene olijven en wat ingemaakte citroen wordt de salade
+      zouter en steviger.
+serving: >-
+  Koud als onderdeel van een mezze, naast zaalouk en taktouka, of als bijgerecht
+  bij gegrild vlees. Brood erbij.
+storage:
+  fridge: Drie dagen in een gesloten bak bij 4 °C.
+  freezer: Niet geschikt; de wortel wordt na ontdooien slap.
+  reheat: Niet van toepassing; deze salade wordt koud gegeten.
+allergens: []
+cross_refs: [R043, R044, R046]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R042-hero, status: outstanding}
+  steps: []

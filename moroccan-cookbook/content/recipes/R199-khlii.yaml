@@ -1,0 +1,259 @@
+id: R199
+slug: khlii
+chapter: basis
+title_nl: Khli' — in vet bewaard vlees
+name_darija: khlii
+name_ar: خليع
+region: Fez / Meknes
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 60, cook: 150, rest: 5760, rest_label: vier dagen drogen}
+intro: >-
+  Khli' is de oudste vleesconserve van Marokko: repen rundvlees worden met zout
+  en specerijen ingewreven, dagen in de wind gedroogd en daarna in vet gegaard
+  en onder dat vet bewaard. Een pot khli' ging vroeger een jaar mee en wordt
+  in Fez en Meknes nog zo gemaakt. Dit recept staat in dit boek als cultureel
+  document, met de waarschuwing die erbij hoort: thuis bereiden brengt een
+  reëel risico mee en vraagt om een eigen afweging.
+equipment:
+  - item: ruime schaal
+  - item: droogrek of schone doek op een rooster
+    safety: >-
+      Droog het vlees in een luchtige, koele, insectenvrije ruimte of achter
+      horgaas; vliegen op drogend vlees zijn een besmettingsbron.
+  - item: zware pan met deksel
+  - item: glazen pot met deksel
+    safety: >-
+      Was de pot met heet water en zeep en laat hem volledig drogen; vocht in
+      de pot bederft de conserve.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: rundvlees in blokjes
+        note: in repen van twee centimeter
+        substitute: lamsvlees in blokjes; dan is de smaak sterker en vetter
+      - qty: "60"
+        unit: g
+        item: grof zeezout
+        note: zes procent van het vleesgewicht
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: el
+        item: gemalen komijn
+      - qty: "1"
+        unit: el
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen chili
+        optional: true
+      - qty: "2"
+        unit: el
+        item: citroensap
+  - group: saus
+    items:
+      - qty: "400"
+        unit: g
+        item: lamsvet (buikvet)
+        note: in kleine blokjes
+        where: >-
+          De slager snijdt buikvet op verzoek; vraag erom bij de bestelling van
+          het vlees.
+      - qty: "300"
+        unit: ml
+        item: olijfolie
+      - qty: "400"
+        unit: ml
+        item: water
+steps:
+  - do: >-
+      Stamp de knoflook met een deel van het zout, de koriander, de komijn, de
+      paprika en de chili tot een pasta.
+    uses: [knoflook, grof zeezout, verse koriander, gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 12 minuten
+    sense: >-
+      De pasta is groenbruin, grof en vochtig en ruikt scherp naar knoflook en
+      komijn.
+    done_when: De pasta is samenhangend en groenbruin.
+  - do: >-
+      Wrijf de repen vlees met de pasta, het resterende zout en het citroensap
+      in.
+    uses: [rundvlees in blokjes, citroensap]
+    time: 15 minuten
+    sense: >-
+      Elke reep is rondom bedekt en het vlees laat binnen enkele minuten
+      vocht los in de schaal.
+    done_when: Alle repen zijn rondom bedekt met pasta en zout.
+    safety: >-
+      Was uw handen en de schaal na het werken met rauw vlees met heet water en
+      zeep voordat u iets anders aanraakt.
+  - do: >-
+      Laat het vlees een nacht gedekt in de koelkast staan.
+    time: 720 minuten
+    heat: koelkast
+    sense: >-
+      Het vlees is donkerder en stugger geworden en er staat een laag zoute
+      vloeistof op de bodem.
+    done_when: Het vlees is stug en donkerder van kleur.
+  - do: >-
+      Hang de repen aan het rek en laat ze vier dagen in een luchtige, koele
+      ruimte drogen.
+    time: 5760 minuten
+    sense: >-
+      De repen worden donkerrood, hard en droog aan de buitenkant en verliezen
+      ongeveer de helft van hun gewicht.
+    done_when: De repen zijn hard, droog en donkerrood.
+    safety: >-
+      Droog achter horgaas of in een insectenvrije ruimte; dek het vlees niet
+      af met plastic, want daaronder blijft het vochtig en bederft het.
+    mistake: >-
+      Vlees dat niet door en door droogt, is de belangrijkste oorzaak van een
+      bedorven pot khli'.
+  - do: >-
+      Smelt het lamsvet langzaam uit in de pan tot er heldere olie en bruine
+      kaantjes overblijven.
+    uses: [lamsvet (buikvet)]
+    time: 30 minuten
+    heat: zacht
+    sense: >-
+      Het vet wordt helder en goudkleurig en de kaantjes zakken bruin naar de
+      bodem.
+    done_when: Het vet is helder en de kaantjes zijn bruin.
+  - do: >-
+      Leg de gedroogde repen in het vet, giet de olijfolie en het water erbij
+      en breng alles op 85 °C.
+    uses: [olijfolie, water]
+    time: 15 minuten
+    heat: 85 °C
+    sense: >-
+      Het water borrelt zacht door het vet en het vlees is volledig bedekt door
+      de vloeistof.
+    done_when: Alles suddert zacht en het vlees staat onder.
+  - do: >-
+      Laat het geheel twee uur zacht sudderen tot al het water is verdampt.
+    time: 120 minuten
+    heat: 85 °C
+    sense: >-
+      Het borrelen wordt stiller en verandert van waterig naar vettig sissen;
+      er stijgt geen damp meer op.
+    done_when: Het borrelen is gestopt en er is geen water meer over.
+    mistake: >-
+      Water dat in de pot achterblijft, is de reden dat khli' bederft; het moet
+      volledig verdampt zijn.
+  - do: >-
+      Schep het vlees in de droge pot en giet het hete vet erover tot alles
+      twee centimeter onder staat.
+    time: 10 minuten
+    sense: >-
+      Het vet loopt tussen de repen door en komt twee centimeter boven het
+      bovenste stuk vlees uit.
+    done_when: Al het vlees staat twee centimeter onder het vet.
+    safety: >-
+      Niets mag boven het vet uitkomen; vlees dat droog staat is de plek waar
+      bederf begint.
+  - do: >-
+      Laat de pot afkoelen, sluit hem en zet hem koel en donker weg.
+    time: 60 minuten
+    sense: >-
+      Het vet stijft wit op en sluit het vlees volledig in; er zijn geen
+      luchtholtes langs het glas.
+    done_when: Het vet is wit opgesteven en sluit het vlees in.
+  - do: >-
+      Neem het vlees altijd met een schone droge vork uit de pot en strijk het
+      vet weer glad.
+    time: 3 minuten
+    sense: >-
+      Het vet sluit zich weer over het vlees en er blijft geen stuk boven het
+      vet staan.
+    done_when: Het resterende vlees staat weer volledig onder het vet.
+    safety: >-
+      Bij een gezwollen deksel, een gistige of rottige geur, gasbelletjes of
+      schimmel gaat de hele pot weg; proef nooit om het te controleren.
+chefs_secrets:
+  - >-
+    Het vlees moet door en door droog zijn voordat het in het vet gaat. Dat is
+    de kern van de hele conserve.
+  - >-
+    Laat al het water verdampen. Zolang het borrelen waterig klinkt, is de pot
+    nog niet veilig af te vullen.
+  - >-
+    Twee centimeter vet boven het vlees, niet een halve. Dat laagje is de
+    afsluiting.
+  - >-
+    Een eetlepel khli' met twee eieren is het ontbijt waarvoor dit vlees in Fez
+    wordt gemaakt; het is een specerij, niet een portie vlees.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Van lamsvlees in plaats van rundvlees, zoals op het platteland na het
+      offerfeest wordt gemaakt.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met oregano en gedroogde tijm door de pasta, zoals in het Rifgebergte.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Het vlees in plaats van drogen twee dagen in de koelkast op een rooster
+      laten staan en de pot daarna in de koelkast bewaren, niet in de
+      voorraadkast; dat is de voorzichtige variant.
+serving: >-
+  Een eetlepel in een roerei, door een tajine of door loubia. Khli' wordt in
+  kleine hoeveelheden gebruikt, nooit als hoofdbestanddeel.
+storage:
+  fridge: >-
+    Dit boek adviseert de pot in de koelkast te bewaren, altijd volledig onder
+    het vet, en binnen drie maanden op te maken.
+  freezer: >-
+    In porties zes maanden bij -18 °C; dat is de veiligste manier om khli' te
+    bewaren.
+  reheat: >-
+    Kort meebakken in een pan of mee laten garen in het gerecht, tot 75 °C.
+  safety: >-
+    Geen moderne norm dekt deze conserve. Thuis bereiden brengt een reëel
+    risico op Clostridium botulinum mee; lees de toelichting hieronder voordat
+    u begint.
+allergens: []
+cross_refs: [R198, R134, R002]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Khli' is in dit boek opgenomen als cultureel document. Thuis bereiden
+      brengt een reëel risico op Clostridium botulinum met zich mee wanneer het
+      vlees niet volledig uitdroogt of niet volledig onder het vet blijft. De
+      lezer moet voor het zelf maken de NVWA of een plaatselijke autoriteit
+      raadplegen. Dit staat ook in de QA-lijst als blokkerend punt voor dit
+      recept.
+    - >-
+      Zes procent zout, vier dagen drogen en twee uur sudderen op
+      vijfentachtig graden is de combinatie die dit boek aanhoudt. Zij is
+      beredeneerd uit de werking van zout, uitdroging en een vetafsluiting, en
+      is niet aan een gevalideerd conserveringsprotocol ontleend. Een
+      voedselveiligheidsdeskundige moet voor publicatie vaststellen of het
+      recept zo mag worden afgedrukt, in aangepaste vorm moet of alleen als
+      beschrijving zonder bereidingsinstructie.
+    - >-
+      De traditionele bewaring op kamertemperatuur is in dit recept niet
+      overgenomen; het boek adviseert koelkast of vriezer. Of dat de
+      traditionele methode voldoende weergeeft, is een redactionele keuze die
+      een Marokkaanse kok moet nakijken.
+sources: [model-knowledge]
+images:
+  hero: {id: R199-hero, status: outstanding}
+  steps:
+    - {id: R199-step-drogen, status: outstanding, caption: "De ingewreven repen aan het rek, donkerrood en hard gedroogd"}
+    - {id: R199-step-sudderen, status: outstanding, caption: "Het vlees dat zacht suddert in vet, olie en water"}
+    - {id: R199-step-pot, status: outstanding, caption: "Het vlees in de pot, twee centimeter onder het opgesteven vet"}

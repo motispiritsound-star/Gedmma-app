@@ -1,0 +1,190 @@
+id: R051
+slug: briouat-bel-hout
+chapter: salades
+title_nl: Briouat bel hout — visbriouats
+name_darija: briouat bel hout
+name_ar: بريوات بالحوت
+region: de kust
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 20, rest: 20, rest_label: koelen}
+intro: >-
+  Aan de kust worden briouats met vis gevuld: witte vis of garnalen, gemengd met
+  chermoula, vermicelli of rijst en veel koriander. De vulling wordt eerst
+  gegaard en volledig afgekoeld, want warme vis in deeg is een gegarandeerde
+  ramp in de frituurpan. Een paar druppels citroen in de vulling houdt de vis
+  fris van smaak. Ze worden warm gegeten met een part citroen ernaast.
+equipment:
+  - item: koekenpan
+  - item: pan voor frituren
+    safety: Vul de pan maximaal tot de helft en blijf erbij.
+  - item: schuimspaan
+  - item: vork om de vis te pluizen
+ingredients:
+  - group: deeg
+    items:
+      - qty: "12"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg in repen van 10 cm
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+        note: voor het plakpapje
+      - qty: "3"
+        unit: el
+        item: water
+      - qty: "600"
+        unit: ml
+        item: frituurolie
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: verse witte vis
+        note: filet zonder graat
+        substitute: 300 g garnalen, grof gehakt
+      - qty: "60"
+        unit: g
+        item: vermicelli (sh'ria)
+        note: gekookt en afgekoeld
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Verhit de olijfolie en bak de ui met de knoflook zacht zonder te laten
+      kleuren.
+    uses: [olijfolie, uien, knoflook]
+    time: 7 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en ruikt zoet.
+    done_when: De ui is doorschijnend en nergens bruin.
+  - do: >-
+      Voeg de komijn, het paprikapoeder en de chili toe en leg de visfilet in de
+      pan. Laat de vis gaar worden en pluis hem met een vork uiteen.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen chili, verse witte vis]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: >-
+      De vis gaat van doorschijnend naar dekkend wit en valt onder de vork in
+      schilfers uiteen.
+    done_when: >-
+      De vis is overal wit en in schilfers; 63 °C in de kern.
+  - do: >-
+      Laat het vocht volledig verdampen en roer de koriander, het citroensap en
+      het zout erdoor.
+    uses: [verse koriander, citroensap, zout]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De pan wordt droog en de vulling begint aan de bodem te plakken.
+    done_when: Er staat geen vocht meer in de pan.
+    mistake: >-
+      Vochtige visvulling laat de briouats in de olie openspringen en spetteren.
+  - do: >-
+      Meng de gekookte vermicelli erdoor en laat de vulling volledig afkoelen in
+      de koelkast.
+    uses: [vermicelli (sh'ria)]
+    time: 20 minuten
+    heat: koelkast, 4 °C
+    sense: De vulling wordt stijf en samenhangend en valt niet meer uiteen.
+    done_when: De vulling is koud en houdt samen op een lepel.
+  - do: >-
+      Klop de bloem met het water tot een plakpapje en snijd de warqa-vellen in
+      repen van tien centimeter.
+    uses: [tarwebloem, water, warqa-vellen]
+    time: 6 minuten
+    sense: Het papje plakt tussen de vingers; de repen liggen onder een doek.
+    done_when: Papje en repen liggen klaar.
+  - do: >-
+      Leg een theelepel vulling op het uiteinde van elke reep, vouw de reep in
+      driehoeken dicht en strijk de punt vast met het papje.
+    time: 15 minuten
+    sense: De driehoeken zijn strak en gesloten.
+    done_when: Alle pakketjes zijn dicht en er steekt nergens vulling uit.
+  - do: >-
+      Frituur de briouats in porties goudbruin en laat ze uitlekken op een
+      rooster.
+    uses: [frituurolie]
+    time: 3-4 minuten per portie
+    heat: 175 °C
+    sense: De pakketjes drijven op en worden gelijkmatig goudbruin en knapperig.
+    done_when: De briouats zijn diep goudbruin en knapperig.
+  - do: >-
+      Dien ze warm op met citroenparten.
+    uses: [citroenen]
+    time: 2 minuten
+    sense: De citroen snijdt door het vette van de frituur.
+    done_when: De schaal staat warm op tafel met citroen ernaast.
+chefs_secrets:
+  - >-
+    De vermicelli is geen vulmiddel maar een spons: hij bindt het laatste vocht
+    dat de vis afgeeft tijdens het frituren.
+  - >-
+    Koel de vulling volledig af. Een lauwe vulling geeft stoom in het pakketje en
+    stoom breekt het deeg.
+  - >-
+    Gebruik vaste witte vis. Zachte vis valt tot moes uiteen en de vulling wordt
+    dan een pasta.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met garnalen in plaats van witte vis krijgt u een rijkere versie die aan de
+      kust vaak op feesttafels staat.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met rijst in plaats van vermicelli werkt de vulling ook en wordt ze iets
+      steviger.
+serving: >-
+  Warm met citroen aan het begin van de maaltijd, of op een feesttafel naast
+  briouats met kaas.
+storage:
+  fridge: Eén dag gebakken bij 4 °C; visvulling bewaart kort.
+  freezer: >-
+    Eén maand ongebakken bij -18 °C; frituur ze rechtstreeks uit de vriezer.
+  reheat: Tien minuten in een oven van 180 °C.
+  safety: >-
+    Verse vis bewaart u maximaal twee dagen bij 4 °C. De vulling moet 63 °C
+    bereiken en daarna binnen twee uur gekoeld zijn.
+allergens: [gluten, vis]
+cross_refs: [R050, R024, R111]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R051-hero, status: outstanding}
+  steps: []

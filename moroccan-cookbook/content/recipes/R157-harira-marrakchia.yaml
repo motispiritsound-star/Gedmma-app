@@ -1,0 +1,244 @@
+id: R157
+slug: harira-marrakchia
+chapter: ramadan
+title_nl: Harira marrakchia — harira met rijst en smen
+name_darija: harira marrakchia
+name_ar: حريرة مراكشية
+region: Marrakech
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 100, rest: 720, rest_label: "kikkererwten weken, de nacht ervoor"}
+intro: >-
+  Waar de dagelijkse harira wordt gebonden met een papje van bloem en water,
+  doet deze versie uit Marrakech dat met rijst en met kikkererwten die
+  gedeeltelijk uiteenvallen. Er gaat meer smen in dan gewoonlijk en aan het
+  eind een flinke scheut citroensap, waardoor de soep zwaarder en tegelijk
+  scherper is. Zij is dikker dan harira meestal is: een lepel blijft er even in
+  staan.
+equipment:
+  - item: grote soeppan
+    alt: een snelkookpan voor de eerste fase
+  - item: schuimspaan
+  - item: pollepel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "400"
+        unit: g
+        item: lamsvlees in blokjes
+        note: met bot, grof gesneden
+        substitute: lamsnek in stukken; die geeft meer collageen aan de soep
+      - qty: "250"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "120"
+        unit: g
+        item: rijst
+        note: rondkorrel
+      - qty: "6"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: el
+        item: smen
+        substitute: 3 el boter; de soep wordt dan minder scherp van smaak
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: stuk
+        item: bleekselderij
+        note: met blad, fijngesneden
+      - qty: "2,2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "3"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Smelt de smen met de olijfolie en laat de ui met de bleekselderij zacht
+      worden.
+    uses: [smen, olijfolie, uien, bleekselderij]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De ui wordt glazig, de selderij verliest zijn knapperigheid en de smen
+      geeft een scherpe, kazige geur af.
+    done_when: De ui is doorschijnend en de selderij is slap.
+  - do: >-
+      Strooi het kruidenmengsel erover, leg het vlees erin en schep het door
+      het kruidenvet.
+    uses: [gemalen gember, kurkuma, zwarte peper, saffraandraadjes, gemalen kaneel, zout, lamsvlees in blokjes]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vlees kleurt geelbruin en het vet wordt diepgeel; de specerijen gaan
+      sterk ruiken.
+    done_when: Het vlees is overal met het kruidenvet bedekt.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De massa wordt donkerrood en dik en het gele vet scheidt zich aan de rand
+      af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij, doe de geweekte kikkererwten erin en breng alles
+      aan de kook.
+    uses: [water, gedroogde kikkererwten]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim boven dat u eraf schept; het vocht is roodbruin.
+    done_when: De pan kookt en het schuim is weg.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat vlees en kikkererwten samen
+      koken.
+    time: 60-70 minuten
+    heat: laag vuur
+    sense: >-
+      De kikkererwten worden zacht en vallen deels uiteen; het vlees laat van
+      het bot los en de soep wordt dikker.
+    done_when: >-
+      De kikkererwten zijn zacht en het vlees is 63 °C of hoger en zacht.
+  - do: >-
+      Doe de rijst erbij en laat die meekoken tot hij volledig gaar is.
+    uses: [rijst]
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: >-
+      De korrels zwellen op, geven zetmeel af en de soep wordt merkbaar dikker
+      en romiger.
+    done_when: Een korrel rijst is zacht tot in de kern.
+    mistake: >-
+      Rijst te vroeg toevoegen laat hem uiteenvallen tot pap; hij hoort nog
+      herkenbaar te zijn.
+  - do: >-
+      Prak een lepel kikkererwten tegen de wand van de pan en roer ze door de
+      soep.
+    time: 4 minuten
+    heat: laag vuur
+    sense: De soep wordt dikker en een lepel blijft er even in staan.
+    done_when: De soep is dik maar nog schepbaar.
+  - do: >-
+      Roer de koriander en de peterselie erdoor en laat die vijf minuten
+      meetrekken.
+    uses: [verse koriander, verse peterselie]
+    time: 6 minuten
+    heat: laag vuur
+    sense: >-
+      De kruiden slinken en de soep ruikt sterk naar koriander; de kleur wordt
+      donkerder.
+    done_when: De kruiden zijn volledig in de soep opgenomen.
+  - do: >-
+      Roer het citroensap erdoor en dien op met de citroenparten erbij.
+    uses: [citroensap, citroenen]
+    time: 3 minuten
+    sense: >-
+      Het zuur tilt de zware soep op en maakt de smen en de kaneel merkbaar.
+    done_when: De soep staat heet in de kommen met citroen ernaast.
+chefs_secrets:
+  - >-
+    Geen tadouira. Deze harira wordt gebonden door rijst en gebroken
+    kikkererwten, en wordt daar zwaarder van dan de dagelijkse versie.
+  - >-
+    Drie eetlepels smen. Dat is veel, en het is precies wat deze soep van de
+    gewone harira onderscheidt.
+  - >-
+    Citroensap gaat er pas van het vuur in. Meegekookt zuur maakt de soep
+    bitter en houdt de kikkererwten hard.
+  - >-
+    Een dag later is de soep dikker; verdun haar bij het opwarmen met een kop
+    water in plaats van met bouillon.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gebroken vermicelli naast de rijst, zoals ook in Marrakech gebeurt;
+      voeg die de laatste zeven minuten toe.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rundvlees in plaats van lamsvlees, dat twintig minuten langer nodig
+      heeft.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder vlees en met honderd gram extra kikkererwten; gebruik dan ruim
+      smen, want die draagt de smaak.
+serving: >-
+  Bij het verbreken van de vasten, met dadels en een glas melk ervoor, en met
+  chebakia ernaast. Buiten de ramadan als avondmaaltijd met khobz.
+storage:
+  fridge: Drie dagen bij 4 °C; de soep dikt sterk op.
+  freezer: >-
+    Twee maanden bij -18 °C, maar de rijst wordt na ontdooien papperig.
+  reheat: >-
+    Op laag vuur met een kop water tot 75 °C in de kern, met roeren want de
+    rijst zakt naar de bodem.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [melk, selderij]
+cross_refs: [R028, R029, R163]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Wat harira marrakchia precies onderscheidt, wordt verschillend verteld:
+      rijst in plaats van vermicelli, meer smen, of het ontbreken van de
+      tadouira. Deze versie combineert die drie, maar wij hebben dat niet met
+      een eenduidige bron kunnen vaststellen. Laat een kok uit Marrakech de
+      kenmerken nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R157-hero, status: outstanding}
+  steps: []

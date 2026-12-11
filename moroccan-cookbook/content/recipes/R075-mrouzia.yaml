@@ -1,0 +1,216 @@
+id: R075
+slug: mrouzia
+chapter: tajine-vlees
+title_nl: Mrouzia — lamsvlees met honing, rozijnen en ras el hanout
+name_darija: mrouzia
+name_ar: مروزية
+region: Fez en Marrakech, Eid al-Adha
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 165, rest: 0}
+intro: >-
+  Mrouzia is het gerecht van na het offerfeest, gemaakt om vlees te bewaren in
+  een tijd zonder koeling: zo veel honing, smen en specerijen dat het dagen goed
+  blijft. Het is het zoetste hartige gerecht van de Marokkaanse keuken, donker
+  als stroop, met ras el hanout dat in grote hoeveelheid wordt gebruikt. Het
+  vlees stooft bijna drie uur tot het volledig uiteenvalt. Eén portie is klein;
+  dit is rijk eten.
+equipment:
+  - item: ruime pan met deksel
+  - item: rasp
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsnek, die nog iets vetter en voller is
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "80"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "600"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "3"
+        unit: tl
+        item: ras el hanout
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "2,5"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: gemalen nootmuskaat
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: stuk
+        item: kaneelstokje
+  - group: siroop
+    items:
+      - qty: "250"
+        unit: g
+        item: rozijnen
+      - qty: "150"
+        unit: g
+        item: honing
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "150"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de ras el hanout, de gember, twee
+      theelepels kaneel, de zwarte peper, de nootmuskaat en het zout.
+    uses: [saffraandraadjes, ras el hanout, gemalen gember, kaneel, zwarte peper, gemalen nootmuskaat, zout]
+    time: 4 minuten
+    sense: Het mengsel is donker roodbruin en ruikt zwaar en complex.
+    done_when: De saffraan is tot poeder gewreven en alles is gemengd.
+  - do: >-
+      Wrijf het kruidenmengsel grondig door het vlees, ook in de spleten rond het
+      bot.
+    uses: [lamsschouder]
+    time: 6 minuten
+    sense: Het vlees is overal donker gekleurd en de specerijen plakken eraan.
+    done_when: Alle stukken zijn volledig bedekt.
+  - do: >-
+      Verhit de smen met de olijfolie, leg het vlees erin en schroei het rondom
+      aan.
+    uses: [smen, olijfolie]
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vlees sist en kleurt donkerbruin; de smen geeft een rijke, licht zoute
+      geur af.
+    done_when: Alle stukken zijn rondom bruin.
+  - do: >-
+      Voeg de geraspte ui en de kaneelstokjes toe en laat de ui slinken.
+    uses: [uien, kaneelstokje]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui lost de aanbaksels op en de pan wordt donker en zoet van geur.
+    done_when: De bodem is schoon en de ui is geslonken.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en schep het schuim eraf.
+    uses: [water]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert.
+    done_when: Het schuim is weg en de pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag en laat het vlees stoven tot het volledig van het bot
+      valt.
+    time: 110-120 minuten
+    heat: laag vuur
+    sense: >-
+      De saus wordt donkerbruin en dik; het vlees trekt samen en laat het bot
+      bloot.
+    done_when: >-
+      Het vlees valt bij aanraking uiteen en laat zonder weerstand van het bot
+      los.
+  - do: >-
+      Voeg de rozijnen en de honing toe en laat alles met het deksel eraf verder
+      koken.
+    uses: [rozijnen, honing]
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De rozijnen zwellen tot het dubbele op en de saus wordt stroperig,
+      bijna zwart en begint aan de bodem te kleven.
+    done_when: >-
+      De saus is zo dik dat ze het vlees lakt en een spoor blijft staan.
+    mistake: >-
+      Honing eerder toevoegen laat hem twee uur koken en dat maakt de hele pan
+      bitter.
+  - do: >-
+      Roer de rest van de kaneel en het oranjebloesemwater erdoor, van het vuur
+      af.
+    uses: [oranjebloesemwater]
+    time: 2 minuten
+    sense: De bloesem en de kaneel komen fris boven de zware, zoete saus uit.
+    done_when: De saus ruikt naar bloesem, kaneel en honing.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goudbruin en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Schik het vlees op een schaal, schep de rozijnen en de saus eroverheen en
+      strooi de amandelen en het sesamzaad erover.
+    time: 4 minuten
+    sense: De saus glanst bijna zwart en de amandelen liggen er licht bovenop.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Honderdvijftig gram honing is geen vergissing. Mrouzia hoort overdadig zoet
+    te zijn; dat is wat het gerecht is.
+  - >-
+    Ras el hanout verschilt sterk per winkel. Ruik eraan voor u drie theelepels
+    gebruikt; sommige mengsels zijn twee keer zo sterk als andere.
+  - >-
+    Serveer kleine porties met veel brood en iets zuurs erbij. Een volle schaal
+    mrouzia is voor niemand te eten.
+  - >-
+    Dit gerecht wordt beter na een nacht. De specerijen zakken in en het zoete
+    wordt ronder.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde pruimen naast de rozijnen wordt de saus donkerder; dat komt
+      in Marrakech voor.
+  - kind: budget
+    traditional: true
+    text: >-
+      Na het offerfeest werd dit gerecht van de minder edele delen gemaakt,
+      precies omdat de honing en specerijen alles verdragen.
+serving: >-
+  In kleine porties op een schaal, met veel brood en gemarineerde olijven of een
+  scherpe salade ernaast. Feestgerecht, geen dagelijkse kost.
+storage:
+  fridge: >-
+    Vijf dagen bij 4 °C; de honing en het zout maken dit gerecht van zichzelf
+    langer houdbaar dan een gewone tajine.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: >-
+    De oorspronkelijke bedoeling was bewaren zonder koeling. Dat raden wij niet
+    aan: bewaar mrouzia gekoeld, zoals elk ander vleesgerecht.
+allergens: [noten, sesam, melk, sulfiet]
+cross_refs: [R071, R079, R080]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R075-hero, status: outstanding}
+  steps: []

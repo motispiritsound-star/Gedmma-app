@@ -1,0 +1,232 @@
+id: R135
+slug: maakouda
+chapter: streetfood
+title_nl: Maakouda — gefrituurde aardappelkoekjes
+name_darija: maakouda
+name_ar: معقودة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 35, rest: 0}
+intro: >-
+  Maakouda staat bij elke frituurkar en in elke sandwichzaak in Marokko: platte
+  schijven van gekruide aardappelpuree die in hete olie een harde korst krijgen
+  en binnen zacht blijven. Ze worden los in papier verkocht, of samen met
+  gekookt ei en harissa in een half brood geschoven. Het verschil tussen goede
+  en slechte maakouda zit in de droogte van de puree; vochtige puree valt in de
+  pan uiteen.
+equipment:
+  - item: ruime pan met zware bodem
+    alt: een frituurpan met thermostaat
+    safety: >-
+      Vul de pan nooit verder dan een derde met olie en leg de koekjes er met
+      een schuimspaan in, nooit met uw handen. Hete olie en water uit de puree
+      spatten.
+  - item: aardappelpers
+    alt: een vork en wat meer geduld
+  - item: schuimspaan
+  - item: keukenthermometer
+    alt: een stukje brood dat in dertig seconden goudbruin moet worden
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: aardappelen
+        note: kruimig, in gelijke stukken
+      - qty: "2"
+        unit: stuk
+        item: eieren
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "6"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+        note: om te binden
+      - qty: "800"
+        unit: ml
+        item: frituurolie
+  - group: kruidenmengsel
+    items:
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: citroen
+        note: in parten
+steps:
+  - do: >-
+      Kook de aardappelen in hun schil in ruim gezouten water tot zij gaar zijn.
+    uses: [aardappelen]
+    time: 25 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De schil barst open en laat los; een mes glijdt zonder weerstand naar het
+      midden.
+    done_when: Een mes valt uit een aardappel als u hem optilt.
+  - do: >-
+      Giet ze af, laat ze vijf minuten uitdampen en pel ze zodra u ze kunt
+      vasthouden.
+    time: 10 minuten
+    sense: >-
+      Er slaat damp van de aardappelen af; het oppervlak wordt droog en
+      meelachtig.
+    done_when: De aardappelen zijn geschild en droog aan de buitenkant.
+    mistake: >-
+      Niet laten uitdampen geeft vochtige puree en koekjes die in de olie
+      uitelkaar vallen.
+  - do: >-
+      Pers de aardappelen fijn en laat de puree afkoelen tot handwarm.
+    time: 10 minuten
+    sense: >-
+      De puree is licht en droog en valt in draden uit de pers; zij plakt niet
+      aan de wand van de schaal.
+    done_when: De puree is handwarm en kruimelig.
+  - do: >-
+      Meng de eieren, de knoflook, de peterselie, de koriander, het
+      kruidenmengsel en de bloem door de puree.
+    uses: [eieren, knoflook, verse peterselie, verse koriander, gemalen komijn, zoete paprikapoeder, kurkuma, zwarte peper, zout, tarwebloem]
+    time: 6 minuten
+    sense: >-
+      De massa is geel van de kurkuma en groen gespikkeld, en stevig genoeg om
+      tot een bal te rollen.
+    done_when: De massa plakt aan elkaar maar niet aan uw handen.
+    mistake: >-
+      Doorkneden maakt de puree plakkerig; meng alleen tot alles verdeeld is.
+  - do: >-
+      Vorm met vochtige handen platte schijven van ongeveer zeven centimeter en
+      anderhalve centimeter dik.
+    time: 10 minuten
+    sense: De schijven houden hun vorm en de randen scheuren niet.
+    done_when: Er liggen ongeveer twaalf schijven op een bord.
+  - do: >-
+      Verhit de olie tot 175 °C.
+    uses: [frituurolie]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Een stukje brood wordt in dertig seconden goudbruin en de olie beweegt
+      licht zonder te roken.
+    done_when: De olie staat op 175 °C.
+    mistake: >-
+      Te koude olie laat de schijven olie opzuigen; te hete olie geeft een
+      donkere korst om een koude kern.
+  - do: >-
+      Laat vier schijven per keer in de olie zakken en bak ze aan de eerste
+      kant.
+    time: 4 minuten
+    heat: 175 °C
+    sense: >-
+      De olie borrelt stevig rond de rand; de onderkant kleurt goudbruin en de
+      schijf komt los van de bodem.
+    done_when: De onderkant is goudbruin en hard.
+  - do: >-
+      Draai ze om en bak ze aan de tweede kant.
+    time: 3 minuten
+    heat: 175 °C
+    sense: >-
+      Het borrelen wordt rustiger omdat het vocht eruit is; de tweede kant
+      kleurt sneller dan de eerste.
+    done_when: Beide kanten zijn goudbruin en de schijf is stevig.
+  - do: >-
+      Laat ze op keukenpapier uitlekken en bak de volgende portie.
+    time: 12 minuten
+    sense: Het papier zuigt een duidelijke plas olie op.
+    done_when: Alle schijven zijn gebakken en uitgelekt.
+  - do: >-
+      Bestrooi ze met komijn en zout en dien ze direct op met de citroenparten.
+    uses: [gemalen komijn, zout, citroen]
+    time: 2 minuten
+    sense: De komijn blijft aan het hete vet op de korst kleven.
+    done_when: De schijven staan heet op tafel met de citroen ernaast.
+chefs_secrets:
+  - >-
+    Kook de aardappelen in hun schil. Geschilde aardappelen zuigen water op en
+    dat water verpest de puree.
+  - >-
+    Laat de puree handwarm worden voordat de eieren erbij gaan; in hete puree
+    stollen zij meteen tot draden.
+  - >-
+    Twee eetlepels bloem zijn genoeg om te binden. Meer maakt er deegkoekjes
+    van.
+  - >-
+    Maakouda wordt binnen tien minuten na het frituren gegeten; opgewarmd is
+    het een ander, slechter gerecht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In een half brood met gekookt ei, olijven en harissa, zoals in de
+      sandwichzaken in Casablanca.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rijstbloem in plaats van tarwebloem voor wie geen gluten eet; de
+      korst wordt dan nog knapperiger.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een airfryer op 200 °C, twaalf minuten, met olie bestreken; de korst
+      is dan dunner en droger.
+serving: >-
+  Heet uit de pan in papier, met komijn, zout en citroen. Als onderdeel van een
+  sandwich met ei en harissa, of naast een glas muntthee als tussendoortje.
+storage:
+  fridge: >-
+    De ongebakken massa houdt een dag bij 4 °C; gebakken koekjes verliezen hun
+    korst binnen een uur.
+  freezer: >-
+    De gevormde, ongebakken schijven twee maanden bij -18 °C; bak ze bevroren
+    in olie van 170 °C.
+  reheat: >-
+    In een oven van 200 °C tot 75 °C in de kern; de korst komt nooit helemaal
+    terug.
+  safety: >-
+    Gebruik de frituurolie maximaal drie keer en verwerk restanten binnen twee
+    uur tot 4 °C.
+allergens: [gluten, ei]
+cross_refs: [R139, R144, R030]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R135-hero, status: outstanding}
+  steps:
+    - {id: R135-step-vormen, status: outstanding, caption: De platte schijven die met vochtige handen worden gevormd}
+    - {id: R135-step-frituren, status: outstanding, caption: Vier schijven in de olie met de eerste kant goudbruin}

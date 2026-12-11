@@ -1,0 +1,169 @@
+id: R164
+slug: assir-tmer-bel-halib
+chapter: ramadan
+title_nl: Assir tmer — dadeldrank met melk
+name_darija: assir tmer
+name_ar: عصير التمر
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 0, rest: 45, rest_label: dadels weken en melk koelen}
+intro: >-
+  Dadels en melk zijn samen het klassieke begin van het verbreken van de
+  vasten, en in de steden worden zij ook geblend tot één drank. De dadels
+  worden eerst in warme melk geweekt, want anders blijven er vezels in de
+  blender achter en wordt de drank draderig in plaats van romig; daarna een
+  halve minuut draaien en ijskoud opdienen. Zoeter toevoegen is zelden nodig,
+  want medjouldadels brengen genoeg zoetheid mee.
+equipment:
+  - item: blender
+    alt: een staafmixer en een hoge kan
+  - item: steelpan
+  - item: hoge glazen
+    alt: bekers van minstens 250 ml
+  - item: fijne zeef
+    alt: een schone theedoek over een kom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "250"
+        unit: g
+        item: medjouldadels
+        note: ontpit
+        substitute: gewone dadels; neem er 50 g meer, want zij zijn droger
+      - qty: "800"
+        unit: ml
+        item: volle melk
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: el
+        item: honing
+        optional: true
+steps:
+  - do: >-
+      Warm tweehonderd milliliter van de melk tot handwarm en laat de ontpitte
+      dadels daarin weken.
+    uses: [volle melk, medjouldadels]
+    time: 30 minuten
+    sense: >-
+      De dadels worden zacht en pluizig aan de rand en de melk kleurt
+      lichtbruin.
+    done_when: Een dadel laat zich tussen uw vingers tot moes drukken.
+    mistake: >-
+      Niet weken laat vezels in de drank achter; dat is het verschil tussen
+      romig en draderig.
+  - do: >-
+      Zet de resterende melk in de koelkast tot zij ijskoud is.
+    time: 45 minuten
+    sense: Het glas beslaat als u de melk eruit haalt.
+    done_when: De melk is ijskoud.
+  - do: >-
+      Doe de geweekte dadels met hun weekmelk in de blender.
+    time: 3 minuten
+    sense: >-
+      Het mengsel is dik, bruin en vol zichtbare stukjes dadel.
+    done_when: Alles zit in de blender.
+  - do: >-
+      Draai een halve minuut op de hoogste stand tot een gladde massa.
+    time: 2 minuten
+    sense: >-
+      De massa wordt egaal bruin en loopt in een dikke straal van de lepel; er
+      zijn geen stukjes meer te zien.
+    done_when: De massa is glad en zonder stukjes.
+  - do: >-
+      Giet de koude melk erbij met de kaneel, het oranjebloesemwater en het
+      zout en draai nog tien seconden.
+    uses: [gemalen kaneel, oranjebloesemwater, zout]
+    time: 2 minuten
+    sense: >-
+      De drank wordt lichtbruin en schuimt licht op; hij is dunner dan een
+      milkshake.
+    done_when: De drank is egaal van kleur en schenkbaar.
+    mistake: >-
+      Te lang draaien warmt de drank op en maakt hem schuimig in plaats van
+      romig.
+  - do: >-
+      Zeef de drank als u hem helemaal glad wilt en schenk hem in de glazen.
+    time: 4 minuten
+    sense: >-
+      In de zeef blijft een klein beetje vezel achter; de drank in het glas is
+      egaal.
+    done_when: De glazen zijn tot een vinger onder de rand gevuld.
+  - do: >-
+      Strooi de amandelen en de kaneel erover en dien direct op, eventueel met
+      honing.
+    uses: [geblancheerde amandelen, gemalen kaneel, honing]
+    time: 3 minuten
+    sense: De amandelen blijven kort op het oppervlak liggen voordat zij zakken.
+    done_when: De glazen staan koud op tafel.
+chefs_secrets:
+  - >-
+    Week de dadels in warme melk, niet in water. De melk neemt de zoetheid op
+    die anders in het weekvocht achterblijft.
+  - >-
+    Koude melk pas aan het eind. Alles in één keer warm blenden geeft een
+    lauwe drank die niemand wil.
+  - >-
+    Geen suiker. Als de drank niet zoet genoeg is, hebt u te droge dadels; neem
+    er meer in plaats van suiker.
+  - >-
+    Zeven is optioneel en een kwestie van voorkeur; in veel huizen wordt de
+    drank met vezel en al gedronken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met amandelmelk in plaats van koemelk, wat de drank lichter maakt en
+      dichter bij assir l'louz brengt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met een halve banaan erbij voor een dikkere drank, gangbaar in de
+      sapbars.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met gewone dadels en halfvolle melk; de drank is dan dunner en minder
+      zoet.
+serving: >-
+  Koud, bij het verbreken van de vasten, vóór de harira. Met een dadel en een
+  glas water ernaast.
+storage:
+  fridge: >-
+    Eén dag bij 4 °C; de drank scheidt zich en moet voor het opdienen opnieuw
+    geroerd worden.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: Niet van toepassing; dit is een koude drank.
+  safety: >-
+    Melk blijft onder 4 °C; laat de drank niet langer dan een uur buiten de
+    koelkast staan.
+allergens: [melk, noten]
+cross_refs: [R163, R165, R143]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R164-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,2469 @@
+schema: 1
+book:
+  title: The Moroccan Kitchen
+  subtitle: 200 authentieke recepten uit het hart van Marokko
+  tagline: Van generatie op generatie
+  language: nl
+  total_recipes: 200
+chapters:
+- key: ontbijt
+  title_nl: Marokkaans ontbijt
+  recipe_count: 12
+  number: 1
+- key: brood
+  title_nl: Traditioneel brood en deeg
+  recipe_count: 15
+  number: 2
+- key: soepen
+  title_nl: Soepen
+  recipe_count: 10
+  number: 3
+- key: salades
+  title_nl: Salades en voorgerechten
+  recipe_count: 15
+  number: 4
+- key: tajine-kip
+  title_nl: Kiptajines en kipklassiekers
+  recipe_count: 18
+  number: 5
+- key: tajine-vlees
+  title_nl: Tajines met rund- en lamsvlees
+  recipe_count: 22
+  number: 6
+- key: vis
+  title_nl: Vis en zeevruchten
+  recipe_count: 15
+  number: 7
+- key: couscous
+  title_nl: Couscousgerechten
+  recipe_count: 12
+  number: 8
+- key: vegetarisch
+  title_nl: Vegetarische gerechten
+  recipe_count: 15
+  number: 9
+- key: streetfood
+  title_nl: Marokkaanse streetfood
+  recipe_count: 12
+  number: 10
+- key: feest
+  title_nl: Koninklijke en feestelijke gerechten
+  recipe_count: 10
+  number: 11
+- key: ramadan
+  title_nl: Ramadanspecialiteiten
+  recipe_count: 12
+  number: 12
+- key: gebak
+  title_nl: Marokkaans gebak en koekjes
+  recipe_count: 18
+  number: 13
+- key: desserts
+  title_nl: Desserts en dranken
+  recipe_count: 8
+  number: 14
+- key: basis
+  title_nl: Specerijen, sauzen en basisbereidingen
+  recipe_count: 6
+  number: 15
+recipes:
+- id: R001
+  slug: baghrir
+  chapter: ontbijt
+  title_nl: Baghrir — pannenkoeken met duizend gaatjes
+  name_darija: baghrir
+  name_ar: بغرير
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R002
+  slug: amlou
+  chapter: ontbijt
+  title_nl: Amlou — amandelpasta met arganolie en honing
+  name_darija: amlou
+  name_ar: أملو
+  region: Souss en Agadir
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R003
+  slug: beid-bel-khlii
+  chapter: ontbijt
+  title_nl: Beid bel khlii — eieren in geconserveerd vlees
+  name_darija: beid bel khlii
+  name_ar: بيض بالخليع
+  region: Fez
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R004
+  slug: zemmita
+  chapter: ontbijt
+  title_nl: Zemmita — geroosterd gerstemeel met specerijen
+  name_darija: zemmita
+  name_ar: زميطة
+  region: Marrakech en de Haouz
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R005
+  slug: herbel
+  chapter: ontbijt
+  title_nl: Herbel — tarwepap met melk en kaneel
+  name_darija: herbel
+  name_ar: هربل
+  region: heel Marokko, wintergerecht
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R006
+  slug: bouchiar
+  chapter: ontbijt
+  title_nl: Bouchiar — dunne pannenkoek met honing en boter
+  name_darija: bouchiar
+  name_ar: null
+  region: Oujda en het oosten
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R007
+  slug: jben-beldi
+  chapter: ontbijt
+  title_nl: Jben beldi — verse boerenkaas
+  name_darija: jben beldi
+  name_ar: جبن بلدي
+  region: heel Marokko, vooral het platteland
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R008
+  slug: lben-en-raib
+  chapter: ontbijt
+  title_nl: Lben en raib — zelfgemaakte karnemelk en Marokkaanse yoghurt
+  name_darija: lben wa raib
+  name_ar: لبن ورايب
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R009
+  slug: dadel-walnotenconfituur-met-oranjebloesem
+  chapter: ontbijt
+  title_nl: Dadel-walnotenconfituur met oranjebloesem
+  name_darija: m'rabba tmer bel gerga3
+  name_ar: null
+  region: Tafilalet
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R010
+  slug: tchicha-bel-halib
+  chapter: ontbijt
+  title_nl: Tchicha bel halib — gerstepap met melk
+  name_darija: tchicha bel halib
+  name_ar: تشيشة بالحليب
+  region: Midden-Atlas, Amazigh keuken
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R011
+  slug: beid-wa-matisha
+  chapter: ontbijt
+  title_nl: Beid wa matisha — eieren in pittige tomatensaus
+  name_darija: beid wa matisha
+  name_ar: بيض وماطيشة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R012
+  slug: berkoukes-bel-halib
+  chapter: ontbijt
+  title_nl: Berkoukes bel halib — perlpasta in zoete melk
+  name_darija: berkoukes bel halib
+  name_ar: بركوكس بالحليب
+  region: het oosten en Oujda
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R013
+  slug: khobz-beldi
+  chapter: brood
+  title_nl: Khobz beldi — het dagelijkse ronde brood
+  name_darija: khobz beldi
+  name_ar: خبز بلدي
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R014
+  slug: khobz-belboula
+  chapter: brood
+  title_nl: Khobz belboula — gerstebrood
+  name_darija: khobz belboula
+  name_ar: خبز بلبولة
+  region: Hoge Atlas
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R015
+  slug: khobz-zraa
+  chapter: brood
+  title_nl: Khobz zraa — volkorenbrood met zemelen
+  name_darija: khobz zraa
+  name_ar: خبز الزرع
+  region: heel Marokko, vooral het platteland
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R016
+  slug: batbout
+  chapter: brood
+  title_nl: Batbout — pannenbrood met holte
+  name_darija: batbout
+  name_ar: بطبوط
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R017
+  slug: matloua
+  chapter: brood
+  title_nl: Matloua — dik griesmeelbrood uit de pan
+  name_darija: matlou3
+  name_ar: مطلوع
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R018
+  slug: harcha
+  chapter: brood
+  title_nl: Harcha — griesmeelbrood uit de koekenpan
+  name_darija: harcha
+  name_ar: حرشة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R019
+  slug: msemen
+  chapter: brood
+  title_nl: Msemen — vierkant bladerdeegbrood
+  name_darija: msemen
+  name_ar: مسمن
+  region: heel Marokko
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R020
+  slug: meloui
+  chapter: brood
+  title_nl: Meloui — opgerold bladerdeegbrood
+  name_darija: meloui
+  name_ar: ملوي
+  region: heel Marokko
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R021
+  slug: msemen-maamer
+  chapter: brood
+  title_nl: Msemen m'3amer — gevulde msemen met ui, tomaat en kefta
+  name_darija: msemen m3ammer
+  name_ar: مسمن معمر
+  region: heel Marokko
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R022
+  slug: tafarnout
+  chapter: brood
+  title_nl: Tafarnout — Amazigh brood op hete stenen
+  name_darija: tafarnout
+  name_ar: تافرنوت
+  region: Anti-Atlas en Souss, Amazigh keuken
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R023
+  slug: aghroum
+  chapter: brood
+  title_nl: Aghroum — Amazigh plat brood uit de kleipan
+  name_darija: aghroum
+  name_ar: أغروم
+  region: Rif, Amazigh keuken
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R024
+  slug: warqa
+  chapter: brood
+  title_nl: Warqa — Marokkaanse deegvellen voor pastilla en briouats
+  name_darija: warqa
+  name_ar: ورقة
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R025
+  slug: sfenj
+  chapter: brood
+  title_nl: Sfenj — gefrituurde deegringen
+  name_darija: sfenj
+  name_ar: سفنج
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R026
+  slug: krachel
+  chapter: brood
+  title_nl: Krachel — zoete broodjes met anijs en sesam
+  name_darija: krachel
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R027
+  slug: rziza
+  chapter: brood
+  title_nl: Rziza — nest van dunne deegdraden met honing
+  name_darija: rziza
+  name_ar: رزيزة
+  region: Fez
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R028
+  slug: harira
+  chapter: soepen
+  title_nl: Harira — de klassieke ramadansoep
+  name_darija: harira
+  name_ar: حريرة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R029
+  slug: harira-fassia
+  chapter: soepen
+  title_nl: Harira fassia — Fez-soep met veel kruiden
+  name_darija: harira fassia
+  name_ar: حريرة فاسية
+  region: Fez
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R030
+  slug: bissara
+  chapter: soepen
+  title_nl: Bissara — romige puree van gespleten tuinbonen
+  name_darija: bissara
+  name_ar: بيصارة
+  region: Chefchaouen en het Rif
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R031
+  slug: hssoua-belboula
+  chapter: soepen
+  title_nl: Hssoua belboula — gerstecrèmesoep
+  name_darija: hssoua belboula
+  name_ar: حسوة بلبولة
+  region: Hoge Atlas, Amazigh keuken
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R032
+  slug: hssoua-bel-zraa
+  chapter: soepen
+  title_nl: Hssoua bel zraa — tarwesoep uit de Rif
+  name_darija: hssoua bel zraa
+  name_ar: null
+  region: Rif
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R033
+  slug: chorba-bel-shria
+  chapter: soepen
+  title_nl: Chorba bel sh'ria — tomatensoep met vermicelli
+  name_darija: chorba bel sh'ria
+  name_ar: شربة بالشعرية
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R034
+  slug: adas
+  chapter: soepen
+  title_nl: Adas — linzensoep met komijn en knoflook
+  name_darija: adas
+  name_ar: عدس
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R035
+  slug: chorba-lhout
+  chapter: soepen
+  title_nl: Chorba l'hout — vissoep van de kust
+  name_darija: chorba l'hout
+  name_ar: شربة الحوت
+  region: Essaouira en Safi
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R036
+  slug: hssoua-lqaraa-lhamra
+  chapter: soepen
+  title_nl: Hssoua l'qar3a l'hamra — pompoensoep met ras el hanout
+  name_darija: hssoua qar3a hamra
+  name_ar: null
+  region: heel Marokko
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R037
+  slug: hssoua-bel-hommos-wa-selk
+  chapter: soepen
+  title_nl: Hssoua bel hommos wa selk — kikkererwten-snijbietsoep
+  name_darija: hssoua bel hommos wa selk
+  name_ar: null
+  region: Doukkala
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R038
+  slug: zaalouk
+  chapter: salades
+  title_nl: Zaalouk — gestoofde aubergine met tomaat
+  name_darija: zaalouk
+  name_ar: زعلوك
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R039
+  slug: zaalouk-van-courgette
+  chapter: salades
+  title_nl: Zaalouk van courgette
+  name_darija: zaalouk qar3a
+  name_ar: زعلوك القرعة
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R040
+  slug: taktouka
+  chapter: salades
+  title_nl: Taktouka — geroosterde paprika met tomaat
+  name_darija: taktouka
+  name_ar: تكتوكة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R041
+  slug: bakoula
+  chapter: salades
+  title_nl: Bakoula — malvasalade met ingemaakte citroen
+  name_darija: bakoula / khoubiza
+  name_ar: بقولة
+  region: Casablanca en de Doukkala
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R042
+  slug: chlada-lkhizzou
+  chapter: salades
+  title_nl: Chlada l'khizzou — wortelsalade met komijn
+  name_darija: chlada l'khizzou
+  name_ar: شلادة الخيزو
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R043
+  slug: chlada-barba
+  chapter: salades
+  title_nl: Chlada barba — bietensalade
+  name_darija: chlada barba
+  name_ar: شلادة البربا
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R044
+  slug: chlada-marokia
+  chapter: salades
+  title_nl: Chlada marokia — tomaat, ui en peterselie
+  name_darija: chlada marokia
+  name_ar: شلادة مغربية
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R045
+  slug: chlada-fakous
+  chapter: salades
+  title_nl: Chlada fakous — komkommer met oranjebloesem
+  name_darija: chlada fakous
+  name_ar: شلادة الفقوس
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R046
+  slug: sinaasappelsalade-met-kaneel
+  chapter: salades
+  title_nl: Sinaasappelsalade met kaneel
+  name_darija: chlada limoun bel qarfa
+  name_ar: شلادة الليمون بالقرفة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R047
+  slug: zitoun-mcharmel
+  chapter: salades
+  title_nl: Zitoun mcharmel — gemarineerde olijven
+  name_darija: zitoun mcharmel
+  name_ar: زيتون مشرمل
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R048
+  slug: foul-mcharmel
+  chapter: salades
+  title_nl: Foul mcharmel — verse tuinbonen met chermoula
+  name_darija: foul mcharmel
+  name_ar: فول مشرمل
+  region: heel Marokko, voorjaarsgerecht
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R049
+  slug: badenjal-mcharmel
+  chapter: salades
+  title_nl: Badenjal mcharmel — gefrituurde aubergine in chermoula
+  name_darija: badenjal mcharmel
+  name_ar: باذنجال مشرمل
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R050
+  slug: briouat-bel-jben-wa-khodra
+  chapter: salades
+  title_nl: Briouat bel jben wa khodra — briouats met kaas en groenten
+  name_darija: briouat bel jben
+  name_ar: بريوات بالجبن
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R051
+  slug: briouat-bel-hout
+  chapter: salades
+  title_nl: Briouat bel hout — visbriouats
+  name_darija: briouat bel hout
+  name_ar: بريوات بالحوت
+  region: de kust
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R052
+  slug: chlada-batata-mcharmla
+  chapter: salades
+  title_nl: Chlada batata mcharmla — aardappelsalade met chermoula
+  name_darija: chlada batata
+  name_ar: شلادة البطاطا
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R053
+  slug: kiptajine-met-ingemaakte-citroen-en-olijven
+  chapter: tajine-kip
+  title_nl: Kiptajine met ingemaakte citroen en olijven
+  name_darija: tajine djaj bel hamd marqad wa zitoun
+  name_ar: طاجين دجاج بالحامض المرقد والزيتون
+  region: Fez
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R054
+  slug: djaj-mhammer
+  chapter: tajine-kip
+  title_nl: Djaj mhammer — gebraden kip met saffraan en smen
+  name_darija: djaj mhammer
+  name_ar: دجاج محمر
+  region: Fez en Marrakech
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R055
+  slug: djaj-mqualli
+  chapter: tajine-kip
+  title_nl: Djaj m'qualli — kip in de klassieke saffraanbasis
+  name_darija: djaj m'qualli
+  name_ar: دجاج مقلي
+  region: Fez
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R056
+  slug: djaj-kedra-bel-hommos
+  chapter: tajine-kip
+  title_nl: Djaj kedra bel hommos — kip in witte kedra-bouillon
+  name_darija: djaj kedra
+  name_ar: دجاج قدرة
+  region: Fez
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R057
+  slug: kiptajine-met-uien-en-rozijnen
+  chapter: tajine-kip
+  title_nl: Kiptajine met uien en rozijnen
+  name_darija: tajine djaj bel bsla wa zbib
+  name_ar: طاجين دجاج بالبصلة والزبيب
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R058
+  slug: kiptajine-met-pruimen-en-amandelen
+  chapter: tajine-kip
+  title_nl: Kiptajine met pruimen en amandelen
+  name_darija: tajine djaj bel barkouk wa louz
+  name_ar: طاجين دجاج بالبرقوق واللوز
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R059
+  slug: kiptajine-met-kweepeer
+  chapter: tajine-kip
+  title_nl: Kiptajine met kweepeer
+  name_darija: tajine djaj bel sfarjel
+  name_ar: طاجين دجاج بالسفرجل
+  region: Fez, najaarsgerecht
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R060
+  slug: kiptajine-met-artisjok-en-erwtjes
+  chapter: tajine-kip
+  title_nl: Kiptajine met artisjok en erwtjes
+  name_darija: tajine djaj bel kharchouf wa jelbana
+  name_ar: طاجين دجاج بالخرشوف والجلبانة
+  region: Rabat, lentegerecht
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R061
+  slug: kiptajine-met-seizoensgroenten
+  chapter: tajine-kip
+  title_nl: Kiptajine met seizoensgroenten
+  name_darija: tajine djaj bel khodra
+  name_ar: طاجين دجاج بالخضرة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R062
+  slug: kiptajine-met-aardappel-en-olijven
+  chapter: tajine-kip
+  title_nl: Kiptajine met aardappel en olijven
+  name_darija: tajine djaj bel batata wa zitoun
+  name_ar: طاجين دجاج بالبطاطا والزيتون
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R063
+  slug: kiptajine-met-pompoen
+  chapter: tajine-kip
+  title_nl: Kiptajine met pompoen
+  name_darija: tajine djaj bel qar3a l'hamra
+  name_ar: null
+  region: Souss
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R064
+  slug: kiptajine-met-honing-en-amandelen
+  chapter: tajine-kip
+  title_nl: Kiptajine met honing en amandelen
+  name_darija: tajine djaj bel 3assal wa louz
+  name_ar: طاجين دجاج بالعسل واللوز
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R065
+  slug: kiptajine-met-vijgen
+  chapter: tajine-kip
+  title_nl: Kiptajine met vijgen
+  name_darija: tajine djaj bel karmous
+  name_ar: طاجين دجاج بالكرموس
+  region: Taounate en het Rif, nazomer
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R066
+  slug: kiptajine-met-witte-bonen
+  chapter: tajine-kip
+  title_nl: Kiptajine met witte bonen
+  name_darija: tajine djaj bel loubia
+  name_ar: طاجين دجاج باللوبيا
+  region: Rif
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R067
+  slug: djaj-mcharmel-mchwi
+  chapter: tajine-kip
+  title_nl: Djaj mcharmel mchwi — gegrilde kip in chermoula
+  name_darija: djaj mcharmel
+  name_ar: دجاج مشرمل
+  region: Essaouira en de kust
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R068
+  slug: kiptajine-met-dadels-en-sesam
+  chapter: tajine-kip
+  title_nl: Kiptajine met dadels en sesam
+  name_darija: tajine djaj bel tmer wa semsem
+  name_ar: null
+  region: Tafilalet
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R069
+  slug: pastilla-bel-djaj
+  chapter: tajine-kip
+  title_nl: Pastilla bel djaj — kippastilla met amandelen en kaneel
+  name_darija: pastilla bel djaj
+  name_ar: بسطيلة بالدجاج
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R070
+  slug: rfissa
+  chapter: tajine-kip
+  title_nl: Rfissa — kip met msemen, linzen en fenegriek
+  name_darija: rfissa
+  name_ar: رفيسة
+  region: Fez en Rabat
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R071
+  slug: lamstajine-met-pruimen-en-amandelen
+  chapter: tajine-vlees
+  title_nl: Lamstajine met pruimen en amandelen
+  name_darija: tajine lham bel barkouk wa louz
+  name_ar: طاجين اللحم بالبرقوق واللوز
+  region: Fez
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R072
+  slug: vleestajine-met-artisjok-en-erwtjes
+  chapter: tajine-vlees
+  title_nl: Vleestajine met artisjok en erwtjes
+  name_darija: tajine lham bel kharchouf wa jelbana
+  name_ar: طاجين اللحم بالخرشوف والجلبانة
+  region: Rabat, lente
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R073
+  slug: keftatajine-met-eieren-en-tomaat
+  chapter: tajine-vlees
+  title_nl: Keftatajine met eieren en tomaat
+  name_darija: tajine kefta bel beid
+  name_ar: طاجين كفتة بالبيض
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R074
+  slug: kefta-mkaouara
+  chapter: tajine-vlees
+  title_nl: Kefta mkaouara — gehaktballetjes in tomatensaus
+  name_darija: kefta mkaouara
+  name_ar: كفتة مقورة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R075
+  slug: mrouzia
+  chapter: tajine-vlees
+  title_nl: Mrouzia — lamsvlees met honing, rozijnen en ras el hanout
+  name_darija: mrouzia
+  name_ar: مروزية
+  region: Fez en Marrakech, Eid al-Adha
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R076
+  slug: tanjia-marrakchia
+  chapter: tajine-vlees
+  title_nl: Tanjia Marrakchia — lamsvlees uit de aardewerken kruik
+  name_darija: tanjia marrakchia
+  name_ar: طنجية مراكشية
+  region: Marrakech
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R077
+  slug: mechoui
+  chapter: tajine-vlees
+  title_nl: Mechoui — langzaam geroosterde lamsschouder
+  name_darija: mechoui
+  name_ar: مشوي
+  region: Marrakech en de Hoge Atlas
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R078
+  slug: brochettes-marocaines
+  chapter: tajine-vlees
+  title_nl: Marokkaanse brochettes — gemarineerde lamsspiesjes
+  name_darija: brochettes / qotban
+  name_ar: قطبان
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R079
+  slug: boulfaf
+  chapter: tajine-vlees
+  title_nl: Boulfaf — leverspiesjes in netvet
+  name_darija: boulfaf
+  name_ar: بولفاف
+  region: heel Marokko, Eid al-Adha
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R080
+  slug: tqalia
+  chapter: tajine-vlees
+  title_nl: Tqalia — gekruid orgaanvlees uit Fez
+  name_darija: tqalia
+  name_ar: تقلية
+  region: Fez, Eid al-Adha
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R081
+  slug: lamstajine-met-kweepeer
+  chapter: tajine-vlees
+  title_nl: Lamstajine met kweepeer
+  name_darija: tajine lham bel sfarjel
+  name_ar: طاجين لحم بالسفرجل
+  region: Fez, najaar
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R082
+  slug: lamstajine-met-gekaramelliseerde-uien-en-rozijnen
+  chapter: tajine-vlees
+  title_nl: Lamstajine met gekaramelliseerde uien en rozijnen
+  name_darija: tajine lham bel bsla m3assla
+  name_ar: طاجين لحم بالبصلة المعسلة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R083
+  slug: vleestajine-met-seizoensgroenten
+  chapter: tajine-vlees
+  title_nl: Vleestajine met seizoensgroenten
+  name_darija: tajine lham bel khodra
+  name_ar: طاجين لحم بالخضرة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R084
+  slug: lamstajine-met-pompoen-en-dadels
+  chapter: tajine-vlees
+  title_nl: Lamstajine met pompoen en dadels
+  name_darija: tajine lham bel qar3a wa tmer
+  name_ar: null
+  region: Souss
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R085
+  slug: vleestajine-met-linzen
+  chapter: tajine-vlees
+  title_nl: Vleestajine met linzen
+  name_darija: tajine lham bel 3ades
+  name_ar: طاجين لحم بالعدس
+  region: Meknes
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R086
+  slug: vleestajine-met-witte-bonen
+  chapter: tajine-vlees
+  title_nl: Vleestajine met witte bonen
+  name_darija: tajine lham bel loubia
+  name_ar: طاجين لحم باللوبيا
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R087
+  slug: vleestajine-met-aardappel-en-olijven
+  chapter: tajine-vlees
+  title_nl: Vleestajine met aardappel en olijven
+  name_darija: tajine lham bel batata wa zitoun
+  name_ar: طاجين لحم بالبطاطا والزيتون
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R088
+  slug: lamstajine-met-vijgen
+  chapter: tajine-vlees
+  title_nl: Lamstajine met vijgen en walnoten
+  name_darija: tajine lham bel karmous
+  name_ar: طاجين لحم بالكرموس
+  region: Taounate en de Rif
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R089
+  slug: lamstajine-met-abrikozen-en-amandelen
+  chapter: tajine-vlees
+  title_nl: Lamstajine met abrikozen en amandelen
+  name_darija: tajine lham bel mechmach wa louz
+  name_ar: طاجين لحم بالمشماش واللوز
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R090
+  slug: mderbel
+  chapter: tajine-vlees
+  title_nl: Mderbel — lamsvlees met gesmoorde aubergine
+  name_darija: mderbel badenjal
+  name_ar: مدربل
+  region: Fez
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R091
+  slug: lham-mhammer
+  chapter: tajine-vlees
+  title_nl: Lham m'hammer — geroosterd lamsvlees met komijn en paprika
+  name_darija: lham m'hammer
+  name_ar: لحم محمر
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R092
+  slug: lamstajine-met-olijven-en-ingemaakte-citroen
+  chapter: tajine-vlees
+  title_nl: Lamstajine met olijven en ingemaakte citroen
+  name_darija: tajine lham bel zitoun wa hamd
+  name_ar: طاجين لحم بالزيتون والحامض
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R093
+  slug: vistajine-met-chermoula
+  chapter: vis
+  title_nl: Vistajine met chermoula
+  name_darija: tajine l'hout bel chermoula
+  name_ar: طاجين الحوت بالشرمولة
+  region: Essaouira en Safi
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R094
+  slug: sardines-maammrine
+  chapter: vis
+  title_nl: Sardines m'ammrine — gevulde sardines met chermoula
+  name_darija: sardines m3ammrine
+  name_ar: سردين معمر
+  region: Safi en Casablanca
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R095
+  slug: sardines-mchwiya
+  chapter: vis
+  title_nl: Sardines mchwiya — gegrilde sardines
+  name_darija: sardines mchwiya
+  name_ar: سردين مشوي
+  region: Essaouira en de kust
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R096
+  slug: hout-maqli-mcharmel
+  chapter: vis
+  title_nl: Hout maqli — Marokkaanse gefrituurde vis
+  name_darija: hout maqli
+  name_ar: حوت مقلي
+  region: Casablanca
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R097
+  slug: pastilla-bel-hout
+  chapter: vis
+  title_nl: Pastilla bel hout — zeevruchtenpastilla
+  name_darija: pastilla bel hout
+  name_ar: بسطيلة بالحوت
+  region: Casablanca en Essaouira
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R098
+  slug: calamar-mcharmel
+  chapter: vis
+  title_nl: Calamar mcharmel — pijlinktvis in rode saus
+  name_darija: calamar mcharmel
+  name_ar: null
+  region: Dakhla en Agadir
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R099
+  slug: kefta-lhout
+  chapter: vis
+  title_nl: Kefta l'hout — visballetjes in tomatensaus
+  name_darija: kefta l'hout
+  name_ar: كفتة الحوت
+  region: de Marokkaanse kust
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R100
+  slug: vistajine-met-aardappel-en-tomaat
+  chapter: vis
+  title_nl: Vistajine met aardappel en tomaat
+  name_darija: tajine l'hout bel batata
+  name_ar: طاجين الحوت بالبطاطا
+  region: Safi
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R101
+  slug: vistajine-met-artisjok-en-erwtjes
+  chapter: vis
+  title_nl: Vistajine met artisjok en erwtjes
+  name_darija: tajine l'hout bel kharchouf
+  name_ar: null
+  region: Rabat, lente
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R102
+  slug: chabel-maammar
+  chapter: vis
+  title_nl: Chabel m'ammar — elft gevuld met dadels
+  name_darija: chabel m3ammar bel tmer
+  name_ar: شابل معمر بالتمر
+  region: Fez en Kenitra, winter
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R103
+  slug: qamroun-mcharmel
+  chapter: vis
+  title_nl: Qamroun mcharmel — garnalen in chermoula
+  name_darija: qamroun mcharmel
+  name_ar: قمرون مشرمل
+  region: Agadir
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R104
+  slug: bouzroug
+  chapter: vis
+  title_nl: Bouzroug — mosselen in pittige tomatensaus
+  name_darija: bouzroug
+  name_ar: null
+  region: Essaouira
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R105
+  slug: hout-fel-koucha
+  chapter: vis
+  title_nl: Hout fel koucha — hele vis uit de oven
+  name_darija: hout fel koucha
+  name_ar: حوت في الكوشة
+  region: Tanger
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R106
+  slug: akhtabout-bel-kamoun
+  chapter: vis
+  title_nl: Akhtabout bel kamoun — octopus met komijn
+  name_darija: akhtabout
+  name_ar: أخطبوط
+  region: Dakhla en Essaouira
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R107
+  slug: sardines-bel-khall
+  chapter: vis
+  title_nl: Sardines bel khall — sardines in azijnmarinade
+  name_darija: sardines bel khall
+  name_ar: null
+  region: de Rif en Tanger
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R108
+  slug: couscous-met-zeven-groenten
+  chapter: couscous
+  title_nl: Couscous met zeven groenten
+  name_darija: couscous bel sebaa khodra
+  name_ar: كسكس بسبع خضاري
+  region: heel Marokko, vrijdag
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R109
+  slug: couscous-tfaya
+  chapter: couscous
+  title_nl: Couscous met tfaya
+  name_darija: couscous bel tfaya
+  name_ar: كسكس بالتفاية
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R110
+  slug: couscous-met-lamsvlees-en-erwtjes
+  chapter: couscous
+  title_nl: Couscous met lamsvlees en erwtjes
+  name_darija: couscous bel lham wa jelbana
+  name_ar: كسكس باللحم والجلبانة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R111
+  slug: couscous-met-kip-en-rozijnen
+  chapter: couscous
+  title_nl: Couscous met kip en rozijnen
+  name_darija: couscous bel djaj wa zbib
+  name_ar: كسكس بالدجاج والزبيب
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R112
+  slug: couscous-met-vis
+  chapter: couscous
+  title_nl: Couscous met vis
+  name_darija: couscous bel hout
+  name_ar: كسكس بالحوت
+  region: Essaouira en Safi
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R113
+  slug: couscous-belboula
+  chapter: couscous
+  title_nl: Couscous belboula — gerstecouscous
+  name_darija: couscous belboula
+  name_ar: كسكس بلبولة
+  region: de Hoge Atlas, Amazigh keuken
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R114
+  slug: baddaz
+  chapter: couscous
+  title_nl: Baddaz — maïscouscous
+  name_darija: baddaz
+  name_ar: بداز
+  region: Doukkala en Chaouia
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R115
+  slug: berkoukes
+  chapter: couscous
+  title_nl: Berkoukes — grove korrelpasta in bouillon
+  name_darija: berkoukes
+  name_ar: بركوكس
+  region: Oujda en het oosten
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R116
+  slug: seffa-bel-louz
+  chapter: couscous
+  title_nl: Seffa bel louz — zoete couscous met amandelen
+  name_darija: seffa bel louz
+  name_ar: سفة باللوز
+  region: Fez
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R117
+  slug: couscous-met-pompoen-en-smen
+  chapter: couscous
+  title_nl: Couscous met pompoen en smen
+  name_darija: couscous bel qar3a l'hamra
+  name_ar: null
+  region: de Souss
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R118
+  slug: couscous-met-gehaktballetjes
+  chapter: couscous
+  title_nl: Couscous met gehaktballetjes
+  name_darija: couscous bel kefta
+  name_ar: كسكس بالكفتة
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R119
+  slug: couscous-bidaoui
+  chapter: couscous
+  title_nl: Couscous bidaoui — couscous op Casablancase wijze
+  name_darija: couscous bidaoui
+  name_ar: null
+  region: Casablanca
+  region_confidence: low
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R120
+  slug: vegetarische-tajine-met-zeven-groenten
+  chapter: vegetarisch
+  title_nl: Vegetarische tajine met zeven groenten
+  name_darija: tajine sebaa khodra
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R121
+  slug: aardappel-erwtentajine-met-saffraan
+  chapter: vegetarisch
+  title_nl: Aardappel-erwtentajine met saffraan
+  name_darija: tajine batata wa jelbana
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R122
+  slug: artisjokharten-in-chermoula
+  chapter: vegetarisch
+  title_nl: Artisjokharten in chermoula
+  name_darija: kharchouf mcharmel
+  name_ar: خرشوف مشرمل
+  region: Rabat, lente
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R123
+  slug: pompoentajine-met-dadels-en-kaneel
+  chapter: vegetarisch
+  title_nl: Pompoentajine met dadels en kaneel
+  name_darija: tajine qar3a bel tmer
+  name_ar: null
+  region: de Souss
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R124
+  slug: auberginetajine-met-tomaat-en-knoflook
+  chapter: vegetarisch
+  title_nl: Auberginetajine met tomaat en knoflook
+  name_darija: tajine badenjal bel matisha
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R125
+  slug: linzentajine-met-snijbiet
+  chapter: vegetarisch
+  title_nl: Linzentajine met snijbiet
+  name_darija: tajine 3ades bel selk
+  name_ar: null
+  region: de Rif
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R126
+  slug: kikkererwtentajine-met-pompoen-en-rozijnen
+  chapter: vegetarisch
+  title_nl: Kikkererwtentajine met pompoen en rozijnen
+  name_darija: tajine hommos bel qar3a
+  name_ar: null
+  region: heel Marokko
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R127
+  slug: groentetajine-met-eieren-en-saffraan
+  chapter: vegetarisch
+  title_nl: Groentetajine met eieren en saffraan
+  name_darija: tajine khodra bel beid
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R128
+  slug: gevulde-courgette-met-rijst-en-kruiden
+  chapter: vegetarisch
+  title_nl: Gevulde courgette met rijst en kruiden
+  name_darija: qar3a m3ammra
+  name_ar: قرعة معمرة
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R129
+  slug: gevulde-paprika-met-rijst-en-peterselie
+  chapter: vegetarisch
+  title_nl: Gevulde paprika met rijst en peterselie
+  name_darija: felfla m3ammra
+  name_ar: فلفلة معمرة
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R130
+  slug: bloemkooltajine-met-komijn-en-citroen
+  chapter: vegetarisch
+  title_nl: Bloemkooltajine met komijn en citroen
+  name_darija: tajine chouflour
+  name_ar: null
+  region: heel Marokko
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R131
+  slug: kool-aardappeltajine-met-tomaat
+  chapter: vegetarisch
+  title_nl: Kool-aardappeltajine met tomaat
+  name_darija: tajine kroumb bel batata
+  name_ar: null
+  region: de Rif
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R132
+  slug: verse-tuinbonen-met-knoflook-en-komijn
+  chapter: vegetarisch
+  title_nl: Verse tuinbonen met knoflook en komijn
+  name_darija: foul akhdar bel toum
+  name_ar: فول أخضر بالثوم
+  region: heel Marokko, lente
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R133
+  slug: zoete-aardappeltajine-met-kaneel
+  chapter: vegetarisch
+  title_nl: Zoete-aardappeltajine met kaneel
+  name_darija: tajine batata helwa
+  name_ar: null
+  region: heel Marokko
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R134
+  slug: loubia
+  chapter: vegetarisch
+  title_nl: Loubia — witte bonen in tomatensaus
+  name_darija: loubia
+  name_ar: لوبيا
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R135
+  slug: maakouda
+  chapter: streetfood
+  title_nl: Maakouda — gefrituurde aardappelkoekjes
+  name_darija: maakouda
+  name_ar: معقودة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R136
+  slug: babbouche
+  chapter: streetfood
+  title_nl: Babbouche — slakkensoep van de markt
+  name_darija: babbouche / ghoulal
+  name_ar: بابوش
+  region: Marrakech
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R137
+  slug: hergma
+  chapter: streetfood
+  title_nl: Hergma — runderpoten met kikkererwten en tarwe
+  name_darija: hergma
+  name_ar: هرݣمة
+  region: Casablanca / Marrakech
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R138
+  slug: bouzelouf
+  chapter: streetfood
+  title_nl: Bouzelouf — gestoomde schapenkop
+  name_darija: bouzelouf
+  name_ar: بوزلوف
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R139
+  slug: sardinesandwich-met-chermoula
+  chapter: streetfood
+  title_nl: Sardinesandwich met chermoula
+  name_darija: sandwich bel hout mcharmel
+  name_ar: null
+  region: Casablanca / Essaouira
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R140
+  slug: keftaspiesen-in-khobz
+  chapter: streetfood
+  title_nl: Keftaspiesen in khobz
+  name_darija: brochettes kefta
+  name_ar: كفتة مشوية
+  region: Marrakech
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R141
+  slug: hommos-bel-kamoun
+  chapter: streetfood
+  title_nl: Hommos bel kamoun — warme kikkererwten met komijn
+  name_darija: hommos bel kamoun
+  name_ar: حمص بالكمون
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R142
+  slug: dra-mchwi
+  chapter: streetfood
+  title_nl: Dra mchwi — maiskolf van de kolen
+  name_darija: dra mchwi
+  name_ar: درة مشوية
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R143
+  slug: assir-lavocat
+  chapter: streetfood
+  title_nl: Assir l'avocat — avocadodrank met amandel en dadel
+  name_darija: assir l'avocat
+  name_ar: عصير الأفوكا
+  region: heel Marokko, stedelijk
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R144
+  slug: batbout-maamer
+  chapter: streetfood
+  title_nl: Batbout m3ammer — gevuld pannenbrood
+  name_darija: batbout m3ammer
+  name_ar: بطبوط معمر
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R145
+  slug: briouat-bel-kefta
+  chapter: streetfood
+  title_nl: Briouat bel kefta — hartige driehoekjes met gehakt
+  name_darija: briouat bel kefta
+  name_ar: بريوات بالكفتة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R146
+  slug: batata-helwa-mchwiya
+  chapter: streetfood
+  title_nl: Batata helwa mchwiya — geroosterde zoete aardappel
+  name_darija: batata helwa mchwiya
+  name_ar: null
+  region: heel Marokko, winter
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R147
+  slug: pastilla-bel-hamam
+  chapter: feest
+  title_nl: Pastilla bel hamam — duivenpastilla uit Fez
+  name_darija: pastilla bel hamam
+  name_ar: بسطيلة بالحمام
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R148
+  slug: kedra-touimiya
+  chapter: feest
+  title_nl: Kedra touimiya — kip met amandelen en kikkererwten
+  name_darija: kedra touimiya
+  name_ar: قدرة توميّة
+  region: Fez
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R149
+  slug: kharouf-mahchi
+  chapter: feest
+  title_nl: Kharouf mahchi — gevulde lamsschouder
+  name_darija: kharouf mahchi
+  name_ar: خروف محشي
+  region: heel Marokko, bruiloften
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R150
+  slug: bibi-mahchi
+  chapter: feest
+  title_nl: Bibi mahchi — gevulde kalkoen met amandelen en pruimen
+  name_darija: bibi mahchi
+  name_ar: بيبي محشي
+  region: heel Marokko, Eid en bruiloften
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R151
+  slug: djaj-mahchi-bel-seffa
+  chapter: feest
+  title_nl: Djaj mahchi bel seffa — gevulde kip met zoete vermicelli
+  name_darija: djaj mahchi
+  name_ar: دجاج محشي
+  region: Fez
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R152
+  slug: seffa-medfouna
+  chapter: feest
+  title_nl: Seffa medfouna — verborgen kip onder zoete vermicelli
+  name_darija: seffa medfouna
+  name_ar: سفة مدفونة
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R153
+  slug: trid
+  chapter: feest
+  title_nl: Trid — getrokken deegblaadjes met kip
+  name_darija: trid
+  name_ar: تريد
+  region: Souss / Marrakech
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R154
+  slug: medfouna
+  chapter: feest
+  title_nl: Medfouna — gevuld brood uit Rissani
+  name_darija: medfouna
+  name_ar: مدفونة
+  region: Rissani / Tafilalet
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R155
+  slug: pastilla-bel-halib
+  chapter: feest
+  title_nl: Pastilla bel halib — melk-amandelpastilla
+  name_darija: pastilla bel halib
+  name_ar: بسطيلة بالحليب
+  region: Fez / Marrakech
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R156
+  slug: skhina
+  chapter: feest
+  title_nl: Skhina — Marokkaans-Joodse sabbatstoof
+  name_darija: skhina / dafina
+  name_ar: سخينة
+  region: Fez / Essaouira / Marrakech
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R157
+  slug: harira-marrakchia
+  chapter: ramadan
+  title_nl: Harira marrakchia — harira met rijst en smen
+  name_darija: harira marrakchia
+  name_ar: حريرة مراكشية
+  region: Marrakech
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R158
+  slug: chorba-bel-frik
+  chapter: ramadan
+  title_nl: Chorba bel frik — soep met groene tarwe
+  name_darija: chorba bel frik
+  name_ar: شربة بالفريك
+  region: oosten / Oujda
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R159
+  slug: harira-bel-hout
+  chapter: ramadan
+  title_nl: Harira bel hout — harira met vis
+  name_darija: harira bel hout
+  name_ar: null
+  region: Safi
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R160
+  slug: briouat-bel-kefta-wa-beid
+  chapter: ramadan
+  title_nl: Briouat bel kefta wa beid — sigaartjes met gehakt en ei
+  name_darija: briouat bel kefta wa beid
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R161
+  slug: maakouda-bel-hout
+  chapter: ramadan
+  title_nl: Maakouda bel hout — aardappelkoekjes met vis
+  name_darija: maakouda bel hout
+  name_ar: null
+  region: de kust
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R162
+  slug: beid-mcharmel
+  chapter: ramadan
+  title_nl: Beid mcharmel — eieren in komijnsaus
+  name_darija: beid bel kamoun
+  name_ar: بيض بالكمون
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R163
+  slug: tamr-mahchi
+  chapter: ramadan
+  title_nl: Tmer mahchi bel louz — dadels gevuld met amandelspijs
+  name_darija: tmer mahchi bel louz
+  name_ar: تمر محشي باللوز
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R164
+  slug: assir-tmer-bel-halib
+  chapter: ramadan
+  title_nl: Assir tmer — dadeldrank met melk
+  name_darija: assir tmer
+  name_ar: عصير التمر
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R165
+  slug: assir-llouz
+  chapter: ramadan
+  title_nl: Assir l'louz — amandelmelk
+  name_darija: assir l'louz
+  name_ar: عصير اللوز
+  region: Fez / Marrakech
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R166
+  slug: shria-bel-halib
+  chapter: ramadan
+  title_nl: Sh'ria bel halib — vermicelli in zoete melk
+  name_darija: sh'ria bel halib
+  name_ar: شعرية بالحليب
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R167
+  slug: hssoua-bel-smida-wa-halib
+  chapter: ramadan
+  title_nl: Hssoua bel smida — zoete griesmeelpap met melk
+  name_darija: hssoua bel smida
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R168
+  slug: mesfouf
+  chapter: ramadan
+  title_nl: Mesfouf — zoete couscous met rozijnen en lben
+  name_darija: mesfouf
+  name_ar: مسفوف
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: false
+  status: written
+- id: R169
+  slug: chebakia
+  chapter: gebak
+  title_nl: Chebakia — sesamrozetten in honing
+  name_darija: chebakia
+  name_ar: شباكية
+  region: Fez en Marrakech, Ramadan
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R170
+  slug: sellou
+  chapter: gebak
+  title_nl: Sellou — geroosterd meel met amandelen en sesam
+  name_darija: sellou / sfouf
+  name_ar: سلو
+  region: Fez / Marrakech
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R171
+  slug: kaab-el-ghazal
+  chapter: gebak
+  title_nl: Kaab el ghazal — gazellenhoorntjes
+  name_darija: kaab el ghazal
+  name_ar: كعب الغزال
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R172
+  slug: ghriba-bel-louz
+  chapter: gebak
+  title_nl: Ghriba bel louz — amandelkoekjes met gebarsten korst
+  name_darija: ghriba bel louz
+  name_ar: غريبة باللوز
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R173
+  slug: ghriba-bahla
+  chapter: gebak
+  title_nl: Ghriba bahla — kruimelige zandkoekjes
+  name_darija: ghriba bahla
+  name_ar: غريبة بهلة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R174
+  slug: ghriba-bel-jouz-dhind
+  chapter: gebak
+  title_nl: Ghriba bel jouz d'hind — kokoskoekjes
+  name_darija: ghriba bel jouz d'hind
+  name_ar: غريبة بجوز الهند
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R175
+  slug: fekkas-bel-louz-wa-zbib
+  chapter: gebak
+  title_nl: Fekkas met amandel en rozijnen
+  name_darija: fekkas
+  name_ar: فقاص
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R176
+  slug: briouat-bel-louz
+  chapter: gebak
+  title_nl: Briouat bel louz — amandeldriehoekjes in honing
+  name_darija: briouat bel louz
+  name_ar: بريوات باللوز
+  region: Fez / Marrakech
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R177
+  slug: briouat-bel-kaoukaw
+  chapter: gebak
+  title_nl: Briouat bel kaoukaw — pindarolletjes in honing
+  name_darija: briouat bel kaoukaw
+  name_ar: بريوات بالكاوكاو
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R178
+  slug: makrout-bel-tmer
+  chapter: gebak
+  title_nl: Makrout met dadelvulling
+  name_darija: makrout
+  name_ar: مقروط
+  region: oosten / Oujda
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R179
+  slug: mhancha
+  chapter: gebak
+  title_nl: Mhancha — amandelslang
+  name_darija: mhancha
+  name_ar: محنشة
+  region: Fez
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R180
+  slug: griwech
+  chapter: gebak
+  title_nl: Griwech — honingrepen met sesam
+  name_darija: griwech
+  name_ar: null
+  region: heel Marokko, Ramadan
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R181
+  slug: mkhabez-bel-louz
+  chapter: gebak
+  title_nl: Mkhabez — amandelkoekjes met wit glazuur
+  name_darija: mkhabez
+  name_ar: null
+  region: Fez
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R182
+  slug: montecaos
+  chapter: gebak
+  title_nl: Montecaos — kaneelkoekjes die smelten op de tong
+  name_darija: montecaos
+  name_ar: null
+  region: Tanger / Tetouan, Andalusisch
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R183
+  slug: kaak-bel-nafaa
+  chapter: gebak
+  title_nl: Ka'k met anijs en sesam
+  name_darija: ka3k
+  name_ar: كعك
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R184
+  slug: zlabia
+  chapter: gebak
+  title_nl: Zlabia — gefrituurde spiralen in siroop
+  name_darija: zlabia
+  name_ar: زلابية
+  region: heel Marokko, Ramadan
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R185
+  slug: chamia-bel-semsem
+  chapter: gebak
+  title_nl: Chamia — sesamblokjes uit de pan
+  name_darija: chamia
+  name_ar: null
+  region: Fez / Marrakech
+  region_confidence: low
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R186
+  slug: baklawa-marokia
+  chapter: gebak
+  title_nl: Baklawa op Marokkaanse wijze
+  name_darija: baklawa
+  name_ar: بقلاوة
+  region: Tetouan / Tanger, Andalusisch
+  region_confidence: medium
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R187
+  slug: atay-bel-naanaa
+  chapter: desserts
+  title_nl: Atay bel na'na' — Marokkaanse muntthee
+  name_darija: atay bel na3na3
+  name_ar: أتاي بالنعناع
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R188
+  slug: atay-bel-chiba-wa-louiza
+  chapter: desserts
+  title_nl: Winterthee met absintkruid en verbena
+  name_darija: atay bel chiba
+  name_ar: أتاي بالشيبة
+  region: heel Marokko, winter
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R189
+  slug: qahwa-bel-bhar
+  chapter: desserts
+  title_nl: Qahwa bel bhar — koffie met specerijen
+  name_darija: qahwa bel bhar
+  name_ar: قهوة بالبهار
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R190
+  slug: zriga
+  chapter: desserts
+  title_nl: Zriga — koude amandelmelk
+  name_darija: zriga
+  name_ar: null
+  region: Marrakech
+  region_confidence: low
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R191
+  slug: roz-bel-halib
+  chapter: desserts
+  title_nl: Roz bel halib — rijstpudding met kaneel
+  name_darija: roz bel halib
+  name_ar: رز بالحليب
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R192
+  slug: mhalbi
+  chapter: desserts
+  title_nl: Mhalbi — melkpudding met oranjebloesem
+  name_darija: mhalbi
+  name_ar: محلبي
+  region: Fez
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R193
+  slug: meskouta
+  chapter: desserts
+  title_nl: Meskouta — Marokkaanse yoghurtcake met sinaasappel
+  name_darija: meskouta
+  name_ar: مسكوتة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R194
+  slug: fruitsalade-met-oranjebloesem-en-kaneel
+  chapter: desserts
+  title_nl: Fruitsalade met oranjebloesem en kaneel
+  name_darija: chlada l'fawakih
+  name_ar: null
+  region: heel Marokko
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R195
+  slug: ras-el-hanout
+  chapter: basis
+  title_nl: Ras el hanout — het eigen kruidenmengsel
+  name_darija: ras el hanout
+  name_ar: رأس الحانوت
+  region: Fez / Marrakech
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R196
+  slug: chermoula
+  chapter: basis
+  title_nl: Chermoula — de marinade voor vis en meer
+  name_darija: chermoula
+  name_ar: شرمولة
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R197
+  slug: hamd-marqad
+  chapter: basis
+  title_nl: Hamd marqad — ingemaakte citroenen
+  name_darija: hamd marqad
+  name_ar: الحامض المرقد
+  region: heel Marokko
+  region_confidence: high
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R198
+  slug: smen
+  chapter: basis
+  title_nl: Smen — gezouten, gerijpte boter
+  name_darija: smen
+  name_ar: سمن
+  region: heel Marokko
+  region_confidence: high
+  difficulty: gemiddeld
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R199
+  slug: khlii
+  chapter: basis
+  title_nl: Khli' — in vet bewaard vlees
+  name_darija: khlii
+  name_ar: خليع
+  region: Fez / Meknes
+  region_confidence: high
+  difficulty: uitdagend
+  servings: 4
+  needs_step_photos: true
+  status: written
+- id: R200
+  slug: dersa
+  chapter: basis
+  title_nl: Dersa — knoflook-komijnpasta uit de vijzel
+  name_darija: dersa
+  name_ar: درسة
+  region: Marrakech
+  region_confidence: medium
+  difficulty: makkelijk
+  servings: 4
+  needs_step_photos: true
+  status: written

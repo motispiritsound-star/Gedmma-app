@@ -1,0 +1,465 @@
+@import url("tokens.css");
+@import url("fonts.css");
+
+/* ============================================================ reset & page */
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{background:#8a8378;font-family:var(--text);color:var(--ink);
+  font-size:9.5pt;line-height:13.2pt;
+  font-variant-numeric:oldstyle-nums proportional-nums;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+@page{size:200mm 260mm;margin:0}
+
+/* One .sheet == one PDF page. The paginator fills these; overflow:hidden means
+   a layout mistake shows up as missing text in the QA render instead of
+   silently reflowing the whole book. */
+.sheet{position:relative;width:var(--trim-w);height:var(--trim-h);
+  background:var(--ivory);overflow:hidden;break-after:page;page-break-after:always;
+  margin:0 auto 6mm;box-shadow:0 2px 14px rgba(0,0,0,.30)}
+.sheet:last-child{break-after:auto;page-break-after:auto}
+.sheet__flow{position:absolute;inset:var(--m-head) var(--m-outer) var(--m-foot) var(--m-inner)}
+.sheet--verso .sheet__flow{inset:var(--m-head) var(--m-inner) var(--m-foot) var(--m-outer)}
+.sheet--bleed .sheet__flow{inset:0}
+
+/* screen-only aid: never printed */
+@media print{.sheet{margin:0;box-shadow:none}body{background:#fff}}
+
+/* ========================================================= running furniture */
+.folio{position:absolute;bottom:9mm;font-family:var(--ui);font-size:7.5pt;
+  letter-spacing:.06em;color:var(--ink-soft);font-variant-numeric:lining-nums}
+.sheet--recto .folio{right:var(--m-outer)}
+.sheet--verso .folio{left:var(--m-outer)}
+.runhead{position:absolute;top:9mm;font-family:var(--ui);font-size:7pt;
+  letter-spacing:.17em;text-transform:uppercase;color:var(--ink-soft)}
+.sheet--recto .runhead{right:var(--m-outer);text-align:right}
+.sheet--verso .runhead{left:var(--m-outer)}
+.folio-rule{position:absolute;bottom:13.4mm;width:9mm;height:.5pt;background:var(--saffron)}
+.sheet--recto .folio-rule{right:var(--m-outer)}
+.sheet--verso .folio-rule{left:var(--m-outer)}
+
+/* =============================================================== primitives */
+.label{font-family:var(--ui);font-size:8pt;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--emerald);margin-bottom:1.8mm;
+  display:flex;align-items:center;gap:3mm}
+.label::after{content:"";flex:1;height:.5pt;background:var(--rule)}
+.hair{height:.75pt;background:var(--saffron);border:0}
+.ar{font-family:var(--arabic);direction:rtl;unicode-bidi:isolate;
+  font-size:17pt;line-height:1.5;color:var(--walnut)}
+.nt{font-family:var(--ui);font-size:6.5pt;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--terracotta);
+  border:.5pt solid var(--terracotta);border-radius:1mm;padding:.3mm 1.1mm;
+  white-space:nowrap;vertical-align:.4mm}
+
+/* ========================================================== recipe: page one */
+.hero{position:relative;width:var(--trim-w);height:76mm;margin:0;
+  background:var(--sand);overflow:hidden}
+.hero--placeholder{background:
+   linear-gradient(0deg,rgba(59,42,30,.07),rgba(59,42,30,.07)),
+   url("../assets/illustrations/zellige-sand.svg");
+  background-size:auto,34mm 34mm;
+  display:flex;align-items:center;justify-content:center}
+.hero__note{font-family:var(--ui);font-size:7pt;letter-spacing:.14em;
+  text-transform:uppercase;color:#8a7558;text-align:center;
+  background:rgba(247,241,227,.92);border:.5pt solid var(--rule);
+  padding:2.4mm 4mm;max-width:118mm;line-height:1.7}
+.hero__note b{display:block;font-size:8pt;color:var(--walnut);letter-spacing:.1em;
+  margin-bottom:1mm}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:.75pt;
+  background:var(--saffron)}
+
+.rid{display:flex;justify-content:space-between;align-items:baseline;
+  margin-bottom:1mm}
+.rid__eyebrow{font-family:var(--ui);font-size:8pt;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta)}
+.rid__no{font-family:var(--ui);font-size:8pt;font-weight:500;letter-spacing:.14em;
+  color:var(--ink-soft);font-variant-numeric:lining-nums}
+.rtitle{font-family:var(--display);font-weight:600;font-size:27pt;line-height:1.02;
+  color:var(--walnut);letter-spacing:-.005em;margin-bottom:.8mm;
+  max-width:150mm;text-wrap:balance}
+.rtitle--long{font-size:23pt}
+.rsub{display:flex;justify-content:space-between;align-items:flex-end;
+  gap:6mm;margin-bottom:1.6mm}
+.rsub__region{font-family:var(--text);font-style:italic;font-size:9.5pt;
+  color:var(--ink-soft);padding-bottom:1mm}
+
+.meta{display:grid;grid-template-columns:repeat(6,1fr);gap:0;
+  border-top:.5pt solid var(--rule);border-bottom:.5pt solid var(--rule);
+  padding:1.4mm 0;margin-bottom:2.4mm}
+.meta__cell{padding:0 2.5mm;border-left:.5pt solid var(--rule)}
+.meta__cell:first-child{border-left:0;padding-left:0}
+.meta__k{font-family:var(--ui);font-size:6.4pt;font-weight:600;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:.7mm}
+.meta__v{font-family:var(--ui);font-size:8.6pt;font-weight:500;color:var(--walnut);
+  font-variant-numeric:lining-nums;line-height:1.25}
+
+.intro{font-family:var(--text);font-style:italic;font-size:10pt;line-height:14.6pt;
+  color:var(--ink);margin-bottom:3.6mm;
+  border-left:1.5pt solid var(--saffron);padding-left:4.6mm}
+
+.ing{position:relative}
+.ing__group{break-inside:avoid;margin-bottom:2.2mm;background:var(--sand-soft);
+  border-left:1.5pt solid var(--saffron);padding:2.2mm 3.4mm 2.6mm}
+.ing__group:last-child{margin-bottom:0}
+.ing__group--split{columns:2;column-gap:5.4mm}
+.ing__gname{font-family:var(--ui);font-size:7pt;font-weight:600;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--terracotta);margin-bottom:1.2mm;
+  padding-bottom:.7mm;border-bottom:.5pt solid var(--rule);column-span:all}
+.ing__row{display:flex;gap:2.2mm;font-size:9.4pt;line-height:12.2pt;
+  padding:.15mm 0;break-inside:avoid}
+.ing__q{flex:0 0 15mm;text-align:right;font-family:var(--ui);font-size:8.2pt;
+  font-weight:500;color:var(--walnut);font-variant-numeric:lining-nums;
+  padding-top:.5pt}
+.ing__i{flex:1}
+.ing__note{display:block;font-size:8pt;font-style:italic;color:var(--ink-soft);
+  line-height:10.6pt}
+
+/* ========================================================== recipe: page two */
+.equip{background:var(--emerald-tint);border-left:1.5pt solid var(--emerald);
+  padding:2.6mm 3.6mm;margin-bottom:3.4mm;font-size:8.6pt;line-height:12pt}
+.equip__list{list-style:none}
+.equip__list li{padding-left:3.4mm;position:relative;margin-bottom:.9mm}
+.equip__list li::before{content:"";position:absolute;left:0;top:4.4pt;width:1.5mm;
+  height:1.5mm;background:var(--emerald);transform:rotate(45deg)}
+.equip__alt{font-style:italic;color:var(--ink-soft)}
+.equip__safe{margin-top:1.4mm;padding-top:1.4mm;border-top:.5pt solid var(--rule);
+  font-size:8pt;line-height:11pt;font-style:italic;color:var(--terracotta)}
+
+.step{display:flex;gap:3.6mm;margin-bottom:2.4mm;break-inside:avoid}
+.step__n{flex:0 0 7mm;font-family:var(--display);font-weight:500;font-size:18pt;
+  line-height:1.0;color:var(--terracotta);text-align:right;
+  font-variant-numeric:lining-nums}
+.step__b{flex:1}
+.step__do{font-size:9.5pt;line-height:13.2pt}
+.step__cond{font-family:var(--ui);font-size:6.8pt;font-weight:600;letter-spacing:.06em;
+  color:var(--emerald);margin-right:1.4mm;text-transform:uppercase}
+.step__cond span{white-space:nowrap}
+.step__cond span::before{content:"· ";color:var(--saffron)}
+.step__cond span:first-child::before{content:""}
+.step__sense{font-style:italic;font-size:8.6pt;line-height:11.8pt;color:var(--ink-soft);margin-top:.6mm}
+.step__mistake{font-size:8.2pt;line-height:11.4pt;color:var(--terracotta);
+  margin-top:.7mm;padding-left:2.6mm;border-left:1pt solid var(--terracotta-tint)}
+.step__mistake b{font-family:var(--ui);font-size:6.8pt;font-weight:600;
+  letter-spacing:.11em;text-transform:uppercase}
+
+.secrets{background:var(--emerald);color:var(--ivory);padding:3.6mm 4.4mm;
+  margin-bottom:3.4mm;position:relative;overflow:hidden}
+.secrets::after{content:"";position:absolute;right:-8mm;top:-8mm;width:34mm;height:34mm;
+  background:url("../assets/illustrations/rosette-ivory.svg") no-repeat center;
+  background-size:contain;opacity:.13}
+.secrets .label{color:var(--saffron);margin-bottom:2.8mm}
+.secrets .label::after{background:rgba(247,241,227,.3)}
+.secrets ol{list-style:none;counter-reset:s}
+.secrets li{counter-increment:s;position:relative;padding-left:5.4mm;
+  font-size:8.8pt;line-height:12.2pt;margin-bottom:1.4mm}
+.secrets li:last-child{margin-bottom:0}
+.secrets li::before{content:counter(s);position:absolute;left:0;top:-.4pt;
+  font-family:var(--display);font-size:13pt;color:var(--saffron);
+  font-variant-numeric:lining-nums}
+
+.cols2{columns:3;column-gap:5.6mm;margin-bottom:3mm}
+.block{break-inside:avoid;margin-bottom:2.6mm}
+.block .label{font-size:7.6pt;margin-bottom:1.8mm}
+.block p,.block li{font-size:8.4pt;line-height:11.6pt}
+.block ul{list-style:none}
+.block li{padding-left:3mm;position:relative;margin-bottom:1.2mm}
+.block li::before{content:"–";position:absolute;left:0;color:var(--saffron)}
+.block dt{font-weight:600;font-size:8.2pt;color:var(--walnut);margin-top:1mm}
+.block dd{font-size:8.4pt;line-height:11.6pt;margin-bottom:.8mm}
+
+.nutri{border-top:.75pt solid var(--saffron);padding-top:1.8mm;
+  font-family:var(--ui);font-size:7pt;line-height:1.45;color:var(--ink-soft)}
+.nutri__row{display:flex;gap:4.4mm;flex-wrap:wrap;margin-bottom:1.2mm;
+  font-variant-numeric:lining-nums}
+.nutri__row b{color:var(--walnut);font-weight:600}
+.nutri__est{font-style:italic}
+.nutri__all{margin-top:1.2mm;padding-top:1.2mm;border-top:.5pt solid var(--rule)}
+.nutri__all b{font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  font-size:6.6pt;color:var(--terracotta)}
+
+/* ========================================================== chapter openers */
+.sheet--chapter{background:var(--emerald)}
+.sheet--chapter .sheet__flow{display:flex;flex-direction:column;
+  justify-content:center;color:var(--ivory)}
+.sheet--chapter::before{content:"";position:absolute;right:-42mm;top:-42mm;
+  width:150mm;height:150mm;background:url("../assets/illustrations/rosette-saffron.svg")
+  no-repeat center;background-size:contain;opacity:.28}
+.sheet--chapter::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70mm;
+  background:linear-gradient(transparent,rgba(10,51,39,.85))}
+.chap{position:relative;z-index:2}
+.chap__no{font-family:var(--display);font-weight:300;font-size:72pt;line-height:.85;
+  color:var(--saffron);font-variant-numeric:lining-nums;margin-bottom:2mm}
+.chap__kicker{font-family:var(--ui);font-size:7.6pt;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(247,241,227,.75);margin-bottom:3mm}
+.chap__t{font-family:var(--display);font-weight:500;font-size:44pt;line-height:1.04;
+  color:var(--ivory);margin-bottom:4mm;max-width:140mm}
+.chap__stand{font-family:var(--text);font-style:italic;font-size:11.5pt;line-height:16.5pt;
+  color:rgba(247,241,227,.9);max-width:122mm;
+  border-top:.75pt solid var(--saffron);padding-top:4mm;margin-bottom:8mm}
+
+.sheet--chaplist .sheet__flow{display:block}
+.chaplist{list-style:none;columns:2;column-gap:9mm;position:relative;z-index:2}
+.chaplist li{display:flex;gap:2.6mm;align-items:baseline;font-size:9pt;
+  line-height:12.4pt;padding:.8mm 0;break-inside:avoid;
+  border-bottom:.5pt solid rgba(247,241,227,.18)}
+.chaplist__t{flex:1;color:var(--ivory)}
+.chaplist__d{font-family:var(--text);font-style:italic;font-size:8pt;
+  color:rgba(247,241,227,.55)}
+.chaplist__p{font-family:var(--ui);font-size:7.6pt;font-weight:500;
+  color:var(--saffron);font-variant-numeric:lining-nums;min-width:5mm;text-align:right}
+
+/* ============================================================= front matter */
+.sheet--title{background:var(--emerald-deep)}
+.sheet--title .sheet__flow{display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;color:var(--ivory)}
+.sheet--title::before{content:"";position:absolute;inset:0;
+  background:url("../assets/illustrations/zellige-ivory.svg");
+  background-size:30mm 30mm;opacity:.5}
+.tp{position:relative;z-index:2}
+.tp__rosette{width:46mm;height:46mm;margin:0 auto 9mm;opacity:.9}
+.tp__t{font-family:var(--display);font-weight:400;font-size:52pt;line-height:1.02;
+  letter-spacing:.005em;margin-bottom:5mm}
+.tp__s{font-family:var(--text);font-style:italic;font-size:14pt;line-height:1.5;
+  color:rgba(247,241,227,.9);max-width:120mm;margin:0 auto 7mm}
+.tp__tag{font-family:var(--ui);font-size:8pt;font-weight:600;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--saffron)}
+.tp__rule{width:30mm;height:.75pt;background:var(--saffron);margin:7mm auto}
+
+.prose h1{font-family:var(--display);font-weight:600;font-size:30pt;line-height:1.1;
+  color:var(--walnut);margin-bottom:4mm}
+.prose h2{font-family:var(--display);font-weight:600;font-size:16pt;line-height:1.2;
+  color:var(--emerald);margin:5.4mm 0 2.2mm}
+.prose h3{font-family:var(--ui);font-size:8.5pt;font-weight:600;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--terracotta);margin:4.4mm 0 1.6mm}
+.prose p{font-size:10pt;line-height:14.5pt;margin-bottom:2.6mm;text-align:justify;
+  hyphens:auto;-webkit-hyphens:auto}
+.prose p.lead{font-style:italic;font-size:11.5pt;line-height:16.5pt;text-align:left}
+.prose p.lead::first-letter{font-family:var(--display);font-size:34pt;float:left;
+  line-height:.82;padding:1mm 2.4mm 0 0;color:var(--terracotta);font-weight:500;
+  font-style:normal}
+.prose ul,.prose ol{margin:0 0 2.6mm 0;list-style:none}
+.prose li{font-size:9.6pt;line-height:13.6pt;padding-left:4mm;position:relative;
+  margin-bottom:1.2mm}
+.prose ul li::before{content:"";position:absolute;left:0;top:4.6pt;width:1.5mm;
+  height:1.5mm;background:var(--saffron);transform:rotate(45deg)}
+.prose ol{counter-reset:p}
+.prose ol li{counter-increment:p}
+.prose ol li::before{content:counter(p) ".";position:absolute;left:0;
+  font-family:var(--ui);font-size:8pt;font-weight:600;color:var(--terracotta)}
+.prose table{width:100%;border-collapse:collapse;font-size:9pt;margin-bottom:3mm}
+.prose th{font-family:var(--ui);font-size:7.2pt;font-weight:600;letter-spacing:.11em;
+  text-transform:uppercase;text-align:left;color:var(--emerald);
+  border-bottom:.75pt solid var(--rule);padding:1.4mm 2mm 1.4mm 0}
+.prose td{padding:1.3mm 2mm 1.3mm 0;border-bottom:.5pt dotted var(--rule);
+  line-height:12.6pt;vertical-align:top}
+.callout{background:var(--saffron-tint);border-left:1.5pt solid var(--saffron);
+  padding:3.4mm 4.4mm;margin:3.4mm 0;font-size:9.2pt;line-height:13pt}
+.callout .label{font-size:7.4pt;margin-bottom:1.4mm}
+.callout--warn{background:var(--terracotta-tint);border-left-color:var(--terracotta)}
+.callout--warn .label{color:var(--terracotta)}
+
+/* ============================================================ toc & indexes */
+.toc{list-style:none}
+.toc li{display:flex;align-items:baseline;gap:2.4mm;padding:1.5mm 0;
+  border-bottom:.5pt dotted var(--rule)}
+.toc__no{font-family:var(--ui);font-size:7.4pt;font-weight:600;color:var(--terracotta);
+  flex:0 0 7mm;font-variant-numeric:lining-nums}
+.toc__t{flex:1;font-family:var(--display);font-size:13pt;color:var(--walnut)}
+.toc__c{font-family:var(--ui);font-size:7.4pt;color:var(--ink-soft);
+  font-variant-numeric:lining-nums}
+.toc__p{font-family:var(--ui);font-size:8.4pt;font-weight:500;color:var(--walnut);
+  flex:0 0 9mm;text-align:right;font-variant-numeric:lining-nums}
+
+/* Two columns, as a grid rather than CSS multicol. The paginator measures a
+   block's height against the page; a multicol container overflows sideways, so
+   scrollHeight never exceeds clientHeight and every fit test would pass. One
+   block per letter group keeps the blocks page-sized and lets the paginator
+   break the register between letters, which is also where a reader expects it. */
+.idx{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;
+  font-size:8.6pt;line-height:12.2pt}
+.idx__h{font-family:var(--display);font-weight:600;font-size:15pt;color:var(--saffron);
+  margin:2.6mm 0 1.4mm;border-bottom:.5pt solid var(--rule);padding-bottom:.8mm}
+.idx__e{display:flex;gap:2mm;break-inside:avoid;padding:.3mm 0}
+.idx__e span{flex:1}
+.idx__e b{font-family:var(--ui);font-size:7.6pt;font-weight:500;color:var(--ink-soft);
+  font-variant-numeric:lining-nums}
+.idx__e i{color:var(--ink-soft);font-size:8pt}
+
+/* ============================================================ step strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-bottom:4.4mm}
+/* Three across is the default. Four step shots would otherwise wrap to 3 + 1
+   and leave an orphan tile, so a strip of four sets four across at a square
+   crop instead. One or two shots simply fill the first cells of the row: a
+   wider tile there costs pages in a book already long for its brief. Counts
+   come from the template; no recipe has more than four. */
+.strip--n4{grid-template-columns:repeat(4,1fr)}
+.strip--n4 .strip__i{aspect-ratio:1/1}
+.strip--n4 .strip__c{font-size:6.2pt}
+.strip__i{aspect-ratio:4/3;background:var(--sand);border:.5pt solid var(--rule);
+  background-image:url("../assets/illustrations/zellige-sand.svg");
+  background-size:22mm 22mm;display:flex;align-items:flex-end;padding:2mm}
+.strip__c{font-family:var(--ui);font-size:6.6pt;line-height:1.45;color:var(--walnut);
+  background:rgba(247,241,227,.92);padding:1.2mm 1.6mm;width:100%}
+.strip__c b{display:block;color:var(--terracotta);font-size:6.2pt;letter-spacing:.09em;
+  text-transform:uppercase}
+
+/* ===================================== sheet variants used by the paginator */
+/* A recipe's opening sheet: the image bleeds across the head, the flow starts
+   beneath it. Any other sheet of the same recipe uses the normal inset. */
+.sheet__hero{position:absolute;top:0;left:0;width:var(--trim-w);height:76mm;overflow:hidden}
+.sheet--rechead .sheet__flow{top:82mm}
+.sheet--strip .sheet__flow{top:var(--m-head)}
+/* Pages that carry a full-width prose measure rather than the recipe grid. */
+.sheet--wide .sheet__flow{inset:var(--m-head) 24mm var(--m-foot) 24mm}
+.sheet--blank{background:var(--ivory)}
+.sheet--blank .folio,.sheet--blank .runhead,.sheet--blank .folio-rule{display:none}
+/* Marks a sheet the paginator could not fit. Loud on purpose: the QA render
+   must show a failure rather than hide it. */
+.sheet--overflow{outline:3pt solid #D11;outline-offset:-3pt}
+
+/* Sourcing and substitution advice sits in one compact footer under the
+   ingredient panel instead of hanging off each line, which made the panel
+   nearly twice as tall as the page could carry. */
+.ing__foot{margin-top:1.4mm;padding-top:1.4mm;border-top:.5pt solid var(--rule);
+  columns:2;column-gap:5.4mm;font-size:7.4pt;line-height:9.8pt;color:var(--ink-soft)}
+.ing__foot p{break-inside:avoid;margin-bottom:.9mm}
+.ing__foot b{font-family:var(--ui);font-size:6.8pt;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--terracotta);margin-right:1.4mm}
+
+/* Serving, variations and storage are separate blocks so the paginator can
+   pack them, each two columns wide internally -- three narrow columns wasted
+   a quarter of their height on short lines. */
+.block--wide{margin-bottom:2.4mm}
+.block__cols{columns:2;column-gap:6mm}
+.block__cols dt{break-after:avoid;margin-top:0}
+.block__cols dd{break-before:avoid;break-inside:avoid;margin-bottom:1.4mm}
+.block--wide > p{columns:2;column-gap:6mm}
+
+/* ==================================== front and back matter (phase 6)
+   The essays use .prose on a narrow measure (.sheet--wide). The reference
+   pages -- pantry, equipment, techniques, menus, glossary, the eight
+   registers -- keep the full text block, because they are read by looking
+   things up rather than straight through, and a 160 mm column takes two or
+   three sub-columns without the lines becoming too short to scan. */
+.sheet--half,.sheet--cr{background:var(--ivory)}
+.sheet--half .sheet__flow{display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center}
+.ht__t{font-family:var(--display);font-weight:400;font-size:26pt;line-height:1.1;
+  color:var(--walnut);letter-spacing:.01em}
+.ht__r{width:18mm;height:.75pt;background:var(--saffron);margin:6mm auto}
+.ht__s{font-family:var(--ui);font-size:7.4pt;font-weight:500;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--ink-soft)}
+
+/* A standfirst sits between the title and the text of every matter page and is
+   set italic rather than larger: the drop cap on the first paragraph is
+   already doing the work of an opening. */
+.stand{font-family:var(--text);font-style:italic;font-size:11.5pt;line-height:16pt;
+  color:var(--ink-soft);margin:0 0 5mm;padding-bottom:4mm;
+  border-bottom:.75pt solid var(--saffron)}
+
+.cr__rows{margin-bottom:5mm}
+.cr__row{display:flex;gap:4mm;padding:1.3mm 0;border-bottom:.5pt dotted var(--rule);
+  break-inside:avoid}
+.cr__k{font-family:var(--ui);font-size:6.8pt;font-weight:600;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--terracotta);flex:0 0 26mm;padding-top:.6mm}
+.cr__v{flex:1;font-size:9.2pt;line-height:12.6pt}
+.cr__n{break-inside:avoid;margin-bottom:2.8mm}
+.cr__n b{font-family:var(--ui);font-size:6.8pt;font-weight:600;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--emerald);display:block;margin-bottom:.8mm}
+.cr__n p{font-size:8.6pt;line-height:12pt;text-align:justify;hyphens:auto}
+
+/* Pantry, equipment and techniques share one shape: a name column that carries
+   the Dutch name, the Darija and the Arabic, and a field column beside it. */
+.pan{display:grid;grid-template-columns:44mm 1fr;gap:6mm;break-inside:avoid;
+  padding:2.6mm 0;border-top:.5pt solid var(--rule)}
+.pan__nl{font-family:var(--display);font-weight:600;font-size:12.5pt;line-height:1.15;
+  color:var(--walnut)}
+.pan__dar{font-family:var(--text);font-style:italic;font-size:9pt;color:var(--terracotta);
+  margin-top:.6mm}
+.pan__ar{font-family:var(--arabic);direction:rtl;unicode-bidi:isolate;font-size:13pt;
+  line-height:1.5;color:var(--ink-soft);margin-top:.4mm;text-align:left}
+.pan__f{font-size:8.8pt;line-height:12.2pt}
+.pan__f p{margin-bottom:1.2mm;text-align:justify;hyphens:auto}
+.pan__f b{font-family:var(--ui);font-size:6.6pt;font-weight:600;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--emerald);margin-right:1.6mm}
+.pan__see{font-family:var(--ui);font-size:7pt;color:var(--ink-soft);margin-top:1mm;
+  font-variant-numeric:lining-nums}
+.pan__see b{color:var(--terracotta)}
+.pan--wide{grid-template-columns:1fr}
+.pan--wide .pan__names{display:flex;align-items:baseline;gap:4mm;margin-bottom:1.6mm}
+
+/* Glossary: seventy short entries. Three columns, term and definition on one
+   run so the eye only has to travel down. */
+.gl{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;
+  font-size:8.6pt;line-height:12pt}
+.gl__e{break-inside:avoid;padding:.6mm 0;border-bottom:.5pt dotted var(--rule)}
+.gl__t{font-weight:600;color:var(--walnut)}
+.gl__a{font-family:var(--arabic);direction:rtl;unicode-bidi:isolate;font-size:11pt;
+  color:var(--ink-soft);margin-right:1.4mm}
+.gl__d{color:var(--ink)}
+
+/* A menu is a card: occasion and size, the courses with page numbers, and the
+   timeline underneath. Two cards to a page. */
+.menu{break-inside:avoid;margin-bottom:5mm;padding-bottom:4mm;
+  border-bottom:.75pt solid var(--rule)}
+.menu__t{font-family:var(--display);font-weight:600;font-size:16pt;line-height:1.15;
+  color:var(--emerald)}
+.menu__meta{font-family:var(--ui);font-size:7pt;font-weight:500;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--terracotta);margin:.8mm 0 1.8mm}
+.menu__note{font-size:8.8pt;line-height:12.2pt;font-style:italic;color:var(--ink-soft);
+  margin-bottom:2.4mm}
+.menu__body{display:grid;grid-template-columns:1fr 1fr;column-gap:7mm;
+  align-items:start}
+.menu__c{break-inside:avoid;margin-bottom:2mm}
+.menu__cl{font-family:var(--ui);font-size:6.8pt;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--emerald);margin-bottom:.6mm}
+.menu__i{display:flex;gap:2mm;align-items:baseline;font-size:8.6pt;line-height:11.8pt}
+.menu__i span{flex:1}
+.menu__i b{font-family:var(--ui);font-size:7.2pt;font-weight:500;color:var(--ink-soft);
+  font-variant-numeric:lining-nums}
+.menu__plan{margin-top:1.4mm;break-inside:avoid}
+.menu__p{display:flex;gap:2.6mm;font-size:8pt;line-height:11pt;margin-bottom:.8mm}
+.menu__pw{flex:0 0 26mm;font-family:var(--ui);font-size:6.8pt;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--terracotta);padding-top:.5mm}
+
+/* Bibliography: hanging indent, and every entry carries the tag that says
+   whether we actually read it. The tag is not decoration -- see
+   docs/HONESTY_POLICY.md. */
+.bib__e{font-size:9pt;line-height:12.4pt;padding-left:6mm;text-indent:-6mm;
+  margin-bottom:2.2mm;break-inside:avoid}
+.bib__e i{color:var(--ink-soft)}
+
+.colo__row{display:flex;gap:4mm;padding:1.1mm 0;border-bottom:.5pt dotted var(--rule);
+  break-inside:avoid;font-size:8.8pt;line-height:12pt}
+.colo__k{font-family:var(--ui);font-size:6.8pt;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--terracotta);flex:0 0 32mm;padding-top:.6mm}
+.colo__v{flex:1}
+
+/* The register pages set their own heading, since .sheet--wide is not used and
+   the two-column list starts directly under it. */
+.idx__intro{font-size:8.6pt;line-height:12pt;color:var(--ink-soft);font-style:italic;
+  margin-bottom:3mm;padding-bottom:2.4mm;border-bottom:.5pt solid var(--rule)}
+.idx__e--sub{padding-left:4mm}
+/* Registers that print a dish name alone take three columns; the two that
+   print a full recipe title or a Darija name with its translation keep two,
+   where three would wrap almost every line. */
+.idx--3{grid-template-columns:repeat(3,1fr);column-gap:6mm;font-size:8.2pt;
+  line-height:11.4pt}
+.idx--3 .idx__e b{font-size:7.2pt}
+
+/* The essays are the only straight-through reading in the book, so they get a
+   proper measure instead of the recipe grid's full text block: 118 mm carries
+   about 74 characters at 10 pt, where the full 164 mm would carry over a
+   hundred. The space falls on the outer edge, with the folio and running head.
+   The paginator moves one paragraph at a time, so columns are impossible here
+   -- a multi-column container would have to be a single block the height of a
+   page, and nothing could be fitted inside it. */
+.sheet--essay .sheet__flow{inset:var(--m-head) 46mm var(--m-foot) 36mm}
+.sheet--essay.sheet--verso .sheet__flow{inset:var(--m-head) 36mm var(--m-foot) 46mm}
+.sheet--essay .prose p{font-size:10pt;line-height:15pt}
+
+/* The sample's closing page lists the chapters on ivory, not on the emerald of
+   a chapter opener, so the same list markup needs a second colour scheme. */
+.chaplist--light li{border-bottom-color:var(--rule)}
+.chaplist--light .chaplist__t{color:var(--walnut)}
+.chaplist--light .chaplist__p{color:var(--terracotta)}

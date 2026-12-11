@@ -1,0 +1,203 @@
+id: R061
+slug: kiptajine-met-seizoensgroenten
+chapter: tajine-kip
+title_nl: Kiptajine met seizoensgroenten
+name_darija: tajine djaj bel khodra
+name_ar: طاجين دجاج بالخضرة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 65, rest: 0}
+intro: >-
+  Dit is de tajine die het vaakst gemaakt wordt en het minst in kookboeken
+  staat: kip met wat er die dag op de markt lag, in een lichte saffraansaus. De
+  groenten worden niet door elkaar geroerd maar als een koepel op de kip
+  geschikt, van hard naar zacht van onder naar boven, zodat alles tegelijk gaar
+  wordt. Dat schikken is de hele techniek. Wat erin gaat wisselt per seizoen; de
+  methode blijft hetzelfde.
+equipment:
+  - item: tagine met deksel
+    alt: een brede pan met een hoog, bol deksel
+    safety: Zet een aardewerken tagine op een vlamverdeler.
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in ringen
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "300"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange partjes
+      - qty: "2"
+        unit: stuk
+        item: aardappelen
+        note: in dikke partjes
+      - qty: "2"
+        unit: stuk
+        item: courgette
+        note: in lange partjes
+      - qty: "1"
+        unit: stuk
+        item: witte rapen
+        note: in partjes
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: in schijven
+      - qty: "100"
+        unit: g
+        item: groene olijven
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in parten
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de zwarte
+      peper, het zout en de helft van de kruiden, en wrijf dit door de
+      kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, verse koriander, verse peterselie, hele kip]
+    time: 6 minuten
+    sense: De marinade is groen en geel en kleeft aan de stukken.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie in de tagine, leg de uienringen als bodem neer en de
+      kipstukken daarop. Voeg de knoflook toe.
+    uses: [olijfolie, uien, knoflook]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui sist zacht en beschermt de kip tegen de hete bodem.
+    done_when: De ui is doorschijnend en de kip ligt erop.
+    mistake: >-
+      Kip rechtstreeks op de bodem van een tagine plakt vast en brandt aan; de
+      ui is de isolatielaag.
+  - do: >-
+      Giet het water erbij en laat de kip twintig minuten stoven met het deksel
+      erop.
+    uses: [water]
+    time: 20 minuten
+    heat: laag vuur
+    sense: De saus wordt geel en de kip verliest zijn rauwe kleur.
+    done_when: De kip is aan de buitenkant gaar en de saus pruttelt.
+  - do: >-
+      Schik de groenten als een koepel op de kip: de wortel en de raap onderop,
+      de aardappel daartegen, de courgette erboven en de tomaat als dak.
+    uses: [wortelen, witte rapen, aardappelen, courgette, tomaten]
+    time: 8 minuten
+    sense: >-
+      De koepel staat stevig en raakt het deksel bijna; de harde groenten liggen
+      in de saus, de zachte erboven.
+    done_when: >-
+      Alle groenten liggen geschikt en de harde soorten staan in het vocht.
+    mistake: >-
+      Alles door elkaar leggen geeft gare courgette en harde wortel in dezelfde
+      pan.
+  - do: >-
+      Leg het deksel erop en laat alles samen gaar stoven zonder te roeren.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De koepel zakt in, de tomaat valt uiteen en zijn sap loopt door de hele
+      pan naar beneden.
+    done_when: >-
+      Een wortelpartje laat zich doorprikken en de kip meet 75 °C.
+  - do: >-
+      Leg de olijven en de parten ingemaakte citroen erbij en laat alles vijf
+      minuten doorwarmen.
+    uses: [groene olijven, ingemaakte citroen]
+    time: 5 minuten
+    heat: laag vuur
+    sense: De citroen geeft een zoute, scherpe geur die door de pan trekt.
+    done_when: De olijven en citroen zijn warm.
+  - do: >-
+      Controleer het zout, strooi de rest van de kruiden erover en zet de tagine
+      op tafel.
+    time: 3 minuten
+    sense: De kleuren liggen nog als lagen in de pan.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Roer nooit in een tajine. De lagen zijn de constructie; roeren maakt er een
+    stoofpot van.
+  - >-
+    Schik op hardheid, niet op kleur. Wortel en raap onderin, courgette en
+    tomaat bovenin, en alles is op hetzelfde moment gaar.
+  - >-
+    Houd het water laag. De groenten geven zelf veel vocht af; te veel water
+    geeft een soepige tajine.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de winter met pompoen, kool en wortel; in het voorjaar met tuinbonen,
+      artisjok en erwtjes. De methode blijft gelijk.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder kip en met een extra scheut olijfolie is dit een complete
+      groentetajine die in Marokko ook zo gegeten wordt.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met kippenbouten in plaats van een hele kip en de goedkoopste groenten van
+      het seizoen is dit een maaltijd voor weinig geld.
+serving: >-
+  In de tagine midden op tafel, met brood als bestek. Dit is een complete
+  maaltijd; er hoeft niets bij.
+storage:
+  fridge: Drie dagen bij 4 °C; de groenten worden zachter.
+  freezer: Niet aanraden; courgette en aardappel worden waterig.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: []
+cross_refs: [R053, R060, R137]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R061-hero, status: outstanding}
+  steps:
+    - {id: R061-step-koepel, status: outstanding, caption: De groenten die als koepel op de kip worden geschikt}

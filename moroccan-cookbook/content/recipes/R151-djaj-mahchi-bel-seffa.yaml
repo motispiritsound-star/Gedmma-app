@@ -1,0 +1,256 @@
+id: R151
+slug: djaj-mahchi-bel-seffa
+chapter: feest
+title_nl: Djaj mahchi bel seffa — gevulde kip met zoete vermicelli
+name_darija: djaj mahchi
+name_ar: دجاج محشي
+region: Fez
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 50, cook: 105, rest: 20, rest_label: laten rusten voor het aansnijden}
+intro: >-
+  Zoet in de vulling en hartig aan de buitenkant: dat is het patroon van de
+  Fezzaanse feestkeuken, en deze kip laat het in één gerecht zien. In de holte
+  gaat gestoomde vermicelli met boter, kaneel en amandelen, en de kip zelf
+  wordt met saffraan en gember ingewreven en langzaam gegaard. Bij het
+  aansnijden komt de zoete vulling naar buiten terwijl de saus eromheen zout en
+  geel is.
+equipment:
+  - item: couscoussier
+    alt: een stoommandje in een pan met een deksel dat sluit
+  - item: braadslee met deksel
+    alt: een braadpan die in de oven kan
+  - item: keukentouw
+  - item: vleesthermometer
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: hele kip
+        note: schoongemaakt, met holte
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: in halve ringen
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: smen
+        substitute: 2 el boter; de saus wordt dan minder scherp
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "0,5"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: witte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: tot moes gestampt
+  - group: vulling
+    items:
+      - qty: "200"
+        unit: g
+        item: vermicelli (sh'ria)
+      - qty: "60"
+        unit: g
+        item: boter
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+      - qty: "60"
+        unit: g
+        item: rozijnen
+        note: geweld in warm water
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+      - qty: "1,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "3"
+        unit: el
+        item: geblancheerde amandelen
+        note: gebakken
+steps:
+  - do: >-
+      Meng de vermicelli met twee eetlepels van de boter en stoom hem in de
+      couscoussier boven kokend water.
+    uses: [vermicelli (sh'ria), boter]
+    time: 20 minuten
+    heat: hoog vuur
+    sense: >-
+      De draden worden soepel en doorschijnend en kleven niet aan elkaar; er
+      slaat stoom door de hele laag.
+    done_when: Een draad is zacht tot in de kern en breekt niet meer.
+    mistake: >-
+      Vermicelli in water koken maakt hem plakkerig; hij moet gestoomd worden.
+  - do: >-
+      Schep de rest van de boter, de poedersuiker, de kaneel, het zout, het
+      oranjebloesemwater, de amandelen en de rozijnen door de vermicelli.
+    uses: [poedersuiker, gemalen kaneel, zout, oranjebloesemwater, geblancheerde amandelen, rozijnen]
+    time: 10 minuten
+    sense: >-
+      De draden glanzen van de boter en zijn licht bruin van de kaneel; de
+      vulling valt los uiteen.
+    done_when: De vulling is gelijkmatig gemengd en lauw.
+  - do: >-
+      Meng het kruidenmengsel met de knoflookmoes, de olijfolie en de smen tot
+      een pasta en wrijf de kip binnen en buiten in.
+    uses: [saffraandraadjes, gemalen gember, witte peper, zout, knoflook, olijfolie, smen, hele kip]
+    time: 12 minuten
+    sense: >-
+      De kip is diepgeel en de pasta blijft aan het vel kleven in plaats van af
+      te lopen.
+    done_when: De kip is overal geel en glanzend.
+  - do: >-
+      Vul de holte voor driekwart met de vermicelli en bind de poten en de
+      opening dicht.
+    time: 12 minuten
+    sense: >-
+      De kip is gevuld maar niet bol gespannen; de opening is met touw gesloten
+      en er komt geen vulling uit.
+    done_when: De kip is gevuld en dichtgebonden.
+    mistake: >-
+      Volledig vullen laat de vulling bij het garen uit de holte lopen en de kip
+      scheurt bij de opening.
+  - do: >-
+      Leg de uienringen op de bodem van de braadslee en zet de kip erop met de
+      borst omhoog.
+    uses: [uien]
+    time: 6 minuten
+    sense: De kip staat op de ringen boven de bodem van de slee.
+    done_when: De kip ligt stabiel op de ui.
+  - do: >-
+      Giet het water langs de rand, dek de slee af en zet haar in een oven van
+      170 °C.
+    uses: [water]
+    time: 70 minuten
+    heat: oven 170 °C
+    sense: >-
+      De slee vult zich met gele damp; het vel wordt slap en het vlees trekt
+      van de poten weg.
+    done_when: Het vlees bij de poot geeft onder een vinger mee.
+  - do: >-
+      Haal het deksel eraf, bedruip de kip met het vocht en laat haar bruin
+      worden.
+    time: 30-35 minuten
+    heat: oven 200 °C
+    sense: >-
+      Het vel wordt goudbruin en strak en de saus op de bodem kookt in tot een
+      dikke laag.
+    done_when: >-
+      Het vel is goudbruin, de kern van de kip is 75 °C en de vulling 75 °C.
+  - do: >-
+      Haal de slee uit de oven en laat de kip twintig minuten rusten.
+    time: 20 minuten
+    sense: Het sap zakt terug in het vlees en het vel blijft strak.
+    done_when: De kip is nog heet maar laat zich zonder scheuren aansnijden.
+  - do: >-
+      Schep de saus van de bodem, roer de uien erdoor en kook die zo nodig kort
+      in.
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: De saus is diepgeel en dik en ruikt naar saffraan en gember.
+    done_when: De saus blijft op een lepel liggen.
+  - do: >-
+      Knip het touw door, schep de vulling op een schaal, leg de kip erop en
+      strooi poedersuiker, kaneel en amandelen erover.
+    uses: [poedersuiker, gemalen kaneel, geblancheerde amandelen]
+    time: 8 minuten
+    sense: >-
+      De zoete vulling komt onder de kip uit; de poedersuiker ligt wit op de
+      bruine huid.
+    done_when: De schaal staat op tafel met de saus apart erbij.
+chefs_secrets:
+  - >-
+    De vulling wordt gestoomd, niet gekookt. Dat is bij vermicelli het verschil
+    tussen losse draden en een klont.
+  - >-
+    Vul voor driekwart. De vulling zet uit in de damp van de kip en moet
+    ruimte hebben.
+  - >-
+    Eerst afgedekt op 170 °C, dan open op 200 °C. De kip gaart in haar eigen
+    damp en kleurt pas daarna.
+  - >-
+    Dien de saus apart op. Zout en zoet horen in dit gerecht naast elkaar te
+    liggen, niet door elkaar.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rijst of gestoomde couscous in de holte in plaats van vermicelli,
+      afhankelijk van de stad.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met kippenbouten en de vulling in een schaal eronder; sneller, maar het
+      effect van het aansnijden ontbreekt.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de helft van de amandelen en zonder poedersuiker op de huid; de
+      vulling blijft zoet van de rozijnen.
+serving: >-
+  De kip heel op een schaal, op een bed van zoete vermicelli, met de gele saus
+  apart. Met de hand gegeten, in het midden van de tafel.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, het vlees van het bot en de vulling apart bewaard.
+  freezer: >-
+    Twee maanden bij -18 °C, uitsluitend het vlees; de vulling wordt na
+    ontdooien papperig.
+  reheat: >-
+    Afgedekt in een oven van 170 °C tot 75 °C in de kern, met wat saus
+    eroverheen.
+  safety: >-
+    Haal de vulling binnen twee uur uit de kip en bewaar die apart; gevuld
+    gevogelte moet 75 °C bereiken in de vulling, niet alleen in het vlees.
+allergens: [gluten, noten, melk, sulfiet]
+cross_refs: [R152, R116, R150]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Gevulde kip met zoete vermicelli komt in Fez voor, maar de verhouding
+      tussen zoete vulling en hartige saus verschilt per huis en de
+      toeschrijving aan Fez is door ons niet met een eenduidige bron
+      vastgesteld. Laat een Marokkaanse kok de streek en de vulling nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R151-hero, status: outstanding}
+  steps: []

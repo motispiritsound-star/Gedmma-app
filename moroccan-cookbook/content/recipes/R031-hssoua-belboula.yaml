@@ -1,0 +1,142 @@
+id: R031
+slug: hssoua-belboula
+chapter: soepen
+title_nl: Hssoua belboula — gerstecrèmesoep
+name_darija: hssoua belboula
+name_ar: حسوة بلبولة
+region: Hoge Atlas, Amazigh keuken
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 45, rest: 0}
+intro: >-
+  Hssoua is het woord voor een gladde, drinkbare soep, en met belboula betekent
+  dat gerst. Het is een soep van bijna niets: gebroken gerst, water, melk,
+  olijfolie en zout, soms met wat verse kruiden. In de Atlas wordt hij 's
+  ochtends gedronken uit een beker en in de winter als avondmaaltijd gegeten.
+  De gerst geeft de soep een zijdeachtige dikte die geen bindmiddel nodig heeft.
+  Eenvoud is hier geen gebrek maar het punt.
+equipment:
+  - item: pan met dikke bodem
+  - item: garde
+  - item: zeef
+    alt: niet nodig als u de soep grof laat
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "150"
+        unit: g
+        item: gerstecouscous (belboula)
+        note: fijn gebroken gerst
+        substitute: gerstemeel; de soep wordt dan gladder en bindt sneller
+      - qty: "1"
+        unit: l
+        item: water
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "500"
+        unit: ml
+        item: volle melk
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "0,5"
+        unit: tl
+        item: zoete paprikapoeder
+steps:
+  - do: >-
+      Breng het water met het zout aan de kook en strooi de gerst er in een
+      straal in terwijl u met de garde roert.
+    uses: [water, zout, gerstecouscous (belboula)]
+    time: 4 minuten
+    heat: hoog vuur
+    sense: Het water wordt troebel en dikt bijna meteen licht aan.
+    done_when: Alle gerst is erin en er liggen geen klonten op de bodem.
+    mistake: >-
+      De gerst in één keer erin gooien geeft klonten die ook met de mixer niet
+      meer verdwijnen.
+  - do: >-
+      Draai het vuur laag en laat de soep zachtjes koken. Roer elke paar minuten.
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De soep wordt dikker en glanzender en de korrels verliezen hun scherpe
+      randen.
+    done_when: Een korrel is zacht en de soep heeft de dikte van dunne pap.
+  - do: Roer de komijn en de olijfolie erdoor.
+    uses: [gemalen komijn, olijfolie]
+    time: 2 minuten
+    heat: laag vuur
+    sense: De soep ruikt warm en aards en krijgt een glans van de olie.
+    done_when: De olie is volledig opgenomen.
+  - do: >-
+      Giet de melk er in delen bij terwijl u blijft roeren en laat de soep
+      doorwarmen zonder te koken.
+    uses: [volle melk]
+    time: 8 minuten
+    heat: laag vuur
+    sense: De soep wordt lichter van kleur en romig, en loopt weer van de lepel.
+    done_when: De soep is heet en glad, met de dikte van slagroom voor het kloppen.
+    mistake: Koken na de melk laat de soep schiften en aanzetten.
+  - do: >-
+      Controleer de dikte en leng aan met heet water of melk als de soep te dik
+      is geworden.
+    time: 2 minuten
+    heat: laag vuur
+    sense: De soep loopt in een brede, gelijkmatige straal van de pollepel.
+    done_when: De soep is drinkbaar dik en overal even glad.
+  - do: >-
+      Schenk de soep in bekers of diepe schalen, schenk olijfolie erover en
+      strooi koriander en paprikapoeder erop.
+    uses: [olijfolie, verse koriander, zoete paprikapoeder]
+    time: 2 minuten
+    sense: De olie drijft in glanzende ogen op het oppervlak.
+    done_when: De schalen staan heet op tafel.
+chefs_secrets:
+  - >-
+    Rooster de gerst eerst drie minuten droog in de pan. Dat geeft een notige
+    toon die het verschil maakt tussen vlak en vol.
+  - >-
+    Voeg de melk altijd na het garen toe. Gerst die in melk gaart wordt kleverig
+    en zet aan op de bodem.
+  - >-
+    Houd een snuf zout achter tot het eind. Melk vraagt meer zout dan u denkt,
+    en zoute soep is niet te herstellen.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Met water in plaats van melk en een extra scheut olijvenolie is de soep
+      plantaardig en nog steeds traditioneel.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige dorpen wordt de soep met lben afgemaakt in plaats van melk, wat
+      een frisse, zure versie geeft die koud wordt gedronken.
+serving: >-
+  In bekers bij het ontbijt of in diepe schalen als avondmaaltijd, met brood en
+  olijven. In de winter met een extra scheut olijfolie.
+storage:
+  fridge: Drie dagen bij 4 °C; de soep wordt stijf.
+  freezer: Niet aanraden; de melk schift na ontdooien.
+  reheat: Met water of melk op laag vuur tot 75 °C, al roerend.
+allergens: [gluten, melk]
+cross_refs: [R010, R014, R032]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R031-hero, status: outstanding}
+  steps: []

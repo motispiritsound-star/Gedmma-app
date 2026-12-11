@@ -1,0 +1,57 @@
+# The copyright page. Everything on it must be true of this manuscript as it
+# stands. No publisher, no ISBN, no printer and no date of publication are
+# named, because none has been assigned: see content/back/colophon.yaml.
+id: copyright
+title_nl: "Over deze uitgave"
+rows:
+  - label: "Titel"
+    value: "The Moroccan Kitchen"
+  - label: "Ondertitel"
+    value: "200 authentieke recepten uit het hart van Marokko"
+  - label: "Motto"
+    value: "Van generatie op generatie"
+  - label: "Taal"
+    value: "Nederlands; edities in het Engels, Frans, Duits en Arabisch zijn voorzien"
+  - label: "Editie"
+    value: "Eerste digitale editie, manuscript"
+notices:
+  - label: "Tekst"
+    text: >-
+      Alle tekst in dit boek is voor deze uitgave geschreven. Er is geen
+      receptbeschrijving, inleiding, instructie of anekdote overgenomen uit een
+      bestaand kookboek. Waar een gerecht in de literatuur bekend staat onder
+      meerdere namen of herkomsten, staat dat in het recept zelf.
+  - label: "Beeld"
+    text: >-
+      De fotografie bij dit boek is nog niet gemaakt. Op elke pagina waar een
+      foto hoort, staat een gereserveerde ruimte op ware grootte met de
+      beeldopdracht erbij. Beeld dat met behulp van generatieve software tot
+      stand komt, wordt in de bijschriften als zodanig aangeduid.
+  - label: "Letters"
+    text: >-
+      Cormorant Garamond, EB Garamond, Inter en Amiri, alle onder de SIL Open
+      Font License. De licenties staan in de bestanden van dit project.
+  - label: "Voedingswaarden"
+    text: >-
+      De voedingswaarden onder elk recept zijn berekeningen uit een algemene
+      voedingsmiddelentabel, geen laboratoriumanalyse. Zie 'Over de
+      voedingswaarden' in het voorwerk.
+  - label: "Voedselveiligheid"
+    text: >-
+      Temperaturen en bewaartermijnen volgen gepubliceerde richtlijnen, met
+      vermelding van de bron. Zie 'Over voedselveiligheid'. Bij twijfel geldt de
+      richtlijn van de autoriteit in uw eigen land.
+  - label: "Keukentests"
+    text: >-
+      Geen recept in dit boek is in een testkeuken bereid. De recepten zijn
+      geschreven en redactioneel nagelopen, niet gekookt. Wat dat betekent,
+      staat in 'Hoe dit boek te gebruiken'.
+  - label: "Allergieën"
+    text: >-
+      Bij elk recept staan de wettelijk aangewezen allergenen die uit de
+      ingrediënten volgen. Controleer bij een allergie altijd het etiket van uw
+      eigen ingrediënten.
+closing: >-
+  Dit is een manuscript, geen gepubliceerd boek. Uitgever, ISBN, drukker en
+  datum van uitgave ontbreken omdat zij nog niet bestaan. Zie het colofon
+  achterin voor de volledige stand van zaken.

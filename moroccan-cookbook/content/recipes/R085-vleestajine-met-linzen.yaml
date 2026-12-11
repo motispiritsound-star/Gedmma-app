@@ -1,0 +1,215 @@
+id: R085
+slug: vleestajine-met-linzen
+chapter: tajine-vlees
+title_nl: Vleestajine met linzen
+name_darija: tajine lham bel 3ades
+name_ar: طاجين لحم بالعدس
+region: Meknes
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 105, rest: 0}
+intro: >-
+  Linzen vragen geen weektijd en gaan daarom vaak samen met vlees in één pan,
+  als een gerecht voor een gewone werkdag in plaats van een feest. Zij nemen de
+  smaak van het stoofvocht volledig op en worden tegen het einde zo zacht dat
+  ze de saus zelf binden; er hoeft niets aan toegevoegd te worden om haar dik
+  te krijgen. Komijn en knoflook zijn hier belangrijker dan saffraan: dit is
+  eenvoudige, hartige kost uit de binnenlandse keuken.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: zeef
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: rundvlees in blokjes
+        substitute: lamsschouder, die twintig minuten korter nodig heeft
+      - qty: "300"
+        unit: g
+        item: bruine linzen
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1,2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+      - qty: "0,5"
+        unit: tl
+        item: gemalen komijn
+steps:
+  - do: >-
+      Spoel de linzen in een zeef onder koud water en verwijder steentjes en
+      verschrompelde exemplaren.
+    uses: [bruine linzen]
+    time: 5 minuten
+    sense: Het water loopt eerst troebel en daarna helder weg.
+    done_when: Het spoelwater is helder.
+    mistake: >-
+      Linzen weken is niet nodig en maakt ze juist papperig.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet in plaats van scherp.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Doe het vlees erbij, voer het vuur op en laat het rondom kleuren.
+    uses: [rundvlees in blokjes]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vlees sist hoorbaar en krijgt bruine randen.
+    done_when: Alle blokjes zijn rondom bruin.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het door tot de pan dieprood is.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De specerijen gaan open in het vet en de pan ruikt onmiddellijk sterker.
+    done_when: De specerijen zijn opgenomen en de pan is dieprood.
+    mistake: >-
+      Paprika verbrandt binnen een minuut op hoog vuur en wordt bitter.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat het mengsel
+      inkoken tot het donker is.
+    uses: [tomaten, tomatenpuree]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de randen af.
+    done_when: Het mengsel is dik en er staat geen waterig tomatensap meer.
+  - do: >-
+      Giet een liter water erbij, breng alles aan de kook en laat het vlees
+      afgedekt stoven.
+    uses: [water]
+    time: 45 minuten
+    heat: laag vuur
+    sense: De pan pruttelt zacht en het vocht kleurt roodbruin.
+    done_when: Het vlees geeft onder een vork mee maar is nog niet draderig.
+  - do: >-
+      Voeg de linzen en de rest van het water toe en laat alles samen verder
+      koken.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De linzen zwellen op, verliezen hun scherpe randen en de vloeistof wordt
+      troebel en dik.
+    done_when: >-
+      Een linze valt tussen uw vingers uiteen en de saus is romig geworden.
+    mistake: >-
+      Zout dat pas nu erbij gaat laat de linzen hard blijven; het zit al in het
+      kruidenmengsel.
+  - do: >-
+      Laat de pan met het deksel eraf nog inkoken tot de saus dik is maar niet
+      droog.
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: De saus is dik genoeg om een spoor achter te laten op de bodem.
+    done_when: Een lepel laat een pad achter dat langzaam dichtloopt.
+  - do: >-
+      Roer de koriander erdoor en dien op met een scheut olijfolie en een snuf
+      komijn over elk bord.
+    uses: [verse koriander, olijfolie, gemalen komijn]
+    time: 4 minuten
+    sense: De olie glanst op het donkere oppervlak en de komijn ruikt scherp.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Linzen pas na het vlees. Vlees heeft drie kwartier nodig, linzen een half
+    uur; samen van het begin af geeft moes.
+  - >-
+    Bruine linzen houden hun vorm beter dan rode. Rode linzen vallen volledig
+    uiteen en maken er een soep van.
+  - >-
+    De saus bindt zichzelf. Voeg geen bloem of puree toe; wat te dun is, kookt
+    u tien minuten langer met het deksel eraf.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een stuk gedroogd en gezouten vlees (khlii) in plaats van vers
+      rundvlees, zoals in de binnenlandse keuken gebruikelijk is.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees, met een extra ui en een flinke scheut olijfolie aan het
+      einde; dat is een alledaags vastengerecht.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de helft van het vlees en honderd gram extra linzen; dit gerecht is
+      van huis uit bedoeld om vlees te laten strekken.
+serving: >-
+  In diepe borden met khobz, als complete maaltijd. Een scherpe tomatensalade
+  of ingemaakte olijven ernaast is genoeg; verder hoort er niets bij.
+storage:
+  fridge: Vier dagen bij 4 °C; de saus wordt dikker en moet met water verdund worden.
+  freezer: Drie maanden bij -18 °C.
+  reheat: >-
+    Op laag vuur met een scheut water tot 75 °C in de kern, regelmatig roerend
+    want linzen zakken en branden aan.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R034, R086, R030]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Linzen met vlees worden in heel Marokko gegeten; de specifieke
+      toeschrijving aan Meknes in onze planning is niet met een eenduidige bron
+      onderbouwd. Laat een Marokkaanse kok of een regionale bron bevestigen of
+      deze bereiding daar een eigen traditie heeft, of noem haar algemeen
+      Marokkaans.
+sources: [model-knowledge]
+images:
+  hero: {id: R085-hero, status: outstanding}
+  steps: []

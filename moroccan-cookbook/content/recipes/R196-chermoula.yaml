@@ -1,0 +1,186 @@
+id: R196
+slug: chermoula
+chapter: basis
+title_nl: Chermoula — de marinade voor vis en meer
+name_darija: chermoula
+name_ar: شرمولة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 0, rest: 30, rest_label: laten doortrekken}
+intro: >-
+  Chermoula is de belangrijkste marinade van de Marokkaanse keuken en het
+  fundament onder vrijwel elk visgerecht in dit boek. De vaste kern is
+  knoflook, komijn, paprika, koriander, peterselie, citroen en olijfolie; de
+  verhoudingen verschuiven per kust en per huis. Zij wordt niet gekookt maar
+  rauw op het product gewreven, waar zij een half uur tot een nacht op blijft
+  staan. Hoe fijner zij gestampt is, hoe dieper zij intrekt.
+equipment:
+  - item: vijzel
+    alt: een hakmolen, kort gepulseerd
+  - item: scherp mes
+  - item: glazen pot of schaal
+ingredients:
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: tl
+        item: grof zeezout
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+        note: blad en fijne steeltjes
+      - qty: "0,5"
+        unit: bos
+        item: verse peterselie
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+        substitute: komijnzaad, geroosterd en gestampt; dat is aromatischer
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        optional: true
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+        optional: true
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "100"
+        unit: ml
+        item: olijfolie
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+steps:
+  - do: >-
+      Stamp de knoflook met het zeezout in de vijzel tot een gladde pasta.
+    uses: [knoflook, grof zeezout]
+    time: 5 minuten
+    sense: >-
+      De knoflook wordt wit en romig en er blijven geen stukjes meer in de
+      vijzel; het zout is niet meer te voelen.
+    done_when: De knoflook is een gladde witte pasta.
+    mistake: >-
+      Knoflook zonder zout stampen geeft slierten in plaats van pasta; het zout
+      is het schuurmiddel.
+  - do: >-
+      Hak de koriander en de peterselie zeer fijn, steeltjes en al.
+    uses: [verse koriander, verse peterselie]
+    time: 6 minuten
+    sense: >-
+      De kruiden zijn fijn en vochtig en laten een groene kleur op de plank
+      achter.
+    done_when: De kruiden zijn fijn gehakt en plakken samen.
+  - do: >-
+      Stamp de kruiden in porties bij de knoflook tot een grove groene pasta.
+    time: 6 minuten
+    sense: >-
+      De pasta wordt diepgroen en vochtig en ruikt scherp naar koriander en
+      knoflook.
+    done_when: De pasta is diepgroen en samenhangend.
+  - do: >-
+      Roer de komijn, de paprika, de peper, de kurkuma en de chili erdoor.
+    uses: [gemalen komijn, zoete paprikapoeder, zwarte peper, kurkuma, gemalen chili]
+    time: 3 minuten
+    sense: >-
+      De pasta kleurt van groen naar roodbruin en de specerijen zijn overal
+      zichtbaar verdeeld.
+    done_when: De kleur is overal gelijk roodbruin.
+  - do: >-
+      Klop het citroensap en daarna de olijfolie er in een straal door.
+    uses: [citroensap, olijfolie]
+    time: 4 minuten
+    sense: >-
+      De marinade wordt dikker en glanzend en blijft even gebonden voordat zij
+      weer scheidt.
+    done_when: De marinade is glanzend en schepbaar.
+    mistake: >-
+      Olie in één keer toevoegen laat de marinade direct scheiden; giet haar in
+      een straal.
+  - do: >-
+      Laat de chermoula een half uur staan en roer haar vlak voor gebruik nog
+      eens door.
+    time: 30 minuten
+    sense: >-
+      De kleur is donkerder geworden en er staat een laagje olie bovenop; de
+      geur is ronder en minder scherp.
+    done_when: De marinade is doorgetrokken en nog één keer geroerd.
+chefs_secrets:
+  - >-
+    Stamp de knoflook met grof zout. Dat maakt pasta in plaats van slierten en
+    is het verschil tussen een gebonden en een waterige chermoula.
+  - >-
+    Gebruik de fijne steeltjes van de koriander mee. Daar zit meer aroma in dan
+    in het blad.
+  - >-
+    Een half uur rust is het minimum. Vis mag een uur, vlees een nacht; langer
+    dan een nacht maakt het citroensap de buitenkant papperig.
+  - >-
+    Chermoula bindt niet blijvend. Roer haar altijd nog één keer door voordat
+    zij op het product gaat.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met saffraan en gember erdoor, zoals in Essaouira bij vis veel wordt
+      gedaan.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met fijngehakte ingemaakte citroen in plaats van citroensap, voor een
+      zoutere, rondere marinade.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met azijn in plaats van citroensap, zoals voor olijven en gegrilde
+      groenten gebruikelijk is.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een hakmolen kort gepulseerd; sneller, maar de pasta wordt waterig in
+      plaats van gebonden.
+serving: >-
+  Rauw op vis, vlees of groenten gewreven voor het bakken, of als dipsaus bij
+  brood. Reken twee eetlepels per persoon.
+storage:
+  fridge: >-
+    In een gesloten pot met een laagje olie erop vijf dagen; de verse kruiden
+    bepalen de grens.
+  freezer: >-
+    In ijsblokjesvorm drie maanden bij -18 °C; één blokje is ongeveer één
+    eetlepel.
+  reheat: >-
+    Niet van toepassing; chermoula wordt rauw gebruikt en met het gerecht
+    meegegaard.
+  safety: >-
+    Marinade die met rauwe vis of rauw vlees in contact is geweest, gaat weg;
+    houd altijd een deel apart om mee te serveren.
+allergens: []
+cross_refs: [R093, R139, R200]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De verhoudingen in chermoula verschillen sterk per kust en per huis. Dit
+      boek geeft een gebonden, knoflookrijke versie als basis en noemt dat
+      uitdrukkelijk een keuze; laat een Marokkaanse kok de verhoudingen
+      nakijken.
+sources: [model-knowledge]
+images:
+  hero: {id: R196-hero, status: outstanding}
+  steps:
+    - {id: R196-step-knoflook, status: outstanding, caption: "De knoflook met grof zout gestampt tot een gladde witte pasta"}
+    - {id: R196-step-olie, status: outstanding, caption: "De olijfolie in een straal door de groene pasta geklopt"}

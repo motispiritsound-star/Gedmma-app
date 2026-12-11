@@ -1,0 +1,239 @@
+id: R179
+slug: mhancha
+chapter: gebak
+title_nl: Mhancha — amandelslang
+name_darija: mhancha
+name_ar: محنشة
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 40, cook: 35, rest: 30, rest_label: spijs laten rusten}
+intro: >-
+  Mhancha komt van hnach, slang, en zo ziet het gebak eruit: één lange buis van
+  warqa om amandelspijs, opgerold tot een platte spiraal die als geheel wordt
+  gebakken en aan tafel in punten wordt gesneden. Het is daarmee het enige
+  gebak in dit kapittel dat als één stuk op de schaal komt. De moeilijkheid zit
+  niet in de spijs maar in het oprollen: de buis moet strak zijn en toch buigen
+  zonder te scheuren.
+equipment:
+  - item: ronde springvorm of ovenschaal van 26 cm
+    alt: een bakplaat met bakpapier, de spiraal vrij gelegd
+  - item: bakkwast
+  - item: scherp mes
+ingredients:
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: amandelpoeder
+        substitute: geblancheerde amandelen, zelf gemalen en gezeefd
+      - qty: "150"
+        unit: g
+        item: poedersuiker
+      - qty: "80"
+        unit: g
+        item: ongezouten boter
+        note: zacht
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "3"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: alleen het geel
+      - qty: "1"
+        unit: tl
+        item: citroenen
+        note: alleen de geraspte schil
+  - group: deeg
+    items:
+      - qty: "8"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, twee vellen op elkaar met boter ertussen
+      - qty: "50"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten, om te bestrijken
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: losgeklopt, om te bestrijken
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: honing
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+        note: om te bestrooien
+steps:
+  - do: >-
+      Kneed het amandelpoeder met de poedersuiker, de kaneel, de citroenrasp, de
+      zachte boter, de dooier en het oranjebloesemwater.
+    uses: [amandelpoeder, poedersuiker, kaneel, citroenen, ongezouten boter, eieren, oranjebloesemwater]
+    time: 12 minuten
+    sense: >-
+      De spijs wordt samenhangend en licht vettig en laat zich tot een lange rol
+      draaien die niet breekt.
+    done_when: De spijs plakt aan zichzelf en niet aan uw handen.
+  - do: >-
+      Laat de spijs een half uur rusten en rol haar daarna tot vier slierten van
+      een duim dik.
+    time: 32 minuten
+    sense: >-
+      De slierten zijn koel en stevig en houden hun vorm als u ze optilt.
+    done_when: Er liggen vier gelijke slierten klaar.
+    mistake: >-
+      Te dikke slierten laten de spiraal in de oven openbarsten; houd ze op een
+      duim.
+  - do: >-
+      Leg twee warqa-vellen met overlap in de lengte en bestrijk de overlap met
+      boter.
+    uses: [warqa-vellen, ongezouten boter]
+    time: 6 minuten
+    sense: >-
+      De vellen plakken aan elkaar tot één lange baan die soepel blijft onder
+      een doek.
+    done_when: Er ligt één baan van ongeveer zestig centimeter.
+  - do: >-
+      Leg een sliert spijs langs de lange rand en rol de baan er strak om tot
+      een dunne buis.
+    time: 8 minuten
+    sense: >-
+      De buis is overal even dik en sluit om de spijs zonder lucht ertussen.
+    done_when: De buis is gesloten en de spijs is nergens zichtbaar.
+    mistake: >-
+      Lucht in de buis zet in de oven uit en scheurt het warqa open.
+  - do: >-
+      Maak op dezelfde manier vier buizen en houd ze onder een vochtige doek.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    sense: De buizen blijven soepel en buigen zonder te barsten.
+    done_when: Alle vier de buizen liggen afgedekt klaar.
+  - do: >-
+      Rol de eerste buis in het midden van de vorm op tot een platte spiraal.
+    time: 5 minuten
+    sense: >-
+      De spiraal ligt vlak op de bodem en de windingen raken elkaar zonder te
+      overlappen.
+    done_when: De eerste spiraal ligt plat en sluit in zichzelf.
+  - do: >-
+      Sluit de volgende buizen aan de buitenkant aan en rol de spiraal verder
+      uit tot de vorm vol is.
+    time: 8 minuten
+    sense: >-
+      De naad tussen twee buizen is nauwelijks te zien; de spiraal vult de hele
+      bodem.
+    done_when: De spiraal reikt tot de rand van de vorm.
+    mistake: >-
+      Te strak oprollen laat de spiraal in de oven omhoog komen en scheuren.
+  - do: >-
+      Bestrijk de hele spiraal met het losgeklopte ei.
+    uses: [eieren]
+    time: 4 minuten
+    sense: De spiraal glanst nat en de vouwen in het warqa zijn goed te zien.
+    done_when: De hele bovenkant is bestreken, ook de zijkant.
+  - do: >-
+      Bak de mhancha in een oven van 180 °C tot zij diep goudbruin en knapperig
+      is.
+    time: 32-35 minuten
+    heat: oven 180 °C
+    sense: >-
+      Het warqa kleurt van bleek naar diep goudbruin en wordt hard; de keuken
+      ruikt naar geroosterde amandel en kaneel.
+    done_when: De bovenkant is diep goudbruin en klinkt hol bij een tik.
+  - do: >-
+      Bestrijk de hete spiraal met de lauwe honing en bestrooi haar met sesam,
+      poedersuiker en kaneel.
+    uses: [honing, sesamzaad, poedersuiker, kaneel]
+    time: 6 minuten
+    sense: >-
+      De honing trekt zichtbaar in de hete korst en de sesam blijft eraan
+      plakken.
+    done_when: De hele spiraal is bestreken en bestrooid.
+  - do: >-
+      Laat de mhancha een kwartier staan en snijd haar in punten.
+    time: 15 minuten
+    sense: >-
+      Op het snijvlak is de spijs in de windingen te zien als een donkere lijn
+      in bladerig deeg.
+    done_when: De punten zijn gesneden en blijven heel.
+    mistake: >-
+      Direct snijden laat de spiraal uiteenvallen; zij moet eerst iets zetten.
+chefs_secrets:
+  - >-
+    Vier dunne buizen in plaats van één lange zijn eenvoudiger te rollen en
+    scheuren minder; de naden verdwijnen in de spiraal.
+  - >-
+    Houd de buizen onder een vochtige doek. Warqa dat vijf minuten open ligt,
+    buigt niet meer in een spiraal.
+  - >-
+    Honing op de hete spiraal, direct uit de oven. Op koud gebak blijft hij
+    liggen in plaats van intrekken.
+  - >-
+    Een kwartier laten zetten voor het snijden. Warm valt de spiraal uiteen,
+    koud is zij hard.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met de helft walnoot door de spijs, zoals in het noorden voorkomt; dat
+      geeft een donkerder vulling.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater en gedroogde rozenknoppen
+      over de honing.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met dadelpasta in plaats van amandelspijs; goedkoper en zoeter, geen
+      traditionele mhancha.
+serving: >-
+  Lauw of koud, als geheel op een platte schaal en aan tafel in punten gesneden.
+  Dit is het gebak dat midden op de theetafel staat.
+storage:
+  fridge: >-
+    Niet nodig; onder een doek bij kamertemperatuur drie dagen, daarna wordt het
+    warqa zacht.
+  freezer: >-
+    Ongebakken twee maanden bij -18 °C; bak de spiraal bevroren, twaalf minuten
+    langer.
+  reheat: >-
+    Tien minuten op 160 °C maakt een zacht geworden mhancha weer knapperig.
+  safety: >-
+    De spijs bevat rauwe dooier en het ei op de korst wordt doorgebakken; bak
+    tot de spiraal diep goudbruin is.
+allergens: [gluten, noten, ei, melk, sesam]
+cross_refs: [R176, R171, R147]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Of mhancha in Fez als één grote spiraal of als kleine spiralen per persoon
+      hoort te worden gemaakt, verschilt per huis. Dit boek kiest de grote
+      spiraal; laat een Marokkaanse patissier dit bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R179-hero, status: outstanding}
+  steps:
+    - {id: R179-step-buis, status: outstanding, caption: "De sliert amandelspijs strak in de baan warqa gerold tot een dunne buis"}
+    - {id: R179-step-spiraal, status: outstanding, caption: "De buizen opgerold tot een platte spiraal die de vorm vult"}
+    - {id: R179-step-honing, status: outstanding, caption: "De hete spiraal bestreken met honing en bestrooid met sesam"}

@@ -1,0 +1,224 @@
+id: R138
+slug: bouzelouf
+chapter: streetfood
+title_nl: Bouzelouf — gestoomde schapenkop
+name_darija: bouzelouf
+name_ar: بوزلوف
+region: heel Marokko
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 40, cook: 185, rest: 10, rest_label: laten rusten voor het uitbenen}
+intro: >-
+  Bouzelouf is het gerecht waarmee niets van een geslacht schaap verloren gaat:
+  de kop wordt geschroeid, gespleten, schoongemaakt en urenlang gestoomd tot
+  alles wat eraan zit zacht is. Het wordt vooral gegeten in de dagen na het
+  offerfeest, wanneer elk huis een kop over heeft, en op straat bij karren die
+  er niets anders bij verkopen dan komijn, zout en brood. Het is het tegendeel
+  van verfijnde keuken en wordt juist daarom gewaardeerd.
+equipment:
+  - item: couscoussier
+    alt: een grote pan met een stoommand die goed sluit
+  - item: harde borstel
+  - item: scherp mes
+    safety: >-
+      Werk met de kop op een vaste snijplank en snijd altijd van u af; de
+      botranden van een gespleten kop zijn scherp.
+  - item: schone theedoek
+    safety: >-
+      Drie uur stoom onder druk; til het deksel schuin van u af op en houd uw
+      gezicht uit de damp.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,8"
+        unit: kg
+        item: schapenkop
+        note: geschroeid en gespleten
+        where: >-
+          Bestel dit bij een halal slager en vraag om schroeien, splijten en
+          het verwijderen van de ogen en de hersenen.
+      - qty: "3"
+        unit: el
+        item: zout
+        note: om te boenen
+      - qty: "2,5"
+        unit: l
+        item: water
+        note: voor het onderste deel
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: stuk
+        item: citroen
+        note: in parten
+steps:
+  - do: >-
+      Boen de kophelften met het zout en de harde borstel onder stromend koud
+      water, met aandacht voor de oren en de neusholte.
+    uses: [schapenkop, zout]
+    time: 25 minuten
+    sense: >-
+      Het waswater loopt eerst bruin en daarna helder; de huid wordt bleek en
+      voelt schoon in plaats van vettig.
+    done_when: Er komen geen haarresten of vuil meer los en het water loopt helder.
+    mistake: >-
+      Achtergebleven haar verbrandt niet weg maar geeft de hele kop een geur
+      die niet meer verdwijnt.
+  - do: >-
+      Snijd achtergebleven haarresten weg en controleer of de slager de ogen en
+      de hersenen heeft verwijderd.
+    time: 10 minuten
+    sense: >-
+      De oogholtes zijn leeg en droog en de schedelholte is schoon en bleek van
+      binnen.
+    done_when: De kophelften zijn kaal, leeg en schoon.
+  - do: >-
+      Laat de helften dertig minuten in koud water met zout staan en spoel ze
+      daarna nog eens af.
+    time: 35 minuten
+    sense: Het water wordt roze van het bloed dat uit de botten trekt.
+    done_when: Het laatste spoelwater blijft helder.
+  - do: >-
+      Vul het onderste deel van de couscoussier met het water en breng het aan
+      de kook.
+    uses: [water]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er slaat een vaste stoomkolom uit de opening van het onderste deel.
+    done_when: Het water kookt stevig.
+  - do: >-
+      Wrijf de helften in met het kruidenmengsel en leg ze met de snijkant naar
+      beneden in de stoommand.
+    uses: [zout, gemalen komijn, kurkuma]
+    time: 8 minuten
+    sense: De huid kleurt geel van de kurkuma en de kruiden blijven eraan kleven.
+    done_when: Beide helften liggen ingewreven in de mand.
+  - do: >-
+      Zet de mand op het onderste deel, sluit de naad af met de vochtige
+      theedoek en laat de kop stomen.
+    time: 120 minuten
+    heat: hoog vuur
+    sense: >-
+      Er ontsnapt geen stoom langs de naad; de kop kleurt grijsbruin en begint
+      sterk naar schaap te ruiken.
+    done_when: Het vlees aan de wang geeft onder een vinger duidelijk mee.
+    mistake: >-
+      Een slecht afgesloten naad laat de stoom ontsnappen en verlengt de tijd
+      met een uur.
+  - do: >-
+      Vul het water bij en laat de kop verder stomen tot alles loslaat.
+    time: 60-65 minuten
+    heat: hoog vuur
+    sense: >-
+      De huid is doorschijnend en gelatineus; de tong is dik en bleekgrijs en
+      het vlees trekt van de kaak weg.
+    done_when: Het vlees laat zich met de vingers van het bot trekken.
+  - do: >-
+      Haal de helften uit de mand en laat ze tien minuten rusten onder een
+      theedoek.
+    time: 10 minuten
+    sense: De damp slaat af en de kop wordt hanteerbaar zonder af te koelen.
+    done_when: U kunt de kop met een theedoek vasthouden zonder u te branden.
+  - do: >-
+      Trek het vlees, de tong en de wangen van het bot en snijd alles in grove
+      stukken.
+    time: 15 minuten
+    sense: >-
+      Het vlees valt in draden uiteen; de tong moet nog gevild worden en laat
+      zijn ruwe laag in één keer los.
+    done_when: Al het eetbare vlees ligt los op een schaal, zonder botsplinters.
+  - do: >-
+      Schik het vlees op een platte schaal en dien het op met komijn, zout,
+      paprikapoeder en de citroenparten apart erbij.
+    uses: [gemalen komijn, zout, paprikapoeder (scherp), citroen]
+    time: 5 minuten
+    sense: >-
+      Het vlees dampt en het vet glanst; de komijn ruikt scherp tegen de zware
+      geur van de kop.
+    done_when: De schaal staat heet op tafel met de kruiden ernaast.
+chefs_secrets:
+  - >-
+    Alles staat of valt bij het schoonmaken. Een half uur boenen is geen
+    overdrijving maar het verschil tussen eetbaar en niet.
+  - >-
+    Stomen, niet koken. In water verliest de kop zijn smaak aan de bouillon en
+    wordt de huid slap in plaats van gelatineus.
+  - >-
+    Sluit de naad tussen de twee delen af met een vochtige doek; dat is dezelfde
+    handgreep als bij couscous en even belangrijk.
+  - >-
+    De tong is het beste deel en wordt in veel huizen apart gelegd voor de
+    oudste aan tafel.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met saffraan en knoflook in het kruidenmengsel, zoals in sommige steden
+      gebeurt; het basisrecept blijft zout en komijn.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamspootjes of een halve kop wanneer een hele te veel is; de stoomtijd
+      wordt dan twee uur.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan op een rooster boven water, vijfenzeventig minuten;
+      sneller, maar de huid wordt minder gelatineus.
+serving: >-
+  Grof gesneden op een platte schaal, met komijn en zout waarin elk stuk wordt
+  gedoopt, en khobz. Een glas muntthee erna hoort erbij.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, het vlees van het bot gehaald en afgedekt bewaard.
+  freezer: Twee maanden bij -18 °C, uitsluitend het losgehaalde vlees.
+  reheat: >-
+    Kort stomen of afgedekt in de oven tot 75 °C in de kern; nooit in water,
+    dat maakt het waterig.
+  safety: >-
+    Orgaanvlees en kopvlees moeten volledig doorgaren; haal het vlees binnen
+    twee uur van het bot en koel het tot onder 4 °C.
+allergens: []
+cross_refs: [R137, R136, R142]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Bouzelouf wordt in heel Marokko gegeten, maar de bereiding verschilt:
+      gestoomd, in de oven of in de ketel van een hammam. Onze keuze voor de
+      gestoomde versie is aannemelijk maar niet als de standaard vastgesteld.
+      Laat een Marokkaanse kok de gangbare methode en de kruiding nagaan.
+    - >-
+      De hoeveelheid eetbaar vlees per kop varieert sterk met de grootte van
+      het dier; de opgave van vier porties is een schatting en moet in een
+      testkeuken worden gewogen.
+sources: [model-knowledge]
+images:
+  hero: {id: R138-hero, status: outstanding}
+  steps:
+    - {id: R138-step-schoonmaken, status: outstanding, caption: De kophelften die met zout en borstel worden geboend}
+    - {id: R138-step-stomen, status: outstanding, caption: De helften ingewreven met kurkuma in de stoommand}

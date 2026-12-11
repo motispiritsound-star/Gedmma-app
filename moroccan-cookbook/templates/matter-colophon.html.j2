@@ -1,0 +1,16 @@
+{#- Colofon. The absent rows -- publisher, ISBN, printer, date -- are named as
+    absent rather than left out, which is the point of the page. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering, 'sheet--essay') }}
+{{ m.head(d.title_nl, d.standfirst) }}
+<div class="blk" data-kind="colo">
+{%- for r in d.rows %}
+<div class="colo__row"><div class="colo__k">{{ r.label }}</div><div class="colo__v">{{ r.value|para }}</div></div>
+{%- endfor %}
+</div>
+{%- if d.note %}
+<div class="blk" data-kind="colo-note">
+<div class="callout"><div class="label">Niet vermeld</div>{{ d.note|para }}</div>
+</div>
+{%- endif %}
+</section>

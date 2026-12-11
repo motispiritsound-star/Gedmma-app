@@ -1,0 +1,177 @@
+id: R167
+slug: hssoua-bel-smida-wa-halib
+chapter: ramadan
+title_nl: Hssoua bel smida — zoete griesmeelpap met melk
+name_darija: hssoua bel smida
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 30, rest: 0}
+intro: >-
+  Anders dan de hartige hssoua van gerst of tarwe is deze versie zoet, en zij
+  wordt in de ramadan vooral vroeg in de ochtend gegeten, voor het aanbreken
+  van de dag: fijne griesmeel in melk, met anijs, boter en honing. Zij vult
+  lang en is warm en zacht op een leeg lijf. De verhouding is wat haar
+  drinkbaar houdt in plaats van tot pap te maken.
+equipment:
+  - item: steelpan met zware bodem
+  - item: garde
+  - item: diepe kommen
+    alt: bekers, want deze pap wordt vaak gedronken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "90"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "500"
+        unit: ml
+        item: water
+      - qty: "600"
+        unit: ml
+        item: volle melk
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: gemalen anijs
+        substitute: 1,5 tl anijszaad, geplet; zeef die er dan uit
+      - qty: "30"
+        unit: g
+        item: boter
+      - qty: "3"
+        unit: el
+        item: honing
+        substitute: 60 g kristalsuiker; die lost sneller op maar smaakt vlakker
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "2"
+        unit: el
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+        optional: true
+      - qty: "1"
+        unit: el
+        item: honing
+        optional: true
+steps:
+  - do: >-
+      Breng het water met het zout en de anijs aan de kook.
+    uses: [water, zout, gemalen anijs]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Het water ruikt sterk naar anijs zodra het begint te dampen.
+    done_when: Het water kookt.
+  - do: >-
+      Strooi de griesmeel in een dunne straal in het kokende water en klop
+      ondertussen door.
+    uses: [fijne griesmeel (smida)]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: >-
+      De massa dikt binnen een minuut op en wordt glad; de garde laat sporen
+      achter die langzaam dichtlopen.
+    done_when: De pap is glad en er zitten geen klonten in.
+    mistake: >-
+      Griesmeel in één keer erin gooien geeft klonten die er niet meer uit te
+      kloppen zijn.
+  - do: >-
+      Laat de pap acht minuten zachtjes doorkoken en blijf roeren.
+    time: 9 minuten
+    heat: laag vuur
+    sense: >-
+      De pap wordt dikker en glanzend en de griesmeelsmaak verdwijnt; op de
+      bodem vormt zich niets.
+    done_when: De pap smaakt niet meer naar rauw griesmeel.
+  - do: >-
+      Giet de melk er in delen bij en klop die telkens door tot een gladde,
+      drinkbare massa.
+    uses: [volle melk]
+    time: 8 minuten
+    heat: laag vuur
+    sense: >-
+      De pap wordt dunner en lichter van kleur; zij loopt van de lepel in een
+      brede straal.
+    done_when: De pap is zo dun dat u haar kunt drinken.
+  - do: >-
+      Haal de pan van het vuur en roer de boter en de honing erdoor.
+    uses: [boter, honing]
+    time: 4 minuten
+    sense: >-
+      De boter smelt in een glanzend laagje en de honing verdwijnt zonder
+      draden te trekken.
+    done_when: De boter en de honing zijn volledig opgenomen.
+    mistake: >-
+      Honing meekoken maakt hem bitter en vernietigt zijn aroma; voeg hem van
+      het vuur toe.
+  - do: >-
+      Schenk de pap in de kommen, strooi de kaneel en eventueel de amandelen
+      erover en dien direct op.
+    uses: [gemalen kaneel, geblancheerde amandelen]
+    time: 4 minuten
+    sense: >-
+      De kaneel blijft op het oppervlak liggen en de pap damp in de kom.
+    done_when: De kommen staan warm op tafel.
+chefs_secrets:
+  - >-
+    Eerst water, dan melk. Griesmeel direct in melk klontert en brandt op de
+    bodem aan.
+  - >-
+    Anijs in het kookwater, niet aan het eind. Hij heeft tien minuten nodig om
+    zijn smaak af te geven.
+  - >-
+    Honing van het vuur af. Dat geldt in dit hele boek, en bij een zoete pap
+    merkt u het verschil het duidelijkst.
+  - >-
+    Deze pap dikt op terwijl zij staat; maak haar dunner dan u wilt opdienen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gerstemeel in plaats van griesmeel voor een vollere, nootachtige pap.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Zonder melk, met het dubbele water en een ruime scheut olijfolie; dat
+      is de versie voor wie geen melk verdraagt.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met halfvolle melk en suiker in plaats van honing; negentig gram
+      griesmeel voedt vier personen ruim.
+serving: >-
+  Warm in kommen of bekers, als suhoor vóór het aanbreken van de dag, of als
+  eerste warme hap na de dadels bij het verbreken van de vasten.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C; de pap wordt stijf en moet met melk verdund worden.
+  freezer: Niet aan te raden; de pap wordt na ontdooien korrelig.
+  reheat: >-
+    Op laag vuur met een scheut melk tot 75 °C in de kern, met kloppen tot zij
+    weer glad is.
+  safety: >-
+    Griesmeel in melk is een voedingsbodem voor bacteriën; koel restanten
+    binnen twee uur tot onder 4 °C en warm ze maar één keer op.
+allergens: [gluten, melk, noten]
+cross_refs: [R031, R032, R166]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De zoete griesmeelpap met melk wordt onder meerdere namen gegeten, en of
+      hssoua bel smida daarvoor de gangbare benaming is, hebben wij niet kunnen
+      vaststellen; de Arabische naam is daarom weggelaten. Laat een Marokkaanse
+      kok de naam en de verhouding melk tot water nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R167-hero, status: outstanding}
+  steps: []

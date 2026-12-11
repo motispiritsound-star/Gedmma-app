@@ -1,0 +1,249 @@
+id: R090
+slug: mderbel
+chapter: tajine-vlees
+title_nl: Mderbel — lamsvlees met gesmoorde aubergine
+name_darija: mderbel badenjal
+name_ar: مدربل
+region: Fez
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 120, rest: 30, rest_label: aubergine ontwateren met zout}
+intro: >-
+  Mderbel betekent zoiets als door elkaar gehaald, en dat beschrijft het
+  gerecht precies: aubergine die eerst wordt gebakken en daarna met knoflook,
+  komijn en paprika wordt stukgestampt tot een dikke, donkere massa, die over
+  gestoofd lamsvlees wordt geschept. Het is verwant aan zaalouk, maar zwaarder
+  en zonder tomaat als hoofdrol. In de Fassi keuken geldt het als een gerecht
+  dat tijd kost en dat men daarom niet op een gewone doordeweekse dag maakt.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: koekenpan met hoge rand
+    safety: >-
+      Aubergine neemt veel olie op en die olie is heet. Leg de schijven met een
+      tang in de pan, nooit met uw vingers.
+  - item: vergiet
+  - item: aardappelstamper
+    alt: de bolle kant van een houten lepel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: rundvlees in blokjes, een half uur langer stoven
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "1"
+        unit: kg
+        item: aubergine
+        note: in schijven van 1 cm
+      - qty: "2"
+        unit: tl
+        item: zout
+        note: om te ontwateren
+      - qty: "120"
+        unit: ml
+        item: olijfolie
+        note: om te bakken
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "10"
+        unit: stuk
+        item: zwarte olijven
+steps:
+  - do: >-
+      Bestrooi de auberginesschijven met het zout, leg ze in een vergiet en laat
+      ze uitlekken.
+    uses: [aubergine, zout]
+    time: 30 minuten
+    sense: >-
+      Er vormen zich druppels op de schijven en er loopt bruin vocht in de
+      gootsteen.
+    done_when: De schijven voelen slap aan en er loopt geen vocht meer uit.
+    mistake: >-
+      Aubergine die niet ontwaterd is neemt twee keer zo veel olie op en wordt
+      bitter.
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de peper en
+      het zout en wrijf dit door het vlees.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, lamsschouder]
+    time: 8 minuten
+    sense: De stukken zijn overal geel gekleurd.
+    done_when: Alle stukken zijn bedekt met de specerijen.
+  - do: >-
+      Verhit drie eetlepels olijfolie, laat de ui zacht worden en leg het vlees
+      erbij.
+    uses: [olijfolie, uien]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: De ui is glazig en het vlees verliest zijn rode kleur.
+    done_when: De ui is doorschijnend en het vlees is rondom verkleurd.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 90-100 minuten
+    heat: laag vuur
+    sense: De saus wordt geel en dikker; het vlees trekt samen van het bot.
+    done_when: Het vlees laat bij een vork van het bot los.
+  - do: >-
+      Dep de auberginesschijven droog en bak ze in porties in de olijfolie tot ze
+      aan beide zijden donkergoud zijn.
+    uses: [olijfolie]
+    time: 25 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De schijven kleuren donkergoud, krimpen en worden zacht en glazig in het
+      midden.
+    done_when: Elke schijf is aan beide kanten bruin en volledig zacht.
+    mistake: >-
+      Te veel schijven tegelijk laat de olie afkoelen; dan stoven ze in plaats
+      van bakken.
+  - do: >-
+      Laat de gebakken schijven op keukenpapier uitlekken en giet de overtollige
+      olie uit de pan, op twee eetlepels na.
+    time: 5 minuten
+    sense: Het papier zuigt een duidelijke plas olie op.
+    done_when: De schijven zijn uitgelekt en er staat nog een dun laagje olie.
+  - do: >-
+      Fruit de knoflook met de komijn en de paprika kort in die olie en roer de
+      geraspte tomaat erdoor.
+    uses: [knoflook, gemalen komijn, zoete paprikapoeder, tomaten]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De knoflook ruikt zoet en het mengsel wordt donkerrood.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Doe de aubergine erbij en stamp haar in de pan tot een grove, dikke massa.
+    time: 10 minuten
+    heat: laag vuur
+    sense: >-
+      De schijven vallen uiteen tot een donkere massa met nog zichtbare stukken
+      erin.
+    done_when: De massa houdt zijn vorm als u er een spoor in trekt.
+    mistake: >-
+      Tot puree stampen maakt er een dip van; mderbel hoort grof te blijven.
+  - do: >-
+      Laat de massa met het deksel eraf nog smoren tot de olie zich aan de rand
+      afscheidt.
+    time: 10-12 minuten
+    heat: laag vuur
+    sense: De massa wordt bijna zwartbruin en er staat een rand olie om het geheel.
+    done_when: De olie scheidt zich af aan de rand van de pan.
+  - do: >-
+      Roer de koriander en het citroensap door de aubergine, van het vuur af.
+    uses: [verse koriander, citroensap]
+    time: 3 minuten
+    sense: Het zuur komt scherp boven de zware, rokerige massa uit.
+    done_when: De koriander is erdoor en de massa smaakt licht zuur.
+  - do: >-
+      Schik het vlees in de schaal, schep de aubergine als een dek erover en leg
+      de olijven erop.
+    uses: [zwarte olijven]
+    time: 5 minuten
+    sense: Het dek is bijna zwart en glanst van de olie, met donkere olijven erop.
+    done_when: De schaal staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Ontwateren met zout is hier geen stap die u kunt overslaan. Zonder die
+    dertig minuten slurpt de aubergine de hele pan olie op.
+  - >-
+    Bak de schijven, grill ze niet. Mderbel heeft die gebakken, bijna
+    karamelachtige smaak nodig die de grill niet geeft.
+  - >-
+    Houd de massa grof. Een paar hele stukken aubergine erin is het verschil
+    tussen mderbel en een gladde dip.
+  - >-
+    Een dag later is het beter. De knoflook en de komijn zakken in de olie en de
+    smaak wordt ronder.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met courgette naast de aubergine, in sommige Fassi families gebruikelijk
+      in de zomer.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      De aubergine alleen, als warme schaal met brood; dan is het verwant aan
+      zaalouk en geen vleesgerecht.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      De schijven op een bakplaat met olie in een oven van 220 °C in plaats van
+      in de pan; minder olie, iets drogere smaak.
+serving: >-
+  In een platte schaal met het vlees onder en de aubergine als dek, met veel
+  khobz. Wordt gedeeld uit één schaal, met brood als bestek.
+storage:
+  fridge: Vier dagen bij 4 °C; de aubergine wordt beter van een nacht staan.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R038, R049, R071]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De naam mderbel wordt voor meer dan één bereiding gebruikt, soms voor een
+      aubergineschaal zonder vlees. Laat een Fassi kok of een regionale bron
+      bevestigen of de combinatie met gestoofd lamsvlees daar de gangbare vorm
+      is, en of de naam elders hetzelfde betekent.
+sources: [model-knowledge]
+images:
+  hero: {id: R090-hero, status: outstanding}
+  steps: []

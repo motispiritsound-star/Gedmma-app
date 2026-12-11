@@ -1,0 +1,196 @@
+id: R077
+slug: mechoui
+chapter: tajine-vlees
+title_nl: Mechoui — langzaam geroosterde lamsschouder
+name_darija: mechoui
+name_ar: مشوي
+region: Marrakech en de Hoge Atlas
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 210, rest: 15, rest_label: rusten onder folie}
+intro: >-
+  Mechoui betekent simpelweg geroosterd. In zijn oorspronkelijke vorm is het een
+  heel lam dat urenlang in een lemen kuiloven gaart, een gerecht voor bruiloften
+  en het offerfeest in Marrakech en de bergdorpen van de Hoge Atlas. Er gaan
+  bijna geen specerijen in: smen, knoflook, zout en komijn, en verder niets dat
+  het vlees zou maskeren. Een schouder in een huisoven komt verrassend dichtbij,
+  zolang u hem laag en lang laat staan en pas op het eind hard aanzet.
+equipment:
+  - item: braadslee met rooster
+    alt: een ovenschaal met een opgerolde reep aluminiumfolie als verhoging
+    safety: >-
+      Giet nooit koud water in een hete braadslee en pak de slee alleen met
+      droge ovenhandschoenen aan; vochtige stof geleidt hitte onmiddellijk.
+  - item: oven
+  - item: aluminiumfolie
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,8"
+        unit: kg
+        item: lamsschouder
+        note: aan het bot
+        substitute: lamsribben, die een uur korter nodig hebben
+      - qty: "80"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "300"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet tot pasta
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2,5"
+        unit: tl
+        item: zout
+  - group: topping
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: apart op tafel
+steps:
+  - do: >-
+      Kerf het vet van de schouder in met een scherp mes, in ruiten van ongeveer
+      twee centimeter, zonder in het vlees te snijden.
+    uses: [lamsschouder]
+    time: 6 minuten
+    sense: De kerven staan open en laten de witte vetlaag zien.
+    done_when: Het hele vetdek is ingekerfd zonder dat vlees bloot ligt.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de knoflookpasta, de komijn, de
+      paprika, het zout, de smen en de olijfolie tot een dikke pasta.
+    uses: [saffraandraadjes, knoflook, gemalen komijn, zoete paprikapoeder, zout, smen, olijfolie]
+    time: 6 minuten
+    sense: De pasta is roomkleurig met oranje spikkels en ruikt sterk naar knoflook.
+    done_when: De pasta is glad en laat zich uitstrijken.
+  - do: >-
+      Wrijf de pasta over de hele schouder en druk haar in de kerven en rond het
+      bot.
+    time: 6 minuten
+    sense: Het vlees is overal bedekt met een dikke, gelige laag.
+    done_when: Geen plek is nog onbedekt.
+  - do: >-
+      Giet het water in de braadslee, leg het rooster erin en de schouder met het
+      vetdek naar boven erop. Dek alles strak af met folie.
+    uses: [water]
+    time: 5 minuten
+    sense: Het vlees hangt boven het water en raakt het niet.
+    done_when: De slee is luchtdicht afgedekt.
+    mistake: >-
+      Vlees dat in het water ligt wordt gekookt in plaats van geroosterd.
+  - do: >-
+      Zet de slee in de oven en laat de schouder lang en laag garen zonder de
+      folie te openen.
+    time: 150 minuten
+    heat: oven op 150 °C
+    sense: >-
+      Uit de oven komt stoom met een geur van knoflook en gesmolten vet; de folie
+      bolt op.
+    done_when: >-
+      De tijd is om en het vlees is bij een prik zacht tot op het bot.
+  - do: >-
+      Haal de folie eraf, vul het water in de slee bij als het verdampt is en zet
+      de oven hoog.
+    time: 5 minuten
+    heat: oven naar 220 °C
+    sense: Het vlees is bleek en zacht; er staat nog vocht onder het rooster.
+    done_when: De folie is verwijderd en de oven loopt op.
+  - do: >-
+      Rooster de schouder onbedekt tot het vetdek knapperig en donkergoud is en
+      bedruip hem halverwege met het vocht uit de slee.
+    time: 25-35 minuten
+    heat: oven op 220 °C
+    sense: >-
+      De korst wordt donkergoud en blaast op; het vet knettert hoorbaar in de
+      slee.
+    done_when: Het vetdek is knapperig en laat zich met een vork breken.
+  - do: >-
+      Haal de schouder uit de oven, dek hem losjes met folie af en laat hem
+      rusten.
+    time: 15 minuten
+    sense: Het vlees ontspant en er loopt minder sap weg bij het snijden.
+    done_when: Het vlees heeft een kwartier gerust.
+  - do: >-
+      Meng de komijn met het zout in een schaaltje en zet het naast het vlees op
+      tafel.
+    uses: [gemalen komijn, zout]
+    time: 2 minuten
+    sense: Het mengsel ruikt scherp en aards.
+    done_when: Het komijnzout staat apart op tafel.
+  - do: >-
+      Trek het vlees met twee vorken of met de hand van het bot en dien het op
+      een warme schaal op.
+    time: 5 minuten
+    sense: Het vlees valt in dikke, sappige draden uiteen met stukjes korst erin.
+    done_when: Het vlees ligt los op de schaal met de korst erbovenop.
+chefs_secrets:
+  - >-
+    Mechoui kent bijna geen specerijen. Knoflook, smen, zout en komijn, en
+    verder niets; wie er ras el hanout in doet maakt een ander gerecht.
+  - >-
+    Het water in de slee is geen saus maar een stoombron. Het houdt het vlees
+    sappig tijdens die eerste tweeënhalf uur.
+  - >-
+    Het komijnzout apart op tafel is geen garnering maar het gebruik. Iedereen
+    doopt zijn eigen stuk erin.
+  - >-
+    Geen vork bij het serveren. Mechoui wordt met de hand uit elkaar getrokken
+    en met brood gegeten.
+variations:
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In een lemen kuiloven of op het spit boven houtskool, zoals op het
+      platteland; een huisoven op 150 °C is het dichtste alternatief.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech wordt mechoui bij de slagerij gekocht en per gewicht
+      afgerekend, met komijn en zout in een papiertje erbij.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsribben of lamsnek in plaats van de schouder; dezelfde methode,
+      een uur korter.
+serving: >-
+  Op een grote warme schaal, met komijn en zout apart, veel khobz en een scherpe
+  tomatensalade. Wordt met de hand gedeeld, zonder bestek.
+storage:
+  fridge: Drie dagen bij 4 °C met het vocht uit de slee erbij.
+  freezer: Drie maanden bij -18 °C, van het bot getrokken en met sap.
+  reheat: >-
+    Afgedekt in een oven van 150 °C met een scheut water tot 75 °C in de kern;
+    de korst wordt dan zacht.
+  safety: >-
+    Vlees dat ruim drie uur op 150 °C heeft gestaan is veilig gaar. Koel
+    restanten binnen twee uur tot koelkasttemperatuur.
+allergens: [melk]
+cross_refs: [R076, R079, R091]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R077-hero, status: outstanding}
+  steps:
+    - {id: R077-step-kerven, status: outstanding, caption: Het vetdek dat in ruiten wordt ingekerfd}

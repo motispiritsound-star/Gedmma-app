@@ -1,0 +1,27 @@
+{#- The pantry and the equipment guide: one entry per block, names on the left,
+    the fields beside them. `fields` is a list of (key, label) pairs so the two
+    pages share this template without either growing a key the other lacks. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering) }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{%- if d.intro %}
+<div class="blk prose" data-kind="intro"><p class="lead">{{ d.intro|para|md|refs }}</p></div>
+{%- endif %}
+{%- for it in d['items'] %}
+<div class="blk" data-kind="item-{{ loop.index }}">
+<div class="pan">
+<div class="pan__names">
+<div class="pan__nl">{{ it.name_nl }}</div>
+{%- if it.darija %}<div class="pan__dar">{{ it.darija }}</div>{% endif %}
+{%- if it.arabic %}<div class="pan__ar" lang="ar" dir="rtl">{{ it.arabic }}</div>{% endif %}
+</div>
+<div class="pan__f">
+{%- for key, lab in fields %}
+{%- if it[key] %}<p><b>{{ lab }}</b>{{ it[key]|para|md|refs }}</p>{% endif %}
+{%- endfor %}
+</div>
+</div>
+</div>
+{%- endfor %}
+{{ m.closing(d.closing) }}
+</section>

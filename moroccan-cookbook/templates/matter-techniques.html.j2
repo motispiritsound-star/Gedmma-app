@@ -1,0 +1,29 @@
+{#- The eight techniques. Each carries the recipes that use it, with their page
+    numbers, so the page works as a cross-reference as well as an explanation. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering) }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{%- if d.intro %}
+<div class="blk prose" data-kind="intro"><p class="lead">{{ d.intro|para|md|refs }}</p></div>
+{%- endif %}
+{%- for it in d['items'] %}
+<div class="blk" data-kind="tech-{{ loop.index }}">
+<div class="pan pan--wide">
+<div class="pan__names">
+<div class="pan__nl">{{ it.name_nl }}</div>
+{%- if it.darija %}<div class="pan__dar">{{ it.darija }}</div>{% endif %}
+{%- if it.arabic %}<div class="pan__ar" lang="ar" dir="rtl">{{ it.arabic }}</div>{% endif %}
+</div>
+<div class="pan__f">
+<p>{{ it.body|para|md|refs }}</p>
+{%- if it.see %}
+<div class="pan__see"><b>Zie</b>
+{%- for rid in it.see %}{{ cite(rid) }}{% if not loop.last %} &middot; {% endif %}{% endfor %}
+</div>
+{%- endif %}
+</div>
+</div>
+</div>
+{%- endfor %}
+{{ m.closing(d.closing) }}
+</section>

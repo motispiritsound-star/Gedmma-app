@@ -1,0 +1,242 @@
+id: R127
+slug: groentetajine-met-eieren-en-saffraan
+chapter: vegetarisch
+title_nl: Groentetajine met eieren en saffraan
+name_darija: tajine khodra bel beid
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 50, rest: 0}
+intro: >-
+  Eieren die in de laatste minuten in de hete saus worden gebroken, maken van
+  een gewone groentetajine een maaltijd met iets feestelijks. Het is een
+  huishoudelijke oplossing: er is geen vlees, maar er zijn wel eieren, en die
+  binden de saus en geven verzadiging. Het precieze moment waarop u het vuur
+  uitdraait bepaalt alles, want de eieren garen door in de warmte van de pan
+  nadat die van het vuur af is.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: eetlepel
+    alt: een gewone soeplepel
+  - item: deksel dat goed sluit
+    safety: >-
+      Eieren garen hier in een hete saus; houd de pan afgedekt en til het deksel
+      schuin van u af op zodat de stoom niet in uw gezicht slaat.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: aardappelen
+        note: in parten
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in schuine stukken
+      - qty: "2"
+        unit: stuk
+        item: courgette
+        note: in dikke halve manen
+      - qty: "150"
+        unit: g
+        item: erwtjes
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "400"
+        unit: ml
+        item: water
+      - qty: "4"
+        unit: stuk
+        item: eieren
+  - group: kruidenmengsel
+    items:
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "12"
+        unit: stuk
+        item: groene olijven
+steps:
+  - do: >-
+      Verhit de olijfolie in de pan en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, gemalen komijn, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt diepgeel en de saffraan geeft een hooiachtige geur af.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat erdoor en laat die inkoken tot een dikke saus.
+    uses: [tomaten]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt oranjerood en het gele vet scheidt zich aan de rand van de
+      pan af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Leg de aardappelen en de wortelen erin, giet het water erbij en breng het
+      aan de kook.
+    uses: [aardappelen, wortelen, water]
+    time: 5 minuten
+    heat: hoog vuur
+    sense: De saus komt tot aan de helft van de groenten en kleurt diep geeloranje.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de harde groenten garen.
+    time: 20 minuten
+    heat: laag vuur
+    sense: >-
+      De aardappelparten verliezen hun scherpe kanten en de wortel wordt
+      helderder van kleur.
+    done_when: Een mespunt gaat door de wortel maar stuit nog licht in de aardappel.
+  - do: >-
+      Leg de courgette en de erwtjes erbij en laat alles verder stoven.
+    uses: [courgette, erwtjes]
+    time: 12 minuten
+    heat: laag vuur
+    sense: >-
+      De courgette wordt doorschijnend aan de randen en de erwtjes kleuren
+      feller groen voordat zij verdonkeren.
+    done_when: Alle groenten zijn gaar en de saus is dik.
+    mistake: >-
+      Courgette tegelijk met aardappel toevoegen geeft waterige pulp; zij heeft
+      maar twaalf minuten nodig.
+  - do: >-
+      Maak met een eetlepel vier kuiltjes tussen de groenten en breek in elk
+      kuiltje een ei.
+    uses: [eieren]
+    time: 3 minuten
+    sense: >-
+      Het eiwit begint onmiddellijk aan de rand wit te worden waar het de hete
+      saus raakt.
+    done_when: Vier eieren liggen heel in hun kuiltjes.
+    mistake: >-
+      Eieren boven de pan breken laat schaalscherven in de saus vallen; breek ze
+      in een kopje.
+  - do: >-
+      Dek de pan af, laat de eieren stollen en draai dan het vuur uit.
+    time: 6-8 minuten
+    heat: laag vuur
+    sense: >-
+      Het eiwit wordt ondoorzichtig wit en vast; de dooier blijft hoog en
+      donkergeel glanzen.
+    done_when: Het eiwit is helemaal wit en de dooier beweegt nog als u de pan schudt.
+  - do: >-
+      Laat de pan afgedekt twee minuten op het uitgedraaide vuur staan, strooi
+      de kruiden en de olijven erover en dien op.
+    uses: [verse peterselie, verse koriander, groene olijven]
+    time: 4 minuten
+    sense: >-
+      De dooiers zijn aan de bovenkant mat geworden maar nog zacht; de groene
+      kruiden kleuren fel tegen de gele saus.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Dek de pan af nadat de eieren erin zijn. De stoom onder het deksel gaart de
+    bovenkant, anders blijft die rauw.
+  - >-
+    Draai het vuur uit zodra het eiwit wit is. De dooier gaart na in de hete
+    saus en wordt anders kruimelig.
+  - >-
+    De saus moet dik zijn voordat de eieren erin gaan; in dunne saus zakken zij
+    weg en lossen zij op.
+  - >-
+    Dien dit gerecht direct op. Een opgewarmd ei in saus is iets heel anders dan
+    een net gestold ei.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kefta in plaats van groenten als basis, waarbij de eieren op dezelfde
+      manier worden gebroken; dat is het bekendere kefta mkaouara.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met tuinbonen of artisjokharten in het voorjaar in plaats van courgette
+      en erwtjes.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een ovenschaal: de groenten gestoofd op het vuur, de eieren erin
+      gebroken en acht minuten in een oven van 200 °C.
+serving: >-
+  Direct uit de pan met khobz om de dooier op te nemen. Eén ei per persoon,
+  rondom opgeschept met de groenten eronder.
+storage:
+  fridge: >-
+    Dit gerecht is niet geschikt om te bewaren met de eieren erin; eet het
+    dezelfde maaltijd op.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: >-
+    Alleen de groentebasis zonder eieren laat zich opwarmen tot 75 °C; breek
+    dan verse eieren.
+  safety: >-
+    Gebruik verse eieren en laat het eiwit volledig stollen, vooral voor
+    kinderen, zwangeren en ouderen.
+allergens: [ei]
+cross_refs: [R120, R083, R054]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Eieren in de saus breken is een bekende Marokkaanse handgreep, vooral bij
+      kefta mkaouara. Of de volledig vleesloze groenteversie een eigen vaste
+      naam heeft, hebben wij niet kunnen vaststellen; de Arabische naam is
+      daarom weggelaten. Laat een Marokkaanse kok dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R127-hero, status: outstanding}
+  steps:
+    - {id: R127-step-eieren, status: outstanding, caption: "De vier kuiltjes met de eieren erin gebroken"}

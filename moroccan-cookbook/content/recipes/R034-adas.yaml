@@ -1,0 +1,186 @@
+id: R034
+slug: adas
+chapter: soepen
+title_nl: Adas — linzensoep met komijn en knoflook
+name_darija: adas
+name_ar: عدس
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 45, rest: 0}
+intro: >-
+  Adas is de linzenstoof die net dun genoeg is om soep te heten, en in heel
+  Marokko een vast gerecht voor koude dagen en voor de donderdagavond. Bruine
+  linzen hebben geen weken nodig en vallen na een klein uur tot een dikke massa
+  uiteen. Komijn en knoflook zijn niet optioneel; zij maken het gerecht. Een
+  scheut olijfolie op het bord en een stuk brood erbij, en er is geen ander
+  bijgerecht nodig.
+equipment:
+  - item: pan met dikke bodem
+  - item: vijzel
+    alt: de platte kant van een mes om de knoflook te pletten
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "350"
+        unit: g
+        item: bruine linzen
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1,3"
+        unit: l
+        item: water
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        note: naar smaak
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Spoel de linzen in een zeef onder koud water en haal eventuele steentjes
+      eruit.
+    uses: [bruine linzen]
+    time: 4 minuten
+    sense: Het water loopt eerst troebel en wordt daarna helder.
+    done_when: Het spoelwater is helder.
+  - do: >-
+      Verhit de olijfolie en bak de ui zacht. Plet de knoflook met een snuf zout
+      in de vijzel en voeg hem toe.
+    uses: [olijfolie, uien, knoflook]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet in plaats van scherp.
+    done_when: De ui is doorschijnend en de knoflook is nergens bruin.
+    mistake: >-
+      Bruine knoflook wordt bitter en die bitterheid trekt door de hele pan.
+  - do: >-
+      Roer de komijn, het paprikapoeder, de kurkuma, de zwarte peper en de chili
+      erdoor en laat ze een halve minuut meebakken.
+    uses: [gemalen komijn, zoete paprikapoeder, kurkuma, zwarte peper, gemalen chili]
+    time: 1 minuut
+    heat: middellaag vuur
+    sense: De olie kleurt diep rood en de specerijen slaan geurig uit.
+    done_when: De specerijen ruiken vol; ze zijn niet donker geworden.
+  - do: >-
+      Voeg de tomaten, de tomatenpuree en de linzen toe en schep alles door de
+      olie.
+    uses: [tomaten, tomatenpuree]
+    time: 4 minuten
+    heat: middellaag vuur
+    sense: De linzen glanzen van de olie en de tomaat begint in te koken.
+    done_when: Alle linzen zijn bedekt met het kruidenmengsel.
+  - do: >-
+      Giet het water erbij met het zout, breng alles aan de kook en laat de soep
+      daarna zachtjes trekken.
+    uses: [water, zout]
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De linzen zwellen op, een deel valt uiteen en de soep wordt dik en
+      roodbruin.
+    done_when: >-
+      Een linze is zacht tot in de kern en de soep dekt de lepel.
+    mistake: >-
+      Zout vanaf het begin is bij bruine linzen geen probleem, maar bij oude
+      linzen kan het de schil hard houden. Twijfelt u, zout dan halverwege.
+  - do: >-
+      Prak een kwart van de linzen tegen de panwand om de soep te binden en leng
+      aan met heet water als hij te dik is.
+    time: 3 minuten
+    heat: laag vuur
+    sense: De soep wordt romiger zonder dat alle linzen hun vorm verliezen.
+    done_when: De soep is dik maar nog schepbaar.
+  - do: >-
+      Schep de soep in schalen, schenk olijfolie erover en strooi koriander en
+      komijn erop. Geef citroen ernaast.
+    uses: [olijfolie, verse koriander, gemalen komijn, citroenen]
+    time: 2 minuten
+    sense: De komijn ruikt opnieuw fel zodra hij de hete soep raakt.
+    done_when: De schalen staan heet op tafel.
+chefs_secrets:
+  - >-
+    Komijn gaat er twee keer in: tijdens het bakken voor de diepte en op het
+    bord voor de geur. Dat is niet dubbelop.
+  - >-
+    Plet de knoflook met zout in plaats van hem te snijden. De zoutkorrels
+    breken de celwanden en de knoflook lost op in de soep.
+  - >-
+    Een part citroen op het bord is geen garnering. Het zuur maakt de linzen
+    lichter en de komijn duidelijker.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken gaat er een handvol rijst of gebroken vermicelli bij de
+      linzen, wat de soep steviger maakt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig en wordt in Marokko zo gegeten.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met een halve kilo linzen en wat meer water voedt dit gerecht acht personen
+      voor de prijs van één maaltijd.
+serving: >-
+  Dampend heet met veel olijfolie, brood en citroen. Olijven en een eenvoudige
+  tomatensalade ernaast maken het een hele maaltijd.
+storage:
+  fridge: Vier dagen bij 4 °C; de soep dikt sterk na.
+  freezer: Drie maanden bij -18 °C in porties.
+  reheat: Met water op laag vuur tot 75 °C, al roerend.
+allergens: []
+cross_refs: [R030, R013, R138]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R034-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,222 @@
+id: R168
+slug: mesfouf
+chapter: ramadan
+title_nl: Mesfouf — zoete couscous met rozijnen en lben
+name_darija: mesfouf
+name_ar: مسفوف
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 55, rest: 15, rest_label: rozijnen wellen in warm water}
+intro: >-
+  Mesfouf lijkt op seffa en is het niet: de korrel is grover, de berg wordt niet
+  als kegel opgebouwd maar los in diepe kommen geschept, en er gaat koude lben
+  over. Daarmee is het geen feestgerecht maar een lichte avondmaaltijd, en in
+  de ramadan staat het laat op tafel, als de harira al gegeten is. De rozijnen
+  stomen mee in de laatste gang en worden dik en zacht.
+equipment:
+  - item: couscoussier
+    alt: een stoommandje in een pan met een deksel dat sluit
+  - item: brede platte schaal
+    alt: een gsaa, de houten schaal waarin couscous wordt omgeschept
+  - item: vochtige theedoek
+    safety: >-
+      Dicht de naad tussen de twee delen af met een vochtige doek en til de
+      mand met pannenlappen op; de stoom is heet.
+  - item: diepe kommen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "400"
+        unit: g
+        item: middelgrove couscous
+        substitute: fijne couscous; die heeft per gang vijf minuten minder nodig
+      - qty: "120"
+        unit: g
+        item: rozijnen
+      - qty: "600"
+        unit: ml
+        item: water
+        note: om te besprenkelen
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "4"
+        unit: el
+        item: zonnebloemolie
+      - qty: "70"
+        unit: g
+        item: ongezouten boter
+      - qty: "2"
+        unit: el
+        item: kristalsuiker
+  - group: garnering
+    items:
+      - qty: "600"
+        unit: ml
+        item: lben (karnemelk)
+        note: ijskoud
+        substitute: koude volle melk met 1 el citroensap; iets minder zuur
+      - qty: "60"
+        unit: g
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+steps:
+  - do: >-
+      Laat de rozijnen in warm water wellen en giet ze daarna af.
+    uses: [rozijnen]
+    time: 15 minuten
+    sense: >-
+      De rozijnen zwellen tot het dubbele, worden glanzend en voelen zacht aan.
+    done_when: De rozijnen zijn dik en zacht.
+  - do: >-
+      Besprenkel de couscous in de platte schaal met tweehonderd milliliter
+      water en een theelepel zout en wrijf de korrels los tussen uw handen.
+    uses: [middelgrove couscous, water, zout]
+    time: 10 minuten
+    sense: >-
+      De korrels nemen het water op, zwellen licht en vallen los uit uw handen
+      zonder te klonteren.
+    done_when: De couscous is vochtig en los van korrel.
+    mistake: >-
+      Te veel water in één keer maakt klonten die ook na drie gangen niet meer
+      verdwijnen.
+  - do: >-
+      Breng water in het onderste deel aan de kook, zet de mand erop en dicht
+      de naad af met de vochtige doek.
+    time: 10 minuten
+    heat: hoog vuur
+    sense: >-
+      Er slaat stoom door de couscous omhoog en langs de naad ontsnapt niets.
+    done_when: De stoom komt boven de couscous uit.
+  - do: >-
+      Stoom de couscous vijftien minuten in de eerste gang.
+    time: 15 minuten
+    heat: hoog vuur
+    sense: >-
+      De korrels worden dof en warm en de bovenste laag begint te dampen.
+    done_when: De hele laag damp en de korrels zijn warm.
+  - do: >-
+      Schep de couscous in de schaal, besprenkel hem met tweehonderd
+      milliliter water en twee eetlepels olie en wrijf hem los.
+    uses: [zonnebloemolie]
+    time: 10 minuten
+    sense: >-
+      De korrels zijn te heet om lang vast te houden en vallen onder uw handen
+      los uiteen; de olie maakt ze glanzend.
+    done_when: De korrels zijn los en gelijkmatig vochtig.
+  - do: >-
+      Stoom hem vijftien minuten in de tweede gang.
+    time: 15 minuten
+    heat: hoog vuur
+    sense: >-
+      De korrels worden groter en zachter en de geur wordt duidelijk zoeter.
+    done_when: Een korrel is bijna gaar maar heeft nog een kern.
+  - do: >-
+      Schep hem opnieuw om met de rest van het water en de olie en meng de
+      gewelde rozijnen erdoor.
+    time: 8 minuten
+    sense: >-
+      De rozijnen verdwijnen tussen de korrels en de massa is overal even
+      vochtig.
+    done_when: De rozijnen zijn gelijkmatig verdeeld.
+  - do: >-
+      Stoom de laatste gang vijftien minuten, met de rozijnen erin.
+    time: 15 minuten
+    heat: hoog vuur
+    sense: >-
+      De rozijnen worden dik en glanzend en geven hun zoetheid aan de korrels
+      af; de couscous is volledig zacht.
+    done_when: Een korrel is zacht tot in de kern en de rozijnen zijn dik.
+    mistake: >-
+      Rozijnen vanaf de eerste gang meestomen laat ze uiteenvallen tot een
+      bruine pap.
+  - do: >-
+      Schep de boter en de kristalsuiker door de hete couscous tot alles is
+      opgenomen.
+    uses: [ongezouten boter, kristalsuiker]
+    time: 6 minuten
+    sense: >-
+      De boter smelt onmiddellijk en de korrels worden glanzend en losser; de
+      suiker lost op in de warmte.
+    done_when: De boter is opgenomen en er ligt geen suiker meer op de korrels.
+  - do: >-
+      Verdeel de couscous los in de kommen en strooi de amandelen, de
+      poedersuiker en de kaneel erover.
+    uses: [geblancheerde amandelen, poedersuiker, gemalen kaneel]
+    time: 5 minuten
+    sense: >-
+      De korrels liggen los in de kom, niet als een berg; de poedersuiker
+      tekent wit af.
+    done_when: Elke kom is losjes gevuld en gegarneerd.
+  - do: >-
+      Schenk de ijskoude lben aan tafel over de couscous of geef hem in een kan
+      ernaast.
+    uses: [lben (karnemelk)]
+    time: 3 minuten
+    sense: >-
+      De koude lben trekt onmiddellijk tussen de warme korrels door en de damp
+      houdt op.
+    done_when: De kommen staan op tafel met de lben erbij.
+chefs_secrets:
+  - >-
+    De rozijnen gaan pas in de laatste gang mee. Eerder toegevoegd vallen zij
+    uiteen en kleuren zij de hele couscous bruin.
+  - >-
+    Koude lben op warme couscous. Dat temperatuurverschil is waar mesfouf om
+    gaat; lauwe lben maakt er een papje van.
+  - >-
+    Schep los in de kom en bouw geen kegel. Dat onderscheidt mesfouf van seffa,
+    en het is geen kwestie van presentatie maar van gerecht.
+  - >-
+    Middelgrove korrel, geen fijne. De grovere korrel houdt zich beter tegen de
+    lben.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met granaatappelpitjes en verse druiven in het seizoen in plaats van
+      rozijnen, zoals in sommige steden gebeurt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gedroogde dadels of vijgen in stukken; stoom die net als de rozijnen
+      in de laatste gang mee.
+  - kind: budget
+    traditional: true
+    text: >-
+      Zonder amandelen en met de helft van de boter; rozijnen en lben dragen
+      het gerecht.
+serving: >-
+  Los in diepe kommen met koude lben erover, laat op de ramadanavond. Buiten de
+  ramadan als lichte avondmaaltijd in de zomer.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, de couscous apart van de lben; samen bewaard wordt hij
+    zuur en week.
+  freezer: Twee maanden bij -18 °C, uitsluitend de couscous met rozijnen.
+  reheat: >-
+    Tien minuten stomen tot 75 °C in de kern en daarna verse koude lben
+    erbij.
+  safety: >-
+    Gekookte couscous houdt in de koelkast twee dagen vanwege Bacillus cereus;
+    koel binnen twee uur tot onder 4 °C en warm maar één keer op.
+allergens: [gluten, melk, noten, sulfiet]
+cross_refs: [R116, R108, R166]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R168-hero, status: outstanding}
+  steps: []

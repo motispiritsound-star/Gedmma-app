@@ -1,0 +1,242 @@
+id: R094
+slug: sardines-maammrine
+chapter: vis
+title_nl: Sardines m'ammrine — gevulde sardines met chermoula
+name_darija: sardines m3ammrine
+name_ar: سردين معمر
+region: Safi en Casablanca
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 60, cook: 20, rest: 30, rest_label: gevulde sardines koelen}
+intro: >-
+  Twee sardines, opengelegd en met de buikzijden tegen elkaar, met een laag
+  chermoula ertussen: dat is het hele idee, en het is de reden dat dit gerecht
+  in Safi en Casablanca als huisvlijt geldt en niet als straatvoedsel. Het werk
+  zit in het fileren. De beloning is een krokant pakketje dat bij het
+  doorbijten een scherpe groene vulling vrijgeeft. Een halve kilo sardines
+  levert ongeveer acht pakketjes op, genoeg voor vier mensen als voorgerecht.
+equipment:
+  - item: klein scherp mesje
+    safety: >-
+      Sardines zijn glibberig en de rugvin is scherp. Werk op een vochtige doek
+      en snijd altijd weg van uw vingers.
+  - item: koekenpan met hoge rand
+    safety: >-
+      Hete olie en vochtige vis spatten. Dep de pakketjes droog, houd een deksel
+      binnen bereik en blus nooit met water.
+  - item: twee platte schalen voor bloem en ei
+  - item: rooster of keukenpapier om uit te laten lekken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "16"
+        unit: stuk
+        item: sardines
+        note: vers, ongeveer 800 g
+        substitute: ansjovis, kleiner en sneller gaar; reken dan het dubbele aantal
+      - qty: "120"
+        unit: g
+        item: tarwebloem
+      - qty: "2"
+        unit: stuk
+        item: eieren
+      - qty: "300"
+        unit: ml
+        item: zonnebloemolie
+        note: om te bakken
+  - group: vulling
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "0,5"
+        unit: bos
+        item: verse peterselie
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: over de hete pakketjes
+      - qty: "2"
+        unit: el
+        item: citroensap
+        note: bij het opdienen
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Schraap de schubben van de sardines met de rug van het mesje, van staart
+      naar kop, en spoel ze koud af.
+    uses: [sardines]
+    time: 10 minuten
+    sense: De huid wordt glad en zilverglanzend; in de gootsteen blijven schubben achter.
+    done_when: Geen sardine voelt nog ruw aan.
+  - do: >-
+      Breek de kop eraf, trek de ingewanden er met de kop aan uit en snijd de
+      buik open tot de staart.
+    time: 12 minuten
+    sense: De buikholte is leeg en schoon; er blijft geen donker weefsel achter.
+    done_when: Alle sardines zijn ontdaan van kop en ingewanden.
+  - do: >-
+      Leg elke sardine open als een boek, pak de graat bij de nek beet en trek
+      haar in één beweging naar de staart toe los.
+    time: 15 minuten
+    sense: >-
+      De graat laat met een zacht kraken los en neemt de kleinere graatjes mee;
+      de twee filets blijven aan de staart vastzitten.
+    done_when: Elke sardine is één opengelegde dubbele filet zonder middengraat.
+    mistake: >-
+      Trekken vanaf de staart scheurt het vlees; begin altijd aan de nekzijde.
+  - do: >-
+      Hak de koriander, de peterselie en de knoflook fijn en wrijf ze met het
+      zout tot een grove pasta.
+    uses: [verse koriander, verse peterselie, knoflook, zout]
+    time: 8 minuten
+    sense: De pasta is diepgroen en laat vocht los.
+    done_when: Er zijn geen hele blaadjes meer te zien.
+  - do: >-
+      Roer de komijn, beide soorten paprika, het citroensap en de olijfolie
+      erdoor tot een dikke chermoula.
+    uses: [gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), citroensap, olijfolie]
+    time: 4 minuten
+    sense: De chermoula is dik en donker roodgroen en blijft op een lepel staan.
+    done_when: De vulling is zo dik dat zij niet van het mes loopt.
+    mistake: >-
+      Een lopende chermoula loopt bij het bakken uit het pakketje; houd haar dik.
+  - do: >-
+      Strijk een dunne laag chermoula op de vleeszijde van de helft van de
+      opengelegde sardines.
+    time: 8 minuten
+    sense: De laag is ongeveer drie millimeter dik en bedekt de hele filet.
+    done_when: De helft van de sardines is bestreken.
+  - do: >-
+      Leg op elk bestreken exemplaar een tweede opengelegde sardine met de
+      vleeszijde naar beneden en druk de randen aan.
+    time: 8 minuten
+    sense: >-
+      De twee vissen sluiten als een boek om de vulling; aan de randen komt
+      niets uit.
+    done_when: Alle pakketjes zijn gesloten en de vulling zit binnen.
+  - do: >-
+      Leg de pakketjes op een schaal en laat ze in de koelkast opstijven.
+    time: 30 minuten
+    sense: De pakketjes voelen stevig aan en vallen niet meer open.
+    done_when: De pakketjes houden hun vorm als u ze optilt.
+    mistake: >-
+      Zonder deze koelstap vallen de pakketjes in de pan uiteen.
+  - do: >-
+      Klop de eieren los en zet de bloem en het ei in twee platte schalen klaar.
+    uses: [eieren, tarwebloem]
+    time: 4 minuten
+    sense: Het ei is gelijkmatig geel en zonder strengen.
+    done_when: Bloem en ei staan naast de pan klaar.
+  - do: >-
+      Haal elk pakketje door de bloem, klop het overschot eraf en dompel het
+      daarna in het ei.
+    time: 8 minuten
+    sense: De laag is dun en gelijkmatig; er hangen geen klonten bloem aan.
+    done_when: Alle pakketjes zijn gepaneerd.
+    mistake: >-
+      Te veel bloem geeft een dikke, meelachtige korst in plaats van een dunne,
+      krokante.
+  - do: >-
+      Verhit de olie en bak de pakketjes in porties aan beide zijden goudbruin.
+    uses: [zonnebloemolie]
+    time: 16-20 minuten
+    heat: 175 °C
+    sense: >-
+      De korst wordt goudbruin en krokant; het sissen wordt droger als de vis
+      gaar is.
+    done_when: >-
+      De pakketjes zijn goudbruin en het vlees is 63 °C in de kern.
+    mistake: >-
+      Te veel pakketjes tegelijk laat de olie afkoelen; dan zuigen zij olie op.
+  - do: >-
+      Laat de pakketjes op een rooster uitlekken, bestrooi ze met zout en dien ze
+      op met citroensap en peterselie.
+    uses: [zout, citroensap, verse peterselie]
+    time: 5 minuten
+    sense: De korst blijft knapperig op een rooster; op papier wordt zij zacht.
+    done_when: De pakketjes staan heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Trek de graat vanaf de nek naar de staart, nooit andersom. Zo neemt zij de
+    kleine graatjes mee en blijft het vlees heel.
+  - >-
+    Houd de chermoula dik genoeg om op een mes te blijven staan. Een dunne
+    vulling loopt in de pan weg en verbrandt in de olie.
+  - >-
+    Een half uur koelen is geen luxe. Koude pakketjes blijven dicht; warme
+    vallen open zodra ze de olie raken.
+  - >-
+    Laat uitlekken op een rooster, niet op keukenpapier. Stoom onder de vis
+    maakt de korst binnen twee minuten week.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Casablanca wordt soms een reepje ingemaakte citroen in de vulling
+      meegegeven; dat maakt het geheel zilter.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een oven van 200 °C op een met olie bestreken plaat, twintig minuten;
+      minder krokant maar aanzienlijk minder vet.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met ansjovis in plaats van sardines wanneer die goedkoper zijn; neem het
+      dubbele aantal en bak ze de helft korter.
+serving: >-
+  Als voorgerecht of klein hoofdgerecht, met citroen, khobz en een tomatensalade.
+  Direct na het bakken; m'ammrine wacht niet.
+storage:
+  fridge: >-
+    Bereide vis één dag bij 4 °C; de korst is dan niet meer krokant. Rauwe
+    gevulde pakketjes kunt u een halve dag gekoeld laten staan.
+  freezer: >-
+    Ongepaneerd en rauw één maand bij -18 °C; sardine is vette vis en houdt
+    minder lang dan magere soorten.
+  reheat: >-
+    Acht minuten in een oven van 200 °C tot 75 °C in de kern; niet in de
+    microgolf, dan wordt de korst taai.
+  safety: >-
+    Sardines bederven snel. Koop ze met heldere ogen en stevig vlees, houd ze
+    gekoeld en bereid ze dezelfde dag. Gebruik een schone schaal voor de
+    gebakken pakketjes.
+allergens: [vis, gluten, ei]
+cross_refs: [R093, R095, R197]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R094-hero, status: outstanding}
+  steps:
+    - {id: R094-step-fileren, status: outstanding, caption: De middengraat die vanaf de nek wordt losgetrokken}
+    - {id: R094-step-vullen, status: outstanding, caption: De laag chermoula op de opengelegde sardine}
+    - {id: R094-step-sluiten, status: outstanding, caption: Twee sardines die als een boek om de vulling sluiten}
+    - {id: R094-step-bakken, status: outstanding, caption: De pakketjes die goudbruin in de olie liggen}

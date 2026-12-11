@@ -1,0 +1,183 @@
+id: R063
+slug: kiptajine-met-pompoen
+chapter: tajine-kip
+title_nl: Kiptajine met pompoen
+name_darija: tajine djaj bel qar3a l'hamra
+name_ar: null
+region: Souss
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 65, rest: 0}
+intro: >-
+  Pompoen in een kiptajine geeft een zoete, bijna romige saus zonder dat er
+  zuivel aan te pas komt: de vrucht valt deels uiteen en bindt het geheel. Een
+  snuf kaneel en gember houden die zoetheid in balans. De toeschrijving aan het
+  Souss berust op het gebruik van pompoen in die streek en is niet met een bron
+  bevestigd. Hokkaido hoeft niet geschild te worden en houdt zijn vorm beter dan
+  flespompoen.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: zwaar mes
+    safety: Pompoen rolt weg; snijd eerst een vlak kantje zodat hij stil ligt.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "800"
+        unit: g
+        item: pompoen
+        note: in blokken van 4 cm
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "300"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "50"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: honing
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de helft van
+      de kaneel, de zwarte peper en het zout, en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geel en ruiken naar kaneel.
+    done_when: Alle stukken zijn gelijkmatig bedekt.
+  - do: >-
+      Verhit de olijfolie en schroei de kipstukken licht aan. Voeg de geraspte ui
+      en de knoflook toe en laat ze meebakken.
+    uses: [olijfolie, uien, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de ui zakt in tot een gele massa.
+    done_when: De ui is geslonken en glanst.
+  - do: >-
+      Giet het water erbij en laat de kip twintig minuten stoven met het deksel
+      erop.
+    uses: [water]
+    time: 20 minuten
+    heat: laag vuur
+    sense: De saus wordt diep geel en de ui valt uiteen.
+    done_when: De kip is aan de buitenkant gaar.
+  - do: >-
+      Leg de pompoenblokken rondom de kip, in de saus, en strooi de rest van de
+      kaneel erover.
+    uses: [pompoen]
+    time: 4 minuten
+    sense: De blokken staan half onder de saus en kleuren aan de onderkant geel.
+    done_when: Alle blokken raken de saus.
+  - do: >-
+      Leg het deksel erop en laat alles samen gaar stoven zonder te roeren.
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De pompoen wordt zacht, een deel valt uiteen en bindt de saus tot een
+      dikke, oranje massa.
+    done_when: >-
+      Een blok pompoen valt van de vork en de kip meet 75 °C.
+    mistake: >-
+      Roeren breekt alle pompoen tot puree; laat de pan met rust zodat een deel
+      heel blijft.
+  - do: >-
+      Haal het deksel eraf, roer de honing er voorzichtig door en laat de saus
+      kort inkoken.
+    uses: [honing]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus wordt glanzend en donkerder oranje.
+    done_when: De saus dekt de bodem met een dikke laag.
+  - do: >-
+      Rooster de amandelen, strooi ze met de koriander over de tajine en zet hem
+      op tafel.
+    uses: [geblancheerde amandelen, verse koriander]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De amandelen zijn goudbruin en kraken tegen de zachte pompoen.
+    done_when: De tagine staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Hokkaido hoeft niet geschild. De schil wordt zacht en houdt de blokken bij
+    elkaar in plaats van ze te laten uiteenvallen.
+  - >-
+    Houd de honing tot het eind en gebruik er één eetlepel van. Pompoen is zelf
+    al zoet; meer honing maakt er een dessert van.
+  - >-
+    Niet roeren is bij deze tajine extra belangrijk. Een deel pompoen hoort heel
+    te blijven voor de structuur.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kikkererwten erbij wordt de tajine steviger, zoals pompoen ook in de
+      couscous met kikkererwten wordt gecombineerd.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder kip en met een extra ui is dit een goede pompoentajine met brood.
+serving: >-
+  In de tagine met brood. Een zure salade zoals chlada barba houdt de zoetheid
+  in balans.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C; de pompoen wordt wel zachter.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten]
+cross_refs: [R036, R061, R108]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Arabische spelling van deze combinatie is niet eenduidig vast te
+      stellen; het veld is leeg gelaten.
+    - >-
+      De toeschrijving aan het Souss is niet met een bron bevestigd en berust op
+      het algemene gebruik van pompoen in die streek.
+sources: [model-knowledge]
+images:
+  hero: {id: R063-hero, status: outstanding}
+  steps: []

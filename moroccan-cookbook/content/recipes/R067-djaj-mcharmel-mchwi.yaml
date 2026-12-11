@@ -1,0 +1,191 @@
+id: R067
+slug: djaj-mcharmel-mchwi
+chapter: tajine-kip
+title_nl: Djaj mcharmel mchwi — gegrilde kip in chermoula
+name_darija: djaj mcharmel
+name_ar: دجاج مشرمل
+region: Essaouira en de kust
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 40, rest: 240, rest_label: marineren}
+intro: >-
+  Chermoula is niet alleen voor vis. Een hele kip, plat geslagen en vier uur in
+  chermoula gelegd, wordt op de grill of in een hete oven donker en krokant,
+  met vlees dat tot op het bot naar koriander, knoflook en komijn smaakt. Het
+  platleggen is de truc: een opengeklapte kip gaart gelijkmatig en in de helft
+  van de tijd. Aan de kust staat dit op terrassen op de kaart, met niets dan
+  brood en citroen ernaast.
+equipment:
+  - item: zware keukenschaar of scherp mes
+    safety: >-
+      Het ruggengraat doorknippen vraagt kracht. Werk op een stabiele plank en
+      houd uw vingers achter het blad.
+  - item: ovenrooster met lekbak
+    alt: een barbecue met deksel
+  - item: oven of grill
+  - item: keukenthermometer
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: hele kip
+        note: in de lengte opengeklapt
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "0,5"
+        unit: bos
+        item: verse peterselie
+      - qty: "8"
+        unit: teen
+        item: knoflook
+      - qty: "2,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "5"
+        unit: el
+        item: citroensap
+      - qty: "8"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: stuk
+        item: citroenen
+        note: in parten
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Leg de kip met de rug naar boven, knip het ruggengraat aan beide zijden
+      door en haal het eruit. Klap de kip open en druk het borstbeen plat.
+    uses: [hele kip]
+    time: 10 minuten
+    sense: De kip ligt plat op de plank en u hoort het borstbeen kraken.
+    done_when: De kip ligt overal even dik en vlak op de plank.
+    mistake: >-
+      Een kip die niet plat ligt gaart ongelijk: de borst is droog voordat de
+      dijen gaar zijn.
+  - do: >-
+      Hak de koriander en de peterselie fijn en maal ze met de knoflook, de
+      komijn, het paprikapoeder, de gember, de fijngewreven saffraan, de chili,
+      het zout en de peper tot een pasta.
+    uses: [verse koriander, verse peterselie, knoflook, gemalen komijn, zoete paprikapoeder, gemalen gember, saffraandraadjes, gemalen chili, zout, zwarte peper]
+    time: 8 minuten
+    sense: De pasta is dik, diepgroen en bijtend scherp van geur.
+    done_when: De pasta houdt samen op een lepel.
+  - do: >-
+      Roer het citroensap en de olijfolie erdoor tot een dikke marinade.
+    uses: [citroensap, olijfolie]
+    time: 2 minuten
+    sense: De marinade wordt smeerbaar en glanzend.
+    done_when: De marinade is gebonden en loopt niet van de lepel.
+  - do: >-
+      Wrijf de marinade over en onder de kip en onder het vel van de borst en de
+      dijen. Laat de kip gedekt marineren in de koelkast.
+    time: 4 uur
+    heat: koelkast, 4 °C
+    sense: De kip kleurt groen en het vel neemt de marinade op.
+    done_when: De kip is overal bedekt en heeft minstens vier uur gestaan.
+    mistake: >-
+      Alleen op het vel marineren laat het vlees onder het vel smaakloos; werk
+      met de vingers onder het vel.
+  - do: >-
+      Haal de kip een half uur voor het garen uit de koelkast en verwarm de oven
+      voor.
+    time: 30 minuten
+    heat: 200 °C
+    sense: De kip voelt niet meer koud aan en de marinade is zacht geworden.
+    done_when: De kip is op kamertemperatuur en de oven is heet.
+  - do: >-
+      Leg de kip met het vel naar boven op het rooster boven een lekbak en gaar
+      hem in de oven.
+    time: 30-35 minuten
+    heat: 200 °C
+    sense: >-
+      Het vel trekt samen, kleurt diep roodbruin en het vet druppelt in de
+      lekbak.
+    done_when: >-
+      Het vel is roodbruin en de kip meet 75 °C bij het dijbeen.
+  - do: >-
+      Zet de kip de laatste minuten onder de grill tot het vel krokant is.
+    time: 5 minuten
+    heat: grill, 230 °C
+    sense: De marinade op het vel blaast op en knispert; de randen worden donker.
+    done_when: Het vel is krokant en nergens zwart.
+    mistake: >-
+      Wegwandelen bij de grill kost u de kip; chermoula op vel verbrandt binnen
+      een minuut.
+  - do: >-
+      Laat de kip tien minuten rusten, snijd hem in stukken en dien hem op met
+      citroen en koriander.
+    uses: [citroenen, verse koriander]
+    time: 10 minuten
+    heat: kamertemperatuur
+    sense: Bij het snijden loopt helder sap uit het vlees, geen rood vocht.
+    done_when: De kip is gerust en het sap is helder.
+chefs_secrets:
+  - >-
+    Werk de marinade onder het vel. Chermoula op het vel verbrandt; chermoula
+    onder het vel smaakt u in het vlees.
+  - >-
+    Houd een deel van de verse marinade achter, onaangeroerd, en schep die over
+    de gegaarde kip. Zo krijgt u zowel gegaarde als frisse chermoula.
+  - >-
+    Rusten na het garen is geen formaliteit. Tien minuten houdt het sap in het
+    vlees in plaats van op de plank.
+variations:
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Op de barbecue met deksel, indirect gegaard en op het eind boven de kolen,
+      is dit het gerecht zoals het aan de kust gemaakt wordt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Dezelfde chermoula werkt op sardines, op zeebrasem en op gehaktspiesen; de
+      tijden verschillen, de marinade niet.
+serving: >-
+  In stukken op een schaal met citroenparten, brood en een eenvoudige
+  tomatensalade. Harissa apart voor wie het pittig wil.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C, gegaard en in porties.
+  reheat: >-
+    Afgedekt in een oven van 160 °C tot 75 °C in de kern, kort onder de grill
+    voor de korst.
+  safety: >-
+    Kip moet 75 °C bereiken. Marineer altijd in de koelkast en gebruik de
+    marinade die met rauwe kip in contact kwam niet als saus.
+allergens: []
+cross_refs: [R111, R148, R054]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R067-hero, status: outstanding}
+  steps: []

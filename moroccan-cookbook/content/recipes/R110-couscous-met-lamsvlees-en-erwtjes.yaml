@@ -1,0 +1,230 @@
+id: R110
+slug: couscous-met-lamsvlees-en-erwtjes
+chapter: couscous
+title_nl: Couscous met lamsvlees en erwtjes
+name_darija: couscous bel lham wa jelbana
+name_ar: كسكس باللحم والجلبانة
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 120, rest: 0}
+intro: >-
+  Dit is de couscous van de lente en tegelijk de eenvoudigste van het hele
+  hoofdstuk: geen zeven groenten, geen jam, alleen lamsvlees, erwtjes en wat
+  wortel in een gele bouillon. Juist door die soberheid is het een goede eerste
+  couscous om te leren, want u kunt al uw aandacht op het stomen richten.
+  Erwtjes gaan er pas de laatste tien minuten in; wie ze langer laat koken
+  krijgt grauwe, zoete puree in een gerecht dat van fris groen leeft.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: houten lepel met lange steel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "700"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsvlees in blokjes, een half uur korter
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,8"
+        unit: l
+        item: water
+      - qty: "60"
+        unit: g
+        item: boter
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+        note: samengebonden
+  - group: garnering
+    items:
+      - qty: "500"
+        unit: g
+        item: verse erwtjes
+        note: gedopt
+        substitute: diepvrieserwtjes, die vijf minuten korter nodig hebben
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange stukken
+      - qty: "1"
+        unit: stuk
+        item: verse rode peper
+        note: heel, optioneel
+        optional: true
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los tussen uw
+      handpalmen.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier en bak het vlees met de ui aan;
+      voeg de fijngewreven saffraan, de gember, de kurkuma, de peper en het zout
+      toe.
+    uses: [olijfolie, lamsschouder, uien, saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 14 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt bruin en de pan wordt geel van de specerijen.
+    done_when: Het vlees is rondom gekleurd en de specerijen zijn opgenomen.
+  - do: >-
+      Giet het water erbij, leg de samengebonden bos koriander erin, breng alles
+      aan de kook en schep het schuim eraf.
+    uses: [water, verse koriander]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert; de bouillon wordt helder geel.
+    done_when: Het schuim is weg en de bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stort de couscous erin zonder aan te
+      drukken. Stoom met het deksel erop.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+    mistake: >-
+      Aandrukken sluit de couscous af; dan stoomt alleen de bovenlaag.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem opnieuw los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand dat niet plakt.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Voeg de wortelen aan de bouillon toe en zet de zeef er weer op voor de
+      tweede stoomronde.
+    uses: [wortelen]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De korrels worden duidelijk groter en de bouillon ruikt naar wortel.
+    done_when: De couscous is heet en gezwollen en de wortel is halfgaar.
+  - do: >-
+      Stort de couscous een derde keer in de schaal, besprenkel hem met honderd
+      milliliter warme bouillon en wrijf hem los.
+    time: 8 minuten
+    sense: De korrels kleuren licht geel en ruiken naar de bouillon.
+    done_when: Alle vocht is opgenomen en de korrels zijn los.
+  - do: >-
+      Voeg de erwtjes en de hele rode peper aan de bouillon toe en stoom de
+      couscous de laatste keer.
+    uses: [verse erwtjes, verse rode peper]
+    time: 10-12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De erwtjes worden feller groen en stijgen naar het oppervlak; de korrels
+      zijn volledig gezwollen.
+    done_when: >-
+      De erwtjes zijn zacht maar nog rond, en een korrel couscous heeft geen
+      harde kern.
+    mistake: >-
+      Erwtjes die vanaf het begin meekoken worden grauw en vallen uiteen.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door.
+    uses: [boter]
+    time: 6 minuten
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een berg met een kuil, leg het vlees erin, schep de
+      erwtjes en wortelen eromheen en strooi de peterselie erover.
+    uses: [verse peterselie]
+    time: 8 minuten
+    sense: Het groen van de erwtjes staat fel tegen de gele couscous.
+    done_when: De schaal is opgemaakt.
+  - do: >-
+      Schep een paar lepels bouillon over de couscous en zet de rest in een kan
+      op tafel.
+    time: 3 minuten
+    sense: De bouillon zakt zichtbaar in de berg weg.
+    done_when: De schaal staat op tafel met de bouillon ernaast.
+chefs_secrets:
+  - >-
+    Erwtjes de laatste tien minuten. Dat is de enige valkuil van dit recept en
+    tegelijk het verschil tussen groen en grauw.
+  - >-
+    Een halve kilo erwtjes lijkt veel en is het niet; gedopt houdt u er ongeveer
+    de helft van over.
+  - >-
+    Dit is de beste couscous om het stomen te leren. Weinig groenten betekent
+    dat u zich op de korrel kunt concentreren.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met verse tuinbonen naast de erwtjes in het vroege voorjaar, zoals in de
+      Gharb-vlakte gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met kip in plaats van lamsvlees; de bouillon is dan na vijftig minuten
+      klaar.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder vlees, met een bouillon van wortel, ui en kikkererwten en een
+      scheut olijfolie aan het einde.
+serving: >-
+  Uit één grote schaal, gedeeld, met de bouillon apart in een kan. Niets erbij
+  nodig; een glas lben past goed.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C, apart van vlees en bouillon bewaard.
+  freezer: >-
+    Vlees en bouillon drie maanden bij -18 °C; gestoomde couscous wordt na
+    ontdooien korrelig.
+  reheat: >-
+    Couscous tien minuten boven stoom, vlees en bouillon tot 75 °C in de kern.
+  safety: >-
+    Gekookte couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid hem uit om snel af te koelen, bewaar hem niet langer dan een
+    dag en warm hem maar één keer op.
+allergens: [gluten, melk]
+cross_refs: [R108, R111, R118]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R110-hero, status: outstanding}
+  steps: []

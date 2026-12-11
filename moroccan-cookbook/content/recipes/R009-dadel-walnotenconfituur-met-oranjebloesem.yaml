@@ -1,0 +1,147 @@
+id: R009
+slug: dadel-walnotenconfituur-met-oranjebloesem
+chapter: ontbijt
+title_nl: Dadel-walnotenconfituur met oranjebloesem
+name_darija: m'rabba tmer bel gerga3
+name_ar: null
+region: Tafilalet
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 25, rest: 0}
+intro: >-
+  In de dadelstreken van het zuidoosten is dadel geen luxe maar voorraad, en een
+  deel van de oogst wordt tot een dikke pasta gekookt die maanden houdbaar is.
+  Met walnoten erdoor en oranjebloesemwater op het eind wordt het een confituur
+  die bij brood, bij verse kaas of bij thee past. De dadels brengen alle zoetheid
+  mee; de suiker is er alleen om te binden. Over de precieze herkomst van deze
+  bereiding doen we geen harde uitspraak.
+equipment:
+  - item: pan met dikke bodem
+  - item: staafmixer
+    alt: een vork en wat meer werk; de confituur wordt dan grover
+  - item: schone glazen pot met deksel
+    safety: Spoel de pot met kokend water om en laat hem omgekeerd drogen.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: dadels
+        note: ontpit, zacht
+        where: Gebruik zachte dadels; droge dadels geven een korrelige confituur.
+      - qty: "100"
+        unit: g
+        item: walnoten
+        note: grof gehakt
+      - qty: "200"
+        unit: ml
+        item: water
+      - qty: "60"
+        unit: g
+        item: kristalsuiker
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: snuf
+        item: zout
+steps:
+  - do: >-
+      Controleer de dadels op pitjes en steeltjes en snijd ze grof. Rooster de
+      walnoten apart in een droge pan.
+    uses: [dadels, walnoten]
+    time: 8 minuten
+    heat: middellaag vuur voor de noten
+    sense: De walnoten geuren en de vliesjes gaan loslaten.
+    done_when: De noten zijn warm en ruiken notig, nog niet donker.
+    mistake: Verbrande walnoten maken de hele pot bitter.
+  - do: Doe de dadels met het water en het zout in de pan en zet het vuur laag.
+    uses: [water, zout]
+    time: 10-12 minuten
+    heat: laag vuur
+    sense: De dadels vallen uiteen en het water wordt donkerbruin en stroperig.
+    done_when: De dadels laten zich met de lepel tot moes drukken.
+  - do: >-
+      Roer de suiker, het citroensap en de kaneel erdoor en laat de massa verder
+      inkoken.
+    uses: [kristalsuiker, citroensap, kaneel]
+    time: 8-10 minuten
+    heat: laag vuur
+    sense: De massa pruttelt dik en plopt, en wordt donkerder en glanzend.
+    done_when: >-
+      Een spoor van de spatel over de bodem blijft twee seconden open staan.
+    mistake: Te lang koken geeft een confituur die koud als een steen is.
+  - do: >-
+      Haal de pan van het vuur en maak de massa met de staafmixer glad, of laat
+      hem grof voor meer beet.
+    time: 2 minuten
+    sense: De kleur wordt lichter bruin en de structuur egaal.
+    done_when: Er zitten geen hele stukken dadel meer in.
+  - do: Roer de walnoten en het oranjebloesemwater erdoor.
+    uses: [walnoten, oranjebloesemwater]
+    time: 2 minuten
+    sense: De bloesemgeur komt los zodra het water de warme massa raakt.
+    done_when: De noten zitten gelijkmatig verdeeld door de confituur.
+    mistake: >-
+      Oranjebloesemwater meekoken laat het aroma verdampen; voeg het altijd van
+      het vuur af toe.
+  - do: >-
+      Schep de confituur in de omgespoelde pot, strijk glad en sluit hem af. Laat
+      hem afkoelen voordat u hem wegzet.
+    time: 5 minuten
+    sense: De confituur stijft zichtbaar op aan de panwand.
+    done_when: De pot is gevuld tot een centimeter onder de rand en gesloten.
+chefs_secrets:
+  - >-
+    Het citroensap doet meer dan smaak: het houdt de kleur helder en voorkomt dat
+    de suiker kristalliseert.
+  - >-
+    Te dik geworden? Roer er een eetlepel heet water door. Te dun? Nog vijf
+    minuten op laag vuur.
+  - >-
+    Voeg de noten pas op het eind toe. Meegekookte walnoten worden week en
+    verliezen hun knapperigheid.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met sesamzaad in plaats van walnoten krijgt u een versie die in het zuiden
+      ook voorkomt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Amandelen in plaats van walnoten geven een zachtere, zoetere confituur die
+      beter bij gebak past.
+serving: >-
+  Op warm brood met boter, naast verse jben, of bij de thee met noten. Een
+  theelepel door warme melk maakt een zoete drank voor kinderen.
+storage:
+  fridge: Drie weken in een gesloten pot bij 4 °C.
+  freezer: Zes maanden in porties bij -18 °C.
+  reheat: Niet nodig; laat op kamertemperatuur komen voor het smeren.
+  safety: Gebruik altijd een schone droge lepel; kruimels geven schimmel.
+allergens: [noten]
+cross_refs: [R007, R013]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Darija-naam en de Arabische spelling van deze bereiding zijn niet
+      geverifieerd. Het veld voor Arabisch schrift is leeg gelaten.
+    - >-
+      De toeschrijving aan het Tafilalet volgt de dadelcultuur van die regio maar
+      is niet met een bron bevestigd.
+sources: [model-knowledge]
+images:
+  hero: {id: R009-hero, status: outstanding}
+  steps: []

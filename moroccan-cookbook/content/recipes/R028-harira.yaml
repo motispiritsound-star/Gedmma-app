@@ -1,0 +1,292 @@
+id: R028
+slug: harira
+chapter: soepen
+title_nl: Harira — de klassieke ramadansoep
+name_darija: harira
+name_ar: حريرة
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times:
+  prep: 30
+  cook: 90
+  rest: 720
+  rest_label: kikkererwten weken
+intro: >-
+  Harira is de soep waarmee in heel Marokko de vasten wordt verbroken, en in de
+  rest van het jaar een avondmaaltijd op zichzelf. Wat haar onderscheidt van
+  elke andere linzensoep is de tadouira: een papje van bloem en water dat een
+  paar uur mag staan en op het laatst al roerend wordt ingegoten. Dat bindt de
+  soep en geeft haar de fluweelachtige, licht zurige structuur waaraan u harira
+  herkent nog voordat u geproefd hebt. Zonder tadouira is het een goede soep,
+  maar geen harira.
+equipment:
+  - item: grote soeppan of drukpan van minimaal 5 liter
+    alt: een gewone soeppan; reken dan dertig minuten extra
+    safety: >-
+      Open een drukpan pas als de druk volledig is ontsnapt, en vul hem nooit
+      verder dan tweederde.
+  - item: garde
+    alt: een vork, maar een garde werkt beter tegen klontjes
+  - item: fijne zeef
+  - item: rasp of blender voor de tomaten
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "350"
+        unit: g
+        item: lamsvlees in blokjes
+        note: van de nek of schouder
+        substitute: rundvlees in blokjes, of laat het vlees weg voor een vegetarische harira
+      - qty: "120"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+        substitute: 250 g kikkererwten uit pot, pas aan het eind toevoegen
+      - qty: "120"
+        unit: g
+        item: bruine linzen
+      - qty: "700"
+        unit: g
+        item: tomaten
+        note: geraspt of gepureerd
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "200"
+        unit: g
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "3"
+        unit: stuk
+        item: bleekselderij
+        note: met blad, fijn gesneden
+      - qty: "40"
+        unit: g
+        item: verse koriander
+        note: zeer fijn gehakt
+      - qty: "40"
+        unit: g
+        item: verse peterselie
+        note: zeer fijn gehakt
+      - qty: "50"
+        unit: g
+        item: boter
+        substitute: smen, voor de traditionele diepere smaak
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: l
+        item: water
+      - qty: "80"
+        unit: g
+        item: vermicelli (sh'ria)
+        substitute: 70 g rijst, zoals in Marrakech gebruikelijk is
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "0,2"
+        unit: g
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "80"
+        unit: g
+        item: tarwebloem
+      - qty: "350"
+        unit: ml
+        item: water
+        note: voor de tadouira
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+      - qty: "8"
+        unit: stuk
+        item: dadels
+steps:
+  - do: >-
+      Roer de bloem met 350 ml water glad in een kom tot er geen klontje meer
+      in zit. Dek af en zet apart terwijl u de soep maakt.
+    uses: [tarwebloem, water]
+    time: 5 minuten, daarna 2 uur staan
+    heat: kamertemperatuur
+    sense: >-
+      Het papje is dun als room en wit. Na een paar uur zakt het meel uit en
+      ruikt het licht zuur.
+    done_when: Er zit geen enkel klontje meer in als u door de zeef roert.
+    mistake: >-
+      De tadouira op het laatste moment maken. Hij heeft tijd nodig; dat zure
+      randje hoort bij de smaak.
+  - do: >-
+      Smelt de boter met de olijfolie in de pan en voeg het vlees, de uien en de
+      bleekselderij toe. Roer tot het vlees rondom is aangeslagen.
+    uses: [boter, olijfolie, lamsvlees, uien, bleekselderij]
+    time: 8-10 minuten
+    heat: middelhoog vuur
+    sense: Het vlees verliest zijn rode kleur en de ui wordt glazig en geurig.
+    done_when: Er ligt een laagje gebruind aanbaksel op de bodem van de pan.
+  - do: >-
+      Voeg de gember, kurkuma, zwarte peper, het kaneelstokje, de saffraan en
+      het zout toe en roer een halve minuut mee.
+    uses: [gemalen gember, kurkuma, zwarte peper, kaneelstokje, saffraandraadjes, zout]
+    time: 30 seconden
+    heat: middelhoog vuur
+    sense: De specerijen worden donkerder en de pan ruikt scherp en warm.
+    done_when: De kruiden plakken aan het vlees en er komt geen stoffige geur meer af.
+    mistake: Specerijen te lang droog verhitten maakt ze bitter.
+  - do: >-
+      Roer de geraspte tomaten, de tomatenpuree en de helft van de koriander en
+      peterselie erdoor en laat het geheel inkoken.
+    uses: [tomaten, tomatenpuree, verse koriander, verse peterselie]
+    time: 12-15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De tomaat verliest haar waterige glans, wordt donkerrood en de olie komt
+      er weer bovenop.
+    done_when: Een lepel door de pan laat kort een droog spoor achter.
+  - do: >-
+      Giet de geweekte en afgespoelde kikkererwten erbij met 1,5 liter water.
+      Breng aan de kook, schuim af en laat afgedekt sudderen.
+    uses: [gedroogde kikkererwten, water]
+    time: 45 minuten
+    heat: laag vuur
+    sense: Grijs schuim komt in de eerste minuten boven; daarna staat er een rustige borrel.
+    done_when: Een kikkererwt laat zich tussen duim en wijsvinger fijnknijpen.
+  - do: >-
+      Voeg de linzen en de rest van het water toe en kook verder tot zowel de
+      linzen als het vlees zacht zijn.
+    uses: [bruine linzen, water]
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: De soep wordt troebel en dikker; de linzen zakken naar de bodem.
+    done_when: Een linze valt uiteen onder de lepel en het vlees laat zich met een vork delen.
+  - do: >-
+      Vis het kaneelstokje eruit. Breng de soep weer tegen de kook aan en strooi
+      de vermicelli erin.
+    uses: [kaneelstokje, vermicelli]
+    time: 5-7 minuten
+    heat: middelhoog vuur
+    sense: De soep staat net te borrelen en de vermicelli zakt uit elkaar.
+    done_when: De vermicelli is zacht maar nog net voelbaar tussen de tanden.
+  - do: >-
+      Roer de tadouira nog eens door, giet hem door de zeef in een dunne straal
+      in de borrelende soep en blijf met de garde roeren.
+    uses: [tarwebloem, water]
+    time: 3-4 minuten om in te gieten
+    heat: middelhoog vuur, soep moet borrelen
+    sense: >-
+      De soep wordt dikker, gladder en krijgt glans. Het geluid verandert van
+      klotsen naar een trage plop.
+    done_when: De soep bedekt de bolle kant van een lepel in een gesloten laag.
+    mistake: >-
+      In één keer ingieten of niet blijven roeren geeft meelklonten die er niet
+      meer uitgaan.
+  - do: >-
+      Laat de soep zachtjes doorkoken zodat de bloem gaar wordt, en roer
+      regelmatig langs de bodem.
+    uses: [tarwebloem]
+    time: 15-20 minuten
+    heat: laag vuur
+    sense: De bloemsmaak verdwijnt en de soep wordt fluweelachtig in plaats van melig.
+    done_when: U proeft geen rauw meel meer en de soep is dik maar schenkbaar.
+  - do: >-
+      Roer de rest van de koriander en peterselie erdoor, proef en breng op
+      smaak met zout. Laat vijf minuten staan voor het opdienen.
+    uses: [verse koriander, verse peterselie, zout]
+    time: 5 minuten
+    heat: laag vuur
+    sense: De soep wordt weer helder groen gespikkeld en ruikt fris.
+    done_when: Het zout is in balans en de soep heeft een lichte zure ondertoon.
+  - do: >-
+      Schep de harira in kommen en zet de citroenparten en de dadels ernaast op
+      tafel.
+    uses: [citroenen, dadels]
+    time: 2 minuten
+    sense: De soep dampt en blijft dik genoeg om de lepel rechtop te houden.
+    done_when: Elke kom is heet tot aan de rand.
+chefs_secrets:
+  - >-
+    Hak de koriander en peterselie zo fijn dat ze bijna een pasta vormen. In
+    Marokko gaat dat door de wiegmes of de blender; grof gesneden kruiden blijven
+    als draadjes in de soep hangen.
+  - >-
+    Giet de tadouira altijd in borrelende soep, nooit in rustige. De beweging
+    verdeelt de bloem; stilstaande soep geeft klonten.
+  - >-
+    Smen in plaats van boter is wat harira in een Marokkaans huis anders laat
+    smaken dan harira uit een restaurant. Een eetlepel is genoeg.
+  - >-
+    Harira wordt de tweede dag dikker en beter. Maak haar gerust de avond
+    tevoren en verdun bij het opwarmen met een scheut water.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech gaat er rijst in plaats van vermicelli door en wordt de soep
+      iets dunner gehouden. Zie ook recept 157.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Fez wordt vaker frik, gebroken groene tarwe, gebruikt en gaat er meer
+      peterselie dan koriander in.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees is harira in veel huizen een gewone vastenavondsoep. Gebruik
+      dan een extra eetlepel smen voor de diepte.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een drukpan is het vlees met de kikkererwten in 25 minuten gaar. Maak
+      de soep daarna open af vanaf de linzen.
+serving: >-
+  Bij het verbreken van de vasten wordt harira gegeten met dadels, een partje
+  citroen en iets zoets ernaast, meestal chebakia of sellou. De citroen gaat er
+  pas in de kom in, niet in de pan. Buiten ramadan is harira met brood een
+  volwaardige avondmaaltijd.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C of lager. De soep wordt stijver; verdun bij het opwarmen.
+  freezer: >-
+    Drie maanden bij -18 °C. Vries in zonder vermicelli, die wordt papperig.
+  reheat: >-
+    Al roerend op laag vuur tot door en door 75 °C. Eenmalig opwarmen.
+  safety: >-
+    Koel de pan binnen twee uur af, in porties; een volle soeppan koelt te
+    langzaam.
+allergens: [gluten, melk, selderij]
+cross_refs: [R157, R169, R170, R199]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero:
+    id: R028-hero
+    status: outstanding
+  steps:
+    - id: R028-step-tadouira
+      status: outstanding
+      caption: De tadouira door een zeef in de borrelende soep gieten

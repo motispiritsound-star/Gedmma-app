@@ -1,0 +1,184 @@
+id: R033
+slug: chorba-bel-shria
+chapter: soepen
+title_nl: Chorba bel sh'ria — tomatensoep met vermicelli
+name_darija: chorba bel sh'ria
+name_ar: شربة بالشعرية
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 35, rest: 0}
+intro: >-
+  Chorba bel sh'ria is de alledaagse soep: een heldere, kruidige tomatenbouillon
+  met fijne vermicelli die er in de laatste minuten in gaat. Het is wat er op
+  tafel komt als er weinig tijd is, als iemand ziek is, of als de maaltijd een
+  lichte start nodig heeft. Anders dan harira wordt deze soep niet gebonden; hij
+  hoort dun en helder te blijven. Verse koriander op het eind doet de helft van
+  het werk.
+equipment:
+  - item: soeppan
+  - item: rasp
+    alt: een blender voor de tomaten
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: tomaten
+        note: geraspt
+        substitute: een blik tomaten uit blik van 400 g
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "2"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: stuk
+        item: wortelen
+        note: in kleine blokjes
+      - qty: "1"
+        unit: stuk
+        item: bleekselderij
+        note: in kleine blokjes
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1,2"
+        unit: l
+        item: water
+      - qty: "80"
+        unit: g
+        item: vermicelli (sh'ria)
+      - qty: "3"
+        unit: el
+        item: olijfolie
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Verhit de olijfolie en bak de ui met de wortel en de bleekselderij zacht.
+    uses: [olijfolie, uien, wortelen, bleekselderij]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de groenten geven een zoete geur af.
+    done_when: De ui is doorschijnend en de wortel is iets zachter geworden.
+  - do: >-
+      Voeg de knoflook, de gember, de kurkuma, de zwarte peper en de saffraan toe
+      en laat ze kort meebakken.
+    uses: [knoflook, gemalen gember, kurkuma, zwarte peper, saffraandraadjes]
+    time: 1 minuut
+    heat: middellaag vuur
+    sense: De olie kleurt goudgeel en de specerijen slaan uit.
+    done_when: U ruikt de specerijen duidelijk; de knoflook is niet bruin.
+    mistake: Verbrande specerijen maken de hele soep bitter en dat is niet te herstellen.
+  - do: >-
+      Roer de geraspte tomaten en de tomatenpuree erdoor en laat het mengsel
+      inkoken tot de olie weer vrijkomt.
+    uses: [tomaten, tomatenpuree]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood, dikker, en aan de randen komt olie vrij.
+    done_when: Het mengsel is dik en er staat geen tomatenwater meer in de pan.
+  - do: >-
+      Giet het water erbij met het zout en breng de soep aan de kook. Laat haar
+      daarna zachtjes trekken.
+    uses: [water, zout]
+    time: 15 minuten
+    heat: laag vuur
+    sense: De soep wordt helder oranjerood en de keuken ruikt naar tomaat en gember.
+    done_when: De wortel en bleekselderij zijn zacht en de soep is op smaak.
+  - do: >-
+      Breng de soep weer aan de kook en strooi de vermicelli erin terwijl u
+      roert.
+    uses: [vermicelli (sh'ria)]
+    time: 5 minuten
+    heat: middelhoog vuur
+    sense: De vermicelli zwelt op en de soep wordt iets dikker.
+    done_when: De vermicelli is zacht maar nog niet uiteengevallen.
+    mistake: >-
+      De vermicelli te vroeg toevoegen laat haar het hele vocht opnemen; u houdt
+      dan pap over in plaats van soep.
+  - do: >-
+      Haal de pan van het vuur, roer de helft van de koriander erdoor en laat de
+      soep twee minuten staan.
+    uses: [verse koriander]
+    time: 2 minuten
+    sense: De koriander kleurt donkerder en geeft zijn aroma aan de soep af.
+    done_when: De soep ruikt fel naar verse koriander.
+  - do: >-
+      Schep de soep in schalen, strooi de rest van de koriander erover en geef
+      citroen ernaast.
+    uses: [citroenen]
+    time: 2 minuten
+    sense: De citroen tilt de hele soep op zodra hij erin wordt geknepen.
+    done_when: De schalen staan heet op tafel met citroen ernaast.
+chefs_secrets:
+  - >-
+    Voeg de vermicelli pas vlak voor het opdienen toe. Soep met vermicelli die
+    heeft staan wachten is de volgende dag een pudding.
+  - >-
+    Kook het tomatenmengsel echt in tot de olie weer vrijkomt. Dat is het punt
+    waarop tomatensoep van zuur naar zoet omslaat.
+  - >-
+    Verdeel de koriander: de helft erin voor de diepte, de helft erop voor de
+    frisheid.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rijst in plaats van vermicelli wordt de soep steviger en blijft hij
+      beter bewaren.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      De soep is van zichzelf plantaardig; met groentebouillon in plaats van
+      water wordt hij voller.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met een handvol kleine pasta zoals orzo in plaats van vermicelli werkt het
+      ook, maar de soep wordt dan minder fijn.
+serving: >-
+  Als eerste gang van een maaltijd, of alleen met brood. Citroen en koriander op
+  tafel zodat iedereen zelf afmaakt.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, maar de vermicelli zwelt door; maak liever de soep
+    zonder pasta en voeg die per portie toe.
+  freezer: Twee maanden bij -18 °C zonder de vermicelli.
+  reheat: Met een scheut water op laag vuur tot 75 °C.
+allergens: [gluten, selderij]
+cross_refs: [R028, R029, R034]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R033-hero, status: outstanding}
+  steps: []

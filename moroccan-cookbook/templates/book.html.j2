@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{{ S.lang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ book.title }} — {{ book.subtitle }}</title>
+<link rel="stylesheet" href="../../styles/book.css">
+</head>
+<body>
+<div class="doc">
+{%- for sec in sections %}
+{{ sec }}
+{%- endfor %}
+</div>
+</body>
+</html>

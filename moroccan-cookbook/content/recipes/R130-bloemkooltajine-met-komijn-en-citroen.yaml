@@ -1,0 +1,212 @@
+id: R130
+slug: bloemkooltajine-met-komijn-en-citroen
+chapter: vegetarisch
+title_nl: Bloemkooltajine met komijn en citroen
+name_darija: tajine chouflour
+name_ar: null
+region: heel Marokko
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 40, rest: 0}
+intro: >-
+  Bloemkool heeft een eigenschap die haar voor dit soort stoven geschikt maakt:
+  zij neemt vet en specerijen op zonder haar vorm te verliezen, zolang zij niet
+  te lang kookt. Komijn en ingemaakte citroen zijn de twee smaken die haar
+  koolachtige kant wegnemen; zonder die twee blijft er een flauwe groente over.
+  Het is een gerecht van een half uur en daarmee een van de snelste tajines in
+  dit boek.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: schuimspaan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: stuk
+        item: bloemkool
+        note: in roosjes van 4 cm
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in halve ringen
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "0,5"
+        unit: stuk
+        item: ingemaakte citroen
+        note: schil in dunne reepjes
+      - qty: "15"
+        unit: stuk
+        item: groene olijven
+      - qty: "250"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Verdeel de bloemkool in roosjes en laat die tien minuten in koud water met
+      zout staan.
+    uses: [bloemkool]
+    time: 12 minuten
+    sense: >-
+      De roosjes drijven; eventuele insecten en zand zakken naar de bodem van
+      de schaal.
+    done_when: De roosjes zijn schoon en de bodem van de schaal is zanderig.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ringen zakken in, worden glazig en ruiken zoet.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [gemalen komijn, zoete paprikapoeder, kurkuma, saffraandraadjes, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt geeloranje en de komijn gaat sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+    mistake: >-
+      Komijn verbrandt binnen een halve minuut op hoog vuur en wordt dan bitter.
+  - do: >-
+      Roer de geraspte tomaat erdoor en laat die inkoken.
+    uses: [tomaten]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt oranjerood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Laat de roosjes uitlekken, schep ze door de saus en giet het water erbij.
+    uses: [water]
+    time: 5 minuten
+    heat: hoog vuur
+    sense: >-
+      De roosjes kleuren geel waar zij de saus raken; het vocht komt tot
+      halverwege.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de bloemkool garen.
+    time: 15-18 minuten
+    heat: laag vuur
+    sense: >-
+      De roosjes worden doorschijnend aan de randen en kleuren diepgeel; de
+      geur verandert van kool naar nootachtig.
+    done_when: Een mespunt gaat in de steel met lichte weerstand naar binnen.
+    mistake: >-
+      Doorgekookte bloemkool valt in gruis uiteen en gaat sterk naar kool
+      ruiken; houd de beet erin.
+  - do: >-
+      Leg de reepjes ingemaakte citroen en de olijven erbij en laat alles
+      afgedekt verder stoven.
+    uses: [ingemaakte citroen, groene olijven]
+    time: 6 minuten
+    heat: laag vuur
+    sense: >-
+      De citroenschil wordt slap en doorschijnend en geeft zijn zoute aroma aan
+      de saus af.
+    done_when: De citroenschil is zacht en de saus smaakt zout en zuur.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot zij om de roosjes staat.
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus is diepgeel, dik en glanzend.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Roer het citroensap erdoor, strooi de koriander erover en dien op.
+    uses: [citroensap, verse koriander]
+    time: 3 minuten
+    sense: De zure damp komt scherp van de hete pan af.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Ruime roosjes van vier centimeter, niet kleiner. Kleine roosjes vallen in
+    deze stooftijd uiteen.
+  - >-
+    Dubbele komijn: de helft bij de specerijen, de helft als u wilt dat zij
+    bovenop uitkomt, dan vlak voor het opdienen.
+  - >-
+    Bloemkool in zout water laten staan haalt niet alleen zand maar ook
+    eventuele beestjes uit de roosjes.
+  - >-
+    Stoof zonder deksel in de laatste minuten; bloemkool in een afgedekte pan
+    blijft waterig.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met aardappelparten erbij, wat er een volledige maaltijd van maakt en
+      twintig minuten langer duurt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met broccoli in plaats van bloemkool; die heeft maar acht minuten nodig.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      De roosjes eerst twintig minuten geroosterd in een oven van 220 °C en
+      daarna tien minuten in de saus gestoofd; dat geeft meer kleur.
+serving: >-
+  Als warme schaal met khobz naast andere gerechten, of lauw als onderdeel van
+  een reeks salades aan het begin van de maaltijd.
+storage:
+  fridge: Drie dagen bij 4 °C; de bloemkool wordt daarna zacht.
+  freezer: Niet aan te raden; bloemkool wordt na ontdooien papperig.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R120, R131, R046]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Bloemkool is in Marokko gangbaar maar hoort niet tot de klassieke
+      tajinegroenten; wij hebben geen bron gevonden die deze bereiding als
+      vastgelegd gerecht beschrijft en de Arabische naam is daarom weggelaten.
+      Laat een Marokkaanse kok nagaan of chouflour in een tajine gebruikelijk is.
+sources: [model-knowledge]
+images:
+  hero: {id: R130-hero, status: outstanding}
+  steps: []

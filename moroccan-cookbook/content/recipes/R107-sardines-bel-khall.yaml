@@ -1,0 +1,227 @@
+id: R107
+slug: sardines-bel-khall
+chapter: vis
+title_nl: Sardines bel khall — sardines in azijnmarinade
+name_darija: sardines bel khall
+name_ar: null
+region: de Rif en Tanger
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 40, cook: 20, rest: 720, rest_label: "marineren in de koelkast, minimaal 12 uur"}
+intro: >-
+  Wanneer de sardinevangst groter is dan een gezin op één dag kan opeten, worden
+  de resterende vissen gebakken en in azijn met knoflook en paprika gelegd.
+  Zuur en zout houden ze dagen goed, en de smaak wordt in die dagen alleen
+  maar beter. Het gerecht komt koud op tafel, als onderdeel van een reeks
+  salades of op brood. Het is verwant aan wat elders aan de Middellandse Zee
+  gebeurt; de komijn en de paprika maken het Marokkaans.
+equipment:
+  - item: koekenpan met hoge rand
+    safety: >-
+      Hete olie en vochtige vis spatten. Dep de sardines droog en houd een
+      deksel binnen bereik; blus nooit met water.
+  - item: glazen of aardewerken schaal met deksel
+    alt: >-
+      een afsluitbare bak; gebruik geen metaal, want azijn tast dat aan
+  - item: rooster om uit te laten lekken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "16"
+        unit: stuk
+        item: sardines
+        note: schoongemaakt, ongeveer 1 kg
+        substitute: ansjovis, kleiner en sneller gaar; reken het dubbele aantal
+      - qty: "120"
+        unit: g
+        item: tarwebloem
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: door de bloem
+      - qty: "350"
+        unit: ml
+        item: zonnebloemolie
+        note: om te bakken
+  - group: marinade
+    items:
+      - qty: "250"
+        unit: ml
+        item: azijn
+      - qty: "100"
+        unit: ml
+        item: water
+      - qty: "8"
+        unit: teen
+        item: knoflook
+        note: in dunne plakjes
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: venkelzaad
+      - qty: "2"
+        unit: stuk
+        item: verse rode peper
+        note: gehalveerd
+      - qty: "100"
+        unit: ml
+        item: olijfolie
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Maak de sardines schoon, haal kop en ingewanden eruit en spoel ze koud af.
+    uses: [sardines]
+    time: 20 minuten
+    sense: De huid is zilverglanzend en de buikholte is leeg en schoon.
+    done_when: Alle sardines zijn schoongemaakt.
+  - do: >-
+      Dep de sardines volledig droog met keukenpapier.
+    time: 6 minuten
+    sense: De huid is mat in plaats van glanzend als de vis echt droog is.
+    done_when: Geen sardine voelt nog vochtig aan.
+    mistake: >-
+      Vochtige vis laat de bloem loslaten en doet de olie hevig spatten.
+  - do: >-
+      Meng de bloem met het zout en haal de sardines erdoor; klop het overschot
+      eraf.
+    uses: [tarwebloem, zout]
+    time: 8 minuten
+    sense: De laag bloem is dun en gelijkmatig, zonder klonten.
+    done_when: Alle sardines zijn licht bebloemd.
+  - do: >-
+      Verhit de olie en bak de sardines in porties aan beide zijden goudbruin.
+    uses: [zonnebloemolie]
+    time: 16-20 minuten
+    heat: 175 °C
+    sense: >-
+      De korst wordt goudbruin en de vis wordt stevig; het sissen wordt droger
+      als het vocht eruit is.
+    done_when: >-
+      De sardines zijn goudbruin en het vlees laat van de graat los bij 63 °C.
+    mistake: >-
+      Te veel vis tegelijk laat de olie afkoelen en dan zuigt de bloem vet op.
+  - do: >-
+      Laat de sardines op een rooster volledig afkoelen.
+    time: 25 minuten
+    sense: De korst blijft droog op een rooster; op papier wordt zij week.
+    done_when: De sardines zijn op kamertemperatuur.
+  - do: >-
+      Breng de azijn met het water, de knoflook, de paprika, de komijn, het zout,
+      het venkelzaad en de rode peper aan de kook en laat alles twee minuten
+      doorkoken.
+    uses: [azijn, water, knoflook, zoete paprikapoeder, gemalen komijn, zout, venkelzaad, verse rode peper]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De damp is scherp en prikt in de neus; de knoflook wordt doorschijnend en
+      de vloeistof kleurt roodoranje.
+    done_when: De marinade heeft twee minuten gekookt en de knoflook is zacht.
+  - do: >-
+      Laat de marinade volledig afkoelen en roer daarna de olijfolie erdoor.
+    uses: [olijfolie]
+    time: 25 minuten
+    sense: De olie blijft als een laag op het zuur staan en mengt niet volledig.
+    done_when: De marinade is koud en de olie is erdoor geroerd.
+    mistake: >-
+      Hete marinade over gebakken vis maakt de vis papperig en de korst slijmerig.
+  - do: >-
+      Leg de sardines in laagjes in de glazen schaal en giet de koude marinade
+      eroverheen tot zij net onder staan.
+    time: 8 minuten
+    sense: De vissen liggen plat naast elkaar en zijn volledig door vocht bedekt.
+    done_when: Geen sardine steekt boven de marinade uit.
+  - do: >-
+      Dek de schaal af en laat haar minimaal twaalf uur in de koelkast staan.
+    time: 12 uur
+    sense: >-
+      Het vlees wordt steviger en witter en de knoflook en paprika trekken in
+      de vis.
+    done_when: De sardines zijn door en door gemarineerd en stevig.
+  - do: >-
+      Schep de sardines uit de marinade, leg ze op een platte schaal en
+      besprenkel ze met olijfolie en peterselie.
+    uses: [olijfolie, verse peterselie]
+    time: 5 minuten
+    sense: De vis glanst en ruikt scherp naar azijn en knoflook.
+    done_when: De schaal staat koud en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Koud op koud. Gebakken vis en marinade moeten beide op kamertemperatuur of
+    kouder zijn voordat ze bij elkaar komen.
+  - >-
+    Gebruik glas of aardewerk, nooit metaal. Azijn reageert met metaal en geeft
+    de vis een blikachtige bijsmaak.
+  - >-
+    Twaalf uur is het minimum, achtenveertig uur is beter. Dit is het enige
+    visgerecht in dit boek dat van wachten beter wordt.
+  - >-
+    Een theelepel venkelzaad doet hier meer dan welke andere specerij; hij komt
+    boven het zuur uit zonder het te overstemmen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een laurierblad en zwarte peperkorrels in de marinade, in het noorden
+      gebruikelijk.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met ansjovis in plaats van sardines; die zijn na zes uur al goed
+      gemarineerd.
+  - kind: budget
+    traditional: true
+    text: >-
+      Dit gerecht is van oorsprong bedoeld om een te grote vangst te bewaren;
+      maak het als sardines goedkoop zijn en niet andersom.
+serving: >-
+  Koud uit de koelkast, op een platte schaal met khobz, als onderdeel van een
+  reeks salades of als voorgerecht. Niet opwarmen.
+storage:
+  fridge: >-
+    Vier dagen bij 4 °C, volledig onder de marinade. Langer dan andere
+    visgerechten, omdat zuur en zout meewerken, maar nog altijd gekoeld.
+  freezer: Niet aan te raden; de structuur gaat volledig verloren.
+  reheat: Niet opwarmen; dit gerecht hoort koud.
+  safety: >-
+    Dit is een traditionele zure bereiding en geen steriele conserve. De moderne
+    richtlijnen voor ingemaakte vis dekken deze methode niet, en wij drukken
+    daarom de voorzichtige variant af: bewaar de schaal altijd in de koelkast,
+    houd de vis volledig onder de marinade en eet haar binnen vier dagen op.
+    Bewaar haar niet op kamertemperatuur, hoe het vroeger ook ging, en gooi weg
+    wat troebel of gistig ruikt.
+allergens: [vis, gluten]
+cross_refs: [R095, R096, R047]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Gebakken sardines in azijn worden in het noorden van Marokko gegeten,
+      maar wij hebben geen eenduidige bron voor een vaste Darija- of Arabische
+      naam, noch voor een afgebakende regionale oorsprong; de Arabische naam is
+      daarom weggelaten. De verhouding azijn en water, en daarmee de
+      houdbaarheid, moet door een voedselveiligheidskundige worden nagekeken
+      voordat dit recept als bewaarmethode wordt gepresenteerd.
+sources: [model-knowledge]
+images:
+  hero: {id: R107-hero, status: outstanding}
+  steps: []

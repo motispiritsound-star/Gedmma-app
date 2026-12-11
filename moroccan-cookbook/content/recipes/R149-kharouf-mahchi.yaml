@@ -1,0 +1,275 @@
+id: R149
+slug: kharouf-mahchi
+chapter: feest
+title_nl: Kharouf mahchi — gevulde lamsschouder
+name_darija: kharouf mahchi
+name_ar: خروف محشي
+region: heel Marokko, bruiloften
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 60, cook: 215, rest: 25, rest_label: laten rusten voor het aansnijden}
+intro: >-
+  Op bruiloften en bij het offerfeest wordt een heel lam gevuld met gekruide
+  rijst of couscous en in een gemetselde oven gegaard. Dat is in een gewone
+  keuken niet te doen, en daarom werkt dit recept met een uitgebeende
+  lamsschouder die dezelfde vulling, dezelfde kruiding en dezelfde lange,
+  trage gaartijd krijgt. Wat blijft is het principe: de vulling gaart in het
+  vet van het vlees en het vlees gaart in de damp van de vulling.
+equipment:
+  - item: braadslee met deksel
+    alt: een grote braadpan die in de oven kan
+  - item: keukentouw
+    safety: >-
+      Bind met katoenen touw, nooit met synthetisch; dat smelt in de oven.
+  - item: vleesthermometer
+  - item: aluminiumfolie
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,8"
+        unit: kg
+        item: lamsschouder
+        note: uitgebeend, opengelegd
+        where: >-
+          Vraag de halal slager om uitbenen en openleggen tot een vlak stuk van
+          gelijke dikte.
+      - qty: "3"
+        unit: el
+        item: smen
+        substitute: 3 el boter; de korst wordt dan milder van smaak
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in dikke ringen
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "3"
+        unit: tl
+        item: zout
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: tot moes gestampt
+  - group: vulling
+    items:
+      - qty: "200"
+        unit: g
+        item: rijst
+        note: rondkorrel, voorgekookt en afgekoeld
+      - qty: "100"
+        unit: g
+        item: geblancheerde amandelen
+        note: grof gehakt en gebakken
+      - qty: "80"
+        unit: g
+        item: rozijnen
+        note: geweld in warm water
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "0,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: honing
+      - qty: "2"
+        unit: el
+        item: boter
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "3"
+        unit: el
+        item: geblancheerde amandelen
+        note: gebakken
+steps:
+  - do: >-
+      Meng het kruidenmengsel met de knoflookmoes, de smen en de olijfolie tot
+      een pasta en wrijf het vlees aan beide zijden in.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen gember, saffraandraadjes, zwarte peper, zout, knoflook, smen, olijfolie, lamsschouder]
+    time: 15 minuten
+    sense: >-
+      De pasta is roodbruin en dik; het vlees glanst en de pasta blijft eraan
+      kleven in plaats van af te lopen.
+    done_when: Het vlees is aan beide zijden volledig bedekt.
+  - do: >-
+      Bak de gesnipperde ui voor de vulling in de boter tot hij zacht is en roer
+      de kaneel, de gember en het zout erdoor.
+    uses: [uien, boter, gemalen kaneel, gemalen gember, zout]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de kaneel geeft een zoete, warme geur af.
+    done_when: De ui is doorschijnend en gekruid.
+  - do: >-
+      Meng de voorgekookte rijst met de uien, de gebakken amandelen, de
+      rozijnen en de honing.
+    uses: [rijst, geblancheerde amandelen, rozijnen, honing]
+    time: 10 minuten
+    sense: >-
+      De vulling is los van korrel, licht plakkend van de honing en gevlekt
+      bruin van de rozijnen.
+    done_when: De vulling is gelijkmatig gemengd en lauw.
+    mistake: >-
+      Warme vulling in rauw vlees houdt het midden te lang in de onveilige
+      temperatuurzone; laat haar eerst afkoelen.
+  - do: >-
+      Verdeel de vulling over het opengelegde vlees, laat een rand van drie
+      centimeter vrij en rol het geheel op.
+    time: 12 minuten
+    sense: >-
+      De rol is gelijkmatig dik en de vulling zit ingesloten zonder er aan de
+      uiteinden uit te komen.
+    done_when: Het vlees is tot een strakke rol gedraaid.
+  - do: >-
+      Bind de rol elke drie centimeter af met keukentouw.
+    time: 10 minuten
+    sense: >-
+      Het touw tekent licht in het vlees; de rol houdt zijn vorm als u hem
+      optilt.
+    done_when: De rol is over de hele lengte gebonden en stevig.
+    mistake: >-
+      Te los gebonden laat de rol in de oven openvallen en de vulling
+      uitlopen.
+  - do: >-
+      Leg de uienringen op de bodem van de braadslee, zet de rol erop en giet
+      het water langs de rand.
+    uses: [water]
+    time: 6 minuten
+    sense: >-
+      De rol staat op de ringen boven het water, zodat de onderkant niet in het
+      vocht ligt.
+    done_when: De rol ligt op de ringen met water op de bodem.
+  - do: >-
+      Dek de slee af en laat het vlees in een oven van 160 °C garen.
+    time: 150 minuten
+    heat: oven 160 °C
+    sense: >-
+      Het vlees krimpt, laat vet los dat zich met het water mengt, en de keuken
+      ruikt naar komijn en lam.
+    done_when: >-
+      Een vleesthermometer in het vlees naast de vulling leest 75 °C.
+  - do: >-
+      Haal het deksel eraf, bedruip de rol en laat hem bruin worden.
+    time: 45-50 minuten
+    heat: oven 190 °C
+    sense: >-
+      De buitenkant wordt donkerbruin en droog en de kruidenpasta koekt tot een
+      korst aan.
+    done_when: De rol is rondom donkerbruin met een droge korst.
+  - do: >-
+      Haal de slee uit de oven, dek de rol los af met folie en laat hem rusten.
+    time: 25 minuten
+    sense: >-
+      Het sap zakt terug in het vlees; op de bodem van de slee staat een laag
+      donker braadvocht.
+    done_when: De rol is lauw aan de buitenkant en voelt stevig aan.
+    mistake: >-
+      Direct aansnijden laat het sap weglopen en de vulling uit de rol vallen.
+  - do: >-
+      Knip het touw door, snijd de rol in dikke schijven en dien op met het
+      braadvocht, komijn, zout en de gebakken amandelen.
+    uses: [gemalen komijn, zout, geblancheerde amandelen]
+    time: 10 minuten
+    sense: >-
+      Elke schijf laat de spiraal van vulling zien; het braadvocht is donker en
+      niet vet.
+    done_when: De schijven liggen op de schaal met het vocht erover.
+chefs_secrets:
+  - >-
+    De vulling moet koud en voorgekookt zijn. Rauwe rijst trekt het vocht uit
+    het vlees en blijft hard.
+  - >-
+    Leg de rol op uienringen, niet in het water. De onderkant moet braden, niet
+    koken.
+  - >-
+    Eerst afgedekt op 160 °C, dan open op 190 °C. In één fase krijgt u een
+    korst om rauw vlees of zacht vlees zonder korst.
+  - >-
+    Vijfentwintig minuten rust is hier geen luxe; deze rol valt zonder rust
+    uiteen op het bord.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met couscous in plaats van rijst in de vulling, zoals bij veel bruiloften
+      in het zuiden.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met een lamsbout in plaats van de schouder; die is magerder en heeft
+      dertig minuten minder nodig.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In een afgesloten tajine op een vlamverdeler, drie uur, waarbij de korst
+      ontbreekt maar het vlees even zacht wordt.
+serving: >-
+  In dikke schijven op een platte schaal, met het braadvocht, komijn en zout
+  ernaast. Met khobz en een schaal gestoofde groenten erbij.
+storage:
+  fridge: Drie dagen bij 4 °C, in schijven en afgedekt.
+  freezer: Twee maanden bij -18 °C, in schijven met braadvocht.
+  reheat: >-
+    Afgedekt met braadvocht in een oven van 160 °C tot 75 °C in de kern.
+  safety: >-
+    Gevuld vlees moet 75 °C bereiken op de grens tussen vlees en vulling, niet
+    alleen in het vlees; koel restanten binnen twee uur.
+allergens: [noten, melk, sulfiet]
+cross_refs: [R150, R151, R128]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Het oorspronkelijke gerecht is een heel lam in een gemetselde oven. Dit
+      recept is daarvan een bewerking voor een gewone keuken; wij presenteren
+      het dus niet als het bruiloftsgerecht zelf. De uitgever moet nagaan of
+      deze bewerking onder de naam kharouf mahchi mag staan, of dat een andere
+      titel eerlijker is.
+    - >-
+      De verhouding vulling tot vlees (500 g vulling op 1,8 kg schouder) is
+      beredeneerd en niet getest; te veel vulling laat de rol openvallen.
+sources: [model-knowledge]
+images:
+  hero: {id: R149-hero, status: outstanding}
+  steps:
+    - {id: R149-step-vullen, status: outstanding, caption: De vulling op het opengelegde vlees met de vrije rand}
+    - {id: R149-step-binden, status: outstanding, caption: De rol die elke drie centimeter wordt afgebonden}

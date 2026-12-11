@@ -1,0 +1,174 @@
+id: R200
+slug: dersa
+chapter: basis
+title_nl: Dersa — knoflook-komijnpasta uit de vijzel
+name_darija: dersa
+name_ar: درسة
+region: Marrakech
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 0, rest: 0}
+intro: >-
+  Dersa is de eenvoudigste en misschien de meest gebruikte bereiding van dit
+  boek: knoflook, komijn, paprika en zout, in de vijzel gestampt tot pasta en
+  met olijfolie losgeroerd. Het woord komt van het stampen zelf. In Marrakech
+  gaat zij aan het begin van bijna elke tajine in de pan, waar zij in de olie
+  wordt gebakken voordat er iets anders bij komt. Vijf minuten werk die een
+  gerecht dragen.
+equipment:
+  - item: vijzel
+    alt: de platte kant van een mes en een snijplank
+  - item: klein kommetje
+ingredients:
+  - group: kruidenmengsel
+    items:
+      - qty: "8"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: tl
+        item: grof zeezout
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+        substitute: komijnzaad, geroosterd en meegestampt; dat is aromatischer
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        optional: true
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: citroensap
+        optional: true
+steps:
+  - do: >-
+      Pel de knoflook en haal de groene kern uit oude tenen.
+    uses: [knoflook]
+    time: 4 minuten
+    sense: >-
+      De tenen zijn wit en stevig; een groene kern is bitter en zichtbaar in de
+      doorsnede.
+    done_when: Alle tenen zijn gepeld en de kernen zijn verwijderd.
+  - do: >-
+      Stamp de knoflook met het grove zout tot een gladde witte pasta.
+    uses: [grof zeezout]
+    time: 5 minuten
+    sense: >-
+      De knoflook wordt romig en wit en er blijven geen stukjes in de vijzel;
+      het zout is niet meer te voelen.
+    done_when: De pasta is glad en wit.
+    mistake: >-
+      Zonder zout stampen geeft slierten in plaats van pasta; het zout schuurt
+      de knoflook open.
+  - do: >-
+      Stamp de komijn, de paprika, de peper en de chili erdoor.
+    uses: [gemalen komijn, zoete paprikapoeder, zwarte peper, gemalen chili]
+    time: 3 minuten
+    sense: >-
+      De pasta wordt roodbruin en dikker en ruikt onmiddellijk naar komijn en
+      knoflook.
+    done_when: De pasta is egaal roodbruin.
+  - do: >-
+      Roer de olijfolie en zo nodig het citroensap erdoor.
+    uses: [olijfolie, citroensap]
+    time: 2 minuten
+    sense: >-
+      De pasta wordt glanzend en schepbaar en laat de wand van de vijzel los.
+    done_when: De pasta is glanzend en schepbaar.
+  - do: >-
+      Laat de dersa staan tot u haar gebruikt en roer haar vlak daarvoor door.
+    time: 1 minuut
+    sense: >-
+      Er staat een laagje olie bovenop en de geur is ronder dan direct na het
+      stampen.
+    done_when: De pasta is nog één keer doorgeroerd.
+  - do: >-
+      Bak de dersa bij gebruik een minuut in de hete olie voordat er iets
+      anders in de pan gaat.
+    time: 2 minuten
+    heat: middelhoog
+    sense: >-
+      De pasta sist, kleurt donkerder en de scherpe knoflookgeur wordt zoet en
+      rond.
+    done_when: De knoflookgeur is zoet in plaats van scherp.
+    mistake: >-
+      Dersa verbrandt in twee minuten en wordt dan bitter; voeg direct daarna
+      de uien of de tomaat toe.
+chefs_secrets:
+  - >-
+    Grof zout is hier gereedschap. Fijn zout lost op en dan stampt u knoflook
+    tegen glas.
+  - >-
+    Bak dersa altijd kort in de olie voordat de rest in de pan gaat. Rauw in
+    het vocht geeft een scherpe, ruwe knoflooksmaak.
+  - >-
+    Haal de groene kern uit oude tenen. Dat is de bitterheid die in een lange
+    tajine niet meer verdwijnt.
+  - >-
+    Maak dersa per gerecht en niet in voorraad. Rauwe knoflook in olie is geen
+    conserve.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met verse koriander erdoor gestampt, waarmee zij in de richting van
+      chermoula schuift.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kurkuma en gember erbij, zoals in geel gekleurde tajines uit het
+      zuiden.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Zonder paprika, alleen knoflook, komijn en zout; dat is de versie voor
+      vis en voor loubia.
+serving: >-
+  Aan het begin van een tajine of soep, of als dip bij brood met extra
+  olijfolie. Een eetlepel is genoeg voor een gerecht voor vier.
+storage:
+  fridge: >-
+    In een gesloten pot met een laagje olie erop twee dagen; rauwe knoflook in
+    olie bewaart niet langer.
+  freezer: >-
+    In ijsblokjesvorm twee maanden bij -18 °C; één blokje is ongeveer één
+    eetlepel.
+  reheat: >-
+    Niet van toepassing; dersa wordt bij gebruik in de olie gebakken.
+  safety: >-
+    Bewaar rauwe knoflook in olie altijd in de koelkast en maximaal twee dagen;
+    bij kamertemperatuur is dit geen veilige conserve.
+allergens: []
+cross_refs: [R196, R195, R039]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Dersa heet in andere streken soms anders of wordt niet als aparte
+      bereiding benoemd, maar gewoon als het stampen van knoflook met zout. De
+      toeschrijving aan Marrakech is daarom als onzeker aangemerkt; laat een
+      Marokkaanse kok bevestigen waar het woord in gebruik is.
+    - >-
+      Rauwe knoflook in olie is een bekend risico voor Clostridium botulinum
+      bij bewaring op kamertemperatuur. Dit boek beperkt de bewaartijd tot twee
+      dagen in de koelkast; een voedselveiligheidsdeskundige moet die termijn
+      voor publicatie bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R200-hero, status: outstanding}
+  steps:
+    - {id: R200-step-stampen, status: outstanding, caption: "De knoflook met grof zout gestampt tot een gladde witte pasta"}
+    - {id: R200-step-bakken, status: outstanding, caption: "De dersa die een minuut in de hete olie sist voor de rest in de pan gaat"}

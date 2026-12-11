@@ -1,0 +1,219 @@
+id: R170
+slug: sellou
+chapter: gebak
+title_nl: Sellou — geroosterd meel met amandelen en sesam
+name_darija: sellou / sfouf
+name_ar: سلو
+region: Fez / Marrakech
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 55, rest: 120, rest_label: laten afkoelen en zetten}
+intro: >-
+  Sellou is geen gebak maar een mengsel: bloem die in de oven bruin wordt
+  geroosterd, gemalen met gebakken amandelen, geroosterde sesam, kaneel en
+  anijs, en gebonden met honing en gesmolten boter. Het wordt opgediend als een
+  berg in een schaal, waar iedereen met een lepel van neemt. Het hoort bij de
+  ramadan en bij een geboorte, en het houdt weken, wat precies de bedoeling is.
+equipment:
+  - item: bakplaat
+  - item: koekenpan
+  - item: keukenmachine of molen
+    alt: een vijzel en veel geduld
+  - item: zeef
+    alt: een fijne bloemzeef voor de geroosterde bloem
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "250"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "150"
+        unit: g
+        item: sesamzaad
+      - qty: "200"
+        unit: g
+        item: ongezouten boter
+        substitute: 180 g smen voor een scherpere, traditionelere smaak
+      - qty: "180"
+        unit: g
+        item: honing
+        substitute: 150 g poedersuiker; dan wordt het mengsel droger en kruimeliger
+      - qty: "150"
+        unit: ml
+        item: frituurolie
+        note: om de amandelen te bakken
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen anijs
+      - qty: "2"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: mastiek (gum arabic)
+        note: fijngestampt met zout
+        optional: true
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: poedersuiker
+      - qty: "20"
+        unit: stuk
+        item: geblancheerde amandelen
+        note: gebakken, heel
+steps:
+  - do: >-
+      Spreid de bloem op een bakplaat en rooster haar in een oven van 170 °C,
+      met elke tien minuten omscheppen.
+    uses: [tarwebloem]
+    time: 45 minuten
+    heat: oven 170 °C
+    sense: >-
+      De bloem gaat van wit naar licht beige naar hazelnootbruin en ruikt naar
+      geroosterde noten in plaats van naar meel.
+    done_when: De bloem is gelijkmatig hazelnootbruin en ruikt nootachtig.
+    mistake: >-
+      Niet omscheppen laat de onderste laag verbranden; bittere bloem maakt de
+      hele schaal onbruikbaar.
+  - do: >-
+      Zeef de geroosterde bloem en laat haar afkoelen.
+    time: 20 minuten
+    sense: >-
+      Door de zeef komt een fijn, bruin poeder; wat achterblijft zijn klontjes
+      die u weggooit.
+    done_when: De bloem is gezeefd en handwarm.
+  - do: >-
+      Rooster het sesamzaad in een droge pan tot het kleurt en laat het
+      afkoelen.
+    uses: [sesamzaad]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: >-
+      De zaadjes beginnen te springen, kleuren goudbruin en ruiken sterk; zij
+      verbranden binnen een halve minuut daarna.
+    done_when: Het sesamzaad is goudbruin en knappert.
+  - do: >-
+      Bak de amandelen in de olie goudbruin en laat ze uitlekken en afkoelen.
+    uses: [geblancheerde amandelen, frituurolie]
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De amandelen kleuren in twee minuten goudbruin en ruiken naar marsepein;
+      zij blijven knapperig na afkoelen.
+    done_when: De amandelen zijn goudbruin en droog.
+  - do: >-
+      Maal driekwart van de amandelen en driekwart van het sesamzaad grof in de
+      machine.
+    time: 8 minuten
+    sense: >-
+      Het mengsel wordt grof en vettig en begint te plakken als u er in knijpt.
+    done_when: Het mengsel is grof gemalen, niet tot pasta.
+    mistake: >-
+      Te lang malen geeft amandelpasta; sellou hoort korrelig te zijn.
+  - do: >-
+      Meng de geroosterde bloem met het gemalen amandel-sesammengsel, de rest
+      van de hele amandelen en het sesamzaad, en het kruidenmengsel.
+    uses: [gemalen anijs, gemalen kaneel, mastiek (gum arabic), zout]
+    time: 8 minuten
+    sense: >-
+      Het droge mengsel is egaal bruin en ruikt naar anijs, kaneel en
+      geroosterde noten.
+    done_when: Alles is gelijkmatig gemengd en droog.
+  - do: >-
+      Smelt de boter, roer de honing erdoor en giet dat in delen bij het droge
+      mengsel.
+    uses: [ongezouten boter, honing]
+    time: 10 minuten
+    heat: laag vuur
+    sense: >-
+      Het mengsel wordt donkerder en vochtig en houdt zijn vorm als u het in
+      uw hand knijpt.
+    done_when: Een handvol blijft samenhangen zonder te plakken.
+    mistake: >-
+      Alle vet in één keer maakt sellou te vet; voeg toe tot het net
+      samenhoudt en stop dan.
+  - do: >-
+      Laat het mengsel twee uur staan zodat het zet, en schep het dan tot een
+      berg in een platte schaal.
+    time: 120 minuten
+    sense: >-
+      De berg blijft staan en zakt niet uit; het oppervlak voelt droog aan en
+      laat geen vet achter op uw hand.
+    done_when: De berg houdt zijn vorm.
+  - do: >-
+      Zeef de poedersuiker erover en druk de hele amandelen in een patroon in
+      de berg.
+    uses: [poedersuiker, geblancheerde amandelen]
+    time: 6 minuten
+    sense: >-
+      De poedersuiker ligt wit op de bruine berg en de amandelen staan er
+      rechtop in.
+    done_when: De berg is bestrooid en gedecoreerd.
+chefs_secrets:
+  - >-
+    Rooster de bloem langzaam en schep elke tien minuten om. Dit is het hele
+    recept; al het andere is mengen.
+  - >-
+    Houd een kwart van de amandelen en de sesam heel. Het verschil in
+    structuur is wat sellou eetbaar houdt in plaats van kleverig.
+  - >-
+    Voeg het vet in delen toe. Bloem van verschillende molens neemt
+    verschillende hoeveelheden op.
+  - >-
+    Sellou wordt beter na twee dagen en houdt drie weken; maak dus meteen een
+    dubbele hoeveelheid.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met arganolie in plaats van een deel van de boter in het zuiden, wat een
+      nootachtige en bittere ondertoon geeft.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met poedersuiker in plaats van honing; droger en kruimeliger, en langer
+      houdbaar.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de helft van de amandelen en meer sesam; sesam is aanzienlijk
+      goedkoper en draagt het mengsel ook.
+serving: >-
+  Als berg in een platte schaal, met kleine lepels erbij. Bij de thee, in de
+  ramadan na de harira, of bij bezoek na een geboorte.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten trommel bij kamertemperatuur drie weken.
+  freezer: Drie maanden bij -18 °C in een gesloten bak.
+  reheat: >-
+    Niet van toepassing; dit mengsel wordt op kamertemperatuur gegeten.
+  safety: >-
+    Houd de trommel droog en gesloten; vocht laat het geroosterde meel
+    schimmelen.
+allergens: [gluten, noten, sesam, melk]
+cross_refs: [R169, R172, R163]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De verhouding vet tot droge stof in sellou verschilt sterk per familie en
+      bepaalt of het mengsel kruimelig of kleverig wordt. Onze verhouding is
+      beredeneerd en moet in een testkeuken worden vastgesteld.
+sources: [model-knowledge]
+images:
+  hero: {id: R170-hero, status: outstanding}
+  steps:
+    - {id: R170-step-roosteren, status: outstanding, caption: "De bloem halverwege het roosteren, licht beige van kleur"}

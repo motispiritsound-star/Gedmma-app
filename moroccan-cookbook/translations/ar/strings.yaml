@@ -1,0 +1,67 @@
+# Arabic furniture for The Moroccan Kitchen.
+#
+# WHAT THIS FILE IS: the words the book prints around the recipes -- headings,
+# labels, units of apparatus. Nothing else. It is a translation of
+# translations/nl/strings.yaml, key for key.
+#
+# WHAT IT IS NOT: a Arabic edition. The two hundred recipes, the essays, the
+# menus, the glossary and the eight registers are written in Dutch and are not
+# translated. Building with --lang ar produces Dutch content inside Arabic
+# furniture, which is useful for proofing the layout and for nothing else. A
+# real edition needs a human translator who cooks, and the build warns about it.
+#
+# See docs/TECHNICAL_SPEC.md on how a language edition is added.
+status: furniture_only
+lang: ar
+dir: rtl
+difficulty: المستوى
+prep: التحضير
+cook: الطهي
+rest: الراحة
+total: المجموع
+servings: عدد الأشخاص
+persons: أشخاص
+ingredients: المكونات
+equipment: الأدوات
+method: طريقة التحضير
+secrets: أسرار الطهي
+serving: التقديم
+variations: تنويعات
+storage: الحفظ
+fridge: الثلاجة
+freezer: المجمّد
+reheat: إعادة التسخين
+safety: تنبيه
+pitfall: خطأ شائع
+instead: بدلاً من ذلك
+or_use: أو
+protein: بروتين
+carbs: كربوهيدرات
+fat: دهون
+fibre: ألياف
+allergens: مسببات الحساسية
+no_allergens: لا يحتوي على أي من مسببات الحساسية الأربعة عشر المحددة قانونًا
+image_todo: الصورة لم تُنجز بعد
+nutrition_disclaimer: قيم تقديرية للحصة الواحدة، محسوبة من جدول عام لتركيب الأغذية. ليست تحليلًا
+  مخبريًا. انظر «عن القيم الغذائية» في مقدمة الكتاب.
+allergen_note: إذا كنت تعاني من حساسية، تحقق دائمًا من ملصق مكوناتك؛ فزيت القلي المشترك وأدوات
+  المطبخ المشتركة قد تنقل آثارًا.
+not_traditional: غير تقليدي
+variation_kind:
+  regionaal: إقليمي
+  budget: أوفر
+  vegetarisch: نباتي
+  apparatuur: أدوات أخرى
+  vervanging: بديل خارج المغرب
+region_prefix: المنطقة
+region_all: يُطبخ في كل أنحاء المغرب
+region_hedge: يرتبط أساسًا بـ
+region_unsure: يُطبخ في كل أنحاء المغرب؛ لا يوجد أصل إقليمي موثق بوضوح
+# The second half of region_unsure on its own: the hedge that
+# follows a named region. Code must never split a sentence on
+# punctuation -- Arabic uses a different semicolon.
+region_unsure_tail: "لا يوجد أصل إقليمي موثق بوضوح"
+contents: المحتويات
+chapter: الفصل
+recipes_in_chapter: وصفات
+page: صفحة

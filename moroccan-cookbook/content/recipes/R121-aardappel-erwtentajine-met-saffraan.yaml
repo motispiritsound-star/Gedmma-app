@@ -1,0 +1,191 @@
+id: R121
+slug: aardappel-erwtentajine-met-saffraan
+chapter: vegetarisch
+title_nl: Aardappel-erwtentajine met saffraan
+name_darija: tajine batata wa jelbana
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 40, rest: 0}
+intro: >-
+  Twee groenten, een gele saus en veertig minuten: dit is het soort gerecht dat
+  op een gewone avond op tafel komt en dat niemand een recept voor nodig heeft.
+  Juist daarom staat het hier, want de verhouding maakt het verschil. De
+  aardappel moet in dikke parten, zodat hij gaar wordt zonder uiteen te vallen,
+  en de erwtjes gaan er pas de laatste tien minuten in. Zonder saffraan is het
+  een ander, veel vlakker gerecht.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: aardappelen
+        note: in dikke parten
+      - qty: "400"
+        unit: g
+        item: verse erwtjes
+        note: gedopt
+        substitute: diepvrieserwtjes, die vijf minuten korter nodig hebben
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in reepjes, optioneel
+        optional: true
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kurkuma, de peper en
+      het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is diep geeloranje en ruikt warm.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden zonder te
+      laten kleuren.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en blijft bleek; de pan ruikt zoet.
+    done_when: De ui is doorschijnend en nog bleek.
+    mistake: >-
+      Gebruinde ui maakt de saus donker; deze hoort helder geel te blijven.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De pan wordt diepgeel en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Leg de aardappelparten erin, schep ze door de ui en giet het water erbij.
+    uses: [aardappelen, water]
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: De parten zijn geel gekleurd en staan half onder water.
+    done_when: Het water kookt en de parten liggen in één laag.
+  - do: >-
+      Dek de pan af en laat de aardappel zachtjes garen.
+    time: 22-25 minuten
+    heat: laag vuur
+    sense: >-
+      De parten worden doorschijnend aan de randen en de saus wordt dikker van
+      het zetmeel.
+    done_when: Een mespunt gaat bijna zonder weerstand door een part.
+  - do: >-
+      Strooi de erwtjes erover, dek de pan weer af en laat ze net gaar worden.
+    uses: [verse erwtjes]
+    time: 10-12 minuten
+    heat: laag vuur
+    sense: De erwtjes worden feller groen en zakken tussen de aardappelparten.
+    done_when: De erwtjes zijn zacht maar nog rond en groen.
+    mistake: >-
+      Erwtjes die van het begin af meekoken worden grauw en vallen uiteen.
+  - do: >-
+      Haal het deksel eraf en laat de saus vijf minuten inkoken.
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus is dik en geel en loopt niet meer uit elkaar.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Roer het citroensap, de koriander en eventueel de reepjes ingemaakte
+      citroen erdoor en dien op.
+    uses: [citroensap, verse koriander, ingemaakte citroen]
+    time: 4 minuten
+    sense: Het zuur komt fris boven de zoete uienbasis uit.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Dikke parten, geen blokjes. Blokjes aardappel vallen in een halfuur uiteen
+    en maken de saus meelachtig.
+  - >-
+    Het zetmeel uit de aardappel bindt de saus. Voeg dus niets toe; wat te dun
+    is, kookt u vijf minuten langer met het deksel eraf.
+  - >-
+    Een snuf saffraan is hier de hele smaakrichting. Met kurkuma alleen krijgt u
+    de kleur maar niet de geur.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een handvol groene olijven en extra ingemaakte citroen, zoals in de
+      stedelijke keuken gebruikelijk.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met verse tuinbonen in plaats van erwtjes in het vroege voorjaar; die
+      hebben vijf minuten langer nodig.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met diepvrieserwtjes het hele jaar door; dit is een van de goedkoopste
+      warme maaltijden uit dit boek.
+serving: >-
+  In een platte schaal met khobz, als doordeweekse maaltijd of als bijgerecht
+  bij gegrild vlees of vis. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Niet aan te raden; de aardappel wordt korrelig.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R120, R110, R130]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Dit is een alledaags gerecht zonder vastgelegde naam; de aanduiding
+      tajine batata wa jelbana is beschrijvend en de Arabische naam is
+      weggelaten. Laat een Marokkaanse kok nagaan of er regionaal een vaste
+      benaming voor bestaat.
+sources: [model-knowledge]
+images:
+  hero: {id: R121-hero, status: outstanding}
+  steps: []

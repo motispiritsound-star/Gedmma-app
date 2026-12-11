@@ -1,0 +1,216 @@
+id: R096
+slug: hout-maqli-mcharmel
+chapter: vis
+title_nl: Hout maqli — Marokkaanse gefrituurde vis
+name_darija: hout maqli
+name_ar: حوت مقلي
+region: Casablanca
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 20, rest: 60, rest_label: vis marineren}
+intro: >-
+  Gefrituurde vis is in de havensteden het goedkoopste warme eten dat er is:
+  een krat kleine vis, een bak griesmeel, een pan olie en een papieren zak.
+  Griesmeel in plaats van bloem is daarbij geen detail maar het kenmerk; het
+  geeft een korst die korrelig en krokant blijft, ook nadat de vis een kwartier
+  in de zak heeft gezeten. Chermoula zit hier niet in de korst maar eronder,
+  als marinade, en komt ook nog eens apart op tafel.
+equipment:
+  - item: ruime pan of wok
+    alt: een frituurpan met thermostaat
+    safety: >-
+      Vul de pan maximaal tot de helft, laat de vis droog zijn voordat hij de
+      olie raakt en houd een deksel binnen bereik. Blus nooit met water.
+  - item: keukenthermometer
+    alt: >-
+      een stukje brood dat in dertig seconden goudbruin kleurt wijst op 175 °C
+  - item: schuimspaan
+  - item: rooster om uit te laten lekken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: rode mul
+        note: klein, schoongemaakt
+        substitute: kleine zeebrasem, ansjovis of sardines; alle kleine vis past
+      - qty: "180"
+        unit: g
+        item: fijne griesmeel (smida)
+        substitute: tarwebloem, die een gladdere en minder krokante korst geeft
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: door het griesmeel
+      - qty: "700"
+        unit: ml
+        item: zonnebloemolie
+  - group: marinade
+    items:
+      - qty: "0,5"
+        unit: bos
+        item: verse koriander
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "0,5"
+        unit: bos
+        item: verse koriander
+        note: voor de chermoula op tafel
+      - qty: "2"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "0,5"
+        unit: tl
+        item: zout
+steps:
+  - do: >-
+      Maak de vis schoon, spoel hem af en dep hem met keukenpapier volledig
+      droog.
+    uses: [rode mul]
+    time: 15 minuten
+    sense: De huid is mat in plaats van glanzend als de vis echt droog is.
+    done_when: Geen vis voelt nog vochtig aan.
+    mistake: >-
+      Vochtige vis laat de panering loslaten en doet de olie hevig spatten.
+  - do: >-
+      Wrijf de koriander en de knoflook met het zout fijn en roer de komijn, de
+      paprika, het citroensap en de olijfolie erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, zoete paprikapoeder, citroensap, olijfolie]
+    time: 8 minuten
+    sense: De marinade is diepgroen en dun genoeg om in te wrijven.
+    done_when: De marinade is glad en gelijkmatig van kleur.
+  - do: >-
+      Wrijf de vis binnen en buiten met de marinade in, dek hem af en laat hem in
+      de koelkast staan.
+    time: 60 minuten
+    sense: De vis is overal groen bedekt en het vlees voelt iets vaster aan.
+    done_when: De vis heeft een uur gekoeld gemarineerd.
+  - do: >-
+      Maak de chermoula voor de tafel: wrijf de tweede portie koriander en
+      knoflook met het zout fijn en roer de komijn, het citroensap en de olie
+      erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, citroensap, olijfolie]
+    time: 6 minuten
+    sense: De saus is dunner dan de marinade en loopt van een lepel.
+    done_when: De saus staat in een schaaltje klaar.
+  - do: >-
+      Meng het griesmeel met het zout in een platte schaal.
+    uses: [fijne griesmeel (smida), zout]
+    time: 2 minuten
+    sense: Het griesmeel voelt korrelig aan, als fijn zand.
+    done_when: Het zout is door het griesmeel gemengd.
+  - do: >-
+      Verhit de olie tot 175 °C.
+    uses: [zonnebloemolie]
+    time: 10 minuten
+    heat: 175 °C
+    sense: >-
+      Een stukje brood kleurt in dertig seconden goudbruin; er komt nog geen
+      rook van het oppervlak.
+    done_when: De thermometer wijst 175 °C aan.
+    mistake: >-
+      Olie boven 190 °C bruint de korst voordat de vis binnenin gaar is.
+  - do: >-
+      Haal de vis door het griesmeel, klop het overschot eraf en laat hem in de
+      olie zakken, enkele stuks per keer.
+    time: 4 minuten
+    heat: 175 °C
+    sense: De vis sist hevig en komt binnen een halve minuut naar boven.
+    done_when: Alle vis die in de pan past ligt erin zonder elkaar te raken.
+  - do: >-
+      Frituur de vis tot de korst goudbruin is en keer hem halverwege één keer.
+    time: 12-16 minuten
+    heat: 175 °C
+    sense: >-
+      De korst wordt goudbruin en korrelig; het sissen wordt droger en zachter
+      als het vocht eruit is.
+    done_when: >-
+      De korst is goudbruin en het vlees laat van de graat los bij 63 °C.
+  - do: >-
+      Schep de vis met de schuimspaan op een rooster en laat hem uitlekken.
+    time: 4 minuten
+    sense: De korst blijft knapperig op een rooster; op een bord wordt zij week.
+    done_when: Er druipt geen olie meer van de vis.
+  - do: >-
+      Dien de vis meteen op met de chermoula apart en citroen erbij.
+    time: 2 minuten
+    sense: De korst is droog en krokant en de vis dampt nog.
+    done_when: De schaal staat heet op tafel met de saus ernaast.
+chefs_secrets:
+  - >-
+    Griesmeel in plaats van bloem. Dat is wat deze korst korrelig en krokant
+    maakt, en wat haar langer krokant houdt.
+  - >-
+    Droog de vis zorgvuldig af. Vocht is de enige reden dat panering loslaat en
+    dat olie spat.
+  - >-
+    Frituur in porties. Te veel vis tegelijk laat de olie tientallen graden
+    zakken en dan zuigt de korst vet op in plaats van te garen.
+  - >-
+    De chermoula komt zowel vooraf als achteraf: eenmaal als marinade, eenmaal
+    koud op tafel. Die twee doen verschillende dingen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met ansjovis of hele kleine sardines, zoals in de havenkraampjes; die
+      hoeven maar vier minuten.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een heteluchtfriteuse op 200 °C, twaalf minuten, met olie op de korst
+      gesprenkeld; minder krokant maar veel minder vet.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met wat de visboer die dag over heeft; dit gerecht is bedoeld voor kleine,
+      goedkope vis en niet voor edele soorten.
+serving: >-
+  Op een schaal of in een papieren zak, met gefrituurde aardappelen, chermoula
+  en citroen. Straatvoedsel; direct na het frituren eten.
+storage:
+  fridge: >-
+    Bereide vis één dag bij 4 °C; de korst is dan niet meer krokant. Frituur
+    liever alleen wat u opeet.
+  freezer: Niet aan te raden.
+  reheat: >-
+    Acht minuten in een oven van 200 °C tot 75 °C in de kern; nooit in de
+    microgolf.
+  safety: >-
+    Laat de olie na gebruik volledig afkoelen voordat u haar afgiet. Gebruik een
+    schone schaal voor de gefrituurde vis, niet die waarin hij gemarineerd heeft.
+allergens: [vis, gluten]
+cross_refs: [R093, R095, R197]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R096-hero, status: outstanding}
+  steps: []

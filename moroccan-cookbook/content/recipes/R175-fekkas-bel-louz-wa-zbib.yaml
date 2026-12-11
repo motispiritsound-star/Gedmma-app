@@ -1,0 +1,229 @@
+id: R175
+slug: fekkas-bel-louz-wa-zbib
+chapter: gebak
+title_nl: Fekkas met amandel en rozijnen
+name_darija: fekkas
+name_ar: فقاص
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 55, rest: 240, rest_label: rollen koelen voor het snijden}
+intro: >-
+  Fekkas wordt twee keer gebakken: eerst als rol, dan in dunne plakken tot zij
+  kurkdroog en knapperig zijn. Daardoor blijven zij weken goed, en dat is ook
+  het punt: fekkas is het koekje dat in Marokko in een grote trommel naast de
+  theepot staat en waarvan steeds een paar worden meegenomen. De rol moet
+  volledig koud zijn voor hij wordt gesneden, anders scheurt hij langs de
+  amandelen. Zoet en hartig komen hier naast elkaar voor.
+equipment:
+  - item: bakplaat met bakpapier
+  - item: scherp gezaagd mes
+    alt: een broodmes
+    safety: >-
+      Snijd de koude rol met een zagende beweging op een plank, niet in de
+      hand, en houd uw vingers achter het mes.
+  - item: mengschaal
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "150"
+        unit: g
+        item: kristalsuiker
+      - qty: "120"
+        unit: ml
+        item: zonnebloemolie
+      - qty: "3"
+        unit: stuk
+        item: eieren
+      - qty: "1"
+        unit: tl
+        item: bakpoeder
+      - qty: "1"
+        unit: el
+        item: anijszaad
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+      - qty: "1"
+        unit: tl
+        item: gemalen anijs
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: vulling
+    items:
+      - qty: "120"
+        unit: g
+        item: geblancheerde amandelen
+        note: heel gelaten
+      - qty: "100"
+        unit: g
+        item: rozijnen
+        where: >-
+          Marokkaanse winkels verkopen kleine zwarte rozijnen; die zijn
+          steviger dan de grote gele.
+        substitute: gedroogde dadels, in stukjes; dan wordt het koekje zoeter
+steps:
+  - do: >-
+      Rooster de amandelen droog in een pan tot zij van binnen beige zijn.
+    uses: [geblancheerde amandelen]
+    time: 6 minuten
+    heat: middelhoog
+    sense: >-
+      De amandelen kleuren licht en gaan ruiken; gebroken is de kern beige in
+      plaats van wit.
+    done_when: De kern van een gebroken amandel is beige.
+    mistake: >-
+      Donker geroosterde amandelen worden bitter na het tweede bakken.
+  - do: >-
+      Week de rozijnen tien minuten in warm water en dep ze droog.
+    uses: [rozijnen]
+    time: 12 minuten
+    sense: De rozijnen zijn gezwollen en glanzend maar niet nat.
+    done_when: De rozijnen zijn zacht en droog aan de buitenkant.
+  - do: >-
+      Klop de eieren met de suiker, het zout en het oranjebloesemwater tot een
+      bleek schuim.
+    uses: [eieren, kristalsuiker, zout, oranjebloesemwater]
+    time: 6 minuten
+    sense: >-
+      Het mengsel wordt lichtgeel en dikker; een lint van de garde blijft even
+      op het oppervlak liggen.
+    done_when: Het mengsel laat een lint achter dat langzaam wegzakt.
+  - do: >-
+      Klop de olie erdoor en meng daarna de bloem met het bakpoeder, het
+      anijszaad, de gemalen anijs en de sesam erdoor.
+    uses: [zonnebloemolie, tarwebloem, bakpoeder, anijszaad, gemalen anijs, sesamzaad]
+    time: 8 minuten
+    sense: >-
+      Het deeg wordt stevig en kleverig en laat de wand van de schaal los.
+    done_when: Er is geen droge bloem meer zichtbaar.
+  - do: >-
+      Kneed de amandelen en de rozijnen er met de hand kort doorheen.
+    time: 4 minuten
+    sense: >-
+      De amandelen zitten gelijkmatig door het deeg; het deeg blijft zacht en
+      plakkerig.
+    done_when: De vulling is overal verdeeld.
+    mistake: >-
+      Lang kneden breekt de amandelen en maakt het deeg taai.
+  - do: >-
+      Vorm met natte handen drie rollen van vier centimeter dik en leg ze met
+      ruimte op de plaat.
+    time: 8 minuten
+    sense: De rollen zijn glad en houden hun vorm zonder uit te zakken.
+    done_when: Er liggen drie gladde rollen op de plaat.
+  - do: >-
+      Bak de rollen in een oven van 180 °C tot zij lichtgoud en vanbinnen juist
+      gaar zijn.
+    time: 25-30 minuten
+    heat: oven 180 °C
+    sense: >-
+      De rollen zijn licht gerezen en strogeel; een prikker komt er bijna
+      schoon uit.
+    done_when: Een prikker in het midden komt vrijwel droog terug.
+  - do: >-
+      Laat de rollen volledig afkoelen en zet ze daarna vier uur in de
+      koelkast.
+    time: 240 minuten
+    heat: koelkast
+    sense: >-
+      De rollen zijn stevig en koud en veren niet meer mee onder uw duim.
+    done_when: De rollen zijn door en door koud en hard.
+    mistake: >-
+      Een lauwe rol verkruimelt onder het mes en de plakken vallen uit elkaar.
+  - do: >-
+      Snijd de rollen met een zagende beweging in plakken van vijf millimeter.
+    time: 12 minuten
+    sense: >-
+      Het mes gaat door de amandelen heen zonder ze eruit te trekken; de
+      plakken blijven heel.
+    done_when: Alle plakken zijn gesneden en liggen heel.
+  - do: >-
+      Leg de plakken plat op de plaat en bak ze op 150 °C tot zij droog zijn,
+      halverwege gekeerd.
+    time: 22-25 minuten
+    heat: oven 150 °C
+    sense: >-
+      De plakken worden lichtgoud en hard; bij een tik klinken zij hol in
+      plaats van dof.
+    done_when: De plakken klinken hol en buigen niet meer door.
+  - do: >-
+      Laat de fekkas op een rooster volledig afkoelen voordat u ze wegzet.
+    time: 30 minuten
+    sense: >-
+      Koud zijn zij glashard en knappen zij bij de eerste hap.
+    done_when: De koekjes zijn koud en knapperig.
+    mistake: >-
+      Warm wegzetten laat condens in de trommel lopen en maakt alles taai.
+chefs_secrets:
+  - >-
+    De rol moet door en door koud zijn voor hij wordt gesneden. Vier uur
+    koelkast is geen overdaad maar het verschil tussen plakken en kruimels.
+  - >-
+    Snijd met een zagende beweging en duw niet. Duwen perst de amandelen uit
+    het deeg en scheurt de plak.
+  - >-
+    Het tweede bakken is drogen, niet kleuren. Op 150 °C trekt het laatste
+    vocht eruit zonder dat de suiker karamelliseert.
+  - >-
+    Bewaar fekkas pas als zij volledig koud zijn, anders wordt de hele trommel
+    binnen een dag zacht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Hartige fekkas zonder suiker, met komijn en zwarte peper, als hapje bij
+      een glas thee of bij soep.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde vijgen en walnoot in plaats van amandel en rozijn, zoals in
+      het noorden gebruikelijk is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met de helft volkorenmeel; dan wordt het koekje steviger en noteriger van
+      smaak.
+serving: >-
+  Bij de thee, bij het ontbijt en onderweg. Zet de trommel op tafel en laat
+  iedereen pakken; dat is de rol die fekkas in huis speelt.
+storage:
+  fridge: >-
+    Niet nodig; in een luchtdichte trommel bij kamertemperatuur drie tot vier
+    weken.
+  freezer: >-
+    De gebakken rollen drie maanden bij -18 °C; snijd en droog ze na het
+    ontdooien.
+  reheat: >-
+    Vijf minuten op 150 °C maakt zacht geworden fekkas weer knapperig.
+  safety: >-
+    Het deeg bevat rauw ei en wordt tweemaal doorgebakken; laat de plakken
+    volledig drogen zodat er geen vocht achterblijft.
+allergens: [gluten, noten, ei, sesam, sulfiet]
+cross_refs: [R173, R172, R183]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De tijd van het tweede bakken bepaalt of fekkas weken houdbaar is of na
+      drie dagen taai wordt. Tweeëntwintig tot vijfentwintig minuten op 150 °C
+      is beredeneerd en moet in een testkeuken op vocht worden gecontroleerd.
+sources: [model-knowledge]
+images:
+  hero: {id: R175-hero, status: outstanding}
+  steps:
+    - {id: R175-step-rollen, status: outstanding, caption: "De drie deegrollen op de bakplaat voor het eerste bakken"}
+    - {id: R175-step-snijden, status: outstanding, caption: "De koude rol in plakken van vijf millimeter gezaagd"}
+    - {id: R175-step-drogen, status: outstanding, caption: "De plakken plat op de plaat tijdens het tweede bakken"}

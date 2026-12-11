@@ -1,0 +1,156 @@
+id: R007
+slug: jben-beldi
+chapter: ontbijt
+title_nl: Jben beldi — verse boerenkaas
+name_darija: jben beldi
+name_ar: جبن بلدي
+region: heel Marokko, vooral het platteland
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 20, rest: 720, rest_label: uitlekken}
+intro: >-
+  Jben beldi is de verse, ongerijpte kaas die op markten in rieten mandjes
+  verkocht wordt, wit en vochtig en licht zuur. Op het platteland wordt hij van
+  de melk van de eigen koe of geit gemaakt, met stremsel of simpelweg met
+  citroensap. Thuis is het verrassend eenvoudig: melk verwarmen, laten schiften,
+  uitlekken, zouten. Verse kaas bewaart niet lang en wordt daarom binnen een paar
+  dagen gegeten, met brood, olijfolie en honing.
+equipment:
+  - item: pan met dikke bodem
+  - item: keukenthermometer
+    alt: op het oog, maar de thermometer maakt het betrouwbaar
+    safety: Melk boven 90 °C schroeit aan en geeft een gekookte bijsmaak.
+  - item: kaasdoek of fijne neteldoek
+  - item: vergiet en een kom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "2"
+        unit: l
+        item: volle melk
+        note: gepasteuriseerd, niet gesteriliseerd
+        where: Verse volle melk uit het koelvak; langhoudbare melk schift slecht.
+      - qty: "1"
+        unit: tl
+        item: stremsel
+        note: vegetarisch stremsel
+        substitute: 80 ml citroensap; dat geeft een frissere, iets kruimeliger kaas
+      - qty: "80"
+        unit: ml
+        item: citroensap
+        note: alleen zonder stremsel
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: topping
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: honing
+        note: naar smaak
+steps:
+  - do: >-
+      Verwarm de melk langzaam in de pan en roer af en toe over de bodem zodat
+      er niets aanzet.
+    uses: [volle melk]
+    time: 10-12 minuten
+    heat: middellaag vuur
+    sense: Er vormt zich damp maar geen belletjes aan de rand.
+    done_when: De thermometer wijst 37 °C bij stremsel, of 85 °C bij citroensap.
+    mistake: >-
+      Koken laat de melk niet beter schiften maar geeft wel de smaak van
+      ingekookte melk.
+  - do: >-
+      Haal de pan van het vuur. Roer bij gebruik van stremsel het stremsel erdoor
+      met tien rustige halen en laat de pan daarna volledig stilstaan. Giet bij
+      gebruik van citroensap het sap in een straal erbij en roer één keer rond.
+    uses: [stremsel, citroensap]
+    time: 1 minuut
+    sense: >-
+      Met citroensap schift de melk vrijwel meteen in witte vlokken en geelgroene
+      wei; met stremsel verandert er eerst niets zichtbaar.
+    done_when: U heeft geroerd en de pan staat stil; nu niet meer bewegen.
+    mistake: Blijven roeren breekt de wrongel in gruis dat door de doek zakt.
+  - do: Laat de pan ongestoord staan tot de wrongel is gezet.
+    time: 45-60 minuten
+    heat: kamertemperatuur
+    sense: >-
+      Er staat een samenhangende witte massa onder een laag heldere wei, en de
+      wrongel laat van de panwand los.
+    done_when: >-
+      Een mes dat u er schuin insteekt maakt een schone snee die niet meteen
+      dichtloopt.
+  - do: >-
+      Snijd de wrongel met een lang mes in blokken van twee centimeter en laat
+      hem nog even staan zodat er meer wei vrijkomt.
+    time: 10 minuten
+    sense: Uit de sneden loopt helder geelgroen vocht omhoog.
+    done_when: De blokken staan los van elkaar in de wei.
+  - do: >-
+      Leg de kaasdoek in het vergiet boven een kom en schep de wrongel er
+      voorzichtig in met een schuimspaan.
+    time: 5 minuten
+    sense: De wei loopt in een straal door de doek en wordt snel minder.
+    done_when: Alle wrongel zit in de doek en in de pan staat alleen wei.
+  - do: >-
+      Strooi het zout over de wrongel, meng het er heel losjes door en knoop de
+      doek dicht. Laat de kaas in de koelkast boven de kom uitlekken.
+    uses: [zout]
+    time: 8-12 uur
+    heat: koelkast, 4 °C
+    sense: Het pakketje wordt steeds vaster en de druppels worden trager.
+    done_when: >-
+      De druppels zijn bijna gestopt en de kaas houdt zijn vorm.
+  - do: >-
+      Keer de kaas uit op een bord, besprenkel hem met olijfolie en geef honing
+      ernaast.
+    uses: [olijfolie, honing]
+    time: 2 minuten
+    sense: De kaas is mat wit, romig en ruikt zacht zuur.
+    done_when: De kaas staat als een ronde schijf op het bord zonder uit te zakken.
+chefs_secrets:
+  - >-
+    Gooi de wei niet weg. Hij vervangt water in brooddeeg en maakt khobz
+    zachter en langer houdbaar.
+  - >-
+    Zout pas na het uitlekken als u een mildere kaas wilt; zout tijdens het
+    uitlekken trekt meer vocht weg en geeft een stevigere kaas.
+  - >-
+    Hoe langer de kaas hangt, hoe droger en kruimeliger hij wordt. Vier uur geeft
+    een zachte kaas om te smeren, twaalf uur een kaas die u kunt snijden.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met geitenmelk wordt de kaas scherper en witter; dat is op het platteland
+      in het noorden gebruikelijk.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Een eetlepel gedroogde munt of fijngehakte koriander door de wrongel maakt
+      een kruidenkaas die goed bij salades past.
+serving: >-
+  Bij het ontbijt met warm brood, olijfolie en honing, of als onderdeel van een
+  mezze met olijven en tomaten. Ook lekker verkruimeld over een salade.
+storage:
+  fridge: >-
+    Drie dagen in een gesloten bak bij 4 °C of lager; verse kaas zonder korst
+    bederft snel.
+  freezer: Niet geschikt; de structuur wordt na ontdooien korrelig en waterig.
+  reheat: Niet opwarmen; jben wordt koud of op kamertemperatuur gegeten.
+  safety: >-
+    Gebruik gepasteuriseerde melk. Rauwe melk kan Listeria en Salmonella bevatten
+    en is niet geschikt voor zwangeren, jonge kinderen, ouderen en mensen met een
+    verminderde weerstand.
+allergens: [melk]
+cross_refs: [R013, R008, R040]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R007-hero, status: outstanding}
+  steps:
+    - {id: R007-step-wrongel, status: outstanding, caption: De gezette wrongel die in blokken wordt gesneden}

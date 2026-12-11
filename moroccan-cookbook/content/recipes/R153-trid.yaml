@@ -1,0 +1,265 @@
+id: R153
+slug: trid
+chapter: feest
+title_nl: Trid — getrokken deegblaadjes met kip
+name_darija: trid
+name_ar: تريد
+region: Souss / Marrakech
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 70, cook: 85, rest: 60, rest_label: deeg laten rusten onder olie}
+intro: >-
+  Trid bestaat uit deeg dat met de handen zo dun wordt getrokken dat u er een
+  krant door kunt lezen, op een hete plaat wordt gedroogd en daarna in stukken
+  gescheurd en in lagen met kip en saus wordt opgebouwd. In het zuiden geldt het
+  als het gerecht waarmee een gastvrouw haar vakmanschap laat zien, want het
+  trekken van het deeg is niet te versnellen en niet te verbergen. Het wordt
+  met de hand gegeten, uit één schaal.
+equipment:
+  - item: gladde werkplek
+    alt: een omgekeerde bakplaat, met olie ingewreven
+  - item: platte bakplaat
+    alt: een omgekeerde gietijzeren koekenpan op middelhoog vuur
+    safety: >-
+      De plaat is heet en het deeg zeer dun; leg het met de handrug neer en
+      keer het met een spatel.
+  - item: brede pan met deksel
+  - item: platte schaal
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: tarwebloem
+      - qty: "100"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "300"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "150"
+        unit: ml
+        item: zonnebloemolie
+        note: om in te vetten
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,3"
+        unit: kg
+        item: kippenbouten
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: smen
+        substitute: 2 el boter; de saus wordt dan milder
+      - qty: "150"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "900"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "0,5"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+steps:
+  - do: >-
+      Kneed de bloem, de griesmeel, het zout en het lauwe water tot een zacht,
+      elastisch deeg.
+    uses: [tarwebloem, fijne griesmeel (smida), zout, water]
+    time: 15 minuten
+    sense: >-
+      Het deeg is soepel en licht plakkend en rekt na tien minuten kneden
+      zonder te scheuren als u eraan trekt.
+    done_when: Het deeg veert terug als u er met een vinger in drukt.
+    mistake: >-
+      Te stevig deeg laat zich niet dun trekken; trid vraagt een slapper deeg
+      dan brood.
+  - do: >-
+      Verdeel het deeg in twaalf bollen, leg ze in een schaal met de olie en
+      laat ze een uur rusten.
+    uses: [zonnebloemolie]
+    time: 60 minuten
+    sense: >-
+      De bollen worden slap en glanzend en zakken onder hun eigen gewicht uit
+      tot platte schijven.
+    done_when: De bollen zijn zacht en volledig met olie bedekt.
+  - do: >-
+      Verhit de olijfolie en de smen in de pan en laat de ui zacht worden.
+    uses: [olijfolie, smen, uien]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: De ui zakt in tot een derde en wordt doorschijnend.
+    done_when: De ui is volledig zacht.
+  - do: >-
+      Strooi het kruidenmengsel erover, leg de kip erin en giet het water erbij
+      met de geweekte kikkererwten.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, kippenbouten, gedroogde kikkererwten, water]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vocht is diepgeel en komt tot over de kip.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Dek de pan af en laat de kip met de kikkererwten op laag vuur garen.
+    time: 60-70 minuten
+    heat: laag vuur
+    sense: >-
+      De kikkererwten worden zacht, het vlees trekt van het bot en de saus
+      wordt dik en diepgeel.
+    done_when: >-
+      De kikkererwten zijn zacht en de kip is 75 °C in de kern.
+  - do: >-
+      Trek elke bol op de ingevette werkplek met de vlakke hand uit tot een vel
+      dat doorschijnend is.
+    time: 25 minuten
+    sense: >-
+      Het deeg wordt zo dun dat u de werkplek erdoor ziet; de randen zijn
+      dikker dan het midden.
+    done_when: Elk vel is doorschijnend en ongeveer veertig centimeter breed.
+    mistake: >-
+      Te snel trekken scheurt het deeg; werk van het midden naar de rand en
+      laat het meegeven.
+  - do: >-
+      Leg elk vel op de hete plaat en droog het aan beide kanten, zonder het te
+      laten kleuren.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vel wordt binnen twintig seconden mat en stevig en krijgt lichte
+      blaasjes; het blijft bleek.
+    done_when: Alle vellen zijn droog en soepel, niet bruin of bros.
+  - do: >-
+      Scheur de vellen in stukken van een handpalm en leg ze op een schaal.
+    time: 8 minuten
+    sense: >-
+      De stukken scheuren ongelijk en blijven buigzaam; zij kleven niet aan
+      elkaar.
+    done_when: Alle vellen liggen in stukken gescheurd op de schaal.
+  - do: >-
+      Haal de kip eruit, pluk het vlees in draden en houd de saus warm.
+    time: 12 minuten
+    sense: Het vlees is wit en vezelig; de saus is dik en diepgeel.
+    done_when: Al het vlees ligt los van het bot.
+  - do: >-
+      Bouw het gerecht op: een laag deegstukken, een scheut saus, vlees en
+      kikkererwten, en daarboven opnieuw deeg en saus.
+    time: 10 minuten
+    sense: >-
+      De onderste laag zuigt de saus op en wordt zacht; de bovenste laag blijft
+      nog droog.
+    done_when: Er liggen drie lagen deeg met vlees ertussen.
+    mistake: >-
+      Alle saus in één keer eroverheen gieten maakt een pap van de onderste
+      laag.
+  - do: >-
+      Strooi de peterselie en de kaneel erover en dien direct op met de
+      resterende saus apart.
+    uses: [verse peterselie, gemalen kaneel]
+    time: 4 minuten
+    sense: >-
+      De bovenste laag glanst van de saus en de kaneel ruikt warm boven de
+      gele schaal.
+    done_when: De schaal staat heet op tafel met de saus ernaast.
+chefs_secrets:
+  - >-
+    Laat het deeg een uur in olie rusten. Dat is de enige manier waarop het zich
+    doorschijnend laat trekken.
+  - >-
+    De vellen worden gedroogd, niet gebakken. Bruine vellen worden bros en
+    breken in de saus in plaats van hem op te nemen.
+  - >-
+    Scheuren, niet snijden. De ruwe randen nemen meer saus op, en dat is het
+    hele punt van trid.
+  - >-
+    Bouw het gerecht pas op het laatste moment op; opgebouwd staat trid binnen
+    een kwartier week.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het Souss met linzen in de saus naast de kikkererwten, en met meer
+      kurkuma.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rziza of dun gescheurde msemen in plaats van zelfgetrokken vellen;
+      sneller, met een iets dikkere structuur.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met kippenvleugels en een extra portie kikkererwten; de saus en het deeg
+      blijven hetzelfde.
+serving: >-
+  In één platte schaal in het midden van de tafel, met de hand gegeten uit het
+  eigen deel van de rand. Met extra saus in een kom ernaast.
+storage:
+  fridge: >-
+    De kip met saus drie dagen bij 4 °C; de gedroogde vellen twee dagen in een
+    gesloten bak.
+  freezer: >-
+    De vellen twee maanden bij -18 °C met bakpapier ertussen; de kip twee
+    maanden met saus.
+  reheat: >-
+    De kip met saus afgedekt tot 75 °C en de vellen kort stomen; daarna
+    opnieuw opbouwen.
+  safety: >-
+    Bouw het gerecht pas op wanneer u het opdient; koel kip en saus binnen twee
+    uur tot onder 4 °C.
+allergens: [gluten, melk]
+cross_refs: [R019, R022, R056]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Trid komt zowel in het Souss als rond Marrakech voor en ook onder andere
+      namen, waaronder rfissa-achtige bereidingen met andere deegsoorten. De
+      afbakening tussen trid, rfissa en mehamser is niet scherp; laat een
+      Marokkaanse kok de grenzen en de streek nagaan.
+    - >-
+      De hydratatie van het deeg (300 ml op 500 g droge stof) en de resttijd
+      onder olie zijn beredeneerd, niet getest. Het dun trekken van trid is de
+      moeilijkste handgreep in dit boek en vraagt een testbakker.
+sources: [model-knowledge]
+images:
+  hero: {id: R153-hero, status: outstanding}
+  steps:
+    - {id: R153-step-trekken, status: outstanding, caption: Het deeg dat op de ingevette plaat doorschijnend wordt getrokken}
+    - {id: R153-step-drogen, status: outstanding, caption: Het vel dat op de hete plaat mat wordt zonder te kleuren}
+    - {id: R153-step-lagen, status: outstanding, caption: De gescheurde stukken in lagen met vlees en saus}

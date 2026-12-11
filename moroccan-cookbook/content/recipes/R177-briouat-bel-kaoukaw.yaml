@@ -1,0 +1,249 @@
+id: R177
+slug: briouat-bel-kaoukaw
+chapter: gebak
+title_nl: Briouat bel kaoukaw — pindarolletjes in honing
+name_darija: briouat bel kaoukaw
+name_ar: بريوات بالكاوكاو
+region: heel Marokko
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 45, cook: 28, rest: 20, rest_label: vulling laten afkoelen}
+intro: >-
+  Kaoukaw is pinda, en waar amandel duur is, is pinda dat niet: dit is het
+  feestgebak van de gewone Marokkaanse keuken, in sigaarvorm gerold in plaats
+  van driehoekig gevouwen zodat de vulling er niet uit kan. De pinda's worden
+  eerst geroosterd en grof gestampt, zodat er korrel in de vulling blijft. Het
+  rolletje gaat heet in warme honing en wordt daarna nog door gemalen pinda
+  gewenteld, wat een dubbele laag geeft.
+equipment:
+  - item: brede koekenpan of frituurpan
+    safety: >-
+      Vul de pan maximaal tot de helft en houd een deksel binnen bereik om een
+      vetbrand te doven; nooit water.
+  - item: vijzel of hakmolen
+  - item: steelpan voor de honing
+  - item: rooster boven een bord
+ingredients:
+  - group: vulling
+    items:
+      - qty: "350"
+        unit: g
+        item: pinda's
+        note: ongezouten, met velletje
+        where: >-
+          Marokkaanse winkels verkopen rauwe pinda's per kilo; die roosteren
+          beter dan voorgeroosterde.
+      - qty: "120"
+        unit: g
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "40"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: alleen het geel
+  - group: deeg
+    items:
+      - qty: "12"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, twee vellen op elkaar en met boter bestreken
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+      - qty: "2"
+        unit: el
+        item: water
+        note: voor de deeglijm
+  - group: siroop
+    items:
+      - qty: "400"
+        unit: g
+        item: honing
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "600"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "60"
+        unit: g
+        item: pinda's
+        note: geroosterd en fijngemalen
+steps:
+  - do: >-
+      Rooster de pinda's in een droge pan tot de velletjes loslaten en de kern
+      beige is.
+    uses: [pinda's]
+    time: 10 minuten
+    heat: middelhoog
+    sense: >-
+      De velletjes barsten en laten los, de keuken ruikt naar geroosterde
+      pinda en de kern is beige in plaats van wit.
+    done_when: De velletjes laten los als u de pinda's tussen uw handen wrijft.
+    mistake: >-
+      Donker geroosterde pinda's maken de vulling bitter onder de honing.
+  - do: >-
+      Wrijf de velletjes eraf en stamp de pinda's grof; houd zestig gram apart
+      en maal die fijn.
+    time: 12 minuten
+    sense: >-
+      De grove stamp heeft stukjes ter grootte van een rijstkorrel; het fijne
+      deel is poeder met een vettige glans.
+    done_when: Er is een grove en een fijne portie pinda.
+  - do: >-
+      Meng de grove pinda met de poedersuiker, de kaneel, de gesmolten boter,
+      de dooier en het oranjebloesemwater.
+    uses: [poedersuiker, kaneel, ongezouten boter, eieren, oranjebloesemwater]
+    time: 8 minuten
+    sense: >-
+      De vulling is samenhangend en korrelig en laat zich tot een rol draaien
+      die niet uitzakt.
+    done_when: De vulling houdt zijn vorm als u haar samenknijpt.
+  - do: >-
+      Laat de vulling twintig minuten afkoelen en rol er staafjes van een
+      vinger dik van.
+    time: 22 minuten
+    sense: De staafjes zijn koel, stevig en breken niet bij het optillen.
+    done_when: Er liggen ongeveer vierentwintig staafjes klaar.
+  - do: >-
+      Roer de bloem met het water tot een dunne lijm en snijd het warqa in
+      banen van acht centimeter.
+    uses: [tarwebloem, water, warqa-vellen]
+    time: 8 minuten
+    sense: >-
+      De lijm loopt traag van de lepel; de banen warqa zijn soepel onder een
+      doek.
+    done_when: De lijm is klontvrij en alle banen zijn afgedekt.
+  - do: >-
+      Leg een staafje op een baan, sla de zijkanten naar binnen en rol hem
+      strak op tot een sigaar.
+    time: 15 minuten
+    sense: >-
+      De sigaar is strak en gelijkmatig dik; de uiteinden zijn gesloten door de
+      ingeslagen zijkanten.
+    done_when: Elk rolletje is dicht aan beide uiteinden.
+    mistake: >-
+      Open uiteinden laten de vulling in de olie lopen en doen het vet
+      opschuimen.
+  - do: >-
+      Strijk de naad in met de lijm, druk hem vast en leg het rolletje met de
+      naad naar onderen.
+    time: 5 minuten
+    sense: De naad plakt en komt bij een lichte trek niet los.
+    done_when: Alle rolletjes liggen met de naad naar beneden.
+  - do: >-
+      Verhit de olie tot 170 °C en frituur de rolletjes in porties goudbruin,
+      halverwege gekeerd.
+    uses: [frituurolie]
+    time: 12 minuten
+    heat: olie 170 °C
+    sense: >-
+      Zij drijven na een halve minuut, borrelen rustig en worden gelijkmatig
+      goudbruin; het borrelen neemt af als zij gaar zijn.
+    done_when: De rolletjes zijn goudbruin en borrelen nauwelijks nog.
+    safety: >-
+      Laat de rolletjes met een tang in de olie zakken en vul de pan niet meer
+      dan tot de helft.
+  - do: >-
+      Warm de honing met het oranjebloesemwater tot hij net dun is, niet heter.
+    uses: [honing, oranjebloesemwater]
+    time: 5 minuten
+    heat: zacht, 60 tot 70 °C
+    sense: >-
+      De honing wordt helder en dun en glanst aan de rand; hij mag niet
+      schuimen.
+    done_when: De honing loopt dun van de lepel zonder te schuimen.
+  - do: >-
+      Dompel de hete rolletjes twee minuten in de honing en laat ze op een
+      rooster uitlekken.
+    time: 10 minuten
+    sense: >-
+      Zij sissen bij het onderdompelen; dat betekent dat de honing in het deeg
+      trekt.
+    done_when: De rolletjes zijn glanzend en zwaar van honing.
+  - do: >-
+      Wentel ze nog kleverig door de fijngemalen pinda en laat ze afkoelen.
+    time: 20 minuten
+    sense: >-
+      Het pindapoeder blijft als een dikke laag plakken; koud is het deeg
+      knapperig onder de honing.
+    done_when: De rolletjes zijn koud en rondom met pinda bedekt.
+chefs_secrets:
+  - >-
+    Houd de vulling grof. Fijngemalen pinda wordt pasta; stukjes ter grootte
+    van een rijstkorrel geven de bite waar dit gebak om bekend is.
+  - >-
+    Rol in plaats van vouw. Pindavulling is losser dan amandelspijs en loopt
+    uit een driehoek; een sigaar met ingeslagen zijkanten houdt haar binnen.
+  - >-
+    Honing op zestig tot zeventig graden en het gebak heet: alleen dat verschil
+    trekt de honing naar binnen.
+  - >-
+    De tweede laag gemalen pinda moet op de nog kleverige honing; een minuut
+    later blijft zij niet meer plakken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met de helft sesampasta door de vulling, wat de rolletjes romiger en
+      minder zoet maakt.
+  - kind: budget
+    traditional: true
+    text: >-
+      Zonder de tweede laag pinda; dan blijft het een eenvoudig rolletje in
+      honing.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In de oven op 180 °C met gesmolten boter bestreken; minder vet, maar het
+      deeg blijft bleker.
+serving: >-
+  Koud bij muntthee, naast de amandelversie zodat het verschil in vulling
+  opvalt. Drie per persoon.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten doos bij kamertemperatuur acht dagen, in één
+    laag.
+  freezer: >-
+    Ongefrituurd twee maanden bij -18 °C; frituur ze bevroren en dompel daarna.
+  reheat: >-
+    Vijf minuten op 160 °C maakt zacht geworden rolletjes weer knapperig.
+  safety: >-
+    De vulling bevat rauwe dooier en wordt in de olie doorgebakken; frituur op
+    170 °C tot het borrelen stopt.
+allergens: [gluten, noten, ei, melk, pinda]
+cross_refs: [R176, R179, R145]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Pindabriouat is in heel Marokko te koop, maar of de sigaarvorm of de
+      driehoek de gangbare vorm is, verschilt per stad. Dit boek kiest de
+      sigaar omdat de vulling losser is; laat een Marokkaanse patissier dit
+      bevestigen.
+    - >-
+      Pinda is een veelvoorkomend allergeen en staat hier apart van noten in de
+      allergenenlijst. Controleer voor publicatie of de Nederlandse
+      etiketteringsregels deze formulering voorschrijven.
+sources: [model-knowledge]
+images:
+  hero: {id: R177-hero, status: outstanding}
+  steps:
+    - {id: R177-step-stampen, status: outstanding, caption: "De geroosterde pinda's grof gestampt, met stukjes ter grootte van rijstkorrels"}
+    - {id: R177-step-rollen, status: outstanding, caption: "De zijkanten ingeslagen en het rolletje strak opgerold tot een sigaar"}
+    - {id: R177-step-pinda, status: outstanding, caption: "De rolletjes door gemalen pinda gewenteld over de kleverige honing"}

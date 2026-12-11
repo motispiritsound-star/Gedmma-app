@@ -1,0 +1,143 @@
+id: equipment
+title_nl: Gereedschap
+standfirst: >-
+  Een tajine, een vijzel en een zware pan. Alles in dit boek kan daarmee, en
+  voor elk stuk gereedschap staat erbij wat u in een Nederlandse keuken in
+  plaats daarvan gebruikt.
+intro: >-
+  Marokkaans koken vraagt weinig apparatuur en veel geduld. Niets in dit boek
+  heeft een machine nodig; waar een machine helpt, staat dat in het recept als
+  variant onder "Ander keukengerei". Koop niets vooruit. Kook eerst drie
+  tajines in een gewone braadpan, en schaf pas daarna een echte aan als u merkt
+  dat u hem wilt.
+items:
+- name_nl: Tajine van aardewerk
+  darija: tajine
+  arabic: طاجين
+  what: >-
+    Een platte schaal met een kegelvormig deksel. De kegel vangt de damp, laat
+    hem langs de koude wand teruglopen en houdt het gerecht vochtig zonder dat
+    er water bij hoeft.
+  alternative: >-
+    Een zware braadpan met een goed sluitend deksel en het vuur laag. Het
+    resultaat is negentig procent gelijk; wat u mist is de vorm aan tafel.
+  care: >-
+    Nieuw aardewerk eerst een nacht in water zetten. Altijd op laag vuur en met
+    een vlamverdeler op gas; op inductie werkt het niet zonder adapterplaat.
+  safety: >-
+    Nooit koud aardewerk op een hete plaat of heet aardewerk in koud water: het
+    barst. Geglazuurd aardewerk alleen kopen bij een verkoper die kan zeggen
+    dat het loodvrij is.
+- name_nl: Couscoussier
+  darija: keskes
+  arabic: كسكاس
+  what: >-
+    Een hoge pan met een zeefinzet erop. De stoom uit de bouillon gaart de
+    korrels; de naad tussen beide delen wordt met deeg of een doek gedicht.
+  alternative: >-
+    Een hoge pan met een metalen vergiet erop en een natte doek in de naad.
+    Werkt goed zolang de zeef niet in de bouillon hangt.
+  care: Direct na gebruik uitspoelen; ingedroogde couscous is niet meer te boenen.
+- name_nl: Theepot
+  darija: berrad
+  arabic: براد
+  what: >-
+    Metalen pot met een hoge gebogen tuit, waaruit van hoogte wordt geschonken
+    zodat er schuim op het glas komt.
+  alternative: Elke theepot; van hoogte schenken lukt dan minder goed.
+  safety: >-
+    Een berrad wordt over zijn hele oppervlak heet, handvat inbegrepen. Gebruik
+    een doek en zet hem op een onderzetter.
+- name_nl: Vijzel
+  darija: mehraz
+  arabic: مهراز
+  what: >-
+    Zwaar brons of steen. Knoflook met grof zout wordt hierin pasta, en dat is
+    iets anders dan knoflook die door een pers is geduwd.
+  alternative: >-
+    De platte kant van een koksmes op een plank, met zout als schuurmiddel. Een
+    hakmolen maakt water in plaats van pasta.
+  care: Alleen met heet water uitspoelen; zeep trekt in steen en komt er terug uit.
+- name_nl: Kneedschaal
+  darija: gsaa
+  arabic: قصعة
+  what: >-
+    Brede, lage schaal van aardewerk of hout waarin brood wordt gekneed en
+    couscous wordt losgewreven. De breedte is het punt: u werkt met twee handen
+    plat.
+  alternative: >-
+    De grootste platte schaal die u heeft, of een schoon werkblad. Een diepe
+    mengkom werkt tegen u bij couscous.
+- name_nl: Platte koekenpan
+  darija: tbsil
+  arabic: طبسيل
+  what: >-
+    Een vlakke, lage plaat voor msemen, baghrir en warqa. Het oppervlak moet
+    glad zijn en de warmte gelijkmatig verdelen.
+  alternative: >-
+    Een zware gietijzeren of antiaanbakpan van 26 cm. Voor warqa een
+    omgekeerde pan boven een pan kokend water.
+  care: >-
+    Gietijzer na gebruik droogwrijven met een druppel olie; een plaat voor
+    msemen hoort licht ingebrand te zijn.
+- name_nl: Zware pan met dikke bodem
+  darija: tanjra
+  arabic: طنجرة
+  what: >-
+    Voor soep, bouillon en alles wat uren suddert. Een dikke bodem is het enige
+    wat aanbranden tegenhoudt bij melk en griesmeel.
+  alternative: Een gietijzeren braadpan. Dunne pannen vragen een vlamverdeler.
+- name_nl: Frituurpan of hoge koekenpan
+  darija: meqla
+  arabic: مقلة
+  what: >-
+    Voor briouat, chebakia, zlabia en maakouda. Een thermometer is geen luxe:
+    de meeste fouten in gefrituurd gebak zijn temperatuurfouten.
+  alternative: Een hoge pan met een frituurthermometer aan de rand.
+  safety: >-
+    Vul de pan tot maximaal de helft, houd een deksel binnen bereik om een
+    vetbrand te doven en blus nooit met water. Laat de pan nooit zonder
+    toezicht.
+- name_nl: Houtskoolgrill
+  darija: mijmar
+  arabic: مجمر
+  what: >-
+    Een kleine kleipot voor houtskool waarop in Marokko kefta, sardines en
+    brochettes worden geroosterd.
+  alternative: >-
+    Een gewone barbecue of een grillpan. Een grillpan geeft geen rook; reken
+    erop dat dat scheelt in smaak.
+  safety: >-
+    Alleen buiten, nooit in huis of in een tent: smeulende houtskool geeft
+    koolmonoxide af, dat u niet ruikt.
+- name_nl: Oven
+  darija: ferran
+  arabic: فران
+  what: >-
+    In Marokkaanse wijken bakt de gemeenschapsoven het brood en de feestgerechten
+    van het hele blok. Thuis is een gewone oven voldoende.
+  alternative: >-
+    Een huisoven met een baksteen of bakstaal erin, voorverwarmd met de steen
+    mee, komt het dichtst bij de vloer van een ferran.
+  care: >-
+    Controleer uw oven met een losse thermometer. Vijftien graden verschil is
+    in gebak direct zichtbaar.
+- name_nl: Fijne zeef en neteldoek
+  darija: ghorbal
+  arabic: غربال
+  what: >-
+    Voor amandelmelk, gezeefde bloem en het uitpersen van gruis. Een grove zeef
+    laat precies door wat u eruit wilde houden.
+  alternative: Een schone theedoek over een vergiet.
+- name_nl: Keukenweegschaal en thermometer
+  darija: null
+  arabic: null
+  what: >-
+    Dit boek werkt metrisch en noemt kerntemperaturen. Deeghydratatie, suikersiroop
+    en kip zijn geen gokwerk.
+  alternative: >-
+    Geen. Volumematen voor bloem en een keukenklok in plaats van een
+    thermometer zijn de twee gewoonten die de meeste mislukkingen veroorzaken.
+closing: >-
+  Wat u echt nodig heeft is een zware pan, een vijzel, een platte pan en een
+  thermometer. De rest is prettig, en bijna alles in dit boek kan zonder.

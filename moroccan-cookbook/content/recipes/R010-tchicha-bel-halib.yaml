@@ -1,0 +1,131 @@
+id: R010
+slug: tchicha-bel-halib
+chapter: ontbijt
+title_nl: Tchicha bel halib — gerstepap met melk
+name_darija: tchicha bel halib
+name_ar: تشيشة بالحليب
+region: Midden-Atlas, Amazigh keuken
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 5, cook: 30, rest: 0}
+intro: >-
+  Tchicha is gebroken gerst, grover dan meel en fijner dan hele korrels, en in
+  de Atlas is het een vast ontbijt. Gekookt in water en afgemaakt met melk geeft
+  het een pap die zacht is maar nog altijd iets om op te bijten heeft. Zonder
+  suiker en met olijfolie is het een hartig gerecht; met honing een zoet. In
+  berghuishoudens wordt tchicha vaak met de melk van de ochtend gemaakt, en
+  daarom warm gegeten zodra die binnen is.
+equipment:
+  - item: pan met dikke bodem
+  - item: garde
+    alt: een houten spatel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "180"
+        unit: g
+        item: gepelde gerst
+        note: gebroken of gemalen tot gries
+        where: Bij Marokkaanse winkels als tchicha of belboula; anders gerstegort kort vermalen.
+      - qty: "800"
+        unit: ml
+        item: water
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "500"
+        unit: ml
+        item: volle melk
+      - qty: "20"
+        unit: g
+        item: boter
+  - group: topping
+    items:
+      - qty: "3"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: olijfolie
+        note: voor de hartige versie
+steps:
+  - do: >-
+      Breng het water met het zout aan de kook en strooi de gerst er in een
+      straal in terwijl u roert.
+    uses: [water, zout, gepelde gerst]
+    time: 3 minuten
+    heat: hoog vuur
+    sense: Het water bruist op en wordt meteen troebel.
+    done_when: Alle gerst is in de pan en er liggen geen klonten op de bodem.
+    mistake: Alles in één keer erin gooien geeft klonten die niet meer losgaan.
+  - do: >-
+      Draai het vuur laag en laat de gerst zachtjes koken. Roer elke paar minuten
+      langs de bodem.
+    time: 18-20 minuten
+    heat: laag vuur
+    sense: De pap wordt dik en begint te ploppen; de korrels zwellen zichtbaar op.
+    done_when: Een korrel is zacht tot in het midden maar niet papperig.
+  - do: Giet de melk er in delen bij en blijf roeren.
+    uses: [volle melk]
+    time: 8 minuten
+    heat: laag vuur
+    sense: De pap wordt lichter van kleur, romiger en loopt weer van de lepel.
+    done_when: De pap is glad en heeft de dikte van dunne yoghurt.
+    mistake: Melk in één keer koud erbij doet de pap klonteren.
+  - do: Roer de boter erdoor en haal de pan van het vuur.
+    uses: [boter]
+    time: 2 minuten
+    heat: laag vuur
+    sense: De boter smelt in en er komt een glans op het oppervlak.
+    done_when: Er drijft geen ongesmolten boter meer bovenop.
+  - do: >-
+      Schep de pap in schalen. Voor de zoete versie honing en kaneel erover; voor
+      de hartige een scheut olijfolie en een snuf zout.
+    uses: [honing, kaneel, olijfolie]
+    time: 3 minuten
+    sense: De honing zakt in sliertjes door de pap; de olie blijft als een plas liggen.
+    done_when: De schalen staan dampend op tafel.
+  - do: >-
+      Geef er warme melk apart bij zodat ieder zijn pap kan aanlengen zoals hij
+      hem wil.
+    time: 2 minuten
+    sense: De pap dikt tijdens het eten nog wat na.
+    done_when: Er staat een kannetje warme melk op tafel.
+chefs_secrets:
+  - >-
+    Rooster de gerst eerst twee minuten droog in de pan. Dat geeft een notige
+    toon die de pap veel minder vlak maakt.
+  - >-
+    De pap dikt sterk na bij afkoelen. Maak hem iets dunner dan u hem wilt eten.
+  - >-
+    Hartig met olijfolie en zout is in de bergen gebruikelijker dan zoet. Probeer
+    die versie minstens één keer.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige dorpen wordt tchicha met lben in plaats van melk afgemaakt, wat
+      een frisse, zure pap geeft.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Met water en olijfolie in plaats van melk en boter is het gerecht volledig
+      plantaardig en nog steeds authentiek.
+serving: >-
+  In diepe schalen bij het ontbijt, met dadels en munthee. In de winter ook als
+  avondmaaltijd, dan hartig met olijfolie en olijven ernaast.
+storage:
+  fridge: Drie dagen in een gesloten bak; de pap wordt stijf.
+  freezer: Twee maanden bij -18 °C in porties.
+  reheat: Met een scheut melk op laag vuur, roerend, tot 75 °C.
+allergens: [gluten, melk]
+cross_refs: [R004, R005, R014]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R010-hero, status: outstanding}
+  steps: []

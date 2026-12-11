@@ -1,0 +1,195 @@
+id: R195
+slug: ras-el-hanout
+chapter: basis
+title_nl: Ras el hanout — het eigen kruidenmengsel
+name_darija: ras el hanout
+name_ar: رأس الحانوت
+region: Fez / Marrakech
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 8, rest: 0}
+intro: >-
+  Ras el hanout betekent letterlijk het hoofd van de winkel: het beste wat de
+  kruidenhandelaar heeft. Er bestaat geen vast recept. Elke attar in Fez en
+  Marrakech heeft zijn eigen mengeling, soms van twaalf en soms van dertig
+  specerijen, en verkoopt die onder zijn eigen naam. Dit is daarom geen
+  reconstructie van één mengsel maar een werkbare basis van twaalf specerijen
+  die in vrijwel alle Marokkaanse ras el hanout voorkomen.
+equipment:
+  - item: koekenpan
+  - item: vijzel of specerijenmolen
+    alt: een kruidenmolen of een schone koffiemolen
+  - item: glazen pot met deksel
+  - item: fijne zeef
+ingredients:
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: el
+        item: komijnzaad
+      - qty: "2"
+        unit: el
+        item: gemalen koriander
+        substitute: korianderzaad, zelf geroosterd en gemalen; dat is aromatischer
+      - qty: "1"
+        unit: el
+        item: kaneel
+      - qty: "1"
+        unit: el
+        item: kurkuma
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "2"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: gemalen nootmuskaat
+      - qty: "1"
+        unit: tl
+        item: anijszaad
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "8"
+        unit: stuk
+        item: kruidnagel
+      - qty: "1"
+        unit: el
+        item: gedroogde rozenknoppen
+        where: >-
+          Marokkaanse en Turkse kruidenwinkels verkopen gedroogde rozenknoppen
+          per zakje.
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        optional: true
+steps:
+  - do: >-
+      Rooster het komijnzaad en het anijszaad droog in de pan tot zij ruiken.
+    uses: [komijnzaad, anijszaad]
+    time: 4 minuten
+    heat: middelzacht
+    sense: >-
+      De zaden worden een halve tint donkerder en de keuken ruikt scherp en
+      warm; zij beginnen licht te knetteren.
+    done_when: De zaden ruiken sterk en zijn iets donkerder.
+    mistake: >-
+      Donker geroosterde specerijen worden bitter en dat is in het hele mengsel
+      te smaken.
+  - do: >-
+      Rooster de kruidnagel en de rozenknoppen tien seconden mee en haal de pan
+      van het vuur.
+    uses: [kruidnagel, gedroogde rozenknoppen]
+    time: 2 minuten
+    heat: middelzacht
+    sense: >-
+      De rozenknoppen worden droog en breekbaar en de kruidnagel glanst van
+      zijn eigen olie.
+    done_when: De rozenknoppen zijn droog en breekbaar.
+  - do: >-
+      Laat alles volledig afkoelen op een koud bord.
+    time: 10 minuten
+    sense: De zaden voelen koud aan en zijn droog en hard.
+    done_when: Alles is koud.
+    mistake: >-
+      Warme specerijen malen tot pasta in plaats van poeder, doordat hun olie
+      vrijkomt.
+  - do: >-
+      Maal de geroosterde specerijen in de vijzel of de molen tot fijn poeder.
+    time: 8 minuten
+    sense: >-
+      Het poeder is fijn en egaal bruin en er zitten geen hele zaden meer in.
+    done_when: Er zijn geen hele zaden meer te zien.
+  - do: >-
+      Zeef het poeder en maal wat achterblijft nog een keer.
+    time: 5 minuten
+    sense: >-
+      Door de zeef komt fijn, los poeder; in de zeef blijven alleen vezels en
+      schilletjes achter.
+    done_when: Alleen vezels blijven in de zeef achter.
+  - do: >-
+      Meng het gemalen poeder met de kaneel, de kurkuma, de gember, de peper,
+      de nootmuskaat, de paprika, de koriander en de chili.
+    uses: [kaneel, kurkuma, gemalen gember, zwarte peper, gemalen nootmuskaat, zoete paprikapoeder, gemalen koriander, gemalen chili]
+    time: 6 minuten
+    sense: >-
+      Het mengsel is roodbruin en egaal en ruikt in lagen: eerst komijn, dan
+      kaneel, dan roos.
+    done_when: De kleur is overal gelijk roodbruin.
+  - do: >-
+      Doe het mengsel in een gesloten pot en zet die donker en droog weg.
+    time: 2 minuten
+    sense: Het poeder ligt los in de pot en klontert niet.
+    done_when: De pot is gevuld en gesloten.
+    safety: >-
+      Gebruik een volledig droge pot; vocht in specerijen leidt binnen weken tot
+      schimmel.
+chefs_secrets:
+  - >-
+    Rooster alleen de hele zaden en laat ze koud worden voordat u maalt. Gemalen
+    specerijen roosteren verbrandt ze.
+  - >-
+    Meng gemalen specerijen pas na het malen erbij. Zij branden aan in de pan en
+    verliezen in de molen hun kleur.
+  - >-
+    Maak kleine hoeveelheden. Dit mengsel is na drie maanden merkbaar vlakker;
+    een attar maalt daarom op bestelling.
+  - >-
+    Rozenknoppen zijn geen versiering. Zij geven de bloemige toon waaraan
+    Marokkaanse ras el hanout te herkennen is.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met saffraan erdoor, zoals in dure mengsels uit Fez; voeg die pas bij
+      gebruik toe, niet aan de voorraad.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met lavendel en gedroogde gemberwortel, wat in zuidelijke mengsels
+      voorkomt.
+  - kind: budget
+    traditional: true
+    text: >-
+      Alleen komijn, koriander, kaneel, gember, peper en kurkuma; dat is de
+      eenvoudige huismengeling.
+serving: >-
+  Een theelepel per tajine voor vier personen, aan het begin bij de olie en de
+  uien. Ras el hanout wil even meebakken.
+storage:
+  fridge: >-
+    Niet in de koelkast; condens bederft specerijen. Donker, droog en gesloten
+    bij kamertemperatuur drie maanden op volle kracht.
+  freezer: >-
+    Zes maanden bij -18 °C in een gesloten pot; laat de pot gesloten op
+    kamertemperatuur komen voor gebruik.
+  reheat: Niet van toepassing; dit is een droge voorraad.
+  safety: >-
+    Gebruik altijd een droge, schone lepel; een vochtige lepel brengt schimmel
+    in de pot.
+allergens: []
+cross_refs: [R196, R200, R039]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Er bestaat geen standaardsamenstelling van ras el hanout. Dit boek geeft
+      een basis van twaalf specerijen en zegt nadrukkelijk dat dit niet het
+      authentieke mengsel is. Laat een Marokkaanse attar nakijken of deze twaalf
+      inderdaad in vrijwel elk mengsel voorkomen.
+    - >-
+      Sommige historische mengsels bevatten specerijen die in Europa niet vrij
+      verkrijgbaar zijn of niet meer worden gebruikt. Dit boek noemt die niet en
+      moet voor publicatie worden nagekeken op volledigheid van die uitspraak.
+sources: [model-knowledge]
+images:
+  hero: {id: R195-hero, status: outstanding}
+  steps:
+    - {id: R195-step-roosteren, status: outstanding, caption: "Het komijn- en anijszaad droog geroosterd in de pan"}
+    - {id: R195-step-malen, status: outstanding, caption: "Het geroosterde zaad gemalen tot fijn, egaal poeder"}

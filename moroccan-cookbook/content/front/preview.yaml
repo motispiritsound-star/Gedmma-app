@@ -1,0 +1,43 @@
+# Text for the free ten-recipe sample. The sample is built from the same
+# sources as the book: it is ten real recipes, not a trailer.
+id: preview
+title_nl: "Tien recepten uit dit boek"
+standfirst: >-
+  Een gratis voorproef. Tien volledige recepten, precies zoals zij in het boek
+  staan — niets ingekort, niets weggelaten.
+body:
+  - >-
+    Deze tien recepten komen uit tien verschillende hoofdstukken. Zij zijn
+    gekozen om te laten zien wat dit boek anders doet: elke stap zegt wat u doet,
+    hoe lang, op welk vuur, en waaraan u ziet, ruikt of voelt dat u verder kunt.
+    Nergens staat 'gaar laten worden'.
+  - >-
+    U vindt hier het dagelijkse brood, de harira die de ramadan opent, de
+    kiptajine met ingemaakte citroen en olijven, de couscous met zeven groenten
+    die drie stoombeurten vraagt, en de chermoula die onder de helft van de
+    visgerechten ligt. Twee ervan zijn uitdagend. Dat is met opzet.
+  - >-
+    De foto's bij deze recepten zijn nog niet gemaakt. Waar beeld hoort, staat
+    een gereserveerd vlak met de opdracht erin. Dat geldt in deze voorproef en in
+    het boek, en het staat daar even eerlijk bij.
+closing_title: "Wat er verder in staat"
+closing:
+  - >-
+    Het volledige boek heeft tweehonderd recepten in vijftien hoofdstukken, van
+    ontbijt en brood tot tajines, couscous, streetfood, feestgerechten,
+    ramadangerechten, gebak en zes basisbereidingen die in de helft van het boek
+    terugkomen.
+  - >-
+    Daarnaast: een voorraadkast van negentien ingrediënten, een
+    gereedschapsgids, acht technieken die het hele boek dragen, elf menu's met
+    werkplan — van een doordeweekse avond tot een bruiloft — een woordenlijst van
+    zeventig Marokkaanse keukentermen, en acht registers waaronder een op
+    hoofdingrediënt, een op streek en een op bereidingstijd.
+  - >-
+    Alles halal, alles metriek, standaard voor vier personen. Elk recept draagt
+    een geschatte voedingswaarde en de wettelijk aangewezen allergenen.
+honesty: >-
+  Geen recept in dit boek is in een testkeuken bereid. De recepten zijn
+  geschreven en redactioneel nagelopen, niet gekookt, en dat staat ook in het
+  boek zelf. De voedingswaarden zijn berekende schattingen uit een algemene
+  voedingsmiddelentabel, geen laboratoriumanalyse.

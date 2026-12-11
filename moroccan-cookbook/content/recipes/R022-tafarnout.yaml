@@ -1,0 +1,150 @@
+id: R022
+slug: tafarnout
+chapter: brood
+title_nl: Tafarnout — Amazigh brood op hete stenen
+name_darija: tafarnout
+name_ar: تافرنوت
+region: Anti-Atlas en Souss, Amazigh keuken
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 20, rest: 70, rest_label: rijzen}
+intro: >-
+  Tafarnout is brood dat gebakken wordt op of tussen hete stenen, een methode
+  die ouder is dan de oven. In de Anti-Atlas en het Souss wordt een vuur op een
+  laag platte stenen gestookt, de as weggeveegd en het deeg rechtstreeks op de
+  hete steen gelegd. Het brood krijgt daardoor een onregelmatige, gevlekte korst
+  en een rokerige toon. Thuis benadert u dat met een pizzasteen of een
+  gietijzeren plaat in een zo heet mogelijke oven.
+equipment:
+  - item: pizzasteen of zware gietijzeren plaat
+    alt: een omgekeerde bakplaat, voorverwarmd
+    safety: Verwarm de steen minstens 45 minuten voor; een koude steen barst niet maar bakt slecht.
+  - item: grote kom
+  - item: bakschep of plank
+    alt: een stuk stevig karton met bakpapier
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: tarwebloem
+      - qty: "100"
+        unit: g
+        item: grove griesmeel
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "330"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: fijne griesmeel (smida)
+        note: om te bestuiven
+steps:
+  - do: >-
+      Verwarm de oven met de steen erin op de hoogste stand en laat hem lang
+      doorwarmen.
+    time: 45 minuten
+    heat: 250 °C
+    sense: De steen voelt stralend heet aan als u uw hand er kort boven houdt.
+    done_when: De oven is minstens drie kwartier op temperatuur geweest.
+  - do: >-
+      Los de gist op in het lauwe water en laat het staan tot het schuimt.
+    uses: [gedroogde gist, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Er komt een schuimlaag op het water.
+    done_when: Het water schuimt over de hele breedte.
+  - do: >-
+      Meng de bloem, de grove griesmeel en het zout, giet het gistwater en de
+      olijfolie erbij en kneed tot een stevig deeg.
+    uses: [tarwebloem, grove griesmeel, zout, olijfolie]
+    time: 12 minuten
+    sense: Het deeg wordt glad maar blijft door de grove griesmeel korrelig aanvoelen.
+    done_when: Het deeg veert terug en laat de kom schoon achter.
+  - do: Dek het deeg af en laat het rijzen tot het bijna verdubbeld is.
+    time: 60 minuten
+    heat: 25-30 °C
+    sense: Het deeg loopt op en voelt luchtig aan.
+    done_when: Het deeg is bijna verdubbeld in volume.
+  - do: >-
+      Verdeel het deeg in twee stukken en druk ze met de hand plat tot ronde,
+      onregelmatige schijven van een centimeter dik. Bestuif ze met fijne
+      griesmeel.
+    uses: [fijne griesmeel (smida)]
+    time: 6 minuten
+    sense: Het deeg geeft mee en houdt de vorm die uw handen eraan geven.
+    done_when: De schijven zijn ongeveer twintig centimeter en gelijk dik.
+    mistake: >-
+      Perfect ronde, uitgerolde schijven passen niet bij dit brood; de hand geeft
+      het zijn vorm.
+  - do: Laat de schijven tien minuten rusten onder een doek.
+    time: 10 minuten
+    heat: kamertemperatuur
+    sense: Het oppervlak wordt mat en iets boller.
+    done_when: Het deeg is zichtbaar luchtiger geworden.
+  - do: >-
+      Schuif de schijven rechtstreeks op de hete steen en bak ze zonder de
+      ovendeur vaker dan nodig te openen.
+    time: 8-10 minuten
+    heat: 250 °C
+    sense: >-
+      Het brood loopt binnen een minuut op, krijgt donkere blaren en de korst
+      wordt ongelijkmatig gevlekt.
+    done_when: >-
+      Het brood is opgelopen met donkere vlekken en klinkt hol bij kloppen.
+    mistake: >-
+      De oven telkens openen laat de hitte ontsnappen en het brood blijft dan
+      bleek en plat.
+  - do: >-
+      Veeg losse griesmeel van de onderkant en laat de broden op een rooster
+      afkoelen.
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: De korst kraakt terwijl het brood afkoelt.
+    done_when: Het brood is handwarm en de korst stevig.
+chefs_secrets:
+  - >-
+    De steen moet langer voorverwarmen dan u denkt. Alle karakter van dit brood
+    komt van de klap hitte in de eerste minuut.
+  - >-
+    Grove griesmeel in het deeg geeft het typische korreltje. Met alleen bloem
+    krijgt u een gewoon plat brood.
+  - >-
+    Bak op de onderste richel. Tafarnout hoort van onderen zijn kleur te krijgen,
+    net als op de steen.
+variations:
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Boven een houtvuur op platte stenen, zoals het oorspronkelijk gaat, krijgt
+      het brood een rokerige toon die een oven niet geeft.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een deel gerstemeel wordt het brood donkerder en nootachtiger, zoals in
+      de hogere dorpen.
+serving: >-
+  In stukken gescheurd bij een tagine of bij olijfolie, honing en amlou.
+  Tafarnout hoort bij de maaltijd, niet ernaast.
+storage:
+  fridge: Niet aanraden; het brood wordt stug en droog.
+  freezer: Drie maanden bij -18 °C, in stukken.
+  reheat: Een paar minuten op de hete steen of in een droge pan.
+allergens: [gluten]
+cross_refs: [R013, R014, R023]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R022-hero, status: outstanding}
+  steps:
+    - {id: R022-step-steen, status: outstanding, caption: Het deeg dat op de hete steen wordt geschoven}

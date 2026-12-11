@@ -1,0 +1,202 @@
+id: R076
+slug: tanjia-marrakchia
+chapter: tajine-vlees
+title_nl: Tanjia Marrakchia — lamsvlees uit de aardewerken kruik
+name_darija: tanjia marrakchia
+name_ar: طنجية مراكشية
+region: Marrakech
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 240, rest: 0}
+intro: >-
+  Tanjia is de kruik en het gerecht tegelijk. In Marrakech vullen mensen de
+  kruik thuis met vlees, specerijen, knoflook en ingemaakte citroen, binden hem
+  af met papier en brengen hem naar de hammam of de openbare oven, waar hij
+  uren in de nagloeiende as staat. Er gaat geen druppel water in: het vlees
+  stooft in zijn eigen vocht en in smen. Thuis werkt een gietijzeren pan met
+  deksel in een lage oven bijna net zo goed.
+equipment:
+  - item: aardewerken tanjia-kruik
+    alt: een gietijzeren pan met deksel, of een braadzak in een lage oven
+    safety: >-
+      Zet een aardewerken kruik in een koude oven en laat hem met de oven
+      opwarmen; een koude kruik in een hete oven kan barsten.
+  - item: oven
+  - item: bakpapier en keukentouw
+    alt: alleen bij de kruik; een pan heeft een deksel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,3"
+        unit: kg
+        item: lamsschouder
+        note: in grote stukken met bot
+        substitute: lamsnek, of runderschenkel voor een nog vollere smaak
+      - qty: "100"
+        unit: g
+        item: lamsvet (buikvet)
+        note: in blokjes
+        substitute: 60 g smen extra
+      - qty: "12"
+        unit: teen
+        item: knoflook
+        note: ongepeld
+      - qty: "60"
+        unit: g
+        item: smen
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in vieren
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: ras el hanout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de komijn, de gember, de kurkuma,
+      de zwarte peper, het zout en de ras el hanout.
+    uses: [saffraandraadjes, gemalen komijn, gemalen gember, kurkuma, zwarte peper, zout, ras el hanout]
+    time: 4 minuten
+    sense: Het mengsel is diep oranjebruin en ruikt sterk naar komijn.
+    done_when: De saffraan is tot poeder gewreven.
+  - do: >-
+      Wrijf het kruidenmengsel grondig door het vlees en de vetblokjes.
+    uses: [lamsschouder, lamsvet (buikvet)]
+    time: 6 minuten
+    sense: Het vlees is overal donker gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Doe het vlees, het vet, de ongepelde knoflooktenen, de smen, de olijfolie
+      en de parten ingemaakte citroen in de kruik of de pan. Voeg geen water toe.
+    uses: [knoflook, smen, olijfolie, ingemaakte citroen]
+    time: 5 minuten
+    sense: De kruik is vol maar niet aangedrukt; er staat geen vocht in.
+    done_when: Alles zit in de kruik zonder water.
+    mistake: >-
+      Water toevoegen maakt er een stoofpot van. Tanjia stooft in zijn eigen
+      vocht; dat is het hele idee.
+  - do: >-
+      Sluit de kruik af met bakpapier en keukentouw, of leg het deksel op de pan.
+    time: 4 minuten
+    sense: De opening is strak gesloten en er kan geen stoom uit.
+    done_when: De kruik is luchtdicht afgesloten.
+  - do: >-
+      Zet de kruik in een koude oven en verwarm oven en kruik samen op.
+    time: 20 minuten
+    heat: oven van koud naar 140 °C
+    sense: De oven komt langzaam op temperatuur met de kruik erin.
+    done_when: De oven staat op 140 °C.
+  - do: >-
+      Laat de tanjia uren stoven zonder de kruik te openen.
+    time: 210-230 minuten
+    heat: 140 °C
+    sense: >-
+      Uit de oven komt een geur van komijn, knoflook en gesmolten vet; het
+      papier bolt licht op.
+    done_when: >-
+      De tijd is om; openmaken tijdens het stoven laat alle stoom ontsnappen.
+    mistake: >-
+      Tussentijds kijken kost u een half uur kooktijd en de stoom die het vlees
+      zacht maakt.
+  - do: >-
+      Haal de kruik uit de oven, maak hem open en schud hem voorzichtig om zodat
+      vlees en vet zich mengen.
+    time: 5 minuten
+    sense: >-
+      Het vlees ligt in een laag gesmolten vet en eigen sap en valt bij
+      aanraking van het bot.
+    done_when: Het vlees valt uiteen en het vet is helder en goud.
+  - do: >-
+      Knijp de zachte knoflook uit de velletjes terug in de kruik en roer de
+      koriander erdoor.
+    uses: [verse koriander]
+    time: 3 minuten
+    sense: De knoflook is zoet en romig geworden en lost op in het vet.
+    done_when: De knoflookvelletjes zijn eruit en de saus is gebonden.
+  - do: >-
+      Zet de kruik op tafel met brood, extra komijn en zout.
+    uses: [gemalen komijn]
+    time: 2 minuten
+    sense: De kruik dampt en ruikt naar komijn en gesmolten vet.
+    done_when: De kruik staat heet op tafel.
+chefs_secrets:
+  - >-
+    Geen water. Dat is de enige regel van tanjia; alles wat u in de kruik stopt
+    moet het vocht zelf meebrengen.
+  - >-
+    Laat de knoflook ongepeld. De velletjes houden de tenen heel, en u knijpt ze
+    er op het eind zo uit.
+  - >-
+    Het vet is een ingrediënt, geen afval. Wie het weglaat houdt droog vlees
+    over; tanjia leeft van dat gesmolten vet.
+  - >-
+    Een kruik die een nacht in een lage oven of op een warmhoudplaat staat is
+    nog beter. Marrakech laat hem traditioneel een halve dag staan.
+variations:
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In de openbare oven of in de nagloeiende as van een hammam, zoals het in
+      Marrakech gaat; thuis is een oven op 140 °C het dichtste alternatief.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met runderschenkel in plaats van lamsschouder wordt de saus nog voller;
+      reken op een uur extra.
+  - kind: budget
+    traditional: true
+    text: >-
+      Tanjia is van oorsprong een gerecht voor werklieden en wordt met de
+      goedkoopste delen gemaakt. Dat is geen compromis maar het recept.
+serving: >-
+  Uit de kruik op tafel, met brood als bestek, komijn en zout apart. Niets
+  erbij; een glas lben past goed.
+storage:
+  fridge: Vier dagen bij 4 °C; het vet stijft op en beschermt het vlees.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Afgedekt in een oven van 150 °C tot 75 °C in de kern.
+  safety: >-
+    Vlees dat vier uur op 140 °C heeft gestaan is ruim boven 75 °C. Koel
+    restanten binnen twee uur tot koelkasttemperatuur.
+allergens: [melk]
+cross_refs: [R077, R091, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R076-hero, status: outstanding}
+  steps:
+    - {id: R076-step-kruik, status: outstanding, caption: De kruik die met bakpapier en touw wordt afgebonden}

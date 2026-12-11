@@ -1,0 +1,221 @@
+id: R106
+slug: akhtabout-bel-kamoun
+chapter: vis
+title_nl: Akhtabout bel kamoun — octopus met komijn
+name_darija: akhtabout
+name_ar: أخطبوط
+region: Dakhla en Essaouira
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 95, rest: 20, rest_label: lauw laten worden in het kookvocht}
+intro: >-
+  Octopus is het geduldigste zeedier in de Marokkaanse keuken: anderhalf uur
+  zacht koken en hij is boterzacht, een kwartier en hij is onhandelbaar. In
+  Dakhla en Essaouira, waar de octopusvangst een belangrijke bron van inkomen
+  is, wordt hij meestal gekookt en daarna lauw aangemaakt met komijn, knoflook,
+  olijfolie en citroen, en als warme salade met brood opgediend. Het kookvocht
+  wordt niet weggegooid; de octopus koelt erin af en neemt zo nog smaak op.
+equipment:
+  - item: ruime pan met deksel
+    alt: een snelkookpan, die de kooktijd tot ongeveer 25 minuten terugbrengt
+    safety: >-
+      Open een snelkookpan nooit onder druk; laat hem volledig afblazen volgens
+      de handleiding van de fabrikant.
+  - item: vork om te prikken
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: octopus
+        note: schoongemaakt
+        substitute: pijlinktvis, die maar drie kwartier nodig heeft
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: gehalveerd, voor het kookvocht
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: voor het kookvocht
+      - qty: "2"
+        unit: l
+        item: water
+  - group: saus
+    items:
+      - qty: "3"
+        unit: tl
+        item: gemalen komijn
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "8"
+        unit: el
+        item: olijfolie
+      - qty: "4"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: stuk
+        item: verse rode peper
+        note: in ringen, optioneel
+        optional: true
+steps:
+  - do: >-
+      Spoel de octopus af, verwijder de ogen en de snavel in het midden van de
+      tentakels als dat nog niet gebeurd is.
+    uses: [octopus]
+    time: 15 minuten
+    sense: De tentakels zijn stevig en glad; het vlees is grijswit met paars.
+    done_when: De octopus is schoon en de snavel is verwijderd.
+  - do: >-
+      Breng het water met de gehalveerde ui, het kaneelstokje en het zout aan de
+      kook.
+    uses: [water, uien, kaneelstokje, zout]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Het water kookt hevig en ruikt naar ui en kaneel.
+    done_when: Het water kookt door.
+  - do: >-
+      Dompel de octopus drie keer kort in het kokende water en laat hem daarna
+      in de pan zakken.
+    time: 3 minuten
+    heat: hoog vuur
+    sense: >-
+      De tentakels krullen bij elke dompeling strakker op en kleuren
+      roodpaars.
+    done_when: De tentakels zijn opgekruld en de octopus ligt in de pan.
+    mistake: >-
+      Dit is geen bijgeloof maar werkt: driemaal dompelen voorkomt dat de huid
+      aan één kant in vellen loslaat.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de octopus zachtjes koken.
+    time: 75-85 minuten
+    heat: laag vuur
+    sense: >-
+      Het water pruttelt nauwelijks; de octopus krimpt tot ongeveer tweederde en
+      het kookvocht wordt roodbruin.
+    done_when: >-
+      Een vork gaat zonder weerstand in het dikste deel van een tentakel.
+    mistake: >-
+      Hard koken maakt de huid kapot en het vlees draderig; het moet een zacht
+      pruttelen blijven.
+  - do: >-
+      Haal de pan van het vuur en laat de octopus in zijn kookvocht lauw worden.
+    time: 20 minuten
+    sense: Het vlees blijft sappig en neemt nog smaak uit het vocht op.
+    done_when: De octopus is lauw genoeg om met de hand te hanteren.
+  - do: >-
+      Haal de octopus eruit en snijd de tentakels in schuine stukken van twee
+      centimeter.
+    time: 10 minuten
+    sense: De doorsnede is wit met een paarse rand en voelt veerkrachtig aan.
+    done_when: Alles is in gelijke stukken gesneden.
+  - do: >-
+      Klop de komijn, de knoflook, beide soorten paprika, het zout, de olijfolie
+      en het citroensap tot een dikke saus.
+    uses: [gemalen komijn, knoflook, zoete paprikapoeder, paprikapoeder (scherp), zout, olijfolie, citroensap]
+    time: 6 minuten
+    sense: De saus is troebel oranje en bindt licht door het citroensap.
+    done_when: De saus is gebonden en loopt niet in twee lagen uiteen.
+  - do: >-
+      Schep de lauwe stukken octopus door de saus en laat alles tien minuten
+      staan.
+    time: 10 minuten
+    sense: De stukken nemen de saus op en kleuren oranjebruin.
+    done_when: Elk stuk is bedekt met saus.
+  - do: >-
+      Roer de koriander en de peterselie erdoor, leg de ringen rode peper erover
+      en dien lauw op.
+    uses: [verse koriander, verse peterselie, verse rode peper]
+    time: 4 minuten
+    sense: Het groen staat fel tegen de oranje saus.
+    done_when: De schaal staat lauw en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Anderhalf uur op laag vuur, of vijfentwintig minuten in een snelkookpan.
+    Alles daartussen geeft het rubber waar octopus ten onrechte om bekend staat.
+  - >-
+    Laat hem in zijn eigen kookvocht afkoelen. Octopus die u direct uit het
+    water haalt, wordt binnen tien minuten droog.
+  - >-
+    Bevroren octopus is hier beter dan verse. Het bevriezen breekt het
+    bindweefsel af en dat scheelt een half uur kooktijd.
+  - >-
+    Dien lauw op, niet heet en niet koud. Bij kamertemperatuur komen de komijn
+    en de olijfolie het beste uit.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Essaouira gegrild na het koken, een paar minuten op hete kolen met
+      dezelfde saus erna.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met pijlinktvis in plaats van octopus; die heeft maar drie kwartier nodig
+      en blijft lichter van kleur.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan: vijfentwintig minuten onder druk, daarna laten
+      afkoelen in het vocht zoals hierboven.
+serving: >-
+  Lauw in een platte schaal met khobz, als voorgerecht of als onderdeel van een
+  reeks salades. Wordt gedeeld uit één schaal.
+storage:
+  fridge: >-
+    Bereide zeevruchten één dag bij 4 °C; de saus wordt sterker van staan maar
+    de houdbaarheid is kort.
+  freezer: >-
+    Gekookt en zonder saus één maand bij -18 °C; eerder bevroren octopus niet
+    opnieuw invriezen.
+  reheat: >-
+    Dit gerecht is bedoeld om lauw te eten; verhit het desgewenst kort tot 75 °C
+    in de kern, maar het vlees wordt daar steviger van.
+  safety: >-
+    Koop octopus die naar zee ruikt en niet naar ammoniak. Laat het gerecht niet
+    langer dan twee uur op kamertemperatuur staan, ook al wordt het lauw
+    gegeten.
+allergens: [weekdieren]
+cross_refs: [R098, R104, R047]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Dat octopus in Dakhla en Essaouira een belangrijk product is, staat vast;
+      of de lauwe bereiding met komijn daar als de standaardversie geldt en
+      onder welke precieze naam, hebben wij niet met een eenduidige bron kunnen
+      vaststellen. Laat een Marokkaanse kok of een regionale bron dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R106-hero, status: outstanding}
+  steps: []

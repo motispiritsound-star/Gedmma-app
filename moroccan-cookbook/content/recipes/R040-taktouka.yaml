@@ -1,0 +1,159 @@
+id: R040
+slug: taktouka
+chapter: salades
+title_nl: Taktouka — geroosterde paprika met tomaat
+name_darija: taktouka
+name_ar: تكتوكة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 35, rest: 20, rest_label: afkoelen}
+intro: >-
+  Taktouka leeft van het roosteren. Groene paprika's gaan onder de grill of
+  boven de vlam tot hun vel zwart blaakt, worden gepeld en daarna met tomaat
+  ingekookt tot een zachte, zoete massa. Dat roosteren is niet te vervangen door
+  bakken; het is waar de smaak uit komt. Taktouka staat lauw op tafel als
+  voorgerecht, maar wordt in veel huizen ook warm met een ei erin gegeten als
+  eenvoudige maaltijd.
+equipment:
+  - item: ovengrill of gasvlam
+    safety: >-
+      Werk met een tang bij open vuur en houd losse mouwen weg van de vlam.
+  - item: kom met deksel of plastic folie
+    alt: een papieren zak om de paprika's in te laten zweten
+  - item: brede pan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: groene paprika
+        note: ongeveer vier stuks
+      - qty: "600"
+        unit: g
+        item: tomaten
+        note: rijp, geraspt
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        note: naar smaak
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Rooster de paprika's onder de grill of boven de gasvlam en keer ze tot het
+      vel aan alle kanten zwart en blaarig is.
+    uses: [groene paprika]
+    time: 12-15 minuten
+    heat: grill op de hoogste stand
+    sense: >-
+      Het vel kleurt zwart, komt als blaren omhoog en de keuken ruikt naar
+      geroosterde paprika.
+    done_when: Het vel is overal zwart geblakerd en laat los van het vruchtvlees.
+    mistake: >-
+      Half geroosterde paprika's laten zich niet pellen en missen juist de smaak
+      waar dit gerecht om gaat.
+  - do: >-
+      Doe de paprika's meteen in een afgedekte kom en laat ze zweten.
+    time: 12 minuten
+    heat: kamertemperatuur
+    sense: In de kom komt condens te staan en het vel laat verder los.
+    done_when: Het vel komt met de vingers in hele stroken van de paprika af.
+  - do: >-
+      Pel de paprika's, verwijder de zaadlijsten en snijd het vruchtvlees in
+      reepjes. Vang het sap op.
+    time: 8 minuten
+    sense: Het vruchtvlees is slap, zoet van geur en diep groen.
+    done_when: Alle vellen en zaden zijn verwijderd.
+  - do: >-
+      Verhit de olijfolie, voeg de geraspte tomaten, de geplette knoflook en het
+      zout toe en laat de tomaat inkoken.
+    uses: [olijfolie, tomaten, knoflook, zout]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De tomaat verliest zijn waterigheid en wordt donkerrood en dik.
+    done_when: >-
+      Een spoor door de saus blijft open staan en de olie komt vrij.
+  - do: >-
+      Voeg de paprikareepjes met hun sap toe met de komijn, het paprikapoeder en
+      de chili, en laat alles samen stoven.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 10 minuten
+    heat: laag vuur
+    sense: >-
+      De reepjes worden zacht en nemen de tomatensmaak op; de massa wordt dik en
+      samenhangend.
+    done_when: De paprika is zacht en er staat geen vrij vocht in de pan.
+  - do: >-
+      Roer de peterselie erdoor, haal de pan van het vuur en controleer het zout.
+    uses: [verse peterselie]
+    time: 2 minuten
+    sense: De peterselie geeft een frisse geur boven het zoete van de paprika.
+    done_when: De taktouka is op smaak en de kruiden zijn verdeeld.
+  - do: >-
+      Laat de taktouka tot lauw afkoelen en maak hem af met olijfolie.
+    uses: [olijfolie]
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Lauw wordt de smaak zoeter en de structuur steviger.
+    done_when: De taktouka is lauw en glanst van de olie.
+chefs_secrets:
+  - >-
+    Groene paprika is wat taktouka taktouka maakt. Rode paprika geeft een veel
+    zoeter en minder karakteristiek gerecht.
+  - >-
+    Laat de paprika's in een gesloten kom zweten. Dat is het verschil tussen
+    pellen en worstelen.
+  - >-
+    Vang het sap op dat bij het pellen vrijkomt en voeg het toe. Daar zit
+    rooksmaak in die u anders weggooit.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In veel huizen worden er twee eieren in de warme taktouka geklutst, wat het
+      tot een lichte hoofdmaaltijd maakt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig; de versie met ei is dat niet.
+serving: >-
+  Lauw als voorgerecht met brood, of warm met ei als avondmaaltijd. Vast
+  onderdeel van een mezze naast zaalouk en chlada marokia.
+storage:
+  fridge: Vier dagen in een gesloten bak bij 4 °C.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Kort op laag vuur, of koud eten.
+allergens: []
+cross_refs: [R038, R011, R044]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R040-hero, status: outstanding}
+  steps:
+    - {id: R040-step-roosteren, status: outstanding, caption: De paprika's die boven de vlam zwart blakeren}

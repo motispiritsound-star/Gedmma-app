@@ -1,0 +1,226 @@
+id: R139
+slug: sardinesandwich-met-chermoula
+chapter: streetfood
+title_nl: Sardinesandwich met chermoula
+name_darija: sandwich bel hout mcharmel
+name_ar: null
+region: Casablanca / Essaouira
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 20, rest: 30, rest_label: sardines marineren in chermoula}
+intro: >-
+  In de havensteden staan de viskramen naast de sandwichkramen, en het
+  resultaat daarvan is dit broodje: in chermoula gemarineerde sardines, in
+  bloem gehaald, kort gefrituurd en met gebakken paprika en tomaat in een half
+  rond brood geschoven. Het wordt staand gegeten, uit papier, met het vet dat
+  in het brood trekt. Verse sardines maken het verschil; bevroren vis laat te
+  veel water los in de pan.
+equipment:
+  - item: koekenpan met zware bodem
+    alt: een gietijzeren pan
+    safety: >-
+      Vis in hete olie spat; dep de filets droog en leg ze met een tang in de
+      pan, met de pan niet verder dan een vinger gevuld.
+  - item: platte schaal
+  - item: keukenpapier
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: sardinefilet
+        note: vers, ontgraat
+        substitute: makreelfilet in reepjes; die heeft een minuut langer nodig
+      - qty: "4"
+        unit: stuk
+        item: batbout
+        note: of een half rond brood
+      - qty: "6"
+        unit: el
+        item: tarwebloem
+        note: om te bewentelen
+      - qty: "150"
+        unit: ml
+        item: zonnebloemolie
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: topping
+    items:
+      - qty: "2"
+        unit: stuk
+        item: groene paprika
+        note: in repen
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: in dunne schijven
+      - qty: "15"
+        unit: stuk
+        item: groene olijven
+        note: ontpit en gehalveerd
+      - qty: "0,5"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in dunne reepjes
+      - qty: "2"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Meng alle onderdelen van de marinade tot een groene pasta.
+    uses: [verse koriander, verse peterselie, knoflook, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), citroensap, olijfolie, zout]
+    time: 10 minuten
+    sense: >-
+      De pasta is diepgroen, dik genoeg om op een lepel te blijven liggen, en
+      ruikt scherp naar knoflook en komijn.
+    done_when: De pasta is overal gelijkmatig groen.
+  - do: >-
+      Schep de sardinefilets door de helft van de chermoula en laat ze afgedekt
+      marineren in de koelkast.
+    uses: [sardinefilet]
+    time: 30 minuten
+    sense: >-
+      Het vlees van de filets verkleurt van doorschijnend naar matwit aan de
+      randen door het citroensap.
+    done_when: De filets zijn overal met chermoula bedekt.
+    mistake: >-
+      Langer dan een uur marineren gaart de vis in het zuur en maakt hem
+      kruimelig.
+  - do: >-
+      Bak de paprikarepen in twee eetlepels olijfolie tot zij zacht zijn.
+    uses: [groene paprika, olijfolie]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De repen zakken in, krijgen bruine blaren en ruiken zoet in plaats van
+      grasachtig.
+    done_when: De repen zijn zacht met geblakerde plekken.
+  - do: >-
+      Schep de rest van de chermoula door de gebakken paprika en houd die warm.
+    time: 3 minuten
+    heat: laag vuur
+    sense: De chermoula wordt donkerder en het vet kleurt groen.
+    done_when: De paprika is overal met chermoula bedekt.
+  - do: >-
+      Verhit de zonnebloemolie in de koekenpan tot 180 °C.
+    uses: [zonnebloemolie]
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Een kruimel bloem sist meteen en kleurt binnen tien seconden; de olie
+      beweegt zonder te roken.
+    done_when: De olie staat op 180 °C.
+  - do: >-
+      Haal de gemarineerde filets door de bloem en klop het overschot eraf.
+    uses: [tarwebloem]
+    time: 5 minuten
+    sense: >-
+      De filets zijn dof bepoederd en niet nat; losse bloem valt eraf als u ze
+      optilt.
+    done_when: Elke filet is dun en gelijkmatig bemeeld.
+    mistake: >-
+      Te veel bloem geeft een dikke, deegachtige korst die van de vis afvalt.
+  - do: >-
+      Bak de filets in porties aan beide kanten goudbruin.
+    time: 8 minuten
+    heat: 180 °C
+    sense: >-
+      De rand kleurt goudbruin en krult op; het vlees wordt wit en gaat van
+      doorschijnend naar dekkend.
+    done_when: >-
+      De filets zijn goudbruin en de kern is 63 °C.
+  - do: >-
+      Laat ze op keukenpapier uitlekken.
+    time: 3 minuten
+    sense: Het papier zuigt olie op en de korst blijft knapperig.
+    done_when: De filets zijn uitgelekt.
+  - do: >-
+      Snijd de brootjes open, beleg ze met de tomaat, de paprika met chermoula,
+      de olijven en de ingemaakte citroen, en leg de sardines erbovenop.
+    uses: [batbout, tomaten, groene olijven, ingemaakte citroen]
+    time: 8 minuten
+    sense: >-
+      Het brood zuigt het groene vet op en kleurt aan de binnenkant; de stapel
+      komt boven de rand uit.
+    done_when: Elk broodje is belegd en sluit nog net.
+  - do: >-
+      Wikkel elk broodje half in papier en dien direct op.
+    time: 2 minuten
+    sense: Het papier wordt doorschijnend van het vet.
+    done_when: De broodjes staan op tafel of in de hand.
+chefs_secrets:
+  - >-
+    Houd de helft van de chermoula apart voor de paprika; de helft die aan de
+    rauwe vis zat, mag niet ongekookt op het brood.
+  - >-
+    Dertig minuten marineren is genoeg. Sardine is een dunne vis en het
+    citroensap werkt snel.
+  - >-
+    Dun bemelen in plaats van paneren. Op straat gebruikt niemand ei of
+    paneermeel voor dit broodje.
+  - >-
+    Snijd het brood niet helemaal door; een scharnier houdt het beleg binnen
+    terwijl u staand eet.
+serving: >-
+  Direct na het bakken, half in papier, met harissa en extra citroen ernaast.
+  Een glas verse sinaasappelsap of muntthee erbij.
+storage:
+  fridge: >-
+    Niet geschikt om te bewaren als samengesteld broodje; de gebakken sardines
+    houden één dag bij 4 °C.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: >-
+    De sardines kort in een oven van 200 °C tot 75 °C in de kern, en daarna een
+    vers broodje beleggen.
+  safety: >-
+    Gooi de marinade waarin de rauwe vis lag weg en gebruik hem nooit als saus;
+    gebakken vis houdt één dag in de koelkast.
+allergens: [vis, gluten]
+cross_refs: [R093, R096, R016]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Sandwiches met gebakken sardine worden in de havensteden verkocht, maar
+      een vaste naam en een vaste samenstelling hebben wij niet gevonden; de
+      Arabische naam is daarom weggelaten en de toeschrijving aan Casablanca en
+      Essaouira is niet met een eenduidige bron vastgesteld. Laat een
+      Marokkaanse kok dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R139-hero, status: outstanding}
+  steps: []

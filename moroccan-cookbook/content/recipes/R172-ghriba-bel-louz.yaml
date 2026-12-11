@@ -1,0 +1,174 @@
+id: R172
+slug: ghriba-bel-louz
+chapter: gebak
+title_nl: Ghriba bel louz — amandelkoekjes met gebarsten korst
+name_darija: ghriba bel louz
+name_ar: غريبة باللوز
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 18, rest: 30, rest_label: deeg koelen voor het vormen}
+intro: >-
+  Een ghriba bel louz is binnen zacht en buiten gebarsten: dat craquelé van
+  poedersuiker over de bovenkant is het kenmerk waaraan Marokkaanse bakkers het
+  koekje afmeten. Het deeg bestaat vrijwel geheel uit amandel, met net genoeg
+  ei en bakpoeder om het te laten rijzen en openbreken. Het is het eenvoudigste
+  koekje van dit kapittel en het meest gemaakte: op elk feest, bij elke thee,
+  in elke doos die bij de buren wordt afgegeven staat een laag ghriba.
+equipment:
+  - item: mengschaal
+  - item: bakplaat met bakpapier
+  - item: diep bord voor de poedersuiker
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: amandelpoeder
+        substitute: geblancheerde amandelen, grof gemalen; geeft een rustieker koekje
+      - qty: "150"
+        unit: g
+        item: poedersuiker
+      - qty: "2"
+        unit: stuk
+        item: eieren
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten en afgekoeld
+      - qty: "1"
+        unit: tl
+        item: bakpoeder
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: tl
+        item: citroenen
+        note: alleen de geraspte schil
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: topping
+    items:
+      - qty: "120"
+        unit: g
+        item: poedersuiker
+        note: om te rollen
+steps:
+  - do: >-
+      Meng het amandelpoeder met de poedersuiker, het bakpoeder, het zout en de
+      citroenrasp.
+    uses: [amandelpoeder, poedersuiker, bakpoeder, zout, citroenen]
+    time: 5 minuten
+    sense: Het poeder is egaal en ruikt naar amandel en citroen.
+    done_when: Er zijn geen witte strepen poedersuiker meer te zien.
+  - do: >-
+      Klop de eieren los met het oranjebloesemwater en de gesmolten boter.
+    uses: [eieren, oranjebloesemwater, ongezouten boter]
+    time: 3 minuten
+    sense: Het mengsel is lichtgeel en volledig vloeibaar.
+    done_when: Dooier en wit zijn niet meer te onderscheiden.
+  - do: >-
+      Giet het vochtige mengsel bij het amandelpoeder en kneed tot een zachte,
+      vettige massa.
+    time: 6 minuten
+    sense: >-
+      Het deeg is kleverig maar houdt zijn vorm; het laat een lichte vetglans
+      op de handen achter.
+    done_when: Een gedrukte bal blijft heel en zakt niet uit.
+    mistake: >-
+      Te lang kneden maakt het koekje hard; stop zodra het deeg samenhangt.
+  - do: >-
+      Koel het deeg dertig minuten gedekt in de koelkast.
+    time: 30 minuten
+    heat: koelkast
+    sense: Het deeg wordt stevig en plakt veel minder aan de handen.
+    done_when: Het deeg laat zich zonder plakken tot ballen rollen.
+  - do: >-
+      Rol ballen van veertig gram en druk ze tot schijven van anderhalve
+      centimeter dik.
+    time: 8 minuten
+    sense: De schijven zijn glad aan de bovenkant en net gebarsten aan de rand.
+    done_when: Er liggen ongeveer twintig schijven klaar.
+  - do: >-
+      Rol elke schijf rondom door de poedersuiker en leg ze met ruimte op de
+      bakplaat.
+    time: 6 minuten
+    sense: De koekjes zijn sneeuwwit en de suiker blijft dik liggen.
+    done_when: Geen enkel koekje laat nog deeg zien.
+    mistake: >-
+      Dun bestrooien in plaats van rollen geeft geen craquelé; de laag moet dik
+      zijn.
+  - do: >-
+      Bak de koekjes in een oven van 170 °C tot de bovenkant openbarst.
+    time: 15-18 minuten
+    heat: oven 170 °C
+    sense: >-
+      De witte korst scheurt in brede barsten en laat het beige deeg zien; de
+      onderkant is net goud.
+    done_when: De bovenkant is gebarsten en de rand voelt droog aan.
+  - do: >-
+      Laat de koekjes vijf minuten op de plaat staan en daarna op een rooster
+      afkoelen.
+    time: 25 minuten
+    sense: >-
+      Warm zijn ze nog zacht in het midden; koud zijn ze buiten knapperig en
+      binnen zacht.
+    done_when: De koekjes zijn koud en laten zich van het papier tillen.
+    mistake: >-
+      Warm optillen laat ze breken; ze worden pas stevig bij het afkoelen.
+chefs_secrets:
+  - >-
+    Koel het deeg. Een ongekoeld deeg vloeit uit tot platte schijven en barst
+    niet open.
+  - >-
+    Rol in plaats van bestrooi. Het craquelé komt van een dikke, droge laag
+    poedersuiker die opbreekt terwijl het koekje rijst.
+  - >-
+    Haal ze uit de oven zodra de barsten open staan. Twee minuten langer maakt
+    het hart droog in plaats van zacht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een halve geblancheerde amandel in het midden van elk koekje gedrukt
+      voor het bakken.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater en zonder citroenrasp.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met de helft van de amandel vervangen door geroosterde sesam voor een
+      minder zoet koekje.
+serving: >-
+  Koud bij muntthee, naast kaab el ghazal en fekkas. Zij blijven dagen goed en
+  horen op elke theeschaal.
+storage:
+  fridge: Niet nodig; droog en gesloten bij kamertemperatuur twee weken.
+  freezer: Drie maanden bij -18 °C; laat ze open afgedekt ontdooien.
+  reheat: Niet van toepassing; deze koekjes worden koud gegeten.
+  safety: >-
+    Het deeg bevat rauw ei en wordt doorgebakken; bak de koekjes volledig en
+    eet van het rauwe deeg niet.
+allergens: [noten, ei, melk]
+cross_refs: [R173, R174, R171]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Twee eieren op vierhonderd gram amandelpoeder is beredeneerd en bepaalt
+      of de koekjes openbarsten of uitvloeien. Een testkeuken moet vaststellen
+      of één ei bij grote eieren volstaat.
+sources: [model-knowledge]
+images:
+  hero: {id: R172-hero, status: outstanding}
+  steps:
+    - {id: R172-step-rollen, status: outstanding, caption: "De schijven deeg rondom door de poedersuiker gerold"}
+    - {id: R172-step-craquele, status: outstanding, caption: "De gebakken koekjes met de witte korst in brede barsten"}

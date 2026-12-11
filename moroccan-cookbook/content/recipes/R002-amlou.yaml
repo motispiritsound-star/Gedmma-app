@@ -1,0 +1,129 @@
+id: R002
+slug: amlou
+chapter: ontbijt
+title_nl: Amlou — amandelpasta met arganolie en honing
+name_darija: amlou
+name_ar: أملو
+region: Souss en Agadir
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 10, rest: 0}
+intro: >-
+  Amlou komt uit het Souss, het enige gebied ter wereld waar de arganboom
+  groeit, en het is het eenvoudigste bewijs dat drie ingrediënten genoeg kunnen
+  zijn. Geroosterde amandelen worden gemalen tot ze hun olie loslaten, daarna
+  gaan er arganolie en honing bij. Meer is het niet. De culinaire arganolie is
+  geroosterd en ruikt naar noten; de cosmetische variant is dat niet en hoort
+  hier niet in. In Amazigh-huizen in het zuiden staat amlou bij elk ontbijt op
+  tafel, met vers brood.
+equipment:
+  - item: keukenmachine of krachtige blender
+    alt: een vijzel, zoals het traditioneel gebeurt; reken op veel langer
+  - item: koekenpan
+  - item: schone glazen pot met deksel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "250"
+        unit: g
+        item: amandelen
+        note: met vlies, ongezouten
+      - qty: "180"
+        unit: ml
+        item: arganolie
+        note: culinair, geroosterd
+        where: Koop culinaire arganolie bij een Marokkaanse winkel; cosmetische olie is ongeroosterd.
+        substitute: geen gelijkwaardige. Met sesamolie krijgt u een andere, lekkere pasta die geen amlou is.
+      - qty: "100"
+        unit: g
+        item: honing
+      - qty: "1"
+        unit: snuf
+        item: zout
+steps:
+  - do: >-
+      Rooster de amandelen in een droge pan tot ze geuren en hier en daar
+      lichtbruin kleuren. Schud de pan regelmatig.
+    uses: [amandelen]
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: De amandelen kraken zacht en de keuken ruikt warm en notig.
+    done_when: Een doorgesneden amandel is tot in de kern lichtgoud.
+    mistake: Donker geroosterde amandelen maken de hele pot bitter.
+  - do: Laat de amandelen volledig afkoelen op een bord.
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: De amandelen worden knapperig in plaats van zacht.
+    done_when: Ze voelen koel aan en breken met een scherpe knak.
+  - do: >-
+      Maal de amandelen in de keukenmachine. Begin met korte pulsen en laat de
+      machine daarna langer draaien, met tussenpozen om hem niet te laten warm lopen.
+    uses: [amandelen]
+    time: 8-12 minuten
+    sense: >-
+      Eerst grof zand, dan een plakkerige klomp, en daarna geeft de massa opeens
+      haar olie af en wordt ze vloeiend.
+    done_when: De massa loopt van de spatel in plaats van er aan te plakken.
+    mistake: >-
+      Te vroeg stoppen. Juist dat laatste omslagpunt maakt het verschil tussen
+      amandelgruis en amlou.
+  - do: >-
+      Giet de arganolie er in een dunne straal bij terwijl de machine draait, en
+      voeg het zout toe.
+    uses: [arganolie, zout]
+    time: 2 minuten
+    sense: De pasta wordt gladder, donkerder en begint te glanzen.
+    done_when: De olie is volledig opgenomen en er drijft niets meer bovenop.
+  - do: >-
+      Roer de honing er met de hand door; door de machine wordt hij taai.
+    uses: [honing]
+    time: 2 minuten
+    sense: De pasta wordt iets stijver en krijgt een zoete, warme geur.
+    done_when: De kleur is overal egaal lichtbruin, zonder honingstrepen.
+  - do: >-
+      Schep de amlou in een schone pot, strijk de bovenkant glad en sluit hem af.
+    time: 2 minuten
+    sense: Er ontsnappen luchtbellen terwijl u aandrukt.
+    done_when: Er zit geen luchtholte meer in de pot en het oppervlak is vlak.
+chefs_secrets:
+  - >-
+    De verhouding is een kwestie van smaak. In het Souss is amlou vaak dunner en
+    minder zoet dan de versie die in toeristenwinkels wordt verkocht.
+  - >-
+    Koop arganolie bij een winkel met verloop. Geroosterde arganolie is kwetsbaar
+    en wordt ranzig; verse olie ruikt naar hazelnoot, oude naar verf.
+  - >-
+    Laat de amandelen hun vlies houden. Dat geeft kleur en een lichte bitterheid
+    die de honing in balans houdt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Sommige families roosteren de amandelen niet maar gebruiken ze rauw, wat
+      een bleker en milder amlou geeft.
+  - kind: budget
+    traditional: false
+    text: >-
+      Arganolie is duur. Een mengsel van half arganolie, half neutrale olie komt
+      in de buurt en wordt in Marokko ook gemaakt.
+serving: >-
+  Bij het ontbijt met vers khobz of warme msemen, en een glas munthee. Amlou
+  gaat ook over baghrir in plaats van boter en honing.
+storage:
+  fridge: >-
+    Niet nodig. In een goed gesloten pot op een donkere plank blijft amlou twee
+    maanden goed.
+  freezer: Niet geschikt; de olie scheidt uit en de structuur komt niet terug.
+  reheat: >-
+    Niet opwarmen. Roer de pasta door als de olie is gaan drijven.
+  safety: >-
+    Gebruik altijd een schone droge lepel. Water of kruimels in de pot laten de
+    pasta bederven.
+allergens: [noten]
+cross_refs: [R001, R019, R187]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R002-hero, status: outstanding}
+  steps: []

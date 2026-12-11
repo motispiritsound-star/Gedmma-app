@@ -1,0 +1,211 @@
+id: R054
+slug: djaj-mhammer
+chapter: tajine-kip
+title_nl: Djaj mhammer — gebraden kip met saffraan en smen
+name_darija: djaj mhammer
+name_ar: دجاج محمر
+region: Fez en Marrakech
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 85, rest: 60, rest_label: marineren}
+intro: >-
+  Mhammer betekent roodbruin gemaakt, en dat is precies wat er gebeurt: de kip
+  wordt eerst zacht gestoofd in een saffraanbouillon met smen en daarna onder de
+  grill of in de oven gebracht tot het vel donker en krokant is. De saus kookt
+  in tot een dikke, diep gele laag. Dit is feestkip, het gerecht dat bij een
+  bruiloft of een belangrijke gast op tafel komt, en het is in Fez en Marrakech
+  een klassieker in dezelfde vorm.
+equipment:
+  - item: ruime pan met deksel of tagine
+  - item: ovenschaal
+  - item: oven met grillfunctie
+    safety: Blijf bij de grill staan; kippenvel met saus eronder verbrandt in een minuut.
+  - item: keukenthermometer
+    alt: prikken bij het dijbeen en kijken of het sap helder is
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in vier of acht stukken
+        substitute: 1,4 kg kippenbouten, die iets korter nodig hebben
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: twee geraspt, één in halve ringen
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: el
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,75"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "60"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Wrijf de saffraan tussen de vingers fijn en meng haar met de gember, de
+      kurkuma, de zwarte peper, het zout, de peterselie, de koriander en de
+      geraspte ui. Wrijf dit door de kipstukken en laat ze marineren.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, verse peterselie, verse koriander, uien, hele kip]
+    time: 60 minuten
+    heat: koelkast, 4 °C
+    sense: De marinade is dik en diep geel en kleeft aan de stukken.
+    done_when: Alle stukken zijn bedekt en hebben een uur gestaan.
+    mistake: >-
+      Saffraan zonder fijnwrijven geeft minder kleur en smaak; de draadjes moeten
+      stuk.
+  - do: >-
+      Verhit de olijfolie met de smen in de pan en leg de kipstukken erin met het
+      vel naar beneden. Schroei ze kort aan.
+    uses: [olijfolie, smen]
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: Het vel sist en kleurt lichtgoud; de keuken ruikt naar smen en saffraan.
+    done_when: Het vel is lichtgoud, nog niet bruin.
+  - do: >-
+      Voeg de knoflook, de uienringen, de rest van de marinade en het water toe
+      en breng alles aan de kook.
+    uses: [knoflook, water]
+    time: 5 minuten
+    heat: middelhoog vuur
+    sense: De saus wordt diep geel en de ui zakt in.
+    done_when: De pan kookt en de kip staat half onder de saus.
+  - do: >-
+      Draai het vuur laag, leg het deksel erop en laat de kip gaar stoven. Keer de
+      stukken halverwege.
+    time: 50-55 minuten
+    heat: laag vuur
+    sense: >-
+      Het vlees trekt van het bot terug, de saus wordt dikker en de ui is volledig
+      uiteengevallen.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Haal de kipstukken uit de pan en leg ze in een ovenschaal. Laat de saus in
+      de open pan verder inkoken.
+    time: 12-15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De saus wordt een dikke, donkergele massa waarin de ui niet meer als ui te
+      zien is.
+    done_when: >-
+      De saus valt in dikke slierten van de lepel en is tot een derde ingekookt.
+    mistake: >-
+      Een dunne saus loopt onder de grill van de kip af en verbrandt op de bodem
+      van de schaal.
+  - do: >-
+      Bestrijk de kipstukken met een deel van de dikke saus en zet ze onder de
+      grill.
+    time: 8-12 minuten
+    heat: grill, 230 °C
+    sense: >-
+      Het vel trekt samen, wordt donker roodbruin en begint te blazen en te
+      knisperen.
+    done_when: Het vel is diep roodbruin en krokant, nergens zwart.
+  - do: >-
+      Rooster de amandelen en het sesamzaad in een droge pan terwijl de kip onder
+      de grill staat.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goudbruin en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin en het sesamzaad strogeel.
+  - do: >-
+      Schik de kip op een schaal, schenk de rest van de saus eroverheen en strooi
+      de amandelen en het sesamzaad erover.
+    uses: [olijfolie]
+    time: 3 minuten
+    sense: De saus glanst en de amandelen blijven er bovenop liggen.
+    done_when: De schaal staat heet op tafel.
+chefs_secrets:
+  - >-
+    Stoof eerst, grill daarna. Een kip die alleen in de oven gaat wordt droog;
+    een kip die alleen stooft heeft geen korst.
+  - >-
+    Kook de saus echt in voordat u gaat grillen. Dikke saus plakt aan het vel en
+    karamelliseert; dunne saus zakt eraf.
+  - >-
+    Smen is zout. Begin met minder zout in de marinade dan u gewend bent en
+    corrigeer aan het eind.
+  - >-
+    Gebruik de saffraan royaal maar niet overdadig. Eén goede snuf voor een hele
+    kip is genoeg; meer wordt medicinaal.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech wordt vaak meer ui gebruikt en de saus dikker gekookt, bijna
+      tot een confituur.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Zonder grill zet u de kip tien minuten op 230 °C in de bovenste helft van
+      de oven; het resultaat is bijna gelijk.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met kippenbouten in plaats van een hele kip is het gerecht sneller en
+      goedkoper, en de bouten blijven sappiger.
+serving: >-
+  Op een grote schaal in het midden van de tafel, met brood om de saus op te
+  nemen. Een eenvoudige chlada marokia ernaast.
+storage:
+  fridge: Drie dagen bij 4 °C, kip en saus samen.
+  freezer: Twee maanden bij -18 °C.
+  reheat: >-
+    Afgedekt in een oven van 160 °C tot 75 °C in de kern; kort onder de grill
+    voor de korst.
+  safety: >-
+    Kip moet een kerntemperatuur van 75 °C bereiken. Marineer altijd in de
+    koelkast, nooit op het aanrecht.
+allergens: [noten, sesam, melk]
+cross_refs: [R053, R055, R013]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R054-hero, status: outstanding}
+  steps:
+    - {id: R054-step-grill, status: outstanding, caption: Het vel dat onder de grill donker roodbruin wordt}

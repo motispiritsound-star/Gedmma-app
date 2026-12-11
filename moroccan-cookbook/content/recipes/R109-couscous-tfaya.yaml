@@ -1,0 +1,285 @@
+id: R109
+slug: couscous-tfaya
+chapter: couscous
+title_nl: Couscous met tfaya
+name_darija: couscous bel tfaya
+name_ar: كسكس بالتفاية
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 45, cook: 150, rest: 0}
+intro: >-
+  Tfaya is de zoete kroon op de couscous: uien die vijftig minuten slinken tot
+  een donkere jam, met rozijnen, kaneel en saffraan, geschept over gestoomde
+  couscous met lamsvlees en kikkererwten. In Fez is dit het gerecht voor een
+  bruiloft of een belangrijke gast, en de maatstaf is hoe donker de tfaya is
+  geworden. Het kost tijd, geen techniek: wie de uien te vroeg zoet maakt of te
+  snel laat koken, houdt gestoofde ui over in plaats van jam.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een stoommand die er strak op past; dicht de naad af met
+      een vochtige doek of een strook deeg
+    safety: >-
+      Stoom die langs de naad ontsnapt verbrandt uw handen. Dicht de naad af en
+      til de zeef altijd met een doek op.
+  - item: tweede brede pan voor de tfaya
+  - item: grote platte schaal
+  - item: houten lepel met lange steel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "700"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsvlees in blokjes, of kip in stukken voor een lichtere versie
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: voor de bouillon, gesnipperd
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,8"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "60"
+        unit: g
+        item: boter
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: saus
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: uien
+        note: in dunne halve ringen
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+      - qty: "150"
+        unit: g
+        item: rozijnen
+      - qty: "50"
+        unit: g
+        item: honing
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "120"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los tussen uw
+      handpalmen.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier, bak het vlees met de
+      gesnipperde ui aan en voeg de fijngewreven saffraan, de gember, de
+      kurkuma, de peper, het zout en het kaneelstokje toe.
+    uses: [olijfolie, lamsschouder, uien, saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, kaneelstokje]
+    time: 14 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt bruin en de pan ruikt naar kaneel en saffraan.
+    done_when: Het vlees is rondom gekleurd en de specerijen zijn opgenomen.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en schep het schuim eraf.
+    uses: [water]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert.
+    done_when: Het schuim is weg en de bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stort de couscous erin zonder aan te
+      drukken. Stoom met het deksel erop.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Na enkele minuten komt de stoom gelijkmatig door de hele berg couscous
+      heen; de korrels bovenop worden warm.
+    done_when: De stoom komt overal door de couscous heen.
+    mistake: >-
+      Aandrukken sluit de couscous af; dan stoomt alleen de bovenlaag.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem opnieuw los.
+    time: 10 minuten
+    sense: >-
+      De korrels zijn gezwollen, los en voelen aan als vochtig zand dat niet
+      plakt.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Doe de halve ringen ui met de boter en een snuf zout in de tweede pan en
+      laat ze met het deksel erop slinken.
+    uses: [uien, ongezouten boter, zout]
+    time: 25 minuten
+    heat: laag vuur
+    sense: De ui zakt tot een derde in en zwemt in zijn eigen vocht; de kleur is nog bleek.
+    done_when: De ui is volledig geslonken.
+  - do: >-
+      Zet de zeef er weer op en stoom de couscous een tweede keer.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De korrels worden duidelijk groter en de damp ruikt naar griesmeel.
+    done_when: De couscous is heet en gezwollen en de stoom komt er overal door.
+  - do: >-
+      Haal het deksel van de uienpan en laat het vocht verdampen tot de massa
+      goudbruin wordt.
+    time: 25-30 minuten
+    heat: middellaag vuur
+    sense: >-
+      De massa wordt goudbruin en dikker; er blijft een spoor staan als u erdoor
+      schraapt.
+    done_when: Er staat geen vrij vocht meer tussen de ui.
+    mistake: >-
+      Te hoog vuur bruint de buitenkant en laat de ui binnenin waterig.
+  - do: >-
+      Wrijf de tweede snuf saffraan fijn en roer die met de rozijnen, de honing
+      en de kaneel door de uien; laat de tfaya donker en stroperig worden.
+    uses: [saffraandraadjes, rozijnen, honing, kaneel]
+    time: 22-25 minuten
+    heat: laag vuur
+    sense: >-
+      De tfaya wordt donker kastanjebruin, glanst en valt in dikke klonten van
+      een lepel.
+    done_when: De tfaya houdt zijn vorm als u er een spoor in trekt.
+    mistake: >-
+      Honing die van het begin af meekookt wordt bitter; hij hoort er pas na
+      vijftig minuten in.
+  - do: >-
+      Voeg de kikkererwten aan de bouillon toe en stoom de couscous een derde
+      keer, na hem met honderd milliliter warme bouillon te hebben losgewreven.
+    uses: [kikkererwten uit pot]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De korrels zijn zacht, licht en volledig gezwollen.
+    done_when: Een korrel is zacht tot in de kern, zonder harde kern.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door tot alles glanst.
+    uses: [boter]
+    time: 6 minuten
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een berg met een kuil in het midden, leg het vlees en
+      de kikkererwten erin en schep de tfaya als een dek erover.
+    time: 8 minuten
+    sense: De donkere tfaya staat als een kroon op de lichte berg couscous.
+    done_when: De schaal is opgemaakt met tfaya over het vlees.
+  - do: >-
+      Strooi de amandelen en het sesamzaad erover en zet de rest van de bouillon
+      in een kan op tafel.
+    time: 3 minuten
+    sense: De amandelen liggen licht op de donkere jam.
+    done_when: De schaal staat op tafel met de bouillon ernaast.
+chefs_secrets:
+  - >-
+    De tfaya is klaar als zij donker kastanjebruin is, niet als zij zoet smaakt.
+    Kleur is hier de betrouwbaarste maatstaf.
+  - >-
+    Werk in twee pannen tegelijk. De couscous stoomt in drie ronden terwijl de
+    uien slinken; anders staat u twee uur langer in de keuken.
+  - >-
+    Houd honderd milliliter bouillon apart voor de laatste bevochtiging. Dat
+    geeft de couscous de smaak van het vlees mee.
+  - >-
+    Dezelfde tfaya op gestoofd vlees in plaats van couscous is een eigen
+    gerecht; maak dus een dubbele portie en zet de helft weg.
+variations:
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met kip in plaats van lamsvlees; de bouillon is dan na vijftig minuten
+      klaar in plaats van na twee uur.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde pruimen naast de rozijnen in de tfaya; dat komt buiten Fez
+      voor en maakt de jam donkerder.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder vlees, met een bouillon van wortel, ui en kikkererwten; de tfaya
+      blijft onveranderd en draagt dan het gerecht.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Met een stoommand op een gewone pan; dicht de naad af met een vochtige
+      doek, anders ontsnapt de stoom langs de rand.
+serving: >-
+  Uit één grote schaal, gedeeld, met de bouillon apart in een kan zodat iedereen
+  zijn eigen deel kan bevochtigen. Traditioneel het vrijdagse of feestgerecht.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C, apart van vlees en tfaya bewaard; de
+    tfaya zelf houdt vier dagen.
+  freezer: >-
+    Vlees en tfaya drie maanden bij -18 °C; gestoomde couscous wordt na
+    ontdooien korrelig.
+  reheat: >-
+    Couscous tien minuten boven stoom, vlees en tfaya afgedekt op laag vuur tot
+    75 °C in de kern.
+  safety: >-
+    Gekookte couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid hem uit om snel af te koelen, bewaar hem niet langer dan een
+    dag en warm hem maar één keer op.
+allergens: [gluten, noten, sesam, melk, sulfiet]
+cross_refs: [R108, R082, R111]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R109-hero, status: outstanding}
+  steps:
+    - {id: R109-step-tfaya, status: outstanding, caption: De uien die tot een donkere jam zijn ingekookt}
+    - {id: R109-step-stomen, status: outstanding, caption: De stoom die door de berg couscous komt}

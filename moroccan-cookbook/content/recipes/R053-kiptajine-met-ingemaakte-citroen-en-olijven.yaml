@@ -1,0 +1,290 @@
+id: R053
+slug: kiptajine-met-ingemaakte-citroen-en-olijven
+chapter: tajine-kip
+title_nl: Kiptajine met ingemaakte citroen en olijven
+name_darija: tajine djaj bel hamd marqad wa zitoun
+name_ar: طاجين دجاج بالحامض المرقد والزيتون
+region: Fez
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times:
+  prep: 25
+  cook: 75
+  rest: 240
+  rest_label: marineren
+intro: |
+  Dit is de tajine waaraan Marokkaanse koks worden afgemeten. Er zit geen
+  tomaat in, geen paprikapoeder en geen bouillonblokje: de saus bestaat uit
+  niets anders dan uien die in olie en saffraan tot moes zijn gesmolten. Omdat
+  er zo weinig in zit, hoort u alles. In Fez heet deze manier van koken
+  *m'qualli*, de gele basis van gember en saffraan, tegenover het rode
+  *m'hammer* met paprika en komijn. De ingemaakte citroen gaat er pas aan het
+  eind in, anders valt hij uiteen en wordt de saus bitter.
+equipment:
+  - item: tajine van aardewerk met deksel
+    alt: zware braadpan of gietijzeren pan met goed sluitend deksel
+    safety: >-
+      Zet een aardewerken tajine nooit zonder vlamverdeler op een gasvuur en
+      nooit op een inductieplaat. Een nieuwe tajine moet eerst 24 uur in water
+      staan en daarna leeg met olie worden ingebakken, anders barst hij.
+  - item: vijzel of kleine blender
+    alt: de platte kant van een groot mes
+  - item: kerntemperatuurmeter
+    alt: een mespunt in het dikste deel van de bout
+ingredients:
+  - group: marinade
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in 8 stukken
+        food: hele kip
+        substitute: 1,2 kg kippenbouten met vel
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+        note: alleen voor de kleur
+      - qty: "0,3"
+        unit: g
+        item: saffraandraadjes
+        note: ongeveer dertig draadjes
+        where: Marokkaanse en Turkse winkels verkopen saffraan per gram, veel goedkoper dan de supermarkt. Koop draadjes, nooit poeder.
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: teen
+        item: knoflook
+        note: fijngewreven
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "60"
+        unit: ml
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: verse koriander
+        note: hele bos, samengebonden
+      - qty: "30"
+        unit: g
+        item: verse peterselie
+        note: hele bos, samengebonden
+      - qty: "300"
+        unit: ml
+        item: water
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+        note: optioneel, Fassi-versie
+  - group: garnering
+    items:
+      - qty: "180"
+        unit: g
+        item: groene olijven
+        note: beldi of picholine, met pit
+        where: Koop zitoun beldi uit een vat bij een Marokkaanse winkel; vaster en zouter dan supermarktolijven.
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: vruchtvlees en schil apart
+        substitute: geen. Verse citroen mist de gefermenteerde diepte waar dit gerecht om draait. Maak ze zelf, recept 197.
+      - qty: "0,5"
+        unit: bos
+        item: verse koriander
+        note: blaadjes, grof gesneden
+steps:
+  - do: >-
+      Wrijf de saffraandraadjes tussen uw vingers fijn boven een kommetje en
+      giet er 2 el heet water op. Laat tien minuten staan. Meng daarna de
+      gember, kurkuma, zwarte peper, zout, olijfolie en knoflook erdoor tot een
+      dunne pasta.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, olijfolie, knoflook]
+    time: 10 minuten
+    sense: Het water wordt diep oranjegeel en ruikt naar hooi en honing.
+    done_when: De pasta is egaal en laat een oranje spoor op een lepel achter.
+    mistake: >-
+      Saffraan droog door het vlees wrijven is weggegooid geld; de kleur en het
+      aroma komen alleen in vocht vrij.
+  - do: >-
+      Wrijf de kipstukken aan alle kanten in met de marinade, ook onder het vel.
+      Dek af en laat minstens vier uur in de koelkast staan, het liefst een
+      nacht.
+    uses: [hele kip]
+    time: 4 uur tot een nacht
+    heat: koelkast, 4 °C of lager
+    sense: Het vel kleurt diep geel en voelt droog aan, niet nat.
+    done_when: De kleur is doorgedrongen tot bij het bot.
+  - do: >-
+      Kook de olijven in ruim water twee minuten, giet ze af en herhaal dat met
+      schoon water. Spoel de ingemaakte citroen onder de kraan, kwarteer hem,
+      schraap het vruchtvlees eruit en hak dat fijn. Houd de schil apart.
+    uses: [groene olijven, ingemaakte citroen]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: >-
+      Het kookwater wordt troebel en grijs; dat is zout en bitterheid die u niet
+      in de saus wilt.
+    done_when: Een olijf is zacht onder de nagel en smaakt zout, niet bitter.
+    mistake: >-
+      Niet blancheren is de meest gemaakte fout bij dit gerecht. De saus wordt
+      dan zo zout dat u hem niet meer kunt redden.
+  - do: >-
+      Verhit de olijfolie in de tajine of braadpan en voeg de gesnipperde uien
+      toe met een snuf zout. Laat ze zonder deksel zachtjes smelten en roer
+      regelmatig met een houten spatel.
+    uses: [uien, olijfolie]
+    time: 15-18 minuten
+    heat: middellaag vuur
+    sense: >-
+      De uien worden glazig en zakken tot een derde van hun volume. Ze mogen
+      niet bruin worden; de saus moet geel blijven.
+    done_when: De ui valt uiteen onder de spatel en er staat heldere olie bovenop.
+    mistake: >-
+      Te hoog vuur geeft bruine, zoete uien. Dat is lekker, maar het is
+      m'hammer, niet m'qualli.
+  - do: >-
+      Leg de kipstukken met het vel naar beneden op het uienbed en schraap alle
+      marinade uit de schaal erbij. Draai de stukken na een paar minuten om en
+      wentel ze door de ui tot ze overal geel zijn.
+    uses: [hele kip]
+    time: 6-8 minuten
+    heat: middellaag vuur
+    sense: Een zacht, gelijkmatig sissen; het vel wordt strak en goudgeel, zonder korst.
+    done_when: Het vlees laat los van de bodem en ui en kruiden zijn één geheel.
+  - do: >-
+      Leg de samengebonden bossen koriander en peterselie tussen de kipstukken,
+      voeg het kaneelstokje toe en giet het water erbij tot het vlees voor
+      tweederde onder staat.
+    uses: [verse koriander, verse peterselie, water, kaneelstokje]
+    time: 2 minuten
+    sense: Het borrelt kort op en de kruiden kleuren onmiddellijk donkergroen.
+    done_when: De vloeistof komt tot de bovenkant van de dijbenen, niet hoger.
+    mistake: >-
+      Te veel water is onherstelbaar binnen de kooktijd. De saus moet aan het
+      eind dik zijn, en inkoken kost tijd die het vlees niet heeft.
+  - do: >-
+      Leg het deksel erop en laat de tajine rustig sudderen. Draai de stukken
+      halverwege om en schep er saus over. Voeg geen water toe, ook niet als het
+      er droog uitziet.
+    uses: [hele kip]
+    time: 45-55 minuten
+    heat: laag vuur, net aan de kook
+    sense: >-
+      Een rustige, trage borrel. Het condensvocht loopt langs de kegel terug in
+      de pan; daar is die vorm voor.
+    done_when: >-
+      Het vlees laat los van het bot en de kerntemperatuur is 75 °C in het
+      dikste deel.
+  - do: >-
+      Haal de kip voorzichtig uit de pan en leg hem onder aluminiumfolie. Vis de
+      kruidenbossen en het kaneelstokje eruit en knijp de bossen boven de pan
+      uit. Zet het vuur hoger en laat de saus zonder deksel inkoken.
+    uses: [verse koriander, verse peterselie]
+    time: 10-15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De saus gaat van dunne bouillon naar een dikke, glanzende uienmassa waarin
+      de olie zich weer afscheidt.
+    done_when: Een spatel laat een spoor achter dat niet meteen dichtloopt.
+  - do: >-
+      Roer het fijngehakte vruchtvlees van de ingemaakte citroen en de olijven
+      door de saus. Breng nu pas op smaak: eerst proeven, dan eventueel zout.
+    uses: [ingemaakte citroen, groene olijven, zout]
+    time: 5 minuten
+    heat: laag vuur
+    sense: De saus ruikt opeens scherp en citrusachtig en wordt een tint bleker.
+    done_when: Zuur en zout zijn in balans, zonder losse zoute klap.
+    mistake: >-
+      Zout toevoegen vóór de olijven en de citroen erin gaan. Die brengen samen
+      meer zout mee dan u denkt.
+  - do: >-
+      Leg de kip terug in de saus, leg de parten citroenschil ertussen, dek af
+      en laat alles nog vijf minuten samenkomen. Bestrooi met de
+      korianderblaadjes en dien op in de tajine zelf.
+    uses: [hele kip, ingemaakte citroen, verse koriander]
+    time: 5 minuten
+    heat: laag vuur
+    sense: Het vel glanst en de schilparten worden bijna doorschijnend.
+    done_when: Alles is door en door heet en de saus omhult het vlees.
+chefs_secrets:
+  - >-
+    Snipper de uien zo fijn dat ze eerder moes dan snippers zijn; in Fez wordt
+    een deel geraspt. Een m'qualli-saus wordt niet gebonden met bloem of room,
+    maar met uien die zijn verdwenen.
+  - >-
+    Houd de olijven en de ingemaakte citroen tot de laatste tien minuten
+    buiten de pan. Meekoken maakt de olijven slap en de citroen bitter, en het
+    zout trekt in het vlees in plaats van in de saus.
+  - >-
+    Een gietijzeren pan vervangt een aardewerken tajine beter dan een dunne
+    braadpan: het gaat om de traagheid van de warmte, niet om de vorm.
+  - >-
+    Bind de kruidenbossen met touw. Ze geven alles af en u vist ze er in één
+    keer uit, zonder slappe groene draden in de saus.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech wordt de kip eerst aangebraden en gaat er een halve theelepel
+      komijn door de saus. In Rabat voegt men een handvol geblancheerde amandelen toe.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      De versie uit Tanger en Tetouan is zuurder: een tweede ingemaakte citroen,
+      en het kaneelstokje blijft weg.
+  - kind: budget
+    traditional: true
+    text: >-
+      Bouten en vleugels geven een betere saus dan filet en kosten minder. Filet
+      droogt uit voordat de saus dik is.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan is het vlees in 18 minuten gaar. Kook daarna open in; de
+      saus is dan nog te dun. Scheelt veertig minuten, kost wat diepte.
+serving: >-
+  De tajine gaat in het midden van de tafel en iedereen eet uit dezelfde schaal,
+  met brood in plaats van bestek. Scheur een stuk khobz beldi (recept 13), vouw
+  het dubbel en gebruik het als tang. Schik het vlees in een koepel, de olijven
+  en de citroenschil eromheen, en giet de saus er pas aan tafel over.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C of lager, afgedekt. Laat het binnen twee uur afkoelen
+    voordat u het wegzet.
+  freezer: >-
+    Tot drie maanden bij -18 °C, altijd samen met de saus. Ontdooi in de
+    koelkast, nooit op het aanrecht.
+  reheat: >-
+    Afgedekt op laag vuur met twee eetlepels water, tot het door en door 75 °C
+    is. Eenmalig opwarmen.
+  safety: >-
+    Het zout van de olijven conserveert niets: dit is een gewoon gekookt
+    vleesgerecht en de normale termijnen gelden.
+allergens: []
+cross_refs: [R013, R038, R042, R197]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero:
+    id: R053-hero
+    status: outstanding
+  steps: []

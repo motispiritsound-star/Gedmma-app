@@ -1,0 +1,251 @@
+id: R137
+slug: hergma
+chapter: streetfood
+title_nl: Hergma — runderpoten met kikkererwten en tarwe
+name_darija: hergma
+name_ar: هرݣمة
+region: Casablanca / Marrakech
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 255, rest: 720, rest_label: "kikkererwten en tarwe weken, de nacht ervoor"}
+intro: >-
+  Hergma is het gerecht van de vroege ochtend en van de kleine eethuizen die
+  nog open zijn wanneer de rest sluit. Runderpoten koken urenlang tot het
+  collageen in de saus oplost; wat overblijft is een stroperig, plakkerig vocht
+  dat aan de lippen blijft kleven en waarin kikkererwten en hele tarwekorrels
+  meekoken. Het is zwaar voedsel voor wie een lange dag voor zich heeft, en in
+  Marokko een erkende remedie na een korte nacht.
+equipment:
+  - item: grote pan met deksel
+    alt: een snelkookpan, dan 75 minuten in plaats van vier uur
+  - item: zeef
+  - item: schuimspaan
+    safety: >-
+      Vier uur koken geeft veel stoom; til het deksel schuin van u af op en
+      houd uw gezicht uit de damp.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,6"
+        unit: kg
+        item: runderpoten
+        note: in stukken gezaagd
+        where: >-
+          Vraag de halal slager de poot in stukken van vijf centimeter te zagen
+          en schoon te branden.
+      - qty: "250"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "150"
+        unit: g
+        item: tarwekorrels
+        note: een nacht geweekt
+        substitute: 150 g extra kikkererwten; de saus wordt dan minder dik
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: smen
+        substitute: 1 el boter; de smaak wordt dan minder scherp
+      - qty: "2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Laat de kikkererwten en de tarwekorrels een nacht in ruim koud water
+      weken, in twee aparte schalen.
+    uses: [gedroogde kikkererwten, tarwekorrels]
+    time: 12 uur
+    sense: >-
+      Beide verdubbelen in volume; de tarwe blijft hard aanvoelen, de
+      kikkererwten worden zacht aan de buitenkant.
+    done_when: De kikkererwten laten zich met een nagel doorklieven.
+  - do: >-
+      Boen de stukken poot onder stromend water met een harde borstel en snijd
+      achtergebleven haarresten weg.
+    uses: [runderpoten]
+    time: 20 minuten
+    sense: >-
+      De huid wordt glad en bleek en er komt geen troebel vocht meer van af;
+      het bot is wit op de zaagvlakken.
+    done_when: De stukken zijn schoon en ruiken neutraal.
+    mistake: >-
+      Slecht geschroeide poten geven een geur die geen specerij kan verbergen;
+      stuur ze terug naar de slager.
+  - do: >-
+      Zet de poten op met ruim koud water, breng ze aan de kook en giet ze na
+      vijf minuten af.
+    time: 15 minuten
+    heat: hoog vuur
+    sense: >-
+      Er komt een dikke laag grijsbruin schuim boven en het water wordt
+      troebel.
+    done_when: De poten zijn afgegoten en het schuim is weg.
+  - do: >-
+      Verhit de olijfolie en de smen in de schone pan en laat de ui met de
+      knoflook zacht worden.
+    uses: [olijfolie, smen, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de smen geeft een scherpe, kazige geur af.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [zoete paprikapoeder, gemalen komijn, gemalen gember, kurkuma, saffraandraadjes, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt roodbruin en de komijn overheerst de geur.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Leg de poten erbij, schep ze om in het kruidenvet en giet het water erbij.
+    uses: [water]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: >-
+      De stukken kleuren roodbruin en het water komt er net boven; de pan
+      begint te koken.
+    done_when: De pan kookt gelijkmatig en de poten staan onder water.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de poten drie uur rustig
+      koken.
+    time: 180 minuten
+    heat: laag vuur
+    sense: >-
+      De bouillon wordt donker en begint te plakken aan de lepel; het vlees
+      trekt van het bot en de pezen worden doorschijnend.
+    done_when: Het vlees laat met een lepel van het bot los.
+    mistake: >-
+      Hard koken maakt de bouillon vet en troebel in plaats van stroperig; houd
+      een lage borrel.
+  - do: >-
+      Giet de kikkererwten en de tarwe af, doe ze bij de poten en laat alles
+      verder koken.
+    time: 60-75 minuten
+    heat: laag vuur
+    sense: >-
+      De kikkererwten zwellen en worden geel; de tarwekorrels barsten open en
+      binden de bouillon tot een dikke, plakkerige saus.
+    done_when: Een tarwekorrel is zacht en de kikkererwten vallen bijna uiteen.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot zij aan de lepel blijft
+      hangen.
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus is donkerbruin en stroperig en laat een plakkerige film op uw
+      lippen achter.
+    done_when: Een lepel saus loopt langzaam en in een draad terug in de pan.
+  - do: >-
+      Schep de poten met de saus in diepe borden, strooi komijn, zout en
+      peterselie erover en dien direct op.
+    uses: [gemalen komijn, zout, verse peterselie]
+    time: 4 minuten
+    sense: De damp ruikt zwaar en vlezig en de komijn komt er scherp bovenuit.
+    done_when: De borden staan dampend op tafel.
+chefs_secrets:
+  - >-
+    Eerst vijf minuten koken en afgieten. Dat haalt het bloed en de geur eruit
+    en is bij poten geen overbodige stap.
+  - >-
+    De tarwekorrels doen het bindwerk. Zonder tarwe blijft hergma een bouillon
+    in plaats van een stroperige saus.
+  - >-
+    Kikkererwten en tarwe gaan er pas na drie uur bij; eerder toegevoegd zijn
+    zij tot pap gekookt voordat de poten zacht zijn.
+  - >-
+    Een plakkerig gevoel op de lippen is het kenmerk waaraan Marokkanen goede
+    hergma herkennen; het komt van het collageen, niet van vet.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Casablanca met meer kikkererwten en minder tarwe, in Marrakech
+      omgekeerd.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamspootjes in plaats van runderpoten; die hebben twee uur in plaats
+      van drie nodig.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan vijfenzeventig minuten voor de poten en daarna
+      vijfentwintig minuten met de kikkererwten en de tarwe erbij.
+serving: >-
+  In diepe borden met khobz en komijn en zout op tafel. Traditioneel als
+  vroeg ontbijt of in de nacht, zelden als avondmaaltijd.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C; de saus wordt in de koelkast stijf en smelt bij
+    opwarmen weer.
+  freezer: Twee maanden bij -18 °C.
+  reheat: >-
+    Op laag vuur met een scheut water tot 75 °C in de kern; roer tot de saus
+    weer vloeibaar is.
+  safety: >-
+    Koel restanten binnen twee uur tot onder 4 °C en warm ze maar één keer op;
+    gebruik alleen poten die de slager heeft geschroeid en schoongemaakt.
+allergens: [melk, gluten]
+cross_refs: [R138, R136, R141]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Hergma wordt in meerdere steden gegeten en de verhouding tussen
+      kikkererwten en tarwe verschilt per eethuis; onze toeschrijving aan
+      Casablanca en Marrakech is niet met een eenduidige bron vastgesteld. Laat
+      een Marokkaanse kok de streek en de verhoudingen nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R137-hero, status: outstanding}
+  steps: []

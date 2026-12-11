@@ -1,0 +1,240 @@
+id: R117
+slug: couscous-met-pompoen-en-smen
+chapter: couscous
+title_nl: Couscous met pompoen en smen
+name_darija: couscous bel qar3a l'hamra
+name_ar: null
+region: de Souss
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 80, rest: 0}
+intro: >-
+  Deze couscous heeft geen vlees nodig en ook geen lange lijst groenten: alleen
+  pompoen, die in de stoom bijna uiteenvalt, en smen die er aan het einde door
+  wordt gewerkt. Het zoete van de pompoen en het zure, gefermenteerde van de
+  smen houden elkaar in evenwicht, en samen vullen zij de plek die in andere
+  recepten door bouillon en vlees wordt ingenomen. In het zuiden wordt er soms
+  een scheut arganolie over gesprenkeld.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: stevig koksmes
+    safety: >-
+      Pompoen is hard en rolt weg. Snijd eerst een vlak kantje zodat de vrucht
+      stabiel ligt.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "900"
+        unit: g
+        item: pompoen
+        note: geschild, in grove blokken
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in ringen
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "80"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: arganolie
+        note: culinaire kwaliteit
+        substitute: extra olijfolie; de nootachtige geur ontbreekt dan
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "60"
+        unit: g
+        item: geblancheerde amandelen
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier, laat de uienringen zacht
+      worden en voeg de fijngewreven saffraan, de gember, de kurkuma, de kaneel,
+      de peper en het zout toe.
+    uses: [olijfolie, uien, saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de pan wordt diepgeel van de specerijen.
+    done_when: De ui is doorschijnend en de specerijen zijn opgenomen.
+  - do: >-
+      Giet het water erbij en breng het aan de kook.
+    uses: [water]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: De bouillon is helder geel en ruikt naar kaneel en gember.
+    done_when: De bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stoom de couscous een eerste keer.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Leg de helft van de pompoen met de kikkererwten in de bouillon en stoom de
+      couscous een tweede keer.
+    uses: [pompoen, kikkererwten uit pot]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De pompoen kleurt dieporanje en de bouillon wordt zoeter van geur en
+      dikker.
+    done_when: De blokken pompoen zijn zacht aan de randen.
+  - do: >-
+      Leg de rest van de pompoen boven op de couscous in de zeef en stoom haar
+      mee in de laatste ronde, na de couscous met honderd milliliter bouillon te
+      hebben losgewreven.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De blokken in de zeef blijven heel en droog, terwijl die in de bouillon
+      uiteenvallen.
+    done_when: >-
+      De korrels zijn zacht tot in de kern en de pompoen in de zeef is heel.
+    mistake: >-
+      Alle pompoen in de bouillon geeft puree; de helft in de stoom houdt
+      blokken over om op te schikken.
+  - do: >-
+      Rooster de amandelen goudbruin in een droge pan.
+    uses: [geblancheerde amandelen]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en gaan sterk ruiken.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de smen in vlokken erover en werk
+      die er met een lepel door.
+    uses: [smen]
+    time: 6 minuten
+    sense: >-
+      De smen smelt direct in de hete korrels en geeft een licht zure,
+      gefermenteerde geur af.
+    done_when: De smen is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een berg, leg de hele blokken pompoen en de
+      kikkererwten erop en besprenkel alles met arganolie.
+    uses: [arganolie]
+    time: 8 minuten
+    sense: De arganolie ruikt nootachtig en glanst op de oranje blokken.
+    done_when: De schaal is opgemaakt.
+  - do: >-
+      Strooi de amandelen en de koriander erover en zet de rest van de bouillon
+      in een kan op tafel.
+    uses: [verse koriander]
+    time: 3 minuten
+    sense: Het groen en de amandelen staan licht tegen het oranje.
+    done_when: De schaal staat op tafel met de bouillon ernaast.
+chefs_secrets:
+  - >-
+    Verdeel de pompoen over de bouillon en de stoom. Het ene deel bindt de
+    bouillon, het andere houdt zijn vorm voor de schaal.
+  - >-
+    Smen is hier niet facultatief. Zonder dat zure, volle vet valt dit gerecht
+    uiteen in zoete pompoen en bleke couscous.
+  - >-
+    Arganolie met culinaire kwaliteit is geroosterd en ruikt nootachtig;
+    cosmetische arganolie is ongeroosterd en hoort niet in eten.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met amlou in plaats van losse amandelen, in de Souss een logische
+      combinatie met de arganolie.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met zoete aardappel in plaats van pompoen; iets zoeter en vaster van
+      structuur.
+  - kind: budget
+    traditional: true
+    text: >-
+      Zonder arganolie en amandelen; de pompoen en de smen dragen het gerecht
+      ook alleen.
+serving: >-
+  Uit één grote schaal, gedeeld, met de bouillon apart in een kan. Vegetarisch
+  en alledaags; een glas lben past goed.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C; de pompoen houdt drie dagen apart
+    bewaard.
+  freezer: Niet aan te raden; zowel pompoen als couscous wordt waterig.
+  reheat: Couscous tien minuten boven stoom, pompoen afgedekt tot 75 °C in de kern.
+  safety: >-
+    Gekookte couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid hem uit om snel af te koelen, bewaar hem niet langer dan een
+    dag en warm hem maar één keer op.
+allergens: [gluten, noten, melk]
+cross_refs: [R108, R002, R063]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Pompoen in couscous is in heel Marokko gewoon, meestal als een van de
+      zeven groenten. Of een vleesloze versie met pompoen en smen in de Souss
+      een eigen gerecht met een vaste naam is, hebben wij niet kunnen
+      vaststellen; de Arabische naam is daarom weggelaten. Laat een kok uit de
+      Souss dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R117-hero, status: outstanding}
+  steps: []

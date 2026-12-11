@@ -1,0 +1,190 @@
+id: R073
+slug: keftatajine-met-eieren-en-tomaat
+chapter: tajine-vlees
+title_nl: Keftatajine met eieren en tomaat
+name_darija: tajine kefta bel beid
+name_ar: طاجين كفتة بالبيض
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 35, rest: 0}
+intro: >-
+  In de kleine eethuizen van elke medina staat dit op het bord: gekruid gehakt
+  in een aardewerken tagine, met eieren die er bovenop stollen en veel komijn.
+  Het verschil met balletjes in saus is dat het gehakt hier rul blijft en de
+  bodem van de tagine bedekt als een laag. Het is een gerecht van een half uur
+  en het wordt met brood gegeten, nooit met bestek. Zet er komijn en zout op
+  tafel; dat hoort erbij.
+equipment:
+  - item: kleine aardewerken tagine of gietijzeren pan
+    alt: een koekenpan met deksel
+    safety: Zet een aardewerken tagine op een vlamverdeler.
+  - item: deksel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: rundergehakt
+        substitute: lamsgehakt, of half en half
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "500"
+        unit: g
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "6"
+        unit: stuk
+        item: eieren
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,25"
+        unit: tl
+        item: zout
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+steps:
+  - do: >-
+      Verhit de olijfolie in de tagine en bak de ui met de knoflook zacht.
+    uses: [olijfolie, uien, knoflook]
+    time: 7 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en ruikt zoet.
+    done_when: De ui is doorschijnend en nergens bruin.
+  - do: >-
+      Voeg het gehakt toe en bak het rul, terwijl u het met de spatel fijn
+      duwt.
+    uses: [rundergehakt]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het gehakt valt in losse korrels uiteen, kleurt grijsbruin en het vocht
+      verdampt.
+    done_when: Het gehakt is rul en er staat geen vocht meer in de pan.
+    mistake: >-
+      Gehakt in een pan met vocht kookt in plaats van bakt en blijft dan grijs en
+      vlak van smaak.
+  - do: >-
+      Roer de komijn, het paprikapoeder, de chili, de zwarte peper en het zout
+      erdoor.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen chili, zwarte peper, zout]
+    time: 1 minuut
+    heat: middellaag vuur
+    sense: De specerijen slaan geurig uit en het gehakt kleurt rood.
+    done_when: U ruikt de komijn duidelijk boven de pan.
+  - do: >-
+      Voeg de geraspte tomaten en de tomatenpuree toe en laat alles inkoken tot
+      een dikke saus.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donkerrood en dik en de olie komt aan de randen weer vrij.
+    done_when: >-
+      Een spoor door de massa blijft open staan zonder dat er vocht in loopt.
+  - do: >-
+      Roer de peterselie erdoor, strijk het gehakt glad en maak met de
+      achterkant van een lepel zes kuiltjes.
+    uses: [verse peterselie]
+    time: 3 minuten
+    heat: laag vuur
+    sense: De kuiltjes blijven staan zonder dicht te lopen.
+    done_when: Er zijn zes kuiltjes in een gladde laag gehakt.
+  - do: >-
+      Breek in elk kuiltje een ei, leg het deksel erop en laat de eieren garen.
+    uses: [eieren]
+    time: 7-9 minuten
+    heat: laag vuur
+    sense: >-
+      Het eiwit wordt wit en vast; de dooier krijgt een dun mat laagje terwijl
+      hij eronder zacht blijft.
+    done_when: Het eiwit is overal gestold, ook direct rond de dooier.
+    mistake: >-
+      Te hoog vuur laat het gehakt aanbranden voordat het eiwit gaar is.
+  - do: >-
+      Strooi de koriander erover en zet de tagine op tafel met brood, extra
+      komijn en zout.
+    uses: [verse koriander, gemalen komijn]
+    time: 2 minuten
+    sense: De tagine sist nog en ruikt vol naar komijn.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Bak het gehakt echt rul voordat de tomaat erbij gaat. Dat is het verschil
+    tussen een gerecht met structuur en een natte gehaktsaus.
+  - >-
+    Zet komijn en zout op tafel. In Marokko kruidt iedereen dit gerecht zelf na
+    en dat hoort bij de manier waarop het gegeten wordt.
+  - >-
+    Maak de kuiltjes diep genoeg. Een ei dat over de gehaktlaag uitloopt gaart
+    ongelijk en maakt het gerecht slordig.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een handvol groene olijven in de saus wordt het gerecht zouter en
+      scherper; dat is in het noorden gebruikelijk.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met merguez in plaats van gehakt wordt het pittiger en vetter; voeg dan
+      geen extra olie toe.
+  - kind: budget
+    traditional: true
+    text: >-
+      Een half pond gehakt en zes eieren voeden met brood vier personen; dit is
+      een van de goedkoopste warme gerechten.
+serving: >-
+  Rechtstreeks uit de tagine met warm brood, als lunch of lichte
+  avondmaaltijd. Munthee of een glas lben erbij.
+storage:
+  fridge: Eén dag bij 4 °C; de eieren verliezen hun structuur.
+  freezer: Het gehakt zonder eieren drie maanden bij -18 °C.
+  reheat: >-
+    Warm het gehakt door tot 75 °C en breek dan verse eieren erin.
+  safety: >-
+    Gehakt moet 71 °C bereiken en het eiwit volledig gestold zijn. Serveer geen
+    lopend eiwit aan zwangeren, jonge kinderen of ouderen.
+allergens: [ei]
+cross_refs: [R074, R011, R148]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R073-hero, status: outstanding}
+  steps: []

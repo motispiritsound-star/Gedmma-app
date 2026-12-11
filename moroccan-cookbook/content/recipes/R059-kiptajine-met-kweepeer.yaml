@@ -1,0 +1,199 @@
+id: R059
+slug: kiptajine-met-kweepeer
+chapter: tajine-kip
+title_nl: Kiptajine met kweepeer
+name_darija: tajine djaj bel sfarjel
+name_ar: طاجين دجاج بالسفرجل
+region: Fez, najaarsgerecht
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 85, rest: 0}
+intro: >-
+  Kweepeer is rauw hard, zuur en oneetbaar, en wordt door koken zoet, zacht en
+  roze. In de Marokkaanse keuken is het een najaarsvrucht die vooral in tajines
+  wordt gebruikt, met kip of met lamsvlees. De vrucht wordt apart gestoofd in
+  boter en kaneel zodat hij zijn vorm houdt, en pas op het eind bij de kip
+  gelegd. Een goede kweepeertajine ruikt in de hele keuken naar appel, roos en
+  honing tegelijk.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: koekenpan voor de kweeperen
+  - item: zwaar mes
+    safety: Rauwe kweepeer is bijzonder hard; snijd op een stabiele plank met een groot mes.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: vulling
+    items:
+      - qty: "3"
+        unit: stuk
+        item: kweeperen
+        note: ongeveer 600 g
+        where: Bij Turkse en Marokkaanse winkels in oktober en november.
+        substitute: harde, zure appels; die hebben de helft van de tijd nodig
+      - qty: "40"
+        unit: g
+        item: boter
+      - qty: "2"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "50"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de zwarte
+      peper en het zout en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geel.
+    done_when: Alle stukken zijn gelijkmatig bedekt.
+  - do: >-
+      Verhit de olijfolie en schroei de kipstukken licht aan met het vel naar
+      beneden. Voeg de geraspte ui, de knoflook en het kaneelstokje toe.
+    uses: [olijfolie, uien, knoflook, kaneelstokje]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de ui zakt in tot een gele massa.
+    done_when: De ui is geslonken en de pan ruikt naar saffraan en kaneel.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en laat de kip gaar stoven
+      met het deksel erop.
+    uses: [water]
+    time: 45-50 minuten
+    heat: laag vuur
+    sense: De saus wordt dik en diep geel; het vlees trekt van het bot terug.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Was de kweeperen, wrijf het dons eraf en snijd ze in vieren. Verwijder het
+      kernhuis maar laat de schil zitten.
+    uses: [kweeperen]
+    time: 10 minuten
+    sense: >-
+      Het vruchtvlees is bleekgeel, hard als een raap en ruikt sterk naar appel
+      en roos.
+    done_when: De parten liggen klaar met het kernhuis eruit.
+    mistake: >-
+      Kweepeer schillen is zonde: in de schil zit de pectine die de parten heel
+      houdt en de saus bindt.
+  - do: >-
+      Smelt de boter in de koekenpan, leg de kweepeerparten erin met de honing,
+      de kaneel en het water, en stoof ze onder een deksel.
+    uses: [boter, honing, kaneel, water]
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De parten worden van bleekgeel naar diep oranjeroze en het vocht wordt
+      stroperig.
+    done_when: >-
+      Een part laat zich doorprikken maar valt niet uiteen, en is roze gekleurd.
+    mistake: >-
+      Te hoog vuur laat de buitenkant uiteenvallen terwijl de kern nog hard is.
+      Kweepeer heeft tijd nodig.
+  - do: >-
+      Laat de kipsaus met het deksel eraf inkoken tot ze dik is.
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt een dikke gele laag en de olie komt weer vrij.
+    done_when: De saus loopt traag van de lepel.
+  - do: >-
+      Leg de kweepeerparten op de kip, schenk hun siroop erover en laat alles
+      vijf minuten samen staan.
+    time: 5 minuten
+    heat: laag vuur
+    sense: De siroop trekt donkere strepen door de gele saus.
+    done_when: De parten liggen warm op de kip.
+  - do: >-
+      Rooster de amandelen, strooi ze met de peterselie over de tajine en dien op.
+    uses: [geblancheerde amandelen, verse peterselie]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De amandelen zijn goudbruin en kraken tegen de zachte vrucht.
+    done_when: De tagine staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Kweepeer wordt roze door lang en zacht koken; dat is geen kleurstof maar een
+    reactie van de vrucht zelf. Haast maakt bleke, harde parten.
+  - >-
+    Laat de schil zitten en stoof met het kernhuis in de pan als u durft; de
+    pectine daarin maakt de siroop dik.
+  - >-
+    Kweepeer buiten het seizoen bestaat niet. Gebruik dan harde zure appels en
+    noem het een appeltajine; dat is eerlijker dan een bleke kweepeer.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip is dit een feesttajine die in Fez in het
+      najaar veel wordt gemaakt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met peren in plaats van kweeperen gaat het ook, maar reken op een veel
+      zoeter en minder geparfumeerd gerecht.
+serving: >-
+  In de tagine met brood. Een eenvoudige bittere salade zoals bakoula staat er
+  goed naast.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C; de kweepeer wordt iets zachter.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten, melk]
+cross_refs: [R058, R065, R093]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R059-hero, status: outstanding}
+  steps: []

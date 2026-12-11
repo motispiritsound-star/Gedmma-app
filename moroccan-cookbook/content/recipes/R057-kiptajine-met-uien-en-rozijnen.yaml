@@ -1,0 +1,187 @@
+id: R057
+slug: kiptajine-met-uien-en-rozijnen
+chapter: tajine-kip
+title_nl: Kiptajine met uien en rozijnen
+name_darija: tajine djaj bel bsla wa zbib
+name_ar: طاجين دجاج بالبصلة والزبيب
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 80, rest: 0}
+intro: >-
+  Zoet en hartig door elkaar is een van de duidelijkste kenmerken van de
+  Marokkaanse keuken, en deze tajine is er het eenvoudigste voorbeeld van. Veel
+  ui kookt tot een zoete, dikke massa, rozijnen zwellen op in de saus en kaneel
+  bindt het geheel. Er gaat geen suiker in; alle zoetheid komt uit de ui en de
+  rozijnen. Het is een goedkope tajine die op elke tafel past en die kinderen
+  bijna altijd lusten.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: rasp
+  - item: kom om de rozijnen te wellen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "5"
+        unit: stuk
+        item: uien
+        note: in dunne halve ringen
+      - qty: "150"
+        unit: g
+        item: rozijnen
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "60"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Week de rozijnen in warm water zodat ze alvast opzwellen.
+    uses: [rozijnen]
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: De rozijnen worden dikker, glanzender en zachter.
+    done_when: De rozijnen zijn bol en veerkrachtig.
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de zwarte
+      peper, de helft van de kaneel en het zout, en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, kaneel, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geel en ruiken naar kaneel en gember.
+    done_when: Alle stukken zijn gelijkmatig bedekt.
+  - do: >-
+      Verhit de olijfolie en leg de kipstukken erin met het vel naar beneden.
+      Schroei ze licht aan.
+    uses: [olijfolie]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de specerijen beginnen te geuren.
+    done_when: Het vel is lichtgoud.
+  - do: >-
+      Voeg de uienringen en de knoflook toe, schep alles om en laat de ui slinken
+      met het deksel erop.
+    uses: [uien, knoflook]
+    time: 12 minuten
+    heat: laag vuur
+    sense: >-
+      De ui geeft veel vocht af, zakt tot een derde in en wordt doorschijnend en
+      zoet van geur.
+    done_when: De ui staat in zijn eigen vocht en is volledig slap.
+    mistake: >-
+      De ui te snel op hoog vuur bakken geeft bruine randen en een bittere toon
+      in een gerecht dat zoet moet zijn.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en laat de kip daarna gaar
+      stoven met het deksel erop.
+    uses: [water]
+    time: 45 minuten
+    heat: laag vuur
+    sense: De ui valt uiteen en bindt de saus; de saus wordt donkergeel en dik.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Voeg de uitgelekte rozijnen en de rest van de kaneel toe en laat de saus
+      met het deksel eraf inkoken.
+    time: 15-18 minuten
+    heat: middellaag vuur
+    sense: >-
+      De rozijnen zwellen verder op, de saus wordt donkerbruin en stroperig en
+      ruikt zoet.
+    done_when: >-
+      De saus is dik en glanzend en bedekt de kip als een jam.
+  - do: >-
+      Rooster de amandelen en het sesamzaad in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goudbruin en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Strooi de amandelen, het sesamzaad en de peterselie over de tajine en zet
+      hem op tafel.
+    uses: [verse peterselie]
+    time: 2 minuten
+    sense: De amandelen kraken tegen de zachte, zoete uienmassa.
+    done_when: De tagine staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Vijf uien lijkt veel en is het niet. De ui is hier het hoofdingrediënt
+    naast de kip; na het stoven is er een derde van over.
+  - >-
+    Voeg geen suiker toe, hoe verleidelijk ook. Ui en rozijnen leveren genoeg
+    zoetheid als u ze lang genoeg laat koken.
+  - >-
+    Voeg de rozijnen pas in het laatste kwartier toe. Rozijnen die een uur
+    meekoken worden pappig en geven hun zoet volledig aan de saus af.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde pruimen naast de rozijnen wordt de tajine donkerder en
+      voller; dat is in het noorden gebruikelijk.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met lamsvlees in plaats van kip wordt dit tfaya-achtig; reken dan op
+      anderhalf uur stoven.
+  - kind: budget
+    traditional: true
+    text: >-
+      Dit is de goedkoopste kiptajine in dit boek: ui en rozijnen doen het werk
+      dat elders amandelen en saffraan doen.
+serving: >-
+  In de tagine met brood. Een scherpe salade zoals chlada l'khizzou houdt de
+  zoetheid in balans.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten, sesam, sulfiet]
+cross_refs: [R058, R055, R042]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R057-hero, status: outstanding}
+  steps: []

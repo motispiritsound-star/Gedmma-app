@@ -1,0 +1,267 @@
+id: R178
+slug: makrout-bel-tmer
+chapter: gebak
+title_nl: Makrout met dadelvulling
+name_darija: makrout
+name_ar: مقروط
+region: oosten / Oujda
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 45, cook: 25, rest: 40, rest_label: griesmeeldeeg laten wellen}
+intro: >-
+  Makrout is een griesmeelgebak met dadelvulling dat in het oosten van Marokko,
+  rond Oujda, thuis is en in de keukens aan weerszijden van de Algerijnse grens
+  wordt gemaakt. Het deeg is geen bloemdeeg maar grof griesmeel dat met smen en
+  water tot een korrelige massa wordt gewreven; die korrel geeft het gebak zijn
+  zandige beet. De ruitvorm komt van een log die schuin wordt gesneden. Na het
+  frituren gaat alles in honing.
+equipment:
+  - item: grote platte schaal
+    alt: een ruime mengschaal
+  - item: frituurpan of hoge koekenpan
+    safety: >-
+      Vul de pan maximaal tot de helft; houd een deksel bij de hand om een
+      vetbrand te doven, nooit water.
+  - item: steelpan voor de honing
+  - item: schuimspaan
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: grove griesmeel
+      - qty: "100"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "120"
+        unit: g
+        item: smen
+        substitute: gesmolten ongezouten boter; dan is de smaak milder
+      - qty: "1"
+        unit: tl
+        item: anijszaad
+        note: licht gestampt
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "180"
+        unit: ml
+        item: water
+        note: lauw, per scheut toevoegen
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: dadelpasta
+        substitute: ontpitte gedroogde dadels, met een vork fijngedrukt
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: ongezouten boter
+        note: zacht
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: siroop
+    items:
+      - qty: "500"
+        unit: g
+        item: honing
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "700"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+        optional: true
+steps:
+  - do: >-
+      Meng de twee soorten griesmeel met het zout en het anijszaad in een platte
+      schaal.
+    uses: [grove griesmeel, fijne griesmeel (smida), zout, anijszaad]
+    time: 4 minuten
+    sense: Het mengsel is droog, korrelig en egaal van kleur.
+    done_when: Beide soorten griesmeel zijn gelijkmatig verdeeld.
+  - do: >-
+      Wrijf de gesmolten smen er met uw handpalmen doorheen tot alle korrels
+      vettig glanzen.
+    uses: [smen]
+    time: 8 minuten
+    sense: >-
+      Het griesmeel valt uit uw hand als vochtig zand en ruikt scherp en boers
+      van de smen.
+    done_when: Er zit geen droog griesmeel meer in de schaal.
+    mistake: >-
+      Te weinig wrijven laat droge nesten achter die in de olie hard worden.
+  - do: >-
+      Voeg het lauwe water met het oranjebloesemwater per scheut toe en breng
+      het deeg net samen.
+    uses: [water, oranjebloesemwater]
+    time: 8 minuten
+    sense: >-
+      Het deeg blijft korrelig maar een handvol knijpt tot een bal die niet
+      uiteenvalt; het is geen glad deeg.
+    done_when: Een geknepen bal blijft heel maar het deeg blijft korrelig.
+    mistake: >-
+      Kneden als brooddeeg maakt makrout hard; breng het deeg alleen samen.
+  - do: >-
+      Dek het deeg af en laat het veertig minuten wellen.
+    time: 40 minuten
+    sense: Het griesmeel is gezwollen en het deeg voelt zachter en minder ruw.
+    done_when: Er is geen vrij water meer in de schaal te zien.
+  - do: >-
+      Kneed de dadelpasta met de kaneel, de zachte boter en het
+      oranjebloesemwater tot een smeerbare vulling.
+    uses: [dadelpasta, kaneel, ongezouten boter]
+    time: 8 minuten
+    sense: >-
+      De pasta wordt glad en donkerbruin en laat zich tot een rol draaien zonder
+      te breken.
+    done_when: De vulling is glad en plakt niet aan uw handen.
+  - do: >-
+      Druk een derde van het deeg tot een band van tien centimeter breed en leg
+      een rol vulling in het midden.
+    time: 10 minuten
+    sense: >-
+      De band is anderhalve centimeter dik en houdt zijn vorm; de dadelrol ligt
+      er recht in.
+    done_when: De vulling ligt in de volle lengte van de band.
+  - do: >-
+      Sluit het deeg over de vulling en rol de log glad met de vulling in het
+      hart.
+    time: 8 minuten
+    sense: >-
+      De naad verdwijnt en de log is rond en gelijkmatig; op de doorsnede zit de
+      vulling in het midden.
+    done_when: De log is gesloten en de naad is niet meer te zien.
+    mistake: >-
+      Vulling tot aan de rand laat haar in de olie lopen; houd twee centimeter
+      deeg vrij.
+  - do: >-
+      Druk de log plat tot twee centimeter en snijd hem schuin in ruiten van
+      vier centimeter.
+    time: 10 minuten
+    sense: >-
+      Op het snijvlak is een donkere dadelkern te zien met een lichte
+      griesmeelrand eromheen.
+    done_when: Alle ruiten zijn gesneden en tonen de kern.
+  - do: >-
+      Verhit de olie tot 160 °C en frituur de ruiten in porties tot zij
+      goudbruin zijn.
+    uses: [frituurolie]
+    time: 15 minuten
+    heat: olie 160 °C
+    sense: >-
+      Zij zinken eerst, komen na een minuut boven en worden langzaam goudbruin;
+      het borrelen wordt rustig als zij gaar zijn.
+    done_when: De ruiten zijn goudbruin en drijven rustig aan de oppervlakte.
+    safety: >-
+      Laat de ruiten voorzichtig in de olie glijden; griesmeeldeeg bevat veel
+      vocht en spat bij inwerpen.
+  - do: >-
+      Warm de honing met het oranjebloesemwater tot hij net dun is, niet heter.
+    uses: [honing]
+    time: 5 minuten
+    heat: zacht, 60 tot 70 °C
+    sense: >-
+      De honing wordt helder en loopt dun van de lepel; hij mag niet schuimen of
+      naar karamel ruiken.
+    done_when: De honing is dun en schuimt niet.
+  - do: >-
+      Leg de hete ruiten vijf minuten in de honing en laat ze op een rooster
+      uitlekken.
+    time: 12 minuten
+    sense: >-
+      Het griesmeel zuigt de honing op en wordt donkerder; de ruiten worden
+      zwaar in de hand.
+    done_when: De ruiten zijn overal glanzend en zwaar van honing.
+    mistake: >-
+      Kort dompelen laat makrout droog en korrelig; griesmeel heeft minuten
+      nodig.
+  - do: >-
+      Bestrooi ze nog kleverig met de sesam en laat ze volledig afkoelen.
+    uses: [sesamzaad]
+    time: 25 minuten
+    sense: >-
+      Koud is de buitenkant stevig en de kern zacht en vochtig van de dadel.
+    done_when: De makrout zijn koud en de honing is niet meer vloeibaar.
+chefs_secrets:
+  - >-
+    Breng griesmeeldeeg samen, kneed het niet. Elke minuut kneden maakt makrout
+    harder.
+  - >-
+    Laat het deeg veertig minuten wellen. Grof griesmeel dat nog droog is,
+    blijft in de olie zanderig en rauw.
+  - >-
+    Frituur op 160 °C, lager dan warqa-gebak. Griesmeel heeft tijd nodig om door
+    te garen voordat de buitenkant kleurt.
+  - >-
+    Dompel vijf minuten, niet twee. Dit deeg zuigt honing op als een spons en
+    daar gaat het om.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de oven op 180 °C gebakken en daarna gedompeld, zoals in veel huizen
+      wordt gedaan om het frituren te vermijden.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een vulling van amandelspijs in plaats van dadel, wat in het westen
+      van het land voorkomt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met vijgenpasta in plaats van dadel; dan is het gebak minder zoet en
+      zuurder van toon.
+serving: >-
+  Koud bij thee, in ruiten gestapeld op een platte schaal. Twee per persoon,
+  want de dadelvulling is verzadigend.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten doos bij kamertemperatuur twee weken, de honing
+    bewaart het gebak.
+  freezer: >-
+    Ongefrituurd twee maanden bij -18 °C; frituur de ruiten bevroren en dompel
+    daarna.
+  reheat: >-
+    Niet nodig; makrout wordt koud gegeten en blijft door de honing zacht.
+  safety: >-
+    Het deeg bevat geen ei; frituur de ruiten door tot zij goudbruin zijn, zodat
+    de griesmeelkern gaar is.
+allergens: [gluten, melk, sesam]
+cross_refs: [R163, R176, R169]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Makrout wordt zowel in oostelijk Marokko als in Algerije gemaakt en de
+      grens tussen beide tradities is niet scherp te trekken. Dit boek noemt
+      Oujda en het oosten en doet geen uitspraak over de oorsprong; laat een
+      Marokkaanse kok dit nakijken.
+    - >-
+      De waterhoeveelheid van honderdtachtig milliliter op zeshonderd gram
+      griesmeel is beredeneerd. Grof griesmeel verschilt sterk per merk en de
+      hoeveelheid moet in een testkeuken worden bepaald.
+sources: [model-knowledge]
+images:
+  hero: {id: R178-hero, status: outstanding}
+  steps:
+    - {id: R178-step-wrijven, status: outstanding, caption: "De smen met de handpalmen door het grove griesmeel gewreven"}
+    - {id: R178-step-log, status: outstanding, caption: "De dadelrol in de band griesmeeldeeg, klaar om te sluiten"}
+    - {id: R178-step-ruiten, status: outstanding, caption: "De platte log schuin gesneden in ruiten met de donkere kern zichtbaar"}

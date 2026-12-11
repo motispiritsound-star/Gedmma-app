@@ -1,0 +1,186 @@
+id: R174
+slug: ghriba-bel-jouz-dhind
+chapter: gebak
+title_nl: Ghriba bel jouz d'hind — kokoskoekjes
+name_darija: ghriba bel jouz d'hind
+name_ar: غريبة بجوز الهند
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 16, rest: 30, rest_label: deeg laten wellen en koelen}
+intro: >-
+  Jouz d'hind is de Marokkaanse naam voor kokos, letterlijk de noot van India,
+  en dit is de jongste van de drie ghriba in dit boek: kokos kwam pas in de
+  twintigste eeuw in de Marokkaanse winkel en werd meteen in het bestaande
+  koekje gezet. Het resultaat is lichter dan de amandelversie en zoeter van
+  zichzelf. De kokos moet eerst wellen in het ei, anders onttrekt zij in de
+  oven vocht aan het deeg en worden de koekjes droog.
+equipment:
+  - item: mengschaal
+  - item: bakplaat met bakpapier
+  - item: diep bord voor de poedersuiker
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: gedroogde kokos
+        note: ongezoete rasp
+      - qty: "100"
+        unit: g
+        item: amandelpoeder
+      - qty: "150"
+        unit: g
+        item: kristalsuiker
+      - qty: "3"
+        unit: stuk
+        item: eieren
+      - qty: "50"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten en afgekoeld
+      - qty: "2"
+        unit: el
+        item: maizena
+      - qty: "1"
+        unit: tl
+        item: bakpoeder
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: tl
+        item: citroenen
+        note: alleen de geraspte schil
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: topping
+    items:
+      - qty: "100"
+        unit: g
+        item: poedersuiker
+        note: om te rollen
+steps:
+  - do: >-
+      Klop de eieren los met de kristalsuiker, het zout en het
+      oranjebloesemwater.
+    uses: [eieren, kristalsuiker, zout, oranjebloesemwater]
+    time: 4 minuten
+    sense: Het mengsel wordt schuimig en lichtgeel aan de oppervlakte.
+    done_when: De suiker is niet meer als korrels te voelen.
+  - do: >-
+      Roer de kokos erdoor en laat het mengsel een half uur staan.
+    uses: [gedroogde kokos]
+    time: 30 minuten
+    sense: >-
+      De rasp zwelt zichtbaar op en het mengsel verandert van vloeibaar in
+      dikke pap.
+    done_when: Er staat geen los eimengsel meer onder de kokos.
+    mistake: >-
+      Niet laten wellen geeft droge, korrelige koekjes; de kokos neemt in de
+      oven anders vocht uit het deeg.
+  - do: >-
+      Meng het amandelpoeder, de maizena, het bakpoeder en de citroenrasp
+      erdoor.
+    uses: [amandelpoeder, maizena, bakpoeder, citroenen]
+    time: 4 minuten
+    sense: Het deeg wordt stijver en laat de bodem van de schaal zien.
+    done_when: Alles is egaal verdeeld.
+  - do: >-
+      Werk de gesmolten boter er als laatste door.
+    uses: [ongezouten boter]
+    time: 2 minuten
+    sense: Het deeg wordt glanzend en laat zich tot een bal knijpen.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Rol ballen van veertig gram, rol ze door de poedersuiker en leg ze met
+      ruimte op de plaat.
+    uses: [poedersuiker]
+    time: 10 minuten
+    sense: >-
+      De ballen zijn ruw van de kokosrasp en volledig wit van de suiker.
+    done_when: Er liggen ongeveer twintig witte ballen klaar.
+  - do: >-
+      Druk met een duim een kuiltje in elke bal.
+    time: 4 minuten
+    sense: Het kuiltje blijft staan en de rand eromheen scheurt licht.
+    done_when: Elke bal heeft een zichtbaar kuiltje.
+  - do: >-
+      Bak de koekjes in een oven van 165 °C tot de randen licht kleuren en de
+      bovenkant wit blijft.
+    time: 14-16 minuten
+    heat: oven 165 °C
+    sense: >-
+      De onderrand wordt goudkleurig en de kokosrasp aan de bovenkant krijgt
+      net kleur; de keuken ruikt naar geroosterde kokos.
+    done_when: De randen kleuren en het midden voelt nog zacht.
+    mistake: >-
+      Doorbakken tot het midden stevig voelt geeft harde koekjes; zij zetten op
+      bij het afkoelen.
+  - do: >-
+      Laat de koekjes op de plaat afkoelen en bestrooi ze zo nodig opnieuw.
+    time: 25 minuten
+    sense: >-
+      Koud zijn zij buiten knapperig en binnen nog vochtig en draderig van de
+      kokos.
+    done_when: De koekjes zijn koud en stevig genoeg om op te tillen.
+chefs_secrets:
+  - >-
+    Laat de kokos een half uur in het eimengsel wellen. Dit is het enige
+    verschil tussen een sappig en een droog kokoskoekje.
+  - >-
+    Een duimkuiltje in elke bal houdt het midden zacht, omdat de warmte van de
+    rand naar binnen trekt in plaats van door het hart.
+  - >-
+    Maizena in plaats van bloem houdt het koekje kort en kruimelig zonder dat
+    er gluten in komt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een halve gedroogde dadel of een stukje amandel in het kuiltje
+      gedrukt voor het bakken.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Helft kokos, helft amandelpoeder; dan staat dit koekje tussen deze en de
+      amandelversie in.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met de amandel vervangen door dezelfde hoeveelheid maizena voor een
+      notenvrije versie.
+serving: >-
+  Koud bij thee, naast de amandel- en de bahlaversie zodat de drie ghriba naast
+  elkaar op de schaal staan.
+storage:
+  fridge: Niet nodig; droog en gesloten bij kamertemperatuur tien dagen.
+  freezer: Twee maanden bij -18 °C; de kokos wordt na ontdooien iets droger.
+  reheat: Niet van toepassing; deze koekjes worden koud gegeten.
+  safety: >-
+    Het deeg bevat rauw ei en wordt doorgebakken; bak de koekjes volledig en
+    bewaar ze pas als zij koud zijn.
+allergens: [noten, ei, melk]
+cross_refs: [R172, R173, R176]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Drie eieren op driehonderd gram kokos is beredeneerd en bepaalt of het
+      koekje sappig blijft. Het hangt af van hoe droog de gekochte rasp is en
+      moet in een testkeuken worden vastgesteld.
+    - >-
+      Dat kokos pas in de twintigste eeuw in de Marokkaanse keuken kwam, is
+      hier niet uit een historische bron vastgesteld. Laat een culinair
+      historicus de datering nakijken.
+sources: [model-knowledge]
+images:
+  hero: {id: R174-hero, status: outstanding}
+  steps:
+    - {id: R174-step-wellen, status: outstanding, caption: "De kokosrasp gezwollen in het eimengsel, dik als pap"}
+    - {id: R174-step-kuiltje, status: outstanding, caption: "Het duimkuiltje in de met poedersuiker bestoven bal"}

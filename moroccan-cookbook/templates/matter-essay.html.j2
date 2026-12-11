@@ -1,0 +1,19 @@
+{#- A straight essay: title, standfirst, paragraphs, and -- for 'Hoe dit boek te
+    gebruiken' -- the four levels of verification as a definition list. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering, 'sheet--essay') }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{{ m.body(d.body) }}
+{%- if d.tiers %}
+<div class="blk prose" data-with-next="1" data-kind="tiers-head">
+<h2>{{ d.tiers_title }}</h2>
+{%- if d.tiers_intro %}<p>{{ d.tiers_intro|para|md|refs }}</p>{% endif %}
+</div>
+{%- for t in d.tiers %}
+<div class="blk prose" data-kind="tier-{{ t.key }}">
+<dl class="block"><dt>{{ t.label }}</dt><dd>{{ t.meaning|para|md|refs }}</dd></dl>
+</div>
+{%- endfor %}
+{%- endif %}
+{{ m.closing(d.closing) }}
+</section>

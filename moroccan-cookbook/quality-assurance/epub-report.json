@@ -1,0 +1,10 @@
+{
+ "file": "output/epub/moroccan-kitchen-nl.epub",
+ "bytes": 1342469,
+ "documents": 239,
+ "recipes": 200,
+ "fonts": 8,
+ "cover_image": true,
+ "structural_problems": [],
+ "epubcheck": "not run — epubcheck is not available in this environment. These are this builder's own checks: stored mimetype first, every document well-formed XML, every internal link resolving, every manifest item written. An official epubcheck run is still required before publication."
+}

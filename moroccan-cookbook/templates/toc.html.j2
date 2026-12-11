@@ -1,0 +1,21 @@
+{#- Contents. The individual recipes are listed on their own chapter opener, so
+    this page carries the fifteen chapters and the matter around them. Page
+    numbers come from the paginator's first pass; on the first pass they print
+    as a middot, which is why `make html` runs the build twice. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open('contents', S.contents, 'roman') }}
+{{ m.head(S.contents, stand) }}
+{%- for grp in groups %}
+{{ m.label(grp.label) }}
+{%- for row in grp.rows %}
+<div class="blk" data-kind="toc-{{ row.anchor }}">
+<ul class="toc"><li>
+<span class="toc__no">{{ row.no }}</span>
+<span class="toc__t">{{ row.title }}</span>
+{%- if row.count %}<span class="toc__c">{{ row.count }} {{ S.recipes_in_chapter }}</span>{% endif %}
+<span class="toc__p">{{ row.page }}</span>
+</li></ul>
+</div>
+{%- endfor %}
+{%- endfor %}
+</section>

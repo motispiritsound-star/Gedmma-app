@@ -1,0 +1,195 @@
+id: R065
+slug: kiptajine-met-vijgen
+chapter: tajine-kip
+title_nl: Kiptajine met vijgen
+name_darija: tajine djaj bel karmous
+name_ar: طاجين دجاج بالكرموس
+region: Taounate en het Rif, nazomer
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 75, rest: 0}
+intro: >-
+  In de nazomer hangen de vijgenbomen in het noorden vol en wordt er vijgenjam
+  gemaakt, worden vijgen gedroogd, en komen ze ook in de tajine. Verse vijgen
+  vallen snel uiteen, dus ze gaan er pas in de laatste tien minuten bij en
+  worden alleen warm. Gedroogde vijgen kunnen langer mee en geven een
+  geconcentreerder resultaat. De toeschrijving aan deze streek is niet met een
+  bron bevestigd en volgt de vijgencultuur van het gebied.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: koekenpan voor de noten
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: vulling
+    items:
+      - qty: "8"
+        unit: stuk
+        item: verse vijgen
+        note: rijp maar stevig
+        substitute: 200 g gedroogde vijgen, vooraf tien minuten geweld in warm water
+      - qty: "2"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "60"
+        unit: g
+        item: walnoten
+        note: grof gehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de kaneel, de
+      zwarte peper en het zout, en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geel en ruiken naar kaneel en gember.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie en schroei de kipstukken licht aan. Voeg de geraspte ui,
+      de knoflook en het kaneelstokje toe.
+    uses: [olijfolie, uien, knoflook, kaneelstokje]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de ui zakt in tot een gele massa.
+    done_when: De ui is geslonken en glanst.
+  - do: >-
+      Giet het water erbij en laat de kip gaar stoven met het deksel erop.
+    uses: [water]
+    time: 45 minuten
+    heat: laag vuur
+    sense: De ui valt uiteen en bindt de saus; het vlees trekt van het bot terug.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot ze dik en donker is.
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt een dikke, donkergele laag.
+    done_when: De saus loopt traag van de lepel.
+  - do: >-
+      Halveer de vijgen, leg ze met de snijkant naar boven op de kip en
+      besprenkel ze met de honing.
+    uses: [verse vijgen, honing]
+    time: 4 minuten
+    sense: Het vruchtvlees is roze en zacht en de honing loopt in de snede.
+    done_when: Alle vijgen liggen op de kip met honing erop.
+  - do: >-
+      Leg het deksel erop en laat de vijgen alleen warm en zacht worden, zonder
+      ze te laten koken.
+    time: 8-10 minuten
+    heat: laag vuur
+    sense: >-
+      De vijgen worden donkerder en glanzend maar houden hun vorm; er loopt wat
+      sap in de saus.
+    done_when: De vijgen zijn warm en zacht maar nog heel.
+    mistake: >-
+      Verse vijgen langer dan tien minuten meekoken laat ze volledig uiteenvallen
+      en de saus wordt dan korrelig zoet.
+  - do: >-
+      Rooster de walnoten kort in een droge pan.
+    uses: [walnoten]
+    time: 4 minuten
+    heat: middellaag vuur
+    sense: De walnoten geuren en de vliesjes gaan loslaten.
+    done_when: De noten zijn warm en ruiken notig, nog niet donker.
+  - do: >-
+      Roer het citroensap voorzichtig door de saus, strooi de walnoten en de
+      peterselie erover en zet de tagine op tafel.
+    uses: [citroensap, verse peterselie]
+    time: 3 minuten
+    sense: Het zuur tilt de zoete saus op en de noten liggen bovenop.
+    done_when: De tagine staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Verse vijgen zijn een garnering die meegaart, geen stoofingrediënt. Tien
+    minuten is het maximum.
+  - >-
+    Gedroogde vijgen zijn buiten het seizoen de betere keus. Wel de vijgen
+    voorweken, anders trekken ze alle saus op.
+  - >-
+    Walnoten in plaats van amandelen is hier geen toeval: hun lichte bitterheid
+    werkt beter tegen vijg dan de zoetheid van amandel.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde vijgen en een kaneelstokje extra wordt dit een winterversie
+      die het hele jaar te maken is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met lamsvlees in plaats van kip wordt het gerecht zwaarder en past het
+      beter bij de koude maanden.
+serving: >-
+  In de tagine met brood, als nazomergerecht. Een scherpe salade ernaast houdt
+  het zoete in balans.
+storage:
+  fridge: Twee dagen bij 4 °C; de vijgen worden zacht.
+  freezer: Niet aanraden; verse vijgen vallen na ontdooien uiteen.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten]
+cross_refs: [R058, R064, R059]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De toeschrijving aan Taounate en het Rif is niet met een bron bevestigd en
+      volgt de vijgencultuur van die streek.
+sources: [model-knowledge]
+images:
+  hero: {id: R065-hero, status: outstanding}
+  steps: []

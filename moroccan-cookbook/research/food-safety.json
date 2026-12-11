@@ -1,0 +1,273 @@
+{
+ "schema": 1,
+ "note": "Every temperature and holding time printed in this book traces to an entry here. Where a traditional Moroccan preserve is not covered by a modern standard, that is stated rather than filled in with an invented figure.",
+ "standards_reflected": [
+  {
+   "key": "fsis",
+   "name": "USDA Food Safety and Inspection Service — safe minimum internal temperatures",
+   "kind": "public government guidance"
+  },
+  {
+   "key": "fdacode",
+   "name": "FDA Food Code — time/temperature control for safety",
+   "kind": "public model code"
+  },
+  {
+   "key": "voedingscentrum",
+   "name": "Voedingscentrum (NL) — bewaaradviezen en hygiene-regels",
+   "kind": "public national nutrition-authority guidance"
+  },
+  {
+   "key": "nvwa",
+   "name": "NVWA (NL) — koelkasttemperatuur en herverhitten",
+   "kind": "public national authority guidance"
+  }
+ ],
+ "core_temperatures_c": {
+  "gevogelte_heel_of_stukken": {
+   "value": 75,
+   "source": "fsis+voedingscentrum",
+   "note": "FSIS geeft 73,9 °C (165 °F); NL-advies rondt af naar 75 °C. Het boek drukt 75 °C af."
+  },
+  "gehakt_alle_soorten": {
+   "value": 71,
+   "source": "fsis"
+  },
+  "lam_rund_hele_stukken": {
+   "value": 63,
+   "source": "fsis",
+   "note": "Plus 3 minuten rust buiten de warmtebron."
+  },
+  "vis": {
+   "value": 63,
+   "source": "fsis",
+   "note": "Of tot het vlees ondoorzichtig is en in schilfers loslaat."
+  },
+  "eieren_voor_risicogroepen": {
+   "value": 71,
+   "source": "fdacode",
+   "note": "Zwangeren, jonge kinderen, ouderen en mensen met verminderde weerstand: ei volledig gestold."
+  },
+  "herverhitten": {
+   "value": 75,
+   "source": "nvwa",
+   "note": "Door en door, ook in het midden van de schaal."
+  },
+  "warmhouden_boven_c": {
+   "value": 57,
+   "source": "fdacode",
+   "note": "Warmhouden van bereid voedsel: de FDA Food Code geeft 135 °F (57 °C) als ondergrens. Nodig voor gerechten die uren of een nacht op het vuur staan, zoals skhina (R156): het vocht moet blijven pruttelen, zodat de pot boven deze grens blijft en niet in de gevarenzone van 5-60 °C zakt."
+  }
+ },
+ "cold_chain": {
+  "koelkast_max_c": {
+   "value": 4,
+   "source": "voedingscentrum",
+   "note": "Het boek zegt 4 °C of lager en adviseert een koelkastthermometer."
+  },
+  "vriezer_c": {
+   "value": -18,
+   "source": "voedingscentrum"
+  },
+  "gevarenzone_c": {
+   "from": 5,
+   "to": 60,
+   "source": "fdacode"
+  },
+  "afkoelen_voor_koelkast": {
+   "value": "binnen 2 uur tot kamertemperatuur, daarna direct koelen",
+   "source": "fdacode"
+  }
+ },
+ "storage_days_refrigerated": {
+  "bereid_vlees_of_gevogelte": {
+   "value": 2,
+   "source": "voedingscentrum",
+   "note": "NL-advies is terughoudender dan het Amerikaanse (3-4 dagen). Het boek drukt 2 dagen af."
+  },
+  "bereide_vis": {
+   "value": 1,
+   "source": "voedingscentrum"
+  },
+  "bereide_groenten_tajine_zonder_vlees": {
+   "value": 3,
+   "source": "voedingscentrum"
+  },
+  "gekookte_rijst_of_couscous": {
+   "value": 1,
+   "source": "voedingscentrum",
+   "note": "Bacillus cereus. Snel afkoelen, binnen een dag opeten, eenmalig herverhitten."
+  },
+  "soep_met_vlees": {
+   "value": 2,
+   "source": "voedingscentrum"
+  },
+  "soep_zonder_vlees": {
+   "value": 3,
+   "source": "voedingscentrum"
+  },
+  "rauw_deeg_met_gist": {
+   "value": 2,
+   "source": "voedingscentrum"
+  },
+  "verse_kaas_jben": {
+   "value": 3,
+   "source": "voedingscentrum",
+   "note": "Ongepasteuriseerde verse kaas: niet voor zwangeren."
+  },
+  "gebak_met_room_of_ei": {
+   "value": 2,
+   "source": "voedingscentrum"
+  },
+  "droog_gebak_koekjes": {
+   "value": 21,
+   "source": "voedingscentrum",
+   "note": "Luchtdicht, droog en donker; niet in de koelkast."
+  }
+ },
+ "freezer_months": {
+  "rauw_vlees": 6,
+  "rauw_gevogelte": 6,
+  "rauw_vis_mager": 6,
+  "rauw_vis_vet": 3,
+  "bereide_tajine": 3,
+  "soep": 3,
+  "brood_en_deeg": 3,
+  "gebak_ongevuld": 3,
+  "_source": "voedingscentrum"
+ },
+ "rules_printed_in_book": [
+  {
+   "rule": "Ontdooi in de koelkast, nooit op het aanrecht.",
+   "source": "voedingscentrum"
+  },
+  {
+   "rule": "Ontdooid rauw voedsel niet opnieuw invriezen.",
+   "source": "voedingscentrum"
+  },
+  {
+   "rule": "Herverhit een gerecht één keer, niet twee keer.",
+   "source": "voedingscentrum"
+  },
+  {
+   "rule": "Gebruik voor rauw vlees en vis een eigen snijplank en mes.",
+   "source": "voedingscentrum"
+  },
+  {
+   "rule": "Was groenten die rauw worden gegeten onder stromend water.",
+   "source": "voedingscentrum"
+  },
+  {
+   "rule": "Laat gefrituurde olie volledig afkoelen voordat u die verplaatst.",
+   "source": "general kitchen safety"
+  }
+ ],
+ "traditional_preserves_not_covered_by_standard": {
+  "note": "Geen van de moderne richtlijnen dekt deze bereidingen. Het boek zegt dat eerlijk en geeft de conservatieve variant ernaast.",
+  "items": {
+   "smen": "Gezouten boter die maanden rijpt op kamertemperatuur. Werkt door zout en het ontbreken van water. Het boek geeft de traditionele methode en adviseert daarnaast koel bewaren en bij twijfel weggooien.",
+   "khlii": "In vet en zout geconserveerd vlees. Thuis bereiden brengt een reële risico op Clostridium botulinum met zich mee wanneer het vlees niet volledig uitdroogt of niet volledig onder het vet blijft. Het boek zegt dit expliciet, geeft de traditionele methode als cultureel document, en verwijst de lezer naar de NVWA of een lokale autoriteit voordat hij het zelf maakt.",
+   "hamd_marqad": "Ingemaakte citroenen. Zout en zuur maken dit een van de veiligere traditionele preserves, maar het boek drukt de zoutverhouding af als minimum, niet als richtlijn, en zegt dat de citroenen altijd onder de pekel moeten blijven.",
+   "zitoun_mcharmel": "Gemarineerde olijven blijven veilig door zout en zuur; het boek adviseert koel bewaren en binnen twee weken opmaken omdat er verse kruiden in zitten."
+  }
+ },
+ "process_temperatures_c": {
+  "_note": "Culinaire proces-temperaturen, geen voedselveiligheidsgrenzen. Deze waarden zijn streefwaarden voor een techniek (fermenteren, stremmen, frituren, suikerstadia) en komen uit algemene kooktechniek, niet uit de voedselveiligheidsstandaarden die in 'standards' staan. Ze worden hier vastgelegd zodat validatie onderscheid kan maken tussen een veiligheidsclaim en een techniekaanwijzing.",
+  "fermentatie_yoghurt_raib": {
+   "value": 45,
+   "range": [
+    40,
+    45
+   ],
+   "use": "melk enten met levende culturen"
+  },
+  "fermentatie_deeg": {
+   "value": 28,
+   "range": [
+    25,
+    30
+   ],
+   "use": "rijzen van gistdeeg"
+  },
+  "stremmen_met_stremsel": {
+   "value": 37,
+   "range": [
+    35,
+    38
+   ],
+   "use": "wrongelvorming met stremsel"
+  },
+  "stremmen_met_zuur": {
+   "value": 85,
+   "range": [
+    82,
+    88
+   ],
+   "use": "wrongelvorming met citroensap of azijn"
+  },
+  "frituren_deeg": {
+   "value": 175,
+   "range": [
+    170,
+    180
+   ],
+   "use": "sfenj, briouats, chebakia"
+  },
+  "frituren_vis": {
+   "value": 185,
+   "range": [
+    180,
+    190
+   ],
+   "use": "gepaneerde vis"
+  },
+  "suikersiroop_draad": {
+   "value": 115,
+   "range": [
+    112,
+    116
+   ],
+   "use": "siroop voor gebak"
+  },
+  "karamel_licht": {
+   "value": 165,
+   "range": [
+    160,
+    170
+   ],
+   "use": "lichte karamel"
+  },
+  "smen_rijping": {
+   "value": 16,
+   "range": [
+    14,
+    18
+   ],
+   "use": "rijpen van smen op een koele plek"
+  },
+  "warm_houden_serveren": {
+   "value": 65,
+   "range": [
+    63,
+    70
+   ],
+   "use": "doorgeven aan tafel boven de gevarenzone"
+  },
+  "melk_schroeigrens": {
+   "value": 90,
+   "range": [
+    88,
+    95
+   ],
+   "use": "melk gaat hierboven aanzetten en krijgt een gekookte bijsmaak"
+  },
+  "stoven_sudderen": {
+   "value": 85,
+   "range": [
+    80,
+    99
+   ],
+   "use": "zachtjes sudderen zonder door te koken, zoals in een tagine"
+  }
+ }
+}

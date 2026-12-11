@@ -1,0 +1,245 @@
+id: R115
+slug: berkoukes
+chapter: couscous
+title_nl: Berkoukes — grove korrelpasta in bouillon
+name_darija: berkoukes
+name_ar: بركوكس
+region: Oujda en het oosten
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 60, rest: 0}
+intro: >-
+  Berkoukes is de grofste van alle Marokkaanse griesmeelbereidingen: korrels
+  zo groot als peperbollen, met de hand gerold en niet gestoomd maar in de
+  bouillon zelf gekookt. Dat maakt het gerecht dik en vullend, meer een stevige
+  soep dan een couscous. In het oosten rond Oujda hoort het bij de winter en
+  bij regenachtige avonden. Omdat de korrels in de bouillon garen, geven zij
+  hun zetmeel af en bindt het geheel zichzelf.
+equipment:
+  - item: ruime pan met deksel
+  - item: zeef
+  - item: houten lepel met lange steel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "350"
+        unit: g
+        item: berkoukes (perlpasta)
+        substitute: >-
+          grove couscous of kleine pastasoorten; de structuur verandert dan wel
+      - qty: "400"
+        unit: g
+        item: lamsnek
+        note: in kleine stukken met bot
+        substitute: rundvlees in blokjes, een half uur langer
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+  - group: kruidenmengsel
+    items:
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: stuk
+        item: wortelen
+        note: in kleine blokjes
+      - qty: "1"
+        unit: stuk
+        item: courgette
+        note: in kleine blokjes
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Verhit vier eetlepels olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook verliest zijn scherpte.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Doe het vlees erbij, voer het vuur op en laat het rondom kleuren.
+    uses: [lamsnek]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vlees sist en krijgt bruine randen.
+    done_when: Alle stukken zijn rondom bruin.
+  - do: >-
+      Wrijf de saffraan fijn, strooi haar met de gember, de kurkuma, de paprika,
+      de peper en het zout in de pan en schep alles door.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zoete paprikapoeder, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt geeloranje en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en laat het vlees afgedekt
+      stoven.
+    uses: [water]
+    time: 35 minuten
+    heat: laag vuur
+    sense: De bouillon wordt roodbruin en het vlees wordt zacht.
+    done_when: Het vlees geeft onder een vork mee.
+  - do: >-
+      Voeg de wortelblokjes en de kikkererwten toe en laat ze meekoken.
+    uses: [wortelen, kikkererwten uit pot]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De wortel kleurt feller oranje en zakt in de bouillon.
+    done_when: Een mespunt gaat halverwege in een blokje wortel.
+  - do: >-
+      Strooi de berkoukes al roerend in de kokende bouillon.
+    uses: [berkoukes (perlpasta)]
+    time: 4 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De korrels zakken eerst naar de bodem en komen daarna los; de bouillon
+      wordt onmiddellijk troebeler.
+    done_when: Alle korrels zijn verdeeld en niets kleeft aan de bodem.
+    mistake: >-
+      In één keer erin gooien geeft een klomp op de bodem die aanbrandt.
+  - do: >-
+      Laat de berkoukes op middellaag vuur garen en roer elke paar minuten langs
+      de bodem.
+    time: 18-22 minuten
+    heat: middellaag vuur
+    sense: >-
+      De korrels zwellen tot het dubbele en de bouillon wordt dik en romig van
+      het afgegeven zetmeel.
+    done_when: >-
+      Een korrel is zacht tot in de kern en de bouillon loopt dik van een lepel.
+    mistake: >-
+      Niet roeren laat de korrels op de bodem plakken en aanbranden; zij zakken
+      altijd.
+  - do: >-
+      Voeg de courgetteblokjes toe en laat ze net gaar worden.
+    uses: [courgette]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De courgette wordt doorschijnend maar blijft heel.
+    done_when: Een mespunt gaat zonder weerstand door een blokje courgette.
+  - do: >-
+      Roer de koriander en de peterselie erdoor en dien op met een scheut
+      olijfolie over elk bord.
+    uses: [verse koriander, verse peterselie, olijfolie]
+    time: 5 minuten
+    sense: Het groen staat fel tegen de dikke roodbruine bouillon.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Berkoukes wordt gekookt, niet gestoomd. Dat is het hele verschil met de
+    rest van dit hoofdstuk en de reden dat het gerecht zichzelf bindt.
+  - >-
+    Strooi de korrels al roerend in de bouillon, nooit in één keer. Op de bodem
+    vormt zich anders een klomp die aanbrandt.
+  - >-
+    Reken op twee liter vocht voor driehonderdvijftig gram korrels. Zij nemen
+    veel meer op dan u verwacht en de pan dikt daarna nog verder in.
+  - >-
+    Dit gerecht dikt bij afkoelen tot een vaste massa in. Verdun het met een
+    scheut heet water bij het opwarmen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met lben in plaats van bouillon aan het einde, in sommige oostelijke
+      streken als avondgerecht gegeten.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees, met extra kikkererwten en een scheut olijfolie aan het
+      einde; dan is het een vastengerecht.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met een bot met merg in plaats van vleesstukken; de korrels nemen genoeg
+      smaak op.
+serving: >-
+  In diepe borden met khobz, als winteravondmaal. Een scheut olijfolie over elk
+  bord en verder niets.
+storage:
+  fridge: >-
+    Gekookte berkoukes één dag bij 4 °C; zij dikt in tot een vaste massa.
+  freezer: Drie maanden bij -18 °C, al wordt de structuur zachter.
+  reheat: >-
+    Op laag vuur met een flinke scheut heet water tot 75 °C in de kern, met
+    regelmatig roeren.
+  safety: >-
+    Gekookt griesmeel koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Verdeel het over platte bakken om snel af te koelen, bewaar het niet
+    langer dan een dag en warm het maar één keer op.
+allergens: [gluten]
+cross_refs: [R012, R108, R028]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Berkoukes wordt in een groot deel van Marokko en Algerije gegeten; de
+      toeschrijving aan Oujda en het oosten volgt uit de nabijheid van de
+      Algerijnse keuken, maar is door ons niet met een eenduidige bron
+      vastgesteld. Laat een kok uit het oosten bevestigen of de korrels daar
+      traditioneel met de hand worden gerold en hoe grof zij horen te zijn.
+sources: [model-knowledge]
+images:
+  hero: {id: R115-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,201 @@
+id: R021
+slug: msemen-maamer
+chapter: brood
+title_nl: Msemen m'3amer — gevulde msemen met ui, tomaat en kefta
+name_darija: msemen m3ammer
+name_ar: مسمن معمر
+region: heel Marokko
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 45, cook: 25, rest: 35, rest_label: rusten}
+intro: >-
+  Gevulde msemen is straatvoedsel en huiskamergerecht tegelijk: hetzelfde dunne
+  deeg als gewone msemen, maar met een laag gekruide ui, tomaat en gehakt tussen
+  de vouwen. Bij het bakken gaart de vulling mee en geeft hij zijn vocht aan de
+  binnenste laagjes af. De kunst zit in een vulling die droog genoeg is om niet
+  door het deeg te breken. In de medina staan de bakkers er de hele ochtend voor,
+  en ze verkopen ze per stuk, warm uit de pan.
+equipment:
+  - item: groot glad werkblad
+  - item: koekenpan of plaat
+  - item: koekenpan voor de vulling
+  - item: schaaltje met olie en schaaltje met gesmolten boter
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+      - qty: "200"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "330"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "80"
+        unit: ml
+        item: zonnebloemolie
+      - qty: "100"
+        unit: g
+        item: boter
+        note: gesmolten
+      - qty: "80"
+        unit: g
+        item: grove griesmeel
+  - group: vulling
+    items:
+      - qty: "250"
+        unit: g
+        item: rundergehakt
+        substitute: lamsgehakt, of weglaten voor een vegetarische vulling
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: ontveld, zonder zaad
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+steps:
+  - do: >-
+      Kneed de bloem, de fijne griesmeel, het zout en het lauwe water tot een
+      zeer elastisch deeg.
+    uses: [tarwebloem, fijne griesmeel (smida), zout, water]
+    time: 15 minuten
+    sense: Het deeg wordt zijdeglad en laat zich uitrekken zonder te scheuren.
+    done_when: Een stukje deeg rekt tot een doorzichtig vlies.
+  - do: >-
+      Verdeel het deeg in acht bollen, rol ze door de olie en laat ze afgedekt
+      rusten.
+    uses: [zonnebloemolie]
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: De bollen worden slap en glanzend.
+    done_when: Een bol plakt niet meer en zakt uit onder zijn eigen gewicht.
+  - do: >-
+      Bak het gehakt in de olijfolie rul en voeg de ui toe. Bak tot al het vocht
+      verdampt is.
+    uses: [rundergehakt, olijfolie, uien]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het gehakt valt in korrels uiteen, de ui wordt glazig en de bodem van de
+      pan wordt droog.
+    done_when: Er staat geen vocht meer in de pan en het gehakt begint te sissen.
+    mistake: >-
+      Een vochtige vulling weekt het deeg door en breekt het bij het vouwen.
+  - do: >-
+      Roer de tomaten, de komijn, het paprikapoeder, de chili en het zout erdoor
+      en laat alles droogkoken.
+    uses: [tomaten, gemalen komijn, zoete paprikapoeder, gemalen chili, zout]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De tomaat valt uiteen en de massa wordt donkerrood en samenhangend.
+    done_when: >-
+      Een spoor door de vulling blijft open staan; er loopt geen vocht in.
+  - do: >-
+      Roer de peterselie door de vulling en laat haar volledig afkoelen.
+    uses: [verse peterselie]
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: De vulling wordt stijver en de peterselie blijft groen.
+    done_when: De vulling is koud; warme vulling smelt de boter in het deeg weg.
+  - do: >-
+      Spreid een bol op het geoliede blad uit tot een doorschijnend vierkant vel,
+      besprenkel met boter en bestrooi met grove griesmeel.
+    uses: [boter, grove griesmeel]
+    time: 3 minuten per stuk
+    sense: Het vel is zo dun dat u het werkblad erdoor ziet.
+    done_when: Het vel is ongeveer veertig bij veertig centimeter.
+  - do: >-
+      Schep twee eetlopen vulling in het midden en vouw de vier zijden van het
+      vel over de vulling tot een vierkant pakketje.
+    time: 2 minuten per stuk
+    sense: Het pakketje voelt zwaar en gevuld aan maar het deeg is nergens gescheurd.
+    done_when: >-
+      De vulling zit volledig ingesloten en het pakketje meet ongeveer twaalf
+      centimeter.
+    mistake: Te veel vulling scheurt het deeg en de vulling brandt in de pan aan.
+  - do: >-
+      Bak de pakketjes in de pan met een beetje boter op middellaag vuur, en keer
+      ze een paar keer.
+    time: 6-7 minuten per stuk
+    heat: middellaag vuur
+    sense: >-
+      De buitenkant wordt goudbruin en knapperig; de laagjes komen aan de rand
+      los en u ruikt de komijn.
+    done_when: Beide kanten zijn goudbruin en het deeg is nergens nog bleek.
+  - do: >-
+      Snijd de msemen in vieren en dien ze meteen op.
+    time: 2 minuten
+    sense: Uit de snede komt damp met de geur van de vulling.
+    done_when: De stukken liggen op een schaal en zijn nog heet.
+chefs_secrets:
+  - >-
+    Koude vulling is geen detail maar een voorwaarde. Warme vulling smelt de
+    boterlaagjes en u verliest het bladerdeegeffect volledig.
+  - >-
+    Snipper de ui zo fijn als u kunt. Grove stukken ui prikken bij het vouwen
+    door het dunne deeg.
+  - >-
+    Een vegetarische vulling van alleen ui, tomaat en peterselie is in Marokko
+    even gebruikelijk als die met gehakt, en bakt zelfs makkelijker.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Laat het gehakt weg en verdubbel de ui; voeg een handvol gehakte groene
+      olijven toe. Dit is een gangbare vulling.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken gaat er khlii in plaats van gehakt in de vulling, wat
+      een veel zouter en krachtiger resultaat geeft.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met geraspte kaas en ui erbij wordt het een moderne versie die kinderen
+      graag eten.
+serving: >-
+  In vieren gesneden, warm uit de pan, als ontbijt of als lunch met een glas
+  munthee. Ook goed als hartig hapje bij een buffet.
+storage:
+  fridge: Twee dagen gebakken, afgedekt bij 4 °C.
+  freezer: >-
+    Twee maanden bij -18 °C, ongebakken met bakpapier ertussen; bak ze
+    rechtstreeks uit de vriezer op laag vuur.
+  reheat: Tien minuten in een oven van 180 °C, of in een droge pan.
+  safety: >-
+    Gehakt moet een kerntemperatuur van 71 °C bereiken. Omdat de vulling eerst
+    apart gaar wordt gebakken, is dat bij het vouwen al gebeurd.
+allergens: [gluten, melk]
+cross_refs: [R019, R020, R147]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R021-hero, status: outstanding}
+  steps:
+    - {id: R021-step-vouwen, status: outstanding, caption: De vier zijden die over de vulling worden gevouwen}

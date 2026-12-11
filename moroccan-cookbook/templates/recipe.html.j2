@@ -1,0 +1,172 @@
+{#- One recipe. Emits .blk blocks; paginate.mjs decides where the pages fall. -#}
+<section class="flowed" data-id="{{ r.id }}" data-anchor="recipe-{{ r.id }}"
+         data-runhead="{{ chapter.title_nl }}" data-numbering="arabic">
+
+  <div class="blk" data-hero="1" data-kind="hero">
+    {%- if r.images.hero.status == 'ready' and r.images.hero.file %}
+    <img class="hero" src="../../assets/images/hero/{{ r.images.hero.file }}" alt="{{ r.title_nl }}">
+    {%- else %}
+    <div class="hero hero--placeholder">
+      <div class="hero__note">
+        <b>Beeld nog te maken</b>
+        {{ r.images.hero.id }} &middot; prompt in assets/image-prompts/{{ r.id }}.md
+        &middot; deze ruimte is gereserveerd op ware grootte
+      </div>
+    </div>
+    {%- endif %}
+  </div>
+
+  <div class="blk" data-kind="identity">
+    <div class="rid">
+      <div class="rid__eyebrow">{{ r.name_darija }}</div>
+      <div class="rid__no">Recept {{ loop_no }}</div>
+    </div>
+    <h1 class="rtitle{% if r.title_nl|length > 46 %} rtitle--long{% endif %}">{{ r.title_nl }}</h1>
+    <div class="rsub">
+      <div class="rsub__region">{{ region_line(r) }}</div>
+      {%- if r.name_ar %}<div class="ar" lang="ar" dir="rtl">{{ r.name_ar }}</div>{% endif %}
+    </div>
+    <div class="meta">
+      <div class="meta__cell"><span class="meta__k">{{ S.difficulty }}</span><span class="meta__v">{{ r.difficulty|capitalize }}</span></div>
+      <div class="meta__cell"><span class="meta__k">{{ S.prep }}</span><span class="meta__v">{{ mins(r.times.prep) }}</span></div>
+      <div class="meta__cell"><span class="meta__k">{{ S.cook }}</span><span class="meta__v">{{ mins(r.times.cook) }}</span></div>
+      <div class="meta__cell"><span class="meta__k">{{ r.times.rest_label|default(S.rest)|capitalize }}</span><span class="meta__v">{{ mins(r.times.rest) if r.times.rest else '–' }}</span></div>
+      <div class="meta__cell"><span class="meta__k">{{ S.total }}</span><span class="meta__v">{{ mins(r.times.prep + r.times.cook + r.times.rest) }}</span></div>
+      <div class="meta__cell"><span class="meta__k">{{ S.servings }}</span><span class="meta__v">{{ r.servings }} {{ S.persons }}</span></div>
+    </div>
+  </div>
+
+  <div class="blk" data-kind="intro"><p class="intro">{{ r.intro|trim|para }}</p></div>
+
+  <div class="blk" data-with-next="1" data-kind="ingredients-label">
+    <div class="label">{{ S.ingredients }}</div>
+  </div>
+  {%- for g in r.ingredients %}
+  <div class="blk" data-kind="ing-{{ g.group }}">
+    <div class="ing__group{% if g['items']|length >= 6 %} ing__group--split{% endif %}">
+      {%- if r.ingredients|length > 1 %}<div class="ing__gname">{{ g.group|replace('_',' ')|capitalize }}</div>{% endif %}
+      {%- for i in g['items'] %}
+      <div class="ing__row">
+        <div class="ing__q">{{ qty(i) }}</div>
+        <div class="ing__i">{{ i.item }}
+          {%- if i.note %}<span class="ing__note">{{ i.note|refs }}</span>{% endif %}
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endfor %}
+  {%- set src = [] %}
+  {%- for g in r.ingredients %}{% for i in g['items'] %}
+    {%- if i.where or i.substitute %}{{ src.append(i) or '' }}{% endif %}
+  {%- endfor %}{% endfor %}
+  {%- if src and V.sourcing %}
+  <div class="blk" data-kind="sourcing">
+    <div class="ing__foot">
+      {%- for i in src %}
+      <p><b>{{ i.item }}</b>
+        {%- if i.substitute %}{{ S.instead }}: {{ i.substitute|trim|para }}{% if i.where %} {% endif %}{% endif %}
+        {%- if i.where %}{{ i.where|trim|para }}{% endif %}</p>
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endif %}
+
+  <div class="blk" data-kind="equipment">
+    <div class="label">{{ S.equipment }}</div>
+    <div class="equip">
+      <ul class="equip__list">
+        {%- for e in r.equipment %}
+        <li>{{ e.item }}{% if e.alt %} <span class="equip__alt">— {{ S.or_use }} {{ e.alt }}</span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      {%- set safety = r.equipment|rejectattr('safety','undefined')|selectattr('safety')|list %}
+      {%- if safety %}<div class="equip__safe">{% for e in safety %}{{ e.safety|trim }}{% if not loop.last %} {% endif %}{% endfor %}</div>{% endif %}
+    </div>
+  </div>
+
+  <div class="blk" data-with-next="1" data-kind="steps-label"><div class="label">{{ S.method }}</div></div>
+  {%- for s in r.steps %}
+  <div class="blk" data-kind="step-{{ loop.index }}">
+    <div class="step">
+      <div class="step__n">{{ loop.index }}</div>
+      <div class="step__b">
+        <div class="step__do">{{ s.do|trim|para }}</div>
+        <div class="step__sense">
+          {%- if s.time or s.heat %}<span class="step__cond">{{ s.time }}{% if s.time and s.heat %} · {% endif %}{{ s.heat }}</span>{% endif %}
+          {{- ' ' }}{{ s.sense|trim|para }} <b>{{ s.done_when|trim|para }}</b></div>
+        {%- if s.mistake and V.mistakes %}
+        <div class="step__mistake"><b>{{ S.pitfall }}</b> {{ s.mistake|trim|para }}</div>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+  {%- endfor %}
+
+  {%- if r.images.steps %}
+  <div class="blk" data-kind="step-strip">
+    <div class="strip strip--n{{ r.images.steps|length }}">
+      {%- for im in r.images.steps %}
+      <div class="strip__i"><div class="strip__c"><b>{{ S.image_todo }}</b>{{ im.caption }}</div></div>
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endif %}
+
+  <div class="blk" data-kind="secrets">
+    <div class="secrets">
+      <div class="label">{{ S.secrets }}</div>
+      <ol>{% for s in r.chefs_secrets[:V.max_secrets] %}<li>{{ s|trim|para }}</li>{% endfor %}</ol>
+    </div>
+  </div>
+
+  <div class="blk" data-kind="serving">
+    <div class="block block--wide">
+      <div class="label">{{ S.serving }}</div>
+      <p>{{ r.serving|trim|para }}</p>
+    </div>
+  </div>
+
+  {%- if r.variations %}
+  <div class="blk" data-kind="variations">
+    <div class="block block--wide">
+      <div class="label">{{ S.variations }}</div>
+      <dl class="block__cols">
+        {%- for v in r.variations[:V.max_variations] %}
+        <dt>{{ S.variation_kind[v.kind]|default(v.kind|capitalize) }}{% if not v.traditional %} <span class="nt">{{ S.not_traditional }}</span>{% endif %}</dt>
+        <dd>{{ v.text|trim|para }}</dd>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+  {%- endif %}
+
+  <div class="blk" data-kind="storage">
+    <div class="block block--wide">
+      <div class="label">{{ S.storage }}</div>
+      <dl class="block__cols">
+        <dt>{{ S.fridge }}</dt><dd>{{ r.storage.fridge|trim|para }}</dd>
+        <dt>{{ S.freezer }}</dt><dd>{{ r.storage.freezer|trim|para }}</dd>
+        <dt>{{ S.reheat }}</dt><dd>{{ r.storage.reheat|trim|para }}</dd>
+        {%- if r.storage.safety %}<dt>{{ S.safety }}</dt><dd>{{ r.storage.safety|trim|para }}</dd>{% endif %}
+      </dl>
+    </div>
+  </div>
+
+  <div class="blk" data-kind="nutrition">
+    <div class="nutri">
+      <div class="nutri__row">
+        <span><b>{{ r.nutrition.kcal }}</b> kcal</span>
+        <span><b>{{ r.nutrition.protein_g|nl }}</b> g {{ S.protein }}</span>
+        <span><b>{{ r.nutrition.carb_g|nl }}</b> g {{ S.carbs }}</span>
+        <span><b>{{ r.nutrition.fat_g|nl }}</b> g {{ S.fat }}</span>
+        <span><b>{{ r.nutrition.fibre_g|nl }}</b> g {{ S.fibre }}</span>
+      </div>
+      <div class="nutri__est">{{ S.nutrition_disclaimer }}</div>
+      <div class="nutri__all"><b>{{ S.allergens }}</b>
+        {{ r.allergens|map('replace','_',' ')|join(', ') if r.allergens else S.no_allergens }}.
+        {{ S.allergen_note }}
+      </div>
+    </div>
+  </div>
+</section>

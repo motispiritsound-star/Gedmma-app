@@ -1,0 +1,174 @@
+id: R020
+slug: meloui
+chapter: brood
+title_nl: Meloui — opgerold bladerdeegbrood
+name_darija: meloui
+name_ar: ملوي
+region: heel Marokko
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 40, cook: 25, rest: 35, rest_label: rusten}
+intro: >-
+  Meloui is de ronde broer van msemen: hetzelfde dunne deeg, dezelfde boter en
+  griesmeel, maar in plaats van vierkant gevouwen wordt het tot een lange sliert
+  gerold en daarna opgerold als een slakkenhuis. Dat geeft laagjes die in ringen
+  lopen en bij het eten als een spiraal loskomen. Het vraagt een deeg dat u
+  doorzichtig dun kunt uitspreiden, en dat is kwestie van kneden en van geduld.
+  Meloui hoort bij het ontbijt en bij de thee.
+equipment:
+  - item: groot glad werkblad
+    alt: een schone, gladde tafel; marmer werkt het beste
+  - item: koekenpan met dikke bodem
+  - item: schaaltje met olie en schaaltje met gesmolten boter
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+      - qty: "200"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "330"
+        unit: ml
+        item: water
+        note: lauw
+  - group: vulling
+    items:
+      - qty: "120"
+        unit: g
+        item: boter
+        note: gesmolten
+      - qty: "80"
+        unit: ml
+        item: zonnebloemolie
+      - qty: "100"
+        unit: g
+        item: grove griesmeel
+        note: om te bestrooien
+  - group: topping
+    items:
+      - qty: "3"
+        unit: el
+        item: honing
+steps:
+  - do: >-
+      Meng de bloem, de fijne griesmeel, het zout en de suiker en voeg het lauwe
+      water in delen toe tot een zacht deeg.
+    uses: [tarwebloem, fijne griesmeel (smida), zout, kristalsuiker, water]
+    time: 6 minuten
+    sense: Het deeg is zacht en licht plakkerig, duidelijk natter dan brooddeeg.
+    done_when: Het deeg komt samen tot één bal zonder droog meel in de kom.
+  - do: >-
+      Kneed het deeg lang door tot het volkomen glad en zeer elastisch is.
+    time: 15 minuten
+    sense: >-
+      Het deeg gaat van plakkerig naar zijdeglad en laat zich zonder scheuren
+      uitrekken.
+    done_when: >-
+      Een stukje deeg rekt tot een doorzichtig vlies zonder te breken.
+    mistake: >-
+      Onvoldoende gekneed deeg scheurt bij het uitspreiden, en dan krijgt u geen
+      laagjes.
+  - do: >-
+      Verdeel het deeg in acht bollen, rol ze in de olie en laat ze afgedekt
+      rusten.
+    uses: [zonnebloemolie]
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: De bollen worden slap en glanzend en zakken licht uit.
+    done_when: Een bol voelt soepel en plakt niet meer aan uw hand.
+  - do: >-
+      Spreid een bol op het geoliede werkblad met de handpalmen uit tot een zeer
+      dun, bijna doorzichtig vel.
+    time: 3 minuten per bol
+    sense: U ziet het werkblad door het deeg heen; de randen zijn het dunst.
+    done_when: Het vel is ongeveer veertig centimeter breed en overal doorschijnend.
+    mistake: >-
+      Te snel of te hard trekken geeft gaten. Werk van het midden naar buiten met
+      vlakke handen.
+  - do: >-
+      Besprenkel het vel met gesmolten boter en strooi er grove griesmeel over.
+    uses: [boter, grove griesmeel]
+    time: 1 minuut
+    sense: De boter trekt glanzende banen door het deeg; de griesmeel blijft liggen.
+    done_when: Het hele vel is licht bedekt met boter en griesmeel.
+  - do: >-
+      Rol het vel van één kant op tot een lange, dunne sliert, en rol die sliert
+      daarna op tot een platte spiraal. Druk het uiteinde vast.
+    time: 2 minuten per stuk
+    sense: De sliert voelt als een touw met laagjes erin.
+    done_when: Er ligt een platte, ronde spiraal van ongeveer acht centimeter.
+  - do: >-
+      Laat de spiralen tien minuten rusten en druk ze dan voorzichtig plat tot
+      schijven van twaalf centimeter.
+    time: 12 minuten
+    heat: kamertemperatuur
+    sense: Het deeg geeft mee zonder dat de spiraal openbreekt.
+    done_when: De schijven zijn rond en ongeveer een halve centimeter dik.
+  - do: >-
+      Bak de schijven in de pan met een beetje boter, een paar minuten per kant,
+      en keer ze twee of drie keer.
+    time: 5-6 minuten per stuk
+    heat: middellaag vuur
+    sense: >-
+      De laagjes komen los van elkaar, het brood loopt op en de buitenkant wordt
+      goudbruin en krokant.
+    done_when: Beide kanten zijn goudbruin en u ziet aan de rand losse laagjes.
+    mistake: >-
+      Hoog vuur bakt de buitenkant hard voordat de binnenste laagjes gaar zijn.
+  - do: >-
+      Stapel de meloui onder een doek en geef honing erbij.
+    uses: [honing]
+    time: 2 minuten
+    sense: De broden blijven soepel onder de doek.
+    done_when: Alle meloui liggen warm onder de doek.
+chefs_secrets:
+  - >-
+    Het werkblad mag royaal geolied zijn. Olie is wat het uitspreiden mogelijk
+    maakt; bloem zou het deeg juist laten scheuren.
+  - >-
+    De grove griesmeel is geen smaakmaker maar een scheidingslaag. Zonder
+    griesmeel bakken de laagjes aan elkaar vast.
+  - >-
+    Maak het deeg een dag vooruit en bewaar de geoliede bollen in de koelkast.
+    Koud deeg spreidt zich zelfs makkelijker uit.
+  - >-
+    Keer tijdens het bakken meerdere keren. Dat laat de laagjes van beide kanten
+    loskomen in plaats van één kant te verbranden.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met uitsluitend griesmeel en zonder bloem wordt meloui zandiger en
+      kruimeliger, zoals in sommige streken van het zuiden.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      In plaats van boter kunt u smen gebruiken, wat een veel scherpere en
+      zoutere smaak geeft.
+serving: >-
+  Warm bij het ontbijt of bij de thee, met honing, boter of amlou. Ook als
+  drager voor een stukje khlii of verse kaas.
+storage:
+  fridge: Twee dagen gebakken, in een gesloten bak.
+  freezer: >-
+    Twee maanden bij -18 °C, zowel ongebakken spiralen als gebakken brood, met
+    bakpapier ertussen.
+  reheat: Kort in een droge pan tot de laagjes weer krokant zijn.
+allergens: [gluten, melk]
+cross_refs: [R019, R021, R002]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R020-hero, status: outstanding}
+  steps:
+    - {id: R020-step-uitspreiden, status: outstanding, caption: Het deeg dat tot een doorschijnend vel wordt uitgespreid}
+    - {id: R020-step-oprollen, status: outstanding, caption: De sliert die tot een platte spiraal wordt opgerold}

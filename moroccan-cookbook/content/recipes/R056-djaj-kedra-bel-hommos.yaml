@@ -1,0 +1,189 @@
+id: R056
+slug: djaj-kedra-bel-hommos
+chapter: tajine-kip
+title_nl: Djaj kedra bel hommos — kip in witte kedra-bouillon
+name_darija: djaj kedra
+name_ar: دجاج قدرة
+region: Fez
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 90, rest: 480, rest_label: weken}
+intro: >-
+  Kedra is de derde grote tajinebasis en de meest terughoudende: geen tomaat,
+  geen paprikapoeder, bijna geen kleur. Alleen ui, saffraan, witte peper, smen en
+  veel kookvocht, waarin kip en kikkererwten langzaam gaar worden. De saus blijft
+  bleekgeel en wordt gebonden door de ui en het zetmeel van de kikkererwten. Het
+  is een zachte, elegante tajine die in Fez bij oudere gasten als het beste van
+  de keuken geldt.
+equipment:
+  - item: ruime pan met deksel of tagine
+  - item: zeef
+  - item: kom om te weken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "200"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+        substitute: twee potten kikkererwten uit pot, pas in de laatste tien minuten toevoegen
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: in dunne halve ringen
+      - qty: "3"
+        unit: el
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "700"
+        unit: ml
+        item: water
+      - qty: "100"
+        unit: g
+        item: rozijnen
+        note: optioneel, voor de zoete versie
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: kaneel
+steps:
+  - do: >-
+      Laat de kikkererwten een nacht weken, giet ze af en wrijf de velletjes er
+      met de handen af onder water.
+    uses: [gedroogde kikkererwten]
+    time: 8 uur plus 10 minuten
+    heat: kamertemperatuur
+    sense: De velletjes komen los en drijven bovenop het water.
+    done_when: >-
+      De meeste kikkererwten zijn gepeld en het water is vol velletjes.
+    mistake: >-
+      Velletjes laten zitten geeft een kedra die troebel blijft; voor deze
+      basis is pellen het verschil.
+  - do: >-
+      Kook de kikkererwten in ruim water tot ze bijna zacht zijn en giet ze af.
+    uses: [water]
+    time: 35-40 minuten
+    heat: middellaag vuur
+    sense: De kikkererwten worden lichter en zwellen op.
+    done_when: Een kikkererwt is zacht met nog een lichte beet.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de zwarte peper en het
+      zout.
+    uses: [saffraandraadjes, gemalen gember, zwarte peper, zout]
+    time: 2 minuten
+    sense: Het mengsel is bleekgeel en ruikt bloemig en peperig.
+    done_when: De saffraan is tot poeder gewreven.
+  - do: >-
+      Verhit de smen met de olijfolie in de pan en leg de kipstukken erin.
+      Schroei ze niet aan; laat ze alleen wit worden.
+    uses: [smen, olijfolie, hele kip]
+    time: 5 minuten
+    heat: laag vuur
+    sense: >-
+      Het vel wordt dekkend wit en de smen smelt met een rijke, licht zoute geur.
+    done_when: De stukken zijn overal wit; er is geen bruining.
+    mistake: >-
+      Bruining is bij kedra een fout. De saus hoort bleek te blijven.
+  - do: >-
+      Voeg het kruidenmengsel, de uienringen en het kaneelstokje toe en schep
+      alles om.
+    uses: [uien, kaneelstokje]
+    time: 5 minuten
+    heat: laag vuur
+    sense: De ui zakt in en de pan wordt bleekgeel en vochtig.
+    done_when: De ui is geslonken en bedekt met de boter.
+  - do: >-
+      Giet het water erbij met de kikkererwten, breng alles aan de kook en laat
+      het daarna zachtjes stoven met het deksel erop.
+    time: 40-45 minuten
+    heat: laag vuur
+    sense: >-
+      De ui valt volledig uiteen en de bouillon wordt dik en romig zonder dat er
+      bloem of boter bij is.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Voeg de rozijnen toe als u de zoete versie maakt en laat de saus met het
+      deksel eraf inkoken.
+    uses: [rozijnen]
+    time: 12-15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt dik en bleekgoud; de rozijnen zwellen op en zakken naar de
+      bodem.
+    done_when: De saus dekt de kip en loopt traag van de lepel.
+  - do: >-
+      Strooi de peterselie en de kaneel erover en zet de pan op tafel.
+    uses: [verse peterselie, kaneel]
+    time: 2 minuten
+    sense: De kaneel ligt als een bruine lijn over de bleke saus.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Pel de kikkererwten. Het is vervelend werk van tien minuten en het is wat
+    een kedra van een gewone tajine onderscheidt.
+  - >-
+    Gebruik vier uien. Dat lijkt veel, maar de ui is hier het bindmiddel; er
+    gaat geen bloem of room in deze saus.
+  - >-
+    Houd de pan bleek. Wie gewend is aan aanbraden moet die reflex hier
+    onderdrukken.
+  - >-
+    Bewaar het kookwater van de kikkererwten. Als de saus te dik wordt, is dat
+    beter om aan te lengen dan gewoon water.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Kedra met amandelen in plaats van kikkererwten is in Fez even klassiek en
+      geldt als de feestelijkere versie.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder kip, met alleen kikkererwten, ui en smen, blijft het een goed
+      gerecht maar geen kedra meer.
+serving: >-
+  In de tagine op tafel met brood. De bleke saus staat mooi naast een felrode
+  salade zoals chlada marokia.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur tot 75 °C, met een scheut water erbij.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [melk, sulfiet]
+cross_refs: [R055, R053, R037]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R056-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,8 @@
+# output/ is generated and disposable: `make all` rebuilds it from content/ in
+# about two minutes, and the PDFs alone are over 100 MB. The reports the build
+# writes into quality-assurance/ are tracked, because PROGRESS.md and the QA
+# report are built from them and their history is worth having.
+output/
+.venv/
+__pycache__/
+*.pyc

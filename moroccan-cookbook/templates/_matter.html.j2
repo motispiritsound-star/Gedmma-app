@@ -1,0 +1,35 @@
+{#- Shared furniture for every front- and back-matter page.
+
+    The paginator (scripts/build/paginate.mjs) takes a flowed section's direct
+    .blk children and fills sheets with them, so every macro here emits one .blk
+    per unit that may legally start a new page: a paragraph, an entry, a menu.
+    A heading is marked data-with-next="1" so it can never be left alone at the
+    foot of a page. -#}
+
+{%- macro open(id, runhead, numbering='arabic', sheet_class='') -%}
+<section class="flowed" data-id="{{ id }}" data-anchor="{{ id }}" data-runhead="{{ runhead }}" data-numbering="{{ numbering }}"{% if sheet_class %} data-sheet-class="{{ sheet_class }}"{% endif %}>
+{%- endmacro -%}
+
+{%- macro head(title, stand) -%}
+<div class="blk prose" data-with-next="1" data-kind="head">
+<h1>{{ title }}</h1>
+{%- if stand %}<p class="stand">{{ stand|para }}</p>{% endif %}
+</div>
+{%- endmacro -%}
+
+{#- Body paragraphs. The first one carries the drop cap. -#}
+{%- macro body(paras, lead=true) -%}
+{%- for p in paras %}
+<div class="blk prose" data-kind="p{{ loop.index }}"><p{% if loop.first and lead %} class="lead"{% endif %}>{{ p|para|md|refs }}</p></div>
+{%- endfor %}
+{%- endmacro -%}
+
+{%- macro closing(text) -%}
+{%- if text %}
+<div class="blk prose" data-kind="closing"><p>{{ text|para|md|refs }}</p></div>
+{%- endif %}
+{%- endmacro -%}
+
+{%- macro label(text) -%}
+<div class="blk" data-with-next="1" data-kind="label"><div class="label">{{ text }}</div></div>
+{%- endmacro -%}

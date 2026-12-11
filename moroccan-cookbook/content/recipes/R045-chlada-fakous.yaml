@@ -1,0 +1,141 @@
+id: R045
+slug: chlada-fakous
+chapter: salades
+title_nl: Chlada fakous — komkommer met oranjebloesem
+name_darija: chlada fakous
+name_ar: شلادة الفقوس
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 0, rest: 30, rest_label: koelen}
+intro: >-
+  Fakous is de lange, dunne Marokkaanse komkommer, geuriger en vaster dan de
+  Europese. Geraspt of in dunne schijven, met oranjebloesemwater, een beetje
+  suiker en citroen, wordt hij een verfrissende salade die ergens tussen hartig
+  en zoet blijft hangen. Het klinkt ongebruikelijk, maar de combinatie van
+  komkommer en bloesem is in Marokko gewoon. Het is een zomersalade die koud
+  gegeten moet worden.
+equipment:
+  - item: grove rasp
+    alt: een mandoline of een scherp mes voor dunne schijven
+  - item: vergiet
+  - item: kom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: komkommer
+        note: of fakous als u die vindt
+        where: Marokkaanse winkels verkopen fakous in de zomer.
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        note: om vocht te trekken
+  - group: marinade
+    items:
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: el
+        item: kristalsuiker
+      - qty: "0,25"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: verse munt
+        note: fijngesneden
+      - qty: "1"
+        unit: tl
+        item: sesamzaad
+        note: geroosterd
+steps:
+  - do: >-
+      Schil de komkommer gedeeltelijk en rasp hem grof, of snijd hem in zeer
+      dunne schijven.
+    uses: [komkommer]
+    time: 8 minuten
+    sense: Het vruchtvlees is waterig en licht van kleur.
+    done_when: De hele komkommer is geraspt of gesneden.
+  - do: >-
+      Meng het zout erdoor en laat de komkommer in een vergiet uitlekken.
+    uses: [zout]
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: Er loopt een flinke hoeveelheid helder vocht uit het vergiet.
+    done_when: Het druppelen is bijna gestopt.
+    mistake: >-
+      Deze stap overslaan geeft een salade die binnen een kwartier onder water
+      staat.
+  - do: >-
+      Knijp de komkommer licht uit met de handen, maar niet tot droog.
+    time: 2 minuten
+    sense: De massa wordt compacter maar blijft sappig.
+    done_when: Er komt geen straal vocht meer uit als u knijpt.
+  - do: >-
+      Roer het oranjebloesemwater, het citroensap, de suiker en het zout tot een
+      dressing.
+    uses: [oranjebloesemwater, citroensap, kristalsuiker, zout]
+    time: 2 minuten
+    sense: De dressing ruikt bloemig met citrus eronder.
+    done_when: De suiker is opgelost.
+  - do: >-
+      Schep de dressing door de komkommer en zet de salade koud.
+    time: 30 minuten
+    heat: koelkast, 4 °C
+    sense: De komkommer neemt de bloesemgeur op en wordt doorzichtiger.
+    done_when: De salade is goed koud en doortrokken.
+  - do: >-
+      Schep de salade om, controleer de balans tussen zoet en zuur en maak haar
+      af met munt en sesamzaad.
+    uses: [verse munt, sesamzaad]
+    time: 3 minuten
+    sense: De munt ruikt fel boven het bloemige van de bloesem.
+    done_when: De salade is op smaak en gegarneerd.
+chefs_secrets:
+  - >-
+    Oranjebloesemwater verschilt sterk per merk in sterkte. Begin met één
+    eetlepel en bouw op; te veel maakt de salade zeepachtig.
+  - >-
+    Dien deze salade ijskoud op. Lauw komt de combinatie van komkommer en
+    bloesem niet tot haar recht.
+  - >-
+    De suiker is er niet om de salade zoet te maken maar om de bloesem te
+    dragen. Eén eetlepel is genoeg.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met geraspte wortel erdoor krijgt u een tweekleurige salade die in het
+      zuiden vaak zo gemaakt wordt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater wordt het aroma zwaarder en
+      bloemiger.
+serving: >-
+  IJskoud als verfrissing naast gegrild vlees, of aan het eind van een maaltijd
+  in plaats van een dessert.
+storage:
+  fridge: Eén dag bij 4 °C; daarna wordt de komkommer slap.
+  freezer: Niet geschikt.
+  reheat: Niet van toepassing.
+allergens: [sesam]
+cross_refs: [R044, R046, R186]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R045-hero, status: outstanding}
+  steps: []

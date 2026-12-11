@@ -1,0 +1,149 @@
+id: R039
+slug: zaalouk-van-courgette
+chapter: salades
+title_nl: Zaalouk van courgette
+name_darija: zaalouk qar3a
+name_ar: زعلوك القرعة
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 30, rest: 25, rest_label: afkoelen}
+intro: >-
+  Dezelfde techniek als de zaalouk van aubergine, maar met courgette: milder,
+  zoeter en sneller klaar. Courgette geeft veel vocht af, dus het inkoken vraagt
+  hier meer aandacht dan bij aubergine. Het resultaat is lichter van kleur en van
+  smaak, en het past daardoor goed naast zwaardere gerechten. In veel huizen
+  wordt deze versie in de zomer gemaakt, als courgette goedkoop en overvloedig
+  is.
+equipment:
+  - item: brede pan met deksel
+  - item: pureestamper
+    alt: een vork
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: courgette
+        note: ongeveer drie stuks
+      - qty: "400"
+        unit: g
+        item: tomaten
+        note: geraspt
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,25"
+        unit: tl
+        item: gemalen chili
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Snijd de courgette in blokken van drie centimeter. Schil hem niet; de schil
+      geeft kleur en houdt de blokken bij elkaar.
+    uses: [courgette]
+    time: 8 minuten
+    sense: Het vruchtvlees is vochtig en bleekgroen.
+    done_when: De blokken liggen gelijk van formaat klaar.
+  - do: >-
+      Doe de courgette met de tomaat, de hele knoflooktenen, de olijfolie en het
+      zout in de pan en zet het deksel erop.
+    uses: [tomaten, knoflook, olijfolie, zout]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: Er komt veel vocht vrij en de pan staat snel vol stoom.
+    done_when: De courgette is zacht en de pan staat vol met vocht.
+  - do: >-
+      Haal het deksel eraf en plet het geheel met de stamper.
+    time: 3 minuten
+    heat: middellaag vuur
+    sense: De blokken vallen makkelijk uiteen tot een vochtige, lichtgroene massa.
+    done_when: Er zijn geen hele blokken meer te zien.
+  - do: >-
+      Voeg de komijn, het paprikapoeder en de chili toe en laat het vocht nu
+      verdampen. Blijf regelmatig roeren.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 15-18 minuten
+    heat: middellaag vuur
+    sense: >-
+      Het volume halveert, de kleur wordt donkerder en de olie komt aan de randen
+      vrij.
+    done_when: >-
+      Een spoor door de massa blijft open staan zonder dat er vocht in loopt.
+    mistake: >-
+      Courgette geeft twee keer zo veel water als aubergine. Te vroeg stoppen
+      geeft een waterig gerecht dat van het brood loopt.
+  - do: >-
+      Roer de koriander erdoor en haal de pan van het vuur.
+    uses: [verse koriander]
+    time: 2 minuten
+    sense: De koriander kleurt donkerder in de warme massa.
+    done_when: De kruiden zijn gelijkmatig verdeeld.
+  - do: >-
+      Laat de zaalouk tot lauw afkoelen, maak hem af met olijfolie en citroensap
+      en controleer het zout.
+    uses: [olijfolie, citroensap]
+    time: 25 minuten
+    heat: kamertemperatuur
+    sense: Koud wordt de massa steviger en het zuur duidelijker.
+    done_when: De zaalouk is lauw en op smaak.
+chefs_secrets:
+  - >-
+    Zout de courgette niet vooraf. In dit gerecht wilt u het vocht in de pan
+    verdampen, niet in een vergiet weggooien.
+  - >-
+    Houd de chili laag. Courgette is te mild om veel pit te dragen; dan
+    overschreeuwt de peper het gerecht.
+  - >-
+    Een eetlepel tomatenpuree helpt als de tomaten uit het seizoen bleek en
+    waterig zijn.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig en wordt in Marokko zo gegeten.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met half courgette en half aubergine krijgt u een zaalouk die het midden
+      houdt tussen beide versies.
+serving: >-
+  Lauw of koud met brood als voorgerecht, of als bijgerecht bij gegrilde vis en
+  kip. Goed naast taktouka en zaalouk van aubergine op één mezze.
+storage:
+  fridge: Vier dagen in een gesloten bak bij 4 °C.
+  freezer: Twee maanden bij -18 °C; courgette wordt na ontdooien wel waterig.
+  reheat: Niet nodig; dit gerecht wordt lauw of koud gegeten.
+allergens: []
+cross_refs: [R038, R040, R044]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R039-hero, status: outstanding}
+  steps: []

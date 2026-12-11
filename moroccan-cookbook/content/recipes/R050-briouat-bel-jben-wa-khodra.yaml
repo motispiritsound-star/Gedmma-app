@@ -1,0 +1,183 @@
+id: R050
+slug: briouat-bel-jben-wa-khodra
+chapter: salades
+title_nl: Briouat bel jben wa khodra — briouats met kaas en groenten
+name_darija: briouat bel jben
+name_ar: بريوات بالجبن
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 45, cook: 20, rest: 0}
+intro: >-
+  Briouats zijn kleine driehoekige of sigaarvormige pakketjes van warqa of
+  filodeeg, gevuld en gefrituurd, en ze horen bij elke feestelijke tafel. Deze
+  vulling van verse kaas met spinazie, lente-ui en kruiden is de hartige en
+  vegetarische klassieker. Het vouwen lijkt moeilijk en is het niet: één reep
+  deeg, één schep vulling, en dan driehoek over driehoek tot het eind. Ze worden
+  warm gegeten, zodra de kaas gesmolten is.
+equipment:
+  - item: schone werkbank
+  - item: pan voor frituren
+    safety: >-
+      Vul de pan maximaal tot de helft en laat hete olie nooit onbeheerd achter.
+  - item: schuimspaan
+  - item: kwastje
+    alt: een vinger met een beetje water
+ingredients:
+  - group: deeg
+    items:
+      - qty: "12"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, in repen van 10 cm gesneden
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+        note: voor het plakpapje
+      - qty: "3"
+        unit: el
+        item: water
+      - qty: "600"
+        unit: ml
+        item: frituurolie
+  - group: vulling
+    items:
+      - qty: "250"
+        unit: g
+        item: jben (verse kaas)
+        substitute: ricotta of uitgelekte verse geitenkaas
+      - qty: "300"
+        unit: g
+        item: spinazie
+      - qty: "4"
+        unit: stuk
+        item: lente-ui
+        note: fijngesneden
+      - qty: "100"
+        unit: g
+        item: geraspte kaas
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Verhit de olijfolie en laat de spinazie met de lente-ui slinken tot al het
+      vocht verdampt is.
+    uses: [olijfolie, spinazie, lente-ui]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De spinazie zakt tot een tiende in en in de pan blijft geen vocht meer
+      staan.
+    done_when: De pan is droog en de spinazie is donkergroen.
+    mistake: >-
+      Vochtige vulling weekt het deeg door en de briouats barsten in de olie
+      open.
+  - do: >-
+      Laat de spinazie afkoelen en knijp haar daarna in een doek volledig uit.
+    time: 10 minuten
+    heat: kamertemperatuur
+    sense: Er loopt donkergroen vocht uit de doek; de bal wordt compact.
+    done_when: Er komt bij knijpen geen vocht meer uit.
+  - do: >-
+      Hak de uitgeknepen spinazie fijn en meng haar met de jben, de geraspte
+      kaas, de peterselie, de koriander, de komijn, het zout en de peper.
+    uses: [jben (verse kaas), geraspte kaas, verse peterselie, verse koriander, gemalen komijn, zout, zwarte peper]
+    time: 6 minuten
+    sense: De vulling is dik, samenhangend en groen met witte stukjes kaas.
+    done_when: De vulling houdt samen op een lepel zonder vocht af te geven.
+  - do: >-
+      Klop de bloem met het water tot een glad plakpapje.
+    uses: [tarwebloem, water]
+    time: 2 minuten
+    sense: Het papje is dun maar plakt tussen de vingers.
+    done_when: Er zitten geen klontjes meer in.
+  - do: >-
+      Snijd de warqa-vellen in repen van tien centimeter breed, leg een
+      theelepel vulling op het uiteinde en vouw de reep in driehoeken dicht.
+      Strijk de laatste punt vast met het papje.
+    uses: [warqa-vellen]
+    time: 15 minuten
+    sense: De driehoeken voelen strak en stevig aan, zonder lucht erin.
+    done_when: >-
+      Alle pakketjes zijn gesloten en er steekt nergens vulling uit.
+    mistake: >-
+      Te veel vulling of een losse punt laat de briouat in de olie openspringen.
+  - do: >-
+      Verhit de olie en frituur de briouats in porties goudbruin.
+    uses: [frituurolie]
+    time: 3-4 minuten per portie
+    heat: 175 °C
+    sense: >-
+      De pakketjes drijven op, blazen licht op en worden gelijkmatig goudbruin
+      en knapperig.
+    done_when: De briouats zijn diep goudbruin en rammelen licht in de spaan.
+  - do: >-
+      Laat ze uitlekken op een rooster en dien ze warm op.
+    time: 3 minuten
+    sense: De briouats kraken hoorbaar als u ze aanraakt.
+    done_when: Er druppelt geen olie meer en ze zijn nog heet.
+chefs_secrets:
+  - >-
+    Alle vulling moet droog zijn. Dat is de enige regel die bij briouats echt
+    telt; de rest is vouwtechniek.
+  - >-
+    Vouw ze een dag vooruit en bewaar ze in de koelkast of de vriezer. Gevouwen
+    briouats frituren rechtstreeks uit de vriezer prima.
+  - >-
+    Frituur op 175 °C. Heter en de buitenkant verbrandt voordat de kaas smelt;
+    kouder en ze zuigen vol olie.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met snijbiet of malva in plaats van spinazie krijgt u een aardser gerecht
+      dat in het noorden gangbaar is.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Deze vulling is van zichzelf vegetarisch; de versie met kefta of vis staat
+      elders in dit boek.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In de oven op 200 °C, met olie bestreken, worden ze in twintig minuten
+      goudbruin; knapperiger blijft de gefrituurde versie.
+serving: >-
+  Warm als hapje aan het begin van de maaltijd, bij een mezze, of op een
+  feesttafel naast briouats met vis en met kefta.
+storage:
+  fridge: Twee dagen gebakken, afgedekt bij 4 °C.
+  freezer: >-
+    Twee maanden ongebakken bij -18 °C, met bakpapier ertussen; frituur ze
+    rechtstreeks uit de vriezer.
+  reheat: Tien minuten in een oven van 180 °C; nooit in de magnetron.
+  safety: >-
+    Verse kaas is kwetsbaar. Houd de vulling tot het frituren gekoeld en laat
+    gevulde briouats niet langer dan een uur op kamertemperatuur staan.
+allergens: [gluten, melk]
+cross_refs: [R024, R051, R158]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R050-hero, status: outstanding}
+  steps:
+    - {id: R050-step-vouwen, status: outstanding, caption: De reep deeg die in driehoeken wordt dichtgevouwen}

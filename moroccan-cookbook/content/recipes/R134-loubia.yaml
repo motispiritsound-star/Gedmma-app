@@ -1,0 +1,221 @@
+id: R134
+slug: loubia
+chapter: vegetarisch
+title_nl: Loubia — witte bonen in tomatensaus
+name_darija: loubia
+name_ar: لوبيا
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 105, rest: 720, rest_label: "bonen weken, de nacht ervoor"}
+intro: >-
+  Loubia is het gerecht dat in Marokko op straat, in kleine eethuizen en
+  thuis evenveel wordt gegeten, en dat vrijwel altijd uit dezelfde dingen
+  bestaat: witte bonen, tomaat, knoflook, komijn en paprikapoeder. De bonen
+  binden hun eigen saus doordat een deel ervan uiteenvalt, en daar zit het hele
+  vak in: lang genoeg koken dat dat gebeurt, maar niet zo lang dat er niets
+  heel blijft. In veel versies gaat er vlees bij; deze is bewust zonder.
+equipment:
+  - item: ruime schaal om te weken
+  - item: brede pan met deksel
+    alt: een snelkookpan, dan 35 minuten in plaats van 90
+  - item: schuimspaan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "400"
+        unit: g
+        item: gedroogde witte bonen
+        note: een nacht geweekt
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "7"
+        unit: el
+        item: olijfolie
+      - qty: "5"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "1,3"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+steps:
+  - do: >-
+      Laat de bonen een nacht in ruim koud water weken; zij moeten drie vingers
+      onder water staan.
+    uses: [gedroogde witte bonen]
+    time: 12 uur
+    sense: >-
+      De bonen verdubbelen in volume, hun huid trekt glad en het water wordt
+      licht troebel.
+    done_when: Een boon laat zich met een nagel doorklieven.
+    mistake: >-
+      Bonen van vorig jaar worden ook na weken niet zacht; koop ze bij een
+      winkel met omloop.
+  - do: >-
+      Giet de bonen af, spoel ze en zet ze met het water op in de pan.
+    uses: [water]
+    time: 5 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim boven zodra het water begint te koken.
+    done_when: De pan kookt.
+  - do: >-
+      Schep het schuim eraf, draai het vuur laag en laat de bonen afgedekt
+      voorkoken.
+    time: 45 minuten
+    heat: laag vuur
+    sense: >-
+      Het kookwater wordt licht melkachtig; de bonen zwellen verder en enkele
+      huiden laten los en drijven boven.
+    done_when: Een boon is bijna zacht maar heeft nog een vaste kern.
+  - do: >-
+      Verhit de olijfolie in een tweede pan en laat de ui met de knoflook zacht
+      worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet in plaats van scherp.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [zoete paprikapoeder, gemalen komijn, gemalen gember, paprikapoeder (scherp), zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de komijn gaat sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat de saus
+      inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donkerrood en dik en het rode vet scheidt zich aan de rand
+      af.
+    done_when: Een spatel laat een pad achter dat langzaam dichtloopt.
+  - do: >-
+      Schep de saus bij de bonen en laat alles samen verder koken met het
+      deksel half erop.
+    time: 35-45 minuten
+    heat: laag vuur
+    sense: >-
+      De bonen kleuren roodbruin; een deel valt uiteen en de vloeistof wordt
+      dik en troebel in plaats van waterig.
+    done_when: Een derde van de bonen is uiteengevallen en de rest is heel en zacht.
+    mistake: >-
+      Hard koken breekt alle bonen; het is een lage, rustige borrel die u wilt.
+  - do: >-
+      Prak een flinke lepel bonen tegen de wand van de pan en roer ze door de
+      saus.
+    time: 4 minuten
+    heat: laag vuur
+    sense: De saus wordt duidelijk dikker en romiger zonder toevoeging.
+    done_when: De saus blijft op een lepel liggen.
+  - do: >-
+      Laat de pan met het deksel eraf inkoken tot de saus om de bonen staat.
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus is dieprood en glanzend; er borrelt geen dun vocht meer aan de
+      rand.
+    done_when: Er staat een dikke saus en geen bouillon in de pan.
+  - do: >-
+      Roer de koriander erdoor en dien op met een scheut olijfolie en een snuf
+      komijn over elk bord.
+    uses: [verse koriander, olijfolie, gemalen komijn]
+    time: 4 minuten
+    sense: De rauwe komijn komt los van de gekookte komijn in de saus naar boven.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Zout de bonen pas bij de saus, niet in het weekwater; in het voorkookwater
+    is het overbodig en de huid blijft gaver.
+  - >-
+    Een lepel bonen fijnprakken is de enige binding die loubia nodig heeft. Geen
+    bloem, geen room.
+  - >-
+    Komijn tweemaal: in de saus en rauw over het bord. Dat verschil tussen
+    gekookte en rauwe komijn maakt het gerecht.
+  - >-
+    Loubia is de volgende dag beter, en de dag daarna nog beter. Maak dus
+    meteen het dubbele.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kalfspoot of een stuk rundvlees meegestoofd, zoals in veel
+      eethuizen; dan is het geen vegetarisch gerecht meer.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met bonen uit pot wanneer er geen tijd is: begin dan bij stap vier en
+      stoof twintig minuten.
+  - kind: budget
+    traditional: true
+    text: >-
+      Vierhonderd gram gedroogde bonen voeden vier personen ruim; dit is het
+      goedkoopste hoofdgerecht in dit boek.
+serving: >-
+  In diepe borden met khobz om de saus op te nemen, met een scheut olijfolie en
+  komijn erover. Op straat met alleen brood, thuis met olijven ernaast.
+storage:
+  fridge: Vier dagen bij 4 °C; de saus dikt op en moet met water verdund worden.
+  freezer: Drie maanden bij -18 °C.
+  reheat: >-
+    Op laag vuur met een scheut water tot 75 °C in de kern, met regelmatig
+    roeren want de bonen zakken en branden aan.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R086, R125, R126]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R134-hero, status: outstanding}
+  steps: []

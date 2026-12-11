@@ -1,0 +1,229 @@
+id: R105
+slug: hout-fel-koucha
+chapter: vis
+title_nl: Hout fel koucha — hele vis uit de oven
+name_darija: hout fel koucha
+name_ar: حوت في الكوشة
+region: Tanger
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 35, cook: 55, rest: 90, rest_label: vis marineren}
+intro: >-
+  Koucha is de wijkoven, en tot op de dag van vandaag brengen mensen in de
+  oude steden hun schalen daarheen omdat die oven heter en gelijkmatiger stookt
+  dan welke huisoven ook. Een hele vis op een bed van aardappel en paprika is
+  het klassieke gerecht dat zo de deur uit gaat. Thuis lukt het goed op 200
+  graden, mits u de vis heel laat en hem niet halverwege omdraait; dat is wat
+  de huid heel houdt.
+equipment:
+  - item: grote ovenschaal
+    alt: >-
+      een bakplaat met opstaande rand; de schaal moet de hele vis kwijt kunnen
+  - item: oven
+    safety: >-
+      Haal de schaal met twee droge ovenhandschoenen uit de oven; een volle
+      schaal met hete olie is zwaar en kiept gemakkelijk.
+  - item: mandoline
+    alt: een scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: zeebrasem
+        note: heel, schoongemaakt
+        substitute: zeebaars of grote rode mul; elke hele witte vis past
+      - qty: "800"
+        unit: g
+        item: aardappelen
+        note: in schijven van 4 mm
+      - qty: "2"
+        unit: stuk
+        item: groene paprika
+        note: in ringen
+      - qty: "3"
+        unit: stuk
+        item: tomaten
+        note: in schijven
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in dunne ringen
+      - qty: "8"
+        unit: el
+        item: olijfolie
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "0,5"
+        unit: bos
+        item: verse peterselie
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in parten
+      - qty: "15"
+        unit: stuk
+        item: groene olijven
+        note: ontpit
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de koriander, de peterselie en de knoflook met het zout fijn en roer
+      de komijn, de paprika, de fijngewreven saffraan, het citroensap en vier
+      eetlepels olie erdoor.
+    uses: [verse koriander, verse peterselie, knoflook, zout, gemalen komijn, zoete paprikapoeder, saffraandraadjes, citroensap, olijfolie]
+    time: 10 minuten
+    sense: De chermoula is diepgroen met rode spikkels en ruikt scherp naar citroen.
+    done_when: De marinade is glad en gelijkmatig van kleur.
+  - do: >-
+      Kerf de vis aan beide zijden drie keer diagonaal in tot net op de graat.
+    uses: [zeebrasem]
+    time: 5 minuten
+    sense: De kerven staan open en laten het witte vlees zien.
+    done_when: Beide zijden zijn drie keer ingekerfd.
+  - do: >-
+      Wrijf de vis binnen en buiten en in de kerven in met tweederde van de
+      chermoula en laat hem afgedekt in de koelkast staan.
+    time: 90 minuten
+    sense: De vis is overal groen bedekt, ook in de buikholte.
+    done_when: De vis heeft anderhalf uur gekoeld gemarineerd.
+  - do: >-
+      Meng de aardappelschijven en de uienringen met de rest van de chermoula en
+      vier eetlepels olijfolie.
+    uses: [aardappelen, uien, olijfolie]
+    time: 10 minuten
+    sense: Elke schijf is dun en glanst van olie en chermoula.
+    done_when: Alle schijven zijn gelijkmatig gekruid.
+  - do: >-
+      Spreid de aardappel en de ui in de ovenschaal uit, giet het water erbij en
+      bak de laag voor in de hete oven.
+    uses: [water]
+    time: 25 minuten
+    heat: oven op 200 °C
+    sense: >-
+      De bovenste schijven beginnen te kleuren en de laag zakt iets in; het
+      water is bijna verdampt.
+    done_when: Een mespunt gaat halverwege in een schijf aardappel.
+    mistake: >-
+      Vis die vanaf het begin meegaat is na een half uur droog; de aardappel
+      moet een kop voorsprong hebben.
+  - do: >-
+      Leg de vis midden op de aardappellaag en schik de paprikaringen en
+      tomatenschijven eromheen.
+    uses: [groene paprika, tomaten]
+    time: 6 minuten
+    sense: De vis ligt op de aardappel en raakt de bodem van de schaal niet.
+    done_when: De vis ligt op de laag met de groenten eromheen.
+  - do: >-
+      Zet de schaal terug in de oven en bak de vis zonder hem om te draaien.
+    time: 28-32 minuten
+    heat: oven op 200 °C
+    sense: >-
+      De huid wordt mat en strak, de kerven gaan open en het oog van de vis
+      wordt wit en bol.
+    done_when: >-
+      Het vlees bij de rugvin laat van de graat los en is 63 °C in de kern.
+  - do: >-
+      Leg de parten ingemaakte citroen en de olijven in de schaal en laat alles
+      nog kort doorwarmen.
+    uses: [ingemaakte citroen, groene olijven]
+    time: 5 minuten
+    heat: oven op 200 °C
+    sense: De schaal ruikt zilt en er staat een laagje rode olie op de bodem.
+    done_when: De citroen en de olijven zijn warm.
+  - do: >-
+      Strooi de gehakte koriander erover en zet de schaal zo op tafel.
+    uses: [verse koriander]
+    time: 3 minuten
+    sense: De vis ligt heel in de schaal met het groen er fel bovenop.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Draai de vis niet om. Eén keer keren kost u de huid, en bij een hele vis in
+    de oven is dat onherstelbaar.
+  - >-
+    Geef de aardappel vijfentwintig minuten voorsprong. Dat is het enige
+    tijdprobleem van dit gerecht.
+  - >-
+    Wrijf ook de buikholte in. Daar zit bij een hele vis het meeste vlees tegen
+    de graat en anders blijft dat ongekruid.
+  - >-
+    Het oog verraadt de gaarheid: ondoorzichtig wit en bol betekent dat de vis
+    klaar is of bijna klaar.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Tanger met een handvol zwarte olijven en extra scherpe paprika; verder
+      naar het zuiden met wortel in de onderlaag.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met twee kleinere vissen in plaats van één grote; die hebben een kwartier
+      minder nodig.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In de wijkoven, zoals het van oorsprong gaat; die stookt heter, dus vraag
+      de bakker hoelang hij de schaal binnen houdt.
+serving: >-
+  Heel in de schaal op tafel, aangesneden aan tafel, met khobz en citroen. Een
+  volledige maaltijd, van oorsprong voor de vrijdag of voor gasten.
+storage:
+  fridge: Bereide vis één dag bij 4 °C.
+  freezer: Niet aan te raden; vis en aardappel worden beide korrelig.
+  reheat: Afgedekt in een oven van 170 °C tot 75 °C in de kern.
+  safety: >-
+    Marineer de vis in de koelkast en gebruik een schone schaal of plank voor de
+    gegaarde vis. Koel restanten binnen twee uur.
+allergens: [vis]
+cross_refs: [R100, R093, R096]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Dat hele vis met aardappel in de wijkoven wordt bereid, is in de
+      noordelijke steden goed bekend; of Tanger hierin een eigen,
+      onderscheidende versie heeft, hebben wij niet met een eenduidige bron
+      kunnen vaststellen. Laat een kok uit Tanger of Tetouan de regionale
+      toeschrijving bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R105-hero, status: outstanding}
+  steps: []

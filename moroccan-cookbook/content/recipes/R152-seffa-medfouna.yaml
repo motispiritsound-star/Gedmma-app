@@ -1,0 +1,251 @@
+id: R152
+slug: seffa-medfouna
+chapter: feest
+title_nl: Seffa medfouna — verborgen kip onder zoete vermicelli
+name_darija: seffa medfouna
+name_ar: سفة مدفونة
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 45, cook: 105, rest: 0}
+intro: >-
+  Medfouna betekent begraven, en dat is precies wat hier gebeurt: onder een
+  gladde berg gestoomde vermicelli met poedersuiker en kaneel ligt kip in een
+  bleke saffraansaus verborgen. De gast ziet een zoet gerecht en vindt onder de
+  eerste laag het hoofdgerecht. Het is Fezzaanse tafelkunst, en het werkt alleen
+  als de berg glad is en de kip er van buiten niet aan te zien valt.
+equipment:
+  - item: couscoussier
+    alt: een stoommandje in een pan met een deksel dat sluit
+  - item: brede pan met deksel
+  - item: platte schaal
+    alt: een ronde schaal van minstens 32 cm
+  - item: zeef
+    alt: een theezeefje voor de poedersuiker
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,3"
+        unit: kg
+        item: kippenbouten
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: smen
+        substitute: 2 el boter; de saus wordt dan ronder van smaak
+      - qty: "700"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "0,5"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: witte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokjes
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: vermicelli (sh'ria)
+      - qty: "100"
+        unit: g
+        item: boter
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "5"
+        unit: el
+        item: poedersuiker
+      - qty: "2"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "100"
+        unit: g
+        item: geblancheerde amandelen
+        note: gebakken, grof gehakt
+      - qty: "8"
+        unit: stuk
+        item: medjouldadels
+        note: ontpit, gehalveerd
+steps:
+  - do: >-
+      Smelt de smen met de olijfolie en laat de ui op laag vuur zacht worden
+      zonder kleur.
+    uses: [smen, olijfolie, uien]
+    time: 20 minuten
+    heat: laag vuur
+    sense: >-
+      De ui zakt in tot een kwart en wordt doorschijnend; er klinkt pruttelen in
+      plaats van gesis.
+    done_when: De ui is volledig zacht en nergens goudkleurig.
+    mistake: >-
+      Bruine ui maakt de saus donker; de saus onder de berg hoort bleekgeel te
+      zijn.
+  - do: >-
+      Strooi de saffraan, de gember, de witte peper en het zout erover en leg
+      het kaneelstokje erbij.
+    uses: [saffraandraadjes, gemalen gember, witte peper, zout, kaneelstokjes]
+    time: 3 minuten
+    heat: laag vuur
+    sense: Het vet kleurt lichtgeel en ruikt naar saffraan.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Leg de kippenbouten erin, schep ze om, giet het water erbij en breng het
+      aan de kook.
+    uses: [kippenbouten, water]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Het vocht is bleekgeel en komt tot over de kip.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de kip garen.
+    time: 50-55 minuten
+    heat: laag vuur
+    sense: >-
+      Het vlees trekt van het bot weg en de saus wordt dik van de ui die
+      helemaal uiteenvalt.
+    done_when: >-
+      Het vlees laat van het bot los en de kern is 75 °C.
+  - do: >-
+      Meng de vermicelli met een derde van de boter en stoom hem boven kokend
+      water.
+    uses: [vermicelli (sh'ria), boter]
+    time: 20 minuten
+    heat: hoog vuur
+    sense: >-
+      De draden worden soepel en doorschijnend; er slaat stoom door de hele
+      laag heen.
+    done_when: Een draad is zacht tot in de kern.
+  - do: >-
+      Schep de vermicelli uit de mand, meng er het zout en nog een derde van de
+      boter door en stoom hem een tweede keer.
+    time: 15 minuten
+    heat: hoog vuur
+    sense: >-
+      De draden worden korter en los van elkaar en glanzen van de boter; er
+      zitten geen klonten meer in.
+    done_when: De vermicelli is overal los en glanzend.
+    mistake: >-
+      Eén keer stomen laat klonten zitten; de tweede keer maakt de berg glad.
+  - do: >-
+      Haal de kip eruit, pluk het vlees in draden en kook de saus in tot een
+      dikke massa.
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De saus wordt bleekgeel, dik en bijna een smeersel; het vlees is wit en
+      vezelig.
+    done_when: De saus blijft dik op een lepel liggen.
+  - do: >-
+      Schep de rest van de boter en het oranjebloesemwater door de vermicelli.
+    uses: [oranjebloesemwater]
+    time: 5 minuten
+    sense: >-
+      De draden glanzen en ruiken naar oranjebloesem; zij blijven los van
+      elkaar.
+    done_when: De vermicelli is overal met boter bedekt.
+  - do: >-
+      Leg het geplukte vlees met de dikke saus in het midden van de platte
+      schaal, als een lage heuvel.
+    time: 6 minuten
+    sense: De heuvel is ongeveer vijf centimeter hoog en houdt zijn vorm.
+    done_when: Al het vlees ligt in één hoop in het midden.
+  - do: >-
+      Bedek de heuvel volledig met de vermicelli en vorm met uw handen een
+      gladde kegel.
+    time: 10 minuten
+    sense: >-
+      De kegel is glad en gelijkmatig; nergens is vlees of saus te zien en de
+      vorm blijft staan.
+    done_when: Er is van buiten niets van de kip te zien.
+    mistake: >-
+      Te weinig vermicelli laat de kip doorschijnen en het hele effect
+      verdwijnt.
+  - do: >-
+      Zeef de poedersuiker over de kegel, trek met kaneel strepen van de top
+      naar beneden en schik de amandelen en de dadels rondom.
+    uses: [poedersuiker, gemalen kaneel, geblancheerde amandelen, medjouldadels]
+    time: 8 minuten
+    sense: >-
+      De kegel is wit met scherpe bruine lijnen; de dadels liggen als een krans
+      om de voet.
+    done_when: Het patroon staat scherp en de schaal is rondom gegarneerd.
+chefs_secrets:
+  - >-
+    Twee keer stomen. Na de eerste keer zitten er klonten in en wordt de kegel
+    nooit glad.
+  - >-
+    Kook de saus in tot een smeersel. Vloeibare saus zakt door de vermicelli en
+    verraadt wat eronder ligt.
+  - >-
+    Bouw de kegel met uw handen, niet met een lepel; handen maken een gladde
+    buitenkant.
+  - >-
+    Snijd de kegel aan tafel open, niet in de keuken. Het openen is het gerecht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gestoomde couscous in plaats van vermicelli, wat dichter bij seffa
+      bel louz staat.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip; dat heeft anderhalf uur extra nodig.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de helft van de amandelen en zonder dadels; de kegel met poedersuiker
+      en kaneel blijft intact.
+serving: >-
+  In het midden van de tafel, met de kegel heel. Aan tafel opengesneden en met
+  de hand gegeten, zodat iedereen zoet en hartig tegelijk neemt.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, kip en vermicelli apart bewaard; samengesteld zakt de
+    kegel in.
+  freezer: Twee maanden bij -18 °C, uitsluitend de kip met saus.
+  reheat: >-
+    De kip afgedekt tot 75 °C en de vermicelli opnieuw tien minuten stomen;
+    daarna opnieuw opbouwen.
+  safety: >-
+    Koel kip en vermicelli binnen twee uur apart tot onder 4 °C; de kegel is
+    niet bedoeld om samengesteld te bewaren.
+allergens: [gluten, noten, melk]
+cross_refs: [R151, R116, R148]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R152-hero, status: outstanding}
+  steps:
+    - {id: R152-step-heuvel, status: outstanding, caption: Het geplukte vlees met de dikke saus als heuvel op de schaal}
+    - {id: R152-step-kegel, status: outstanding, caption: De gladde kegel vermicelli die de kip volledig bedekt}

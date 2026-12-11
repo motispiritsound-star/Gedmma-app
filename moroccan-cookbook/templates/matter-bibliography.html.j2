@@ -1,0 +1,19 @@
+{#- Bronnen en verder lezen. Every entry prints the status it actually has:
+    the eight cookbooks named in the brief were not available in this
+    environment and are marked as not consulted. See docs/HONESTY_POLICY.md. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering, 'sheet--essay') }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{{ m.body(d.body) }}
+{%- for grp in groups %}
+<div class="blk prose" data-with-next="1" data-kind="bib-h-{{ loop.index }}">
+<h2>{{ grp.label }}</h2><p>{{ grp.note|para }}</p>
+</div>
+{%- for e in grp.entries %}
+<div class="blk prose" data-kind="bib-{{ e.key }}">
+<p class="bib__e">{{ e.line }} {% if e.status_label %}<span class="nt">{{ e.status_label }}</span>{% endif %}
+{%- if e.comment %} <i>{{ e.comment|para }}</i>{% endif %}</p>
+</div>
+{%- endfor %}
+{%- endfor %}
+</section>

@@ -1,0 +1,213 @@
+id: R132
+slug: verse-tuinbonen-met-knoflook-en-komijn
+chapter: vegetarisch
+title_nl: Verse tuinbonen met knoflook en komijn
+name_darija: foul akhdar bel toum
+name_ar: فول أخضر بالثوم
+region: heel Marokko, lente
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 35, cook: 30, rest: 0}
+intro: >-
+  Dit gerecht bestaat zes weken per jaar en de rest van het seizoen niet. Verse
+  tuinbonen zijn alleen in het voorjaar zacht genoeg om met hun binnenhuid te
+  eten; daarna worden zij meelig en moeten zij gedubbeld worden. Knoflook en
+  komijn zijn de enige smaakmakers die erbij horen, in hoeveelheden die elders
+  overdreven zouden zijn. Het dubbele werk zit in het doppen, niet in het
+  koken.
+equipment:
+  - item: ruime schaal
+  - item: brede pan met deksel
+  - item: vijzel
+    alt: de platte kant van een mes en een snijplank
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: verse tuinbonen
+        note: in de schil gewogen
+        substitute: 600 g gedopte diepvriestuinbonen; die hoeven niet geweld te worden
+      - qty: "8"
+        unit: teen
+        item: knoflook
+        note: tot moes gestampt
+      - qty: "7"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "250"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Dop de tuinbonen uit hun schil en houd de bonen apart.
+    uses: [verse tuinbonen]
+    time: 25 minuten
+    sense: >-
+      De schil opent langs de naad met een kraakje; binnen ligt een laag wit
+      schuim met daarin de bonen.
+    done_when: Er liggen ongeveer 600 gram gedopte bonen in de schaal.
+    mistake: >-
+      Te grote, grijsgroene bonen zijn meelig; die moet u ook uit hun
+      binnenhuid halen.
+  - do: >-
+      Stamp de knoflook met een halve theelepel van het zout in de vijzel tot
+      een moes.
+    uses: [knoflook]
+    time: 4 minuten
+    sense: >-
+      Het zout werkt als schuurmiddel en de knoflook wordt binnen een minuut
+      een gladde, geelwitte pasta.
+    done_when: Er zitten geen stukjes knoflook meer in de moes.
+  - do: >-
+      Verhit zeven eetlepels olijfolie en laat de knoflookmoes op laag vuur
+      zacht worden.
+    uses: [olijfolie]
+    time: 3 minuten
+    heat: laag vuur
+    sense: >-
+      De moes schuimt licht op en de scherpe geur wordt zoet en vol; de olie
+      blijft bleek.
+    done_when: De knoflook is zacht en nog niet gekleurd.
+    mistake: >-
+      Bruine knoflook maakt het hele gerecht bitter; dit is de enige stap waar
+      het mis kan gaan.
+  - do: >-
+      Strooi het kruidenmengsel met de rest van het zout erover en schep het
+      een halve minuut door.
+    uses: [gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), zwarte peper, zout]
+    time: 2 minuten
+    heat: laag vuur
+    sense: De olie kleurt rood en de komijn overheerst de geur van de pan.
+    done_when: De specerijen zijn in de olie opgenomen.
+  - do: >-
+      Roer de geraspte tomaat erdoor en laat die kort inkoken.
+    uses: [tomaten]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus wordt dik en oranjerood en het vet scheidt zich af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Doe de bonen erbij, giet het water erbij en breng alles aan de kook.
+    uses: [water]
+    time: 4 minuten
+    heat: hoog vuur
+    sense: De bonen kleuren feller groen zodra zij de hete saus raken.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de bonen garen.
+    time: 15-20 minuten
+    heat: laag vuur
+    sense: >-
+      De bonen verliezen hun felle kleur en worden olijfgroen; de saus wordt
+      dik en groenig.
+    done_when: Een boon is tot in de kern zacht en laat zich plat drukken.
+    mistake: >-
+      Doorkoken maakt van tuinbonen puree; controleer vanaf vijftien minuten
+      elke paar minuten.
+  - do: >-
+      Haal het deksel eraf en laat het vocht verdampen tot de bonen in olie en
+      saus liggen.
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: >-
+      De olie komt weer vrij en glanst aan de rand; er borrelt geen water meer
+      op.
+    done_when: Er staat alleen dikke saus en olie op de bodem.
+  - do: >-
+      Roer het citroensap en de koriander erdoor en dien op met een scheut
+      olijfolie erover.
+    uses: [citroensap, verse koriander, olijfolie]
+    time: 3 minuten
+    sense: Het zuur maakt de knoflook helder in plaats van zwaar.
+    done_when: De schaal staat op tafel met de olie erover.
+chefs_secrets:
+  - >-
+    Acht tenen knoflook op zeshonderd gram bonen is geen vergissing; dit gerecht
+    heet naar de knoflook.
+  - >-
+    Stamp de knoflook met zout in plaats van hem te persen; dat geeft een gladde
+    moes die in de olie oplost.
+  - >-
+    Koop de bonen in de schil en dop ze zelf. Voorgedopte tuinbonen zijn
+    meestal te oud en dan meelig.
+  - >-
+    Dit gerecht is lauw beter dan heet; de olie en de knoflook komen dan pas
+    goed naar voren.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met de bonen in hun schil gestoofd wanneer die heel jong zijn; de schil
+      wordt dan mee gegeten.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Buiten het seizoen met gespleten gedroogde tuinbonen, maar dan is het
+      bissara en geen foul akhdar.
+  - kind: budget
+    traditional: true
+    text: >-
+      In het hoogseizoen is dit een van de goedkoopste groentegerechten; koop de
+      bonen op de markt aan het einde van de dag.
+serving: >-
+  Lauw in een platte schaal met khobz, als onderdeel van een reeks salades of
+  als licht hoofdgerecht in het voorjaar.
+storage:
+  fridge: Drie dagen bij 4 °C; de knoflook wordt sterker van staan.
+  freezer: Twee maanden bij -18 °C, maar de bonen worden zachter.
+  reheat: Op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: >-
+    Koel restanten binnen twee uur, bewaar ze afgedekt en warm ze maar één keer
+    op.
+allergens: []
+cross_refs: [R018, R036, R120]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Verse tuinbonen met knoflook worden in het voorjaar in heel Marokko
+      gegeten, met per streek een andere verhouding tussen komijn en knoflook en
+      wisselende spelling van foul akhdar bel toum. Laat een Marokkaanse kok de
+      naam en de kruidenverhouding nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R132-hero, status: outstanding}
+  steps: []

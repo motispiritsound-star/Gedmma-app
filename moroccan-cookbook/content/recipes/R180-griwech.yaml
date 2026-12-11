@@ -1,0 +1,249 @@
+id: R180
+slug: griwech
+chapter: gebak
+title_nl: Griwech — honingrepen met sesam
+name_darija: griwech
+name_ar: null
+region: heel Marokko, Ramadan
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 50, cook: 30, rest: 30, rest_label: deeg laten rusten}
+intro: >-
+  Naast chebakia staat in de Ramadanmaand vaak een tweede honinggebak op de
+  schaal: griwech, repen deeg waarin met een mes rijen sleuven worden gesneden
+  en die daarna in zichzelf worden gedraaid tot een ladder. Zij worden dunner
+  uitgerold dan chebakia en missen de rozetvorm, maar gaan door dezelfde honing
+  met sesam. Het snijden en draaien is de hele vaardigheid; het deeg moet
+  daarvoor dun en soepel zijn.
+equipment:
+  - item: deegroller
+    alt: een pastamachine op een middelste stand
+  - item: deegroller met raderwiel
+    alt: een scherp mes
+  - item: frituurpan of hoge koekenpan
+    safety: >-
+      Vul de pan maximaal tot de helft en houd een deksel bij de hand om een
+      vetbrand te doven, nooit water.
+  - item: steelpan voor de honing
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "2"
+        unit: stuk
+        item: eieren
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten
+      - qty: "2"
+        unit: el
+        item: azijn
+        note: appelazijn of natuurazijn
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+        note: geroosterd en gemalen
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "120"
+        unit: ml
+        item: water
+        note: lauw, per scheut toevoegen
+      - qty: "3"
+        unit: el
+        item: tarwebloem
+        note: om te bestuiven
+  - group: siroop
+    items:
+      - qty: "600"
+        unit: g
+        item: honing
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "800"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "5"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+steps:
+  - do: >-
+      Kneed de bloem met het zout, de gemalen sesam, de eieren, de gesmolten
+      boter, de azijn en het oranjebloesemwater.
+    uses: [tarwebloem, zout, sesamzaad, eieren, ongezouten boter, azijn, oranjebloesemwater]
+    time: 8 minuten
+    sense: Het mengsel is eerst kruimelig en begint pas samen te komen.
+    done_when: Er is geen losse bloem meer in de schaal.
+  - do: >-
+      Voeg het lauwe water per scheut toe en kneed tot een soepel, stevig deeg.
+    uses: [water]
+    time: 12 minuten
+    sense: >-
+      Het deeg wordt glad en elastisch en veert terug onder uw duim; het plakt
+      niet aan de schaal.
+    done_when: Het deeg rekt zonder te scheuren als u eraan trekt.
+    mistake: >-
+      Een slap deeg laat de sleuven weer dichtvallen; dit deeg moet stevig zijn.
+  - do: >-
+      Dek het deeg af en laat het een half uur rusten.
+    time: 30 minuten
+    sense: Het deeg is slapper en laat zich met één hand uitrekken.
+    done_when: Het deeg is zacht en veerkrachtig.
+  - do: >-
+      Rol een derde van het deeg op een licht bestoven werkblad uit tot twee
+      millimeter.
+    uses: [tarwebloem]
+    time: 12 minuten
+    sense: >-
+      Het deeg is dun maar niet doorschijnend en laat zich optillen zonder te
+      scheuren.
+    done_when: Het blad is overal even dun.
+  - do: >-
+      Snijd repen van vier bij tien centimeter met het raderwiel.
+    time: 8 minuten
+    sense: De repen hebben een geribbelde rand en liggen vlak.
+    done_when: Alle repen zijn gesneden en gelijk van maat.
+  - do: >-
+      Snijd in elke reep vijf sleuven in de lengte, met twee centimeter rand
+      aan beide uiteinden heel gelaten.
+    time: 12 minuten
+    sense: >-
+      De reep ziet uit als een ladder met vijf openingen; de uiteinden houden
+      hem bij elkaar.
+    done_when: Elke reep heeft vijf sleuven en twee hele uiteinden.
+    mistake: >-
+      Een sleuf tot in de rand snijden breekt de reep in de olie in losse
+      sliertjes.
+  - do: >-
+      Pak een uiteinde en haal het door de middelste sleuf, zodat de reep in
+      zichzelf draait.
+    time: 10 minuten
+    sense: >-
+      De reep krult tot een opengewerkte vorm met zichtbare openingen waar de
+      honing later in blijft staan.
+    done_when: Alle repen zijn gedraaid en houden hun vorm.
+  - do: >-
+      Verhit de olie tot 170 °C en frituur de repen in porties goudbruin,
+      halverwege gekeerd.
+    uses: [frituurolie]
+    time: 15 minuten
+    heat: olie 170 °C
+    sense: >-
+      Zij blazen op, drijven boven en worden gelijkmatig goudbruin; het borrelen
+      wordt rustig als zij gaar zijn.
+    done_when: De repen zijn goudbruin en het borrelen is bijna gestopt.
+    safety: >-
+      Laat de repen met een tang in de olie zakken; hun open vorm spat sterker
+      dan gesloten gebak.
+  - do: >-
+      Warm de honing met het oranjebloesemwater tot hij net dun is, niet heter.
+    uses: [honing, oranjebloesemwater]
+    time: 5 minuten
+    heat: zacht, 60 tot 70 °C
+    sense: >-
+      De honing wordt helder en loopt dun van de lepel; hij mag niet schuimen of
+      naar karamel ruiken.
+    done_when: De honing is dun en schuimt niet.
+  - do: >-
+      Dompel de hete repen drie minuten in de honing en laat ze uitlekken op een
+      rooster.
+    time: 12 minuten
+    sense: >-
+      U hoort ze sissen en de honing loopt door de openingen heen; zij worden
+      zwaar in de tang.
+    done_when: De repen zijn overal glanzend en zwaar van honing.
+  - do: >-
+      Bestrooi ze nog kleverig rijkelijk met de geroosterde sesam en laat ze
+      afkoelen.
+    uses: [sesamzaad]
+    time: 25 minuten
+    sense: >-
+      De sesam blijft in de honing hangen en vult de openingen; koud zijn de
+      repen knapperig.
+    done_when: De repen zijn koud en de honing is niet meer vloeibaar.
+    mistake: >-
+      Sesam op afgekoelde honing blijft niet plakken; strooi direct na het
+      dompelen.
+chefs_secrets:
+  - >-
+    Laat twee centimeter aan beide uiteinden heel. Zonder die randen valt de
+    reep in de olie in losse slierten uiteen.
+  - >-
+    Het deeg moet stevig zijn, niet slap. Azijn houdt het soepel zonder dat het
+    zijn sleuven verliest.
+  - >-
+    Drie minuten in de honing, niet twee: de openingen moeten vollopen, want
+    daar zit het verschil met chebakia.
+  - >-
+    Strooi de sesam direct na het dompelen. Een minuut later is de honing al te
+    koud om hem vast te houden.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gemalen amandel door het deeg, wat het gebak zachter en voller maakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met suikersiroop in plaats van honing, zoals bij grote hoeveelheden
+      gebruikelijk is; minder aromatisch en goedkoper.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Het deeg door een pastamachine op een middelste stand; sneller en
+      gelijkmatiger dan met de hand uitrollen.
+serving: >-
+  Koud bij harira in de Ramadan, naast chebakia en dadels. Twee per persoon
+  naast de soep is gebruikelijk.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten doos bij kamertemperatuur twee weken, de honing
+    bewaart het gebak.
+  freezer: >-
+    Ongefrituurd en gedraaid twee maanden bij -18 °C; frituur ze bevroren en
+    dompel daarna.
+  reheat: >-
+    Niet nodig; griwech wordt koud gegeten en blijft door de honing knapperig.
+  safety: >-
+    Het deeg bevat rauw ei en wordt in de olie doorgebakken; frituur op 170 °C
+    tot het borrelen stopt.
+allergens: [gluten, ei, melk, sesam]
+cross_refs: [R169, R157, R176]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Arabische spelling van griwech is in dit boek niet opgenomen omdat het
+      woord in het Darija verschillend wordt geschreven en wij geen vorm willen
+      vastleggen die wij niet kunnen verantwoorden. Laat een Marokkaanse lezer
+      de schrijfwijze aanvullen.
+    - >-
+      Of griwech in heel Marokko of vooral in bepaalde steden bij de Ramadan
+      hoort, is hier niet vastgesteld. Een Marokkaanse kok moet de regionale
+      spreiding bevestigen.
+    - >-
+      Het draaien door de middelste sleuf is de vorm die wij beschrijven; er
+      bestaan ook gevlochten en gewikkelde versies. Laat een patissier
+      vaststellen welke vorm in Marokko gangbaar is.
+sources: [model-knowledge]
+images:
+  hero: {id: R180-hero, status: outstanding}
+  steps:
+    - {id: R180-step-sleuven, status: outstanding, caption: "De reep deeg met vijf sleuven en twee hele uiteinden"}
+    - {id: R180-step-draaien, status: outstanding, caption: "Het uiteinde door de middelste sleuf gehaald zodat de reep in zichzelf draait"}
+    - {id: R180-step-sesam, status: outstanding, caption: "De repen rijkelijk met sesam bestrooid over de nog kleverige honing"}

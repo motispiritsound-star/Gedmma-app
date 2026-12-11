@@ -1,0 +1,166 @@
+id: R188
+slug: atay-bel-chiba-wa-louiza
+chapter: desserts
+title_nl: Winterthee met absintkruid en verbena
+name_darija: atay bel chiba
+name_ar: أتاي بالشيبة
+region: heel Marokko, winter
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 8, cook: 12, rest: 0}
+intro: >-
+  Zodra het koud wordt verdwijnt de munt uit de theepot en komen chiba en
+  louiza ervoor in de plaats: absintkruid, bitter en medicinaal van smaak, en
+  verbena, citrusachtig en zacht. Samen geven zij een thee die warmer en
+  zwaarder aanvoelt dan muntthee. Chiba is sterk; een klein takje is genoeg
+  voor een hele pot. Dit boek beschrijft deze thee als winterdrank en doet geen
+  uitspraak over werking of geneeskracht.
+equipment:
+  - item: metalen theepot met tuit
+    alt: een gewone theepot
+    safety: >-
+      Een metalen berrad wordt over de hele kan heet; pak hem met een doek en
+      zet hem op een onderzetter.
+  - item: smalle theeglazen
+  - item: waterkoker of ketel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "2"
+        unit: el
+        item: groene thee (gunpowder)
+      - qty: "1"
+        unit: tl
+        item: gedroogde absintkruid (chiba)
+        note: een klein takje is genoeg
+        where: >-
+          Kruidenwinkels en Marokkaanse winkels verkopen chiba als droog takje
+          met grijsgroen blad.
+      - qty: "2"
+        unit: el
+        item: verbena (louiza)
+        note: gedroogd blad
+        substitute: verse verbena, een handvol; dan is de smaak frisser
+      - qty: "100"
+        unit: g
+        item: kristalsuiker
+        note: naar smaak
+      - qty: "1"
+        unit: l
+        item: water
+        note: net gekookt
+steps:
+  - do: >-
+      Spoel de theepot om met heet water en giet dat weg.
+    uses: [water]
+    time: 2 minuten
+    sense: De pot is warm in de hand en de binnenkant is nat.
+    done_when: De pot is warm en leeg.
+  - do: >-
+      Doe de thee in de pot, zwenk er een half glas kokend water door en giet
+      dat weg.
+    uses: [groene thee (gunpowder), water]
+    time: 3 minuten
+    heat: kokend water
+    sense: >-
+      Het eerste water is geelgroen en schuimt; de korrels zijn gezwollen en
+      ruiken grasachtig.
+    done_when: Het eerste water is weggegoten.
+    mistake: >-
+      De eerste spoeling overslaan geeft een bittere thee, en bij chiba is de
+      bitterheid dan dubbel.
+  - do: >-
+      Vul de pot met kokend water en laat de thee drie minuten trekken.
+    time: 4 minuten
+    heat: kokend water
+    sense: De thee wordt helder goudgroen en de bladeren zinken.
+    done_when: De thee is goudgroen en de bladeren liggen onderin.
+  - do: >-
+      Voeg de verbena, het takje chiba en de suiker toe.
+    uses: [verbena (louiza), gedroogde absintkruid (chiba), kristalsuiker]
+    time: 2 minuten
+    sense: >-
+      De pot ruikt direct naar citrus van de verbena met een bittere, kruidige
+      ondertoon.
+    done_when: De kruiden liggen onder het oppervlak.
+  - do: >-
+      Zet de pot drie minuten op zacht vuur zonder hem te laten koken.
+    time: 4 minuten
+    heat: zacht
+    sense: >-
+      Er stijgt damp op en aan de rand staan kleine belletjes; de thee kleurt
+      iets donkerder.
+    done_when: De thee dampt zonder te koken.
+    mistake: >-
+      Doorkoken maakt chiba scherp en de thee wordt onaangenaam bitter.
+  - do: >-
+      Schenk een glas vol, giet het terug en herhaal dat drie keer.
+    time: 3 minuten
+    sense: De suiker is opgelost en de kleur is overal gelijk.
+    done_when: De suiker is opgelost en de thee is egaal.
+  - do: >-
+      Schenk de thee van een hand hoogte in de glazen.
+    time: 2 minuten
+    sense: De straal slaat schuim op en op elk glas staat een laag belletjes.
+    done_when: Op elk glas staat een schuimkraag.
+    safety: >-
+      Schenk boven een blad en niet boven uw hand; de thee is bijna kokend.
+chefs_secrets:
+  - >-
+    Eén theelepel chiba op een liter. Meer en de thee wordt zo bitter dat de
+    verbena niet meer te ruiken is.
+  - >-
+    Verbena verdraagt geen koken; zij gaat er met de chiba in en de pot blijft
+    onder het kookpunt.
+  - >-
+    Deze thee vraagt meer suiker dan muntthee, omdat de bitterheid van chiba
+    anders overheerst.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Alleen met verbena, zonder chiba; dan is de thee zacht en citrusachtig en
+      ook voor kinderen geschikt.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met salie in plaats van chiba, wat in sommige streken de winterthee is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met een paar blaadjes munt naast de chiba, zoals in het voor- en najaar
+      gebruikelijk is.
+serving: >-
+  Heet in smalle glazen, bij koud weer en na een zware maaltijd. Twee glazen per
+  persoon is gebruikelijk.
+storage:
+  fridge: Overgebleven thee één dag gedekt in de koelkast.
+  freezer: Niet van toepassing.
+  reheat: >-
+    Verwarm zonder te koken; chiba wordt bij opnieuw koken scherp en bitter.
+  safety: >-
+    Absintkruid is een sterk kruid; dit boek geeft geen dosering als middel en
+    beschrijft alleen het gebruik als thee.
+allergens: []
+cross_refs: [R187, R189, R183]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Chiba wordt in Marokko vaak met gezondheidsclaims verkocht. Dit boek maakt
+      geen enkele claim over werking. Laat een arts of apotheker voor publicatie
+      nakijken of een waarschuwing nodig is voor zwangeren en voor wie
+      medicijnen gebruikt.
+    - >-
+      De verhouding chiba tot verbena verschilt per huis en per streek. Eén
+      theelepel chiba op twee eetlepels verbena is beredeneerd en moet door een
+      Marokkaanse kok worden bevestigd.
+sources: [model-knowledge]
+images:
+  hero: {id: R188-hero, status: outstanding}
+  steps:
+    - {id: R188-step-kruiden, status: outstanding, caption: "Het takje chiba en het blad verbena in de pot gelegd"}

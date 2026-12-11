@@ -1,0 +1,216 @@
+id: R080
+slug: tqalia
+chapter: tajine-vlees
+title_nl: Tqalia — gekruid orgaanvlees uit Fez
+name_darija: tqalia
+name_ar: تقلية
+region: Fez, Eid al-Adha
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 75, rest: 0}
+intro: >-
+  Na het offerfeest blijft er orgaanvlees over dat niet kan wachten, en daarvoor
+  bestaat tqalia: lever en hart, klein gesneden en gesmoord met zeer veel
+  knoflook, komijn en paprika tot het vocht verdwenen is en alleen gekruid vlees
+  in vet overblijft. Die droge bereiding was vroeger ook de bewaarmethode; in
+  Fez werd tqalia in aardewerken potten onder een laag vet weggezet. De
+  specerijen staan hier opzettelijk zwaar; dat is de smaak van het gerecht.
+equipment:
+  - item: brede zware pan met deksel
+    alt: een gietijzeren braadpan
+  - item: scherp mes
+    safety: >-
+      Lever en hart zijn glad. Snijd op een stabiele plank, houd het stuk met een
+      vochtige doek vast en werk weg van uw vingers.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: lamslever
+        note: in kleine blokjes
+      - qty: "300"
+        unit: g
+        item: lamshart
+        note: in kleine blokjes
+        substitute: alleen lever, in totaal 800 g
+      - qty: "150"
+        unit: g
+        item: lamsvet (buikvet)
+        note: in kleine blokjes
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "8"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "200"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "3"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: tl
+        item: gemalen koriander
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Verwijder de buitenste huid van de lever en de aderen uit het hart en snijd
+      beide in blokjes van ongeveer anderhalve centimeter.
+    uses: [lamslever, lamshart]
+    time: 20 minuten
+    sense: De blokjes zijn klein en gelijk; het hart is steviger en donkerder dan de lever.
+    done_when: Alles is klein gesneden en de taaie delen zijn verwijderd.
+  - do: >-
+      Smelt het vet uit in de pan met de olijfolie tot er helder vet in de pan
+      staat en de kaantjes goudbruin zijn.
+    uses: [lamsvet (buikvet), olijfolie]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vet wordt vloeibaar en helder; de kaantjes krimpen en kleuren goud.
+    done_when: Er staat een laag helder vet met goudbruine kaantjes in de pan.
+  - do: >-
+      Laat de ui en de knoflook in dat vet zacht worden zonder ze te laten bruinen.
+    uses: [uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet in plaats van scherp.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Voer het vuur op, doe het hart erbij en laat het aan alle kanten dichtschroeien.
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: Het hart trekt samen en krijgt een donkerbruine korst.
+    done_when: Het hart is rondom bruin.
+  - do: >-
+      Doe de lever erbij en bak haar kort mee tot zij van buiten stevig is.
+    time: 4 minuten
+    heat: middelhoog vuur
+    sense: De lever verkleurt van rood naar grijsbruin en laat vocht los.
+    done_when: Geen blokje lever is aan de buitenkant nog rood.
+    mistake: >-
+      Lever die te lang op hoog vuur staat wordt korrelig; het gaat hier alleen
+      om dichtschroeien.
+  - do: >-
+      Strooi het hele kruidenmengsel erover en schep het twee minuten om, zodat
+      de specerijen in het vet opengaan.
+    uses: [gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), gemalen koriander, zwarte peper, zout]
+    time: 3 minuten
+    heat: middellaag vuur
+    sense: >-
+      De pan ruikt onmiddellijk veel sterker; het vet kleurt dieprood van de
+      paprika.
+    done_when: De specerijen zijn opgenomen en de pan is dieprood.
+    mistake: >-
+      Paprika verbrandt binnen een minuut op hoog vuur en wordt dan bitter.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat alles zachtjes smoren.
+    uses: [water]
+    time: 40-45 minuten
+    heat: laag vuur
+    sense: De pan pruttelt zacht en het vocht wordt donker en dik.
+    done_when: Het hart is zacht genoeg om met een vork te breken.
+  - do: >-
+      Haal het deksel eraf en laat al het vocht verdampen tot alleen vlees en vet
+      overblijven.
+    time: 12-15 minuten
+    heat: middellaag vuur
+    sense: >-
+      Het sissen verandert van borrelend naar droog bakken; het vlees glanst in
+      het rode vet.
+    done_when: Er staat geen vocht meer in de pan, alleen vet.
+    mistake: >-
+      Wie het vocht laat staan krijgt een stoofpot. Tqalia hoort droog te zijn.
+  - do: >-
+      Roer de verse koriander en het citroensap erdoor, van het vuur af.
+    uses: [verse koriander, citroensap]
+    time: 2 minuten
+    sense: De koriander slinkt in het hete vet en het zuur komt scherp boven.
+    done_when: De koriander is erdoor en de pan ruikt fris boven het vet uit.
+  - do: >-
+      Schep de tqalia in een platte schaal en zet brood erbij op tafel.
+    time: 3 minuten
+    sense: Het vlees ligt donker en glanzend in een dun laagje rood vet.
+    done_when: De schaal staat heet op tafel.
+chefs_secrets:
+  - >-
+    De specerijen staan niet te hoog. Drie theelepels komijn op achthonderd gram
+    orgaanvlees is wat dit gerecht nodig heeft.
+  - >-
+    Eerst het hart, dan de lever. Het hart heeft veertig minuten nodig, de lever
+    hoort maar kort mee te bakken.
+  - >-
+    Laat het vocht helemaal verdampen. Het verschil tussen tqalia en een gewone
+    stoofpot zit in die laatste tien minuten.
+  - >-
+    Een dag later is het beter. De specerijen zakken in het vet en de smaak wordt
+    ronder.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige families gaan ook long en milt mee; dat vraagt een half uur
+      extra smoren en nog wat meer komijn.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Alleen met lever, in totaal achthonderd gram; de smoortijd daalt dan tot
+      een kwartier.
+serving: >-
+  In een platte schaal met veel khobz, als onderdeel van de maaltijden van het
+  offerfeest. Een glas lben of zoete muntthee erbij dempt het vet.
+storage:
+  fridge: >-
+    Vier dagen bij 4 °C; schep het vet over het vlees, dat sluit het af.
+  freezer: Twee maanden bij -18 °C.
+  reheat: In een pan op middellaag vuur tot 75 °C in de kern.
+  safety: >-
+    Orgaanvlees is bederfelijker dan spiervlees. Bereid het binnen een dag na
+    aankoop, laat het volledig doorkoken en koel restanten binnen twee uur.
+    Bewaren onder een laag vet, zoals vroeger gebeurde, raden wij niet aan.
+allergens: []
+cross_refs: [R079, R075, R196]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Tqalia wordt in Fez per familie anders samengesteld. Welke organen
+      canoniek zijn (alleen lever en hart, of ook long en milt) en of de naam
+      elders in Marokko hetzelfde gerecht aanduidt, moet door een Marokkaanse
+      kok of een regionale bron worden bevestigd.
+sources: [model-knowledge]
+images:
+  hero: {id: R080-hero, status: outstanding}
+  steps: []

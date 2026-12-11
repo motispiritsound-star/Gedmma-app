@@ -1,0 +1,221 @@
+id: R116
+slug: seffa-bel-louz
+chapter: couscous
+title_nl: Seffa bel louz — zoete couscous met amandelen
+name_darija: seffa bel louz
+name_ar: سفة باللوز
+region: Fez
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 75, rest: 0}
+intro: >-
+  Seffa is couscous als zoet gerecht: fijne korrel, drie keer gestoomd, met
+  boter, poedersuiker, kaneel en veel amandelen, opgebouwd als een kegel met
+  banden kaneel van de top naar de voet. In Fez komt zij op tafel bij een
+  geboorte, een besnijdenis of het einde van Ramadan, en soms als afsluiting
+  van een maaltijd met een glas warme melk ernaast. Er zit geen zout in, en de
+  korrel moet fijner zijn dan bij hartige couscous.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: koekenpan voor de amandelen
+  - item: fijne zeef
+    alt: een theezeefje voor het bestrooien
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: fijne couscous
+        substitute: >-
+          middelgrove couscous; de structuur wordt dan grover dan traditioneel
+      - qty: "700"
+        unit: ml
+        item: water
+        note: in drie keer, lauw
+      - qty: "100"
+        unit: g
+        item: ongezouten boter
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "200"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "3"
+        unit: el
+        item: kristalsuiker
+        note: voor de amandelen
+      - qty: "60"
+        unit: g
+        item: poedersuiker
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "500"
+        unit: ml
+        item: volle melk
+        note: warm, apart erbij
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met tweehonderd
+      milliliter lauw water en wrijf de korrels los.
+    uses: [fijne couscous, water]
+    time: 10 minuten
+    sense: >-
+      De fijne korrel neemt het water sneller op dan grove couscous en klontert
+      gemakkelijker.
+    done_when: Er zitten geen klontjes meer in de schaal.
+    mistake: >-
+      Zout hoort hier niet in het water; seffa is een zoet gerecht.
+  - do: >-
+      Breng water aan de kook onderin de couscoussier, zet de zeef erop en dicht
+      de naad af. Stoom de couscous een eerste keer.
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderdvijftig
+      milliliter lauw water en wrijf hem los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Stoom de couscous een tweede keer.
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: De korrels worden duidelijk groter en de damp ruikt naar griesmeel.
+    done_when: De couscous is heet en gezwollen.
+  - do: >-
+      Rooster de amandelen goudbruin in een droge pan en laat ze afkoelen.
+    uses: [geblancheerde amandelen]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en gaan sterk ruiken.
+    done_when: De amandelen zijn goudbruin en koud.
+  - do: >-
+      Stamp of hak tweederde van de amandelen grof met de kristalsuiker en houd
+      de rest heel voor de garnering.
+    uses: [kristalsuiker]
+    time: 8 minuten
+    sense: >-
+      Het mengsel is grof en korrelig en ruikt zoet; het klontert licht van de
+      amandelolie.
+    done_when: Het mengsel is grof gemalen, niet tot poeder.
+    mistake: >-
+      Te fijn malen geeft amandelpasta die in de couscous verdwijnt.
+  - do: >-
+      Stort de couscous een derde keer in de schaal, besprenkel hem met
+      tweehonderdvijftig milliliter lauw water en het oranjebloesemwater en wrijf
+      hem los.
+    uses: [oranjebloesemwater]
+    time: 10 minuten
+    sense: De couscous ruikt bloemig en de korrels blijven los.
+    done_when: Alle vocht is opgenomen.
+  - do: >-
+      Stoom de couscous een laatste keer af.
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: De korrels zijn volledig gezwollen en zacht.
+    done_when: Een korrel is zacht tot in de kern, zonder harde kern.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door.
+    uses: [ongezouten boter]
+    time: 6 minuten
+    heat: niet meer op het vuur
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Meng tweederde van het amandelmengsel en de helft van de poedersuiker door
+      de couscous.
+    uses: [poedersuiker]
+    time: 5 minuten
+    sense: De couscous wordt lichtbruin gespikkeld en ruikt zoet naar amandel.
+    done_when: Het amandelmengsel is gelijkmatig verdeeld.
+  - do: >-
+      Schik de couscous als een hoge kegel op een platte schaal en druk haar met
+      vochtige handen glad.
+    time: 8 minuten
+    sense: >-
+      De kegel staat overeind en zakt niet door; het oppervlak is glad en
+      gelijkmatig.
+    done_when: De kegel houdt zijn vorm.
+  - do: >-
+      Zeef de rest van de poedersuiker over de kegel en trek met de kaneel door
+      een zeefje banden van de top naar de voet.
+    uses: [kaneel]
+    time: 8 minuten
+    sense: >-
+      De witte kegel krijgt scherpe bruine banden die van boven naar onder
+      lopen.
+    done_when: De banden zijn gelijkmatig over de kegel verdeeld.
+  - do: >-
+      Druk de hele amandelen in de kegel, strooi het sesamzaad erover en zet de
+      warme melk in bekers op tafel.
+    uses: [sesamzaad, volle melk]
+    time: 6 minuten
+    sense: De amandelen staan rechtop in de banden en de melk damp nog.
+    done_when: De schaal staat opgemaakt op tafel met de melk ernaast.
+chefs_secrets:
+  - >-
+    Fijne couscous, geen middelgrove. Seffa moet op de tong bijna poederig
+    zijn, en dat haalt u met de grove korrel niet.
+  - >-
+    Geen zout, geen bouillon. Water alleen, en pas bij de laatste ronde het
+    oranjebloesemwater.
+  - >-
+    Maal de amandelen grof. Zij moeten voelbaar blijven; fijn gemalen verdwijnen
+    zij in de korrel.
+  - >-
+    De banden kaneel trekt u met een zeefje en een strook papier ernaast; zo
+    blijven de randen scherp.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rozijnen en gedroogde dadels door de couscous, zoals buiten Fez
+      gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met walnoten in plaats van amandelen; goedkoper en met een diepere,
+      bitterder smaak.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Met instantcouscous volgens de aanwijzing op het pak; het resultaat is
+      duidelijk minder luchtig maar werkbaar.
+serving: >-
+  Als kegel op een platte schaal, bij een geboorte, besnijdenis of het einde van
+  Ramadan, met warme melk ernaast. Iedereen neemt van de kegel met een lepel.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C in een gesloten bak; de kegel verliest dan zijn vorm en
+    de poedersuiker trekt in.
+  freezer: Niet aan te raden; de korrel wordt na ontdooien korrelig en nat.
+  reheat: Tien minuten boven stoom, daarna opnieuw bestrooien.
+  safety: >-
+    Gestoomde couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid haar uit om snel af te koelen en bewaar haar gekoeld.
+allergens: [gluten, noten, sesam, melk]
+cross_refs: [R108, R196, R199]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R116-hero, status: outstanding}
+  steps:
+    - {id: R116-step-kegel, status: outstanding, caption: De kegel met banden kaneel van top naar voet}

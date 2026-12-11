@@ -1,0 +1,248 @@
+id: R171
+slug: kaab-el-ghazal
+chapter: gebak
+title_nl: Kaab el ghazal — gazellenhoorntjes
+name_darija: kaab el ghazal
+name_ar: كعب الغزال
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 90, cook: 25, rest: 60, rest_label: deeg en spijs laten rusten}
+intro: >-
+  Kaab el ghazal zijn de bekendste Marokkaanse koekjes en de moeilijkste om
+  goed te krijgen: een amandelspijs met oranjebloesemwater in een deeg dat zo
+  dun wordt uitgerold dat de spijs er doorheen schijnt, gevormd tot een hoorn
+  en net lang genoeg gebakken om bleek te blijven. Bruine hoorntjes gelden als
+  mislukt. Het vouwen en het prikken met een naald zijn de twee handgrepen
+  waarop alles staat.
+equipment:
+  - item: deegroller
+    alt: een pastamachine op de dunste stand
+  - item: naald of tandenstoker
+    safety: >-
+      Prik met de naald van u af en leg hem na gebruik weg; in een keuken met
+      kinderen is een tandenstoker veiliger.
+  - item: bakplaat met bakpapier
+  - item: ronde steker van 8 cm
+    alt: een glas met een dunne rand
+ingredients:
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: amandelpoeder
+        substitute: geblancheerde amandelen, zelf gemalen; dan is de spijs iets grover
+      - qty: "180"
+        unit: g
+        item: poedersuiker
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+        note: zacht, op kamertemperatuur
+      - qty: "3"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: alleen het geel
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "100"
+        unit: ml
+        item: water
+        note: lauw, per scheut toevoegen
+      - qty: "3"
+        unit: el
+        item: tarwebloem
+        note: om te bestuiven
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+        note: om te bestrijken
+      - qty: "3"
+        unit: el
+        item: poedersuiker
+        optional: true
+steps:
+  - do: >-
+      Meng het amandelpoeder met de poedersuiker, de kaneel en het zout.
+    uses: [amandelpoeder, poedersuiker, gemalen kaneel, zout]
+    time: 6 minuten
+    sense: Het mengsel is licht, droog en egaal beige.
+    done_when: Er zitten geen klontjes poedersuiker meer in.
+  - do: >-
+      Kneed de zachte boter, de dooier en het oranjebloesemwater erdoor tot een
+      stevige spijs.
+    uses: [ongezouten boter, eieren, oranjebloesemwater]
+    time: 10 minuten
+    sense: >-
+      De spijs wordt samenhangend en licht vettig en laat zich tot een rol
+      draaien die niet breekt.
+    done_when: De spijs plakt aan zichzelf en niet aan uw handen.
+    mistake: >-
+      Te vochtige spijs loopt bij het bakken uit het deeg; voeg vocht per halve
+      eetlepel toe.
+  - do: >-
+      Rol van de spijs staafjes van een vinger dik en zeven centimeter lang en
+      laat ze rusten.
+    time: 20 minuten
+    sense: >-
+      De staafjes houden hun vorm en de uiteinden lopen spits toe.
+    done_when: Er liggen ongeveer twintig staafjes klaar.
+  - do: >-
+      Kneed voor het deeg de bloem met het zout, de gesmolten boter en het
+      oranjebloesemwater en voeg het lauwe water per scheut toe.
+    uses: [tarwebloem, water]
+    time: 15 minuten
+    sense: >-
+      Het deeg is eerst kruimelig en wordt na tien minuten kneden glad,
+      elastisch en soepel als een oorlel.
+    done_when: Het deeg rekt zonder te scheuren als u eraan trekt.
+  - do: >-
+      Dek het deeg af en laat het veertig minuten rusten.
+    time: 40 minuten
+    sense: Het deeg wordt slapper en laat zich met één hand uitrekken.
+    done_when: Het deeg is zacht en veerkrachtig.
+    mistake: >-
+      Niet laten rusten maakt het deeg onmogelijk dun uit te rollen; het trekt
+      dan terug.
+  - do: >-
+      Rol een derde van het deeg op een licht bestoven werkblad uit tot het
+      doorschijnend is.
+    uses: [tarwebloem]
+    time: 15 minuten
+    sense: >-
+      U ziet uw hand door het deeg heen; het is ongeveer een millimeter dik en
+      scheurt niet als u het optilt.
+    done_when: Het deeg is doorschijnend en heel.
+  - do: >-
+      Leg de staafjes spijs op twee centimeter van de rand, met vier
+      centimeter ruimte ertussen.
+    time: 10 minuten
+    sense: >-
+      De staafjes liggen in een rij met ruimte; het deeg eronder blijft vlak.
+    done_when: De staafjes liggen op een rij op het uitgerolde deeg.
+  - do: >-
+      Sla het deeg over de spijs, druk het rondom elk staafje aan en snijd de
+      hoorntjes uit met de steker of een mesje.
+    time: 15 minuten
+    sense: >-
+      Het deeg sluit strak om de spijs; rondom het staafje is het deeg plat en
+      zonder luchtbellen.
+    done_when: Elk hoorntje is gesloten en de randen zijn glad.
+    mistake: >-
+      Luchtbellen in het deeg blazen in de oven op en laten het hoorntje
+      barsten.
+  - do: >-
+      Buig elk pakketje tot een halve maan en prik het met de naald op drie
+      plaatsen in.
+    time: 12 minuten
+    sense: >-
+      De hoorn krijgt de vorm van een boog met spitse punten; de prikjes zijn
+      net zichtbaar.
+    done_when: Alle hoorntjes zijn gebogen en geprikt.
+  - do: >-
+      Bak de hoorntjes in een oven van 165 °C tot zij net van onderen kleuren
+      en boven bleek blijven.
+    time: 18-22 minuten
+    heat: oven 165 °C
+    sense: >-
+      De bovenkant blijft ivoorwit en de onderrand wordt licht goudkleurig; de
+      spijs ruikt naar amandel en oranjebloesem.
+    done_when: De onderkant is lichtgoud en de bovenkant nog bleek.
+    mistake: >-
+      Bruine hoorntjes gelden als mislukt; haal ze eruit zodra de onderkant
+      kleurt.
+  - do: >-
+      Bestrijk ze warm met oranjebloesemwater en laat ze op een rooster
+      afkoelen.
+    uses: [oranjebloesemwater, poedersuiker]
+    time: 10 minuten
+    sense: >-
+      Het water verdampt direct en laat een matte glans achter; de hoorntjes
+      worden stevig bij het afkoelen.
+    done_when: De hoorntjes zijn koud en stevig.
+chefs_secrets:
+  - >-
+    Het deeg moet doorschijnend zijn. Dat lukt alleen na veertig minuten rust
+    en met een werkblad dat nauwelijks is bestoven.
+  - >-
+    Prik elk hoorntje drie keer in. Zonder die prikjes blaast de stoom het
+    deeg van de spijs los.
+  - >-
+    Bleek bakken op 165 °C. Een bruine kaab el ghazal is in Fez geen koekje
+    maar een fout.
+  - >-
+    Werk met een derde van het deeg per keer en houd de rest afgedekt; dun
+    uitgerold deeg droogt in vijf minuten uit.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Na het bakken gedoopt in honing en bestrooid met sesam, wat ze in
+      Marrakech als bereiding van hetzelfde koekje kennen.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater, in de helft van de
+      hoeveelheid.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Het deeg door een pastamachine op de dunste stand; sneller en
+      gelijkmatiger dan met de hand uitrollen.
+serving: >-
+  Koud bij de thee, op een platte schaal naast ghriba en briouat. Twee tot drie
+  per persoon, want zij zijn zoeter dan zij lijken.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten trommel bij kamertemperatuur tien dagen.
+  freezer: Drie maanden bij -18 °C, in één laag met papier ertussen.
+  reheat: Niet van toepassing; deze koekjes worden koud gegeten.
+  safety: >-
+    De spijs bevat rauwe dooier en wordt in de oven doorgebakken; bak de
+    hoorntjes volledig en bewaar ze droog.
+allergens: [gluten, noten, melk, ei]
+cross_refs: [R172, R176, R169]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De hoeveelheid water in het deeg hangt af van de bloem en bepaalt of het
+      deeg doorschijnend kan worden uitgerold. Honderd milliliter op
+      driehonderd gram is beredeneerd en moet in een testkeuken worden
+      vastgesteld; dit is het gevoeligste deeg in dit boek.
+sources: [model-knowledge]
+images:
+  hero: {id: R171-hero, status: outstanding}
+  steps:
+    - {id: R171-step-uitrollen, status: outstanding, caption: "Het deeg zo dun uitgerold dat de hand erdoor te zien is"}
+    - {id: R171-step-spijs, status: outstanding, caption: "De staafjes amandelspijs op een rij op het dunne deeg"}
+    - {id: R171-step-vormen, status: outstanding, caption: "Het pakketje gebogen tot een halve maan met spitse punten"}
+    - {id: R171-step-prikken, status: outstanding, caption: "De naald die het hoorntje op drie plaatsen inprikt"}

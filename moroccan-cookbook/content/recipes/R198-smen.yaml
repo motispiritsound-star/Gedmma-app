@@ -1,0 +1,194 @@
+id: R198
+slug: smen
+chapter: basis
+title_nl: Smen — gezouten, gerijpte boter
+name_darija: smen
+name_ar: سمن
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 0, rest: 30240, rest_label: drie weken rijpen}
+intro: >-
+  Smen is boter die met zout is gekneed, van haar karnemelk is gewassen en
+  daarna weken op een koele plek rijpt tot zij scherp en kaasachtig ruikt. Een
+  halve theelepel in een couscous of een rfissa doet wat geen boter kan. De
+  techniek berust op zout en op het verwijderen van water: wat overblijft is
+  vet, en vet zonder water bederft langzaam. Dit boek geeft de traditionele
+  methode en het conservatieve alternatief ernaast.
+equipment:
+  - item: ruime schaal met koud water
+  - item: schone doek of neteldoek
+  - item: glazen pot met deksel
+    safety: >-
+      Was de pot met heet water en zeep en laat hem volledig drogen; vocht in
+      de pot is de enige manier waarop smen bederft.
+  - item: houten spatel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: ongezouten boter
+        note: op kamertemperatuur
+        where: >-
+          Marokkaanse winkels verkopen smen kant-en-klaar; zelf maken kost drie
+          weken.
+      - qty: "25"
+        unit: g
+        item: grof zeezout
+        note: vijf procent van het botergewicht
+      - qty: "1"
+        unit: l
+        item: water
+        note: koud, om te wassen
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: tl
+        item: gedroogde oregano
+        optional: true
+      - qty: "1"
+        unit: tl
+        item: gedroogde tijm
+        optional: true
+steps:
+  - do: >-
+      Kneed de zachte boter in de schaal onder koud water met uw handen plat.
+    uses: [ongezouten boter, water]
+    time: 10 minuten
+    heat: koud water
+    sense: >-
+      Het water wordt melkwit van de karnemelk die uit de boter komt; de boter
+      wordt stugger en geler.
+    done_when: Het water is melkwit geworden.
+    mistake: >-
+      Warm water laat de boter smelten en het vet uitlopen; het water moet koud
+      blijven.
+  - do: >-
+      Giet het witte water weg, vul de schaal opnieuw en kneed verder.
+    time: 8 minuten
+    sense: Het water wordt minder wit dan de eerste keer.
+    done_when: Het tweede water is lichter van kleur.
+  - do: >-
+      Herhaal dit tot het water volledig helder blijft.
+    time: 12 minuten
+    sense: >-
+      Het water blijft helder, hoe lang u ook kneedt; de boter is stug, geel en
+      glanzend.
+    done_when: Het water blijft helder tijdens het kneden.
+    mistake: >-
+      Karnemelk die in de boter achterblijft, is het eiwit waarop smen bederft;
+      wassen tot helder is niet optioneel.
+  - do: >-
+      Druk de boter in de doek uit tot er geen water meer uit komt.
+    time: 6 minuten
+    sense: >-
+      De doek wordt nat maar de boter laat geen druppels meer achter; zij voelt
+      vast en droog aan.
+    done_when: Er komt geen water meer uit de boter.
+  - do: >-
+      Kneed het grove zout en zo nodig de gedroogde kruiden door de boter.
+    uses: [grof zeezout, gedroogde oregano, gedroogde tijm]
+    time: 6 minuten
+    sense: >-
+      Het zout verdwijnt in de boter en is als korreltjes nog net te voelen;
+      de kleur wordt egaal.
+    done_when: Het zout is overal door de boter verdeeld.
+  - do: >-
+      Druk de boter in de pot zonder luchtholtes en strijk de bovenkant glad.
+    time: 6 minuten
+    sense: >-
+      Het oppervlak is vlak en glanzend; langs het glas zijn geen luchtbellen te
+      zien.
+    done_when: De pot is gevuld zonder zichtbare holtes.
+    safety: >-
+      Luchtholtes houden vocht vast en zijn de plek waar schimmel begint; druk
+      de boter strak aan.
+  - do: >-
+      Sluit de pot en laat de smen drie weken op een koele plek van ongeveer
+      16 °C rijpen.
+    time: 30240 minuten
+    heat: koel, 14 tot 18 °C
+    sense: >-
+      De boter wordt bleker en vaster en gaat scherp en kaasachtig ruiken; de
+      geur is doordringend maar niet rottig.
+    done_when: De smen ruikt scherp en kaasachtig en is vast.
+  - do: >-
+      Controleer de pot elke week op schimmel of een vreemde geur.
+    time: 5 minuten
+    sense: >-
+      Het oppervlak is egaal bleek, zonder vlekken of pluis; de geur is scherp
+      maar schoon.
+    done_when: Het oppervlak is egaal en de geur is schoon.
+    safety: >-
+      Bij schimmel, een rottige geur of een kleurvlek gaat de hele pot weg;
+      smen die verkeerd is gegaan hoort niet in een pan.
+chefs_secrets:
+  - >-
+    Wassen tot het water helder is. Elke achtergebleven druppel karnemelk is
+    eiwit, en eiwit is waarop smen bederft.
+  - >-
+    Vijf procent zout op het botergewicht. Minder en de rijping loopt uit de
+    hand, meer en de smen is niet meer te doseren.
+  - >-
+    Drie weken is het begin. Marokkaanse huizen laten smen maanden en soms
+    jaren staan; hoe ouder, hoe scherper.
+  - >-
+    Een halve theelepel is genoeg voor een gerecht voor vier. Smen doseert als
+    ansjovis, niet als boter.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met oregano en tijm door de boter, zoals in het Rifgebergte gebruikelijk
+      is.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Van geitenboter in plaats van koeienboter, zoals op het platteland
+      voorkomt; scherper en witter.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Geklaarde boter met een halve theelepel zout, direct gebruikt; dat is geen
+      smen maar wel een werkbaar alternatief.
+serving: >-
+  Een halve theelepel door couscous, rfissa, harira of een tajine, aan het
+  eind. Smen wordt niet als boter op brood gegeten.
+storage:
+  fridge: >-
+    Na het rijpen in de koelkast, gesloten, zes maanden; dit boek adviseert
+    koel bewaren boven de traditionele kamertemperatuur.
+  freezer: >-
+    Een jaar bij -18 °C in porties; laat een portie in de koelkast ontdooien.
+  reheat: >-
+    Niet van toepassing; smen gaat aan het eind door een warm gerecht.
+  safety: >-
+    Geen moderne norm dekt deze bereiding. Gebruik altijd een schone droge
+    lepel en gooi de pot weg bij schimmel of een rottige geur.
+allergens: [melk]
+cross_refs: [R197, R199, R108]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Geen moderne voedselveiligheidsrichtlijn dekt het rijpen van gezouten
+      boter op kamertemperatuur. Dit boek geeft de traditionele methode als
+      cultureel document en adviseert daarnaast koel bewaren. Een
+      voedselveiligheidsdeskundige moet voor publicatie bepalen of die
+      formulering volstaat.
+    - >-
+      Vijf procent zout en drie weken op ongeveer zestien graden is de
+      ondergrens die dit boek aanhoudt. Marokkaanse huizen gebruiken soms minder
+      zout en langere tijden; die combinatie is hier niet overgenomen omdat wij
+      haar niet kunnen verantwoorden.
+sources: [model-knowledge]
+images:
+  hero: {id: R198-hero, status: outstanding}
+  steps:
+    - {id: R198-step-wassen, status: outstanding, caption: "Het melkwitte waswater dat uit de boter komt bij het kneden"}
+    - {id: R198-step-pot, status: outstanding, caption: "De gezouten boter strak in de pot gedrukt zonder luchtholtes"}

@@ -1,0 +1,167 @@
+id: R027
+slug: rziza
+chapter: brood
+title_nl: Rziza — nest van dunne deegdraden met honing
+name_darija: rziza
+name_ar: رزيزة
+region: Fez
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 50, cook: 25, rest: 40, rest_label: rusten}
+intro: >-
+  Rziza is een nest van haardunne deegdraden, gevormd uit een vel warqa dat in
+  reepjes wordt gesneden en losgeplukt tot een wolk. Gebakken en met honing en
+  boter overgoten valt het bij de eerste hap uiteen in losse draden. Het is
+  feestwerk uit Fez, meer tijd dan techniek, en het wordt gemaakt voor
+  bijzondere ontbijten en voor gasten. Wie geen warqa maakt, gebruikt
+  kadaifdraden; het is niet hetzelfde maar het komt in de buurt.
+equipment:
+  - item: warqa-vellen of zelfgemaakt dun deeg
+    alt: kadaifdraden uit de diepvries, ontdooid
+  - item: scherp mes
+  - item: koekenpan met dikke bodem
+  - item: schaaltje gesmolten boter
+ingredients:
+  - group: deeg
+    items:
+      - qty: "8"
+        unit: stuk
+        item: warqa-vellen
+        where: Zelf gemaakt volgens R024, of filodeeg uit de winkel.
+        substitute: 250 g kadaifdraden; sla dan de eerste twee stappen over
+      - qty: "100"
+        unit: g
+        item: boter
+        note: gesmolten
+      - qty: "2"
+        unit: el
+        item: grove griesmeel
+  - group: siroop
+    items:
+      - qty: "150"
+        unit: g
+        item: honing
+      - qty: "40"
+        unit: g
+        item: boter
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "50"
+        unit: g
+        item: sesamzaad
+      - qty: "60"
+        unit: g
+        item: amandelen
+        note: geroosterd, grof gehakt
+steps:
+  - do: >-
+      Leg de warqa-vellen op elkaar en snijd de stapel in reepjes van een halve
+      centimeter breed.
+    uses: [warqa-vellen]
+    time: 8 minuten
+    sense: De reepjes blijven licht aan elkaar plakken en vormen een compacte bundel.
+    done_when: De hele stapel is in gelijke, dunne reepjes gesneden.
+  - do: >-
+      Pluk de reepjes met de vingers los tot een luchtige wolk van losse draden.
+      Bestrooi ze met grove griesmeel zodat ze niet weer samenplakken.
+    uses: [grove griesmeel]
+    time: 10 minuten
+    sense: >-
+      De bundel wordt een losse, veerkrachtige massa waarin u door de draden heen
+      kunt kijken.
+    done_when: De draden liggen los en de wolk is ongeveer drie keer zo groot.
+    mistake: >-
+      Samengeplakte draden bakken tot een harde koek in plaats van een nest.
+      Neem hier de tijd voor.
+  - do: >-
+      Besprenkel de draden met de gesmolten boter en meng ze er met de vingers
+      losjes door.
+    uses: [boter]
+    time: 4 minuten
+    sense: De draden glanzen en blijven toch los van elkaar.
+    done_when: Alle draden zijn licht bevet zonder dat de wolk inzakt.
+  - do: >-
+      Laat de wolk veertig minuten rusten onder een doek, zodat de boter intrekt
+      en de draden iets stijver worden.
+    time: 40 minuten
+    heat: kamertemperatuur
+    sense: De draden voelen droger aan en breken niet meer bij het aanraken.
+    done_when: De wolk houdt zijn vorm als u er een handvol uit tilt.
+  - do: >-
+      Vorm per persoon een nest van ongeveer twaalf centimeter door een handvol
+      draden losjes rond te leggen en licht aan te drukken.
+    time: 6 minuten
+    sense: Het nest houdt samen maar u ziet nog alle losse draden.
+    done_when: Er liggen vier nesten die hun vorm houden.
+  - do: >-
+      Bak de nesten in de pan met een beetje boter, voorzichtig gekeerd met twee
+      spatels.
+    time: 4-5 minuten per kant
+    heat: laag vuur
+    sense: >-
+      De draden kleuren langzaam goudbruin van buiten naar binnen en ruiken naar
+      geroosterd deeg.
+    done_when: Beide kanten zijn goudbruin en het nest is overal krokant.
+    mistake: >-
+      Hoog vuur verbrandt de buitendraden terwijl de kern nog bleek en week is.
+  - do: >-
+      Verwarm de honing met de boter tot een vloeibare siroop en roer het
+      oranjebloesemwater erdoor van het vuur af.
+    uses: [honing, boter, oranjebloesemwater]
+    time: 5 minuten
+    heat: laag vuur
+    sense: De siroop wordt dun en helder en ruikt naar bloesem.
+    done_when: De siroop loopt van de lepel zonder te borrelen.
+  - do: >-
+      Leg de nesten op een schaal, giet de siroop erover en bestrooi ze met
+      sesamzaad en amandelen.
+    uses: [sesamzaad, amandelen]
+    time: 3 minuten
+    sense: De siroop zakt zichtbaar tussen de draden door naar de bodem.
+    done_when: Elk nest is bedekt met siroop en bestrooid.
+  - do: Dien de rziza direct op, voordat de draden hun krokantheid verliezen.
+    time: 1 minuut
+    sense: De draden kraken nog hoorbaar als u ze aanraakt.
+    done_when: De schaal staat op tafel.
+chefs_secrets:
+  - >-
+    Het losplukken bepaalt het resultaat. Een nest van slecht losgeplukte draden
+    is een koek; een nest van goed losgeplukte draden valt uiteen op de vork.
+  - >-
+    Giet de siroop er pas op tafel over. Siroop die al tien minuten op de draden
+    staat heeft alle krokantheid opgelost.
+  - >-
+    Kadaifdraden zijn een eerlijke vervanging en de techniek blijft hetzelfde:
+    losmaken, boteren, in nesten bakken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige huizen gaat er amandelpasta in het hart van het nest, wat het
+      een stap richting gebak brengt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      In een oven van 180 °C bakken de nesten in ongeveer vijftien minuten, wat
+      gelijkmatiger is maar minder krokant.
+serving: >-
+  Bij een feestelijk ontbijt of bij de thee, met munthee of met warme melk. Eén
+  nest per persoon is genoeg.
+storage:
+  fridge: Niet aanraden; de draden worden week.
+  freezer: >-
+    Twee maanden bij -18 °C als ongebakken nesten; bak ze rechtstreeks uit de
+    vriezer.
+  reheat: Tien minuten in een oven van 170 °C, daarna pas de siroop erover.
+allergens: [gluten, melk, sesam, noten]
+cross_refs: [R024, R169, R172]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R027-hero, status: outstanding}
+  steps:
+    - {id: R027-step-plukken, status: outstanding, caption: De reepjes die tot een luchtige wolk worden losgeplukt}

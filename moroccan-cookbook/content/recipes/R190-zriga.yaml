@@ -1,0 +1,188 @@
+id: R190
+slug: zriga
+chapter: desserts
+title_nl: Zriga — koude amandelmelk
+name_darija: zriga
+name_ar: null
+region: Marrakech
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 8, rest: 180, rest_label: koud wegzetten}
+intro: >-
+  Op warme dagen wordt in Marokkaanse steden een koude, zoete amandelmelk
+  verkocht, dik genoeg om te drinken en toch romig: amandelen worden geweekt,
+  gemalen en door koude melk gezeefd, met suiker en oranjebloesemwater. De
+  naam zriga hoort dit boek in Marrakech, maar wordt in de Maghreb ook voor
+  andere dranken gebruikt. Wij schrijven op wat wij maken en laten de naam aan
+  de lezer die het beter weet.
+equipment:
+  - item: blender
+    alt: een vijzel en veel geduld
+  - item: fijne zeef of neteldoek
+  - item: kan met deksel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "200"
+        unit: g
+        item: geblancheerde amandelen
+        where: >-
+          Marokkaanse winkels verkopen geblancheerde amandelen per kilo; die
+          zijn goedkoper dan voorgemalen amandel.
+      - qty: "700"
+        unit: ml
+        item: volle melk
+        substitute: amandeldrank of water; dan wordt de drank lichter en minder romig
+      - qty: "120"
+        unit: g
+        item: kristalsuiker
+        note: naar smaak
+      - qty: "3"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: snuf
+        item: zout
+      - qty: "300"
+        unit: ml
+        item: water
+        note: om de amandelen te weken
+  - group: garnering
+    items:
+      - qty: "8"
+        unit: stuk
+        item: ijsblokjes
+      - qty: "2"
+        unit: el
+        item: geblancheerde amandelen
+        note: grof gehakt
+        optional: true
+steps:
+  - do: >-
+      Week de amandelen twee uur in het water tot zij zacht zijn.
+    uses: [geblancheerde amandelen, water]
+    time: 120 minuten
+    sense: >-
+      De amandelen zijn gezwollen en laten zich met een nagel doorsnijden in
+      plaats van te breken.
+    done_when: Een amandel laat zich met een nagel doorsnijden.
+    mistake: >-
+      Droge amandelen malen niet fijn genoeg en blijven als gruis in de zeef
+      achter.
+  - do: >-
+      Giet het weekwater weg en maal de amandelen met tweehonderd milliliter van
+      de melk tot een dikke pap.
+    uses: [volle melk]
+    time: 6 minuten
+    sense: >-
+      De massa is wit, dik en nog licht korrelig tussen de vingers; zij ruikt
+      zoet en nootachtig.
+    done_when: De massa is wit en dik zonder grote stukken.
+  - do: >-
+      Warm honderd milliliter melk met de suiker en het zout tot de suiker is
+      opgelost.
+    uses: [kristalsuiker, zout]
+    time: 5 minuten
+    heat: zacht
+    sense: De melk is helder van suiker en voelt lauw aan de vinger.
+    done_when: De suiker is volledig opgelost.
+  - do: >-
+      Meng de amandelpap, de gezoete melk en de rest van de koude melk in de
+      kan.
+    time: 4 minuten
+    sense: >-
+      Het mengsel is egaal wit en dikker dan melk maar nog goed schenkbaar.
+    done_when: Het mengsel is egaal en schenkbaar.
+  - do: >-
+      Giet alles door de fijne zeef en pers het amandelgruis met een lepel uit.
+    time: 8 minuten
+    sense: >-
+      De vloeistof die doorloopt is romig wit en glad; in de zeef blijft droog
+      amandelgruis achter.
+    done_when: De drank is glad en in de zeef blijft alleen gruis over.
+    mistake: >-
+      Niet zeven laat een korrelige drank achter die in het glas uitzakt.
+  - do: >-
+      Roer het oranjebloesemwater en de kaneel erdoor en zet de kan drie uur
+      koud.
+    uses: [oranjebloesemwater, kaneel]
+    time: 182 minuten
+    heat: koelkast
+    sense: >-
+      De drank is door en door koud en iets dikker geworden; de kaneel is
+      zichtbaar als een lichte wolk.
+    done_when: De drank is koud en volledig gekoeld.
+  - do: >-
+      Roer de kan nog één keer door en schenk de drank over het ijs, met de
+      gehakte amandel erop.
+    uses: [ijsblokjes, geblancheerde amandelen]
+    time: 4 minuten
+    sense: >-
+      De drank is romig en koud en laat een dun wit laagje op het glas achter.
+    done_when: De glazen zijn gevuld en de amandel ligt bovenop.
+chefs_secrets:
+  - >-
+    Week de amandelen twee uur. Droog gemalen amandel geeft gruis in plaats van
+    melk, hoe lang u ook blendt.
+  - >-
+    Zeef en pers het gruis uit. Daar zit de helft van de romigheid in.
+  - >-
+    Oranjebloesemwater pas na het zeven en na het koelen; warmte laat het
+    aroma verdampen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een halve theelepel gestampte mastiek door de warme melk, wat de
+      drank dikker en harsig van smaak maakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met de helft water in plaats van melk, zoals bij grote hoeveelheden
+      gebruikelijk is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met kant-en-klare amandeldrank en alleen suiker en oranjebloesemwater;
+      snel, maar veel minder romig.
+serving: >-
+  Ijskoud in hoge glazen, op warme dagen of bij het verbreken van de vasten.
+  Schenk de kan nog één keer door voor het inschenken.
+storage:
+  fridge: >-
+    Gedekt in de koelkast twee dagen; roer voor gebruik, de amandel zakt uit.
+  freezer: >-
+    Niet aanbevolen als drank; bevroren in vormpjes wordt het een goed ijsje.
+  reheat: Niet van toepassing; zriga wordt koud gedronken.
+  safety: >-
+    De drank is op basis van rauwe melkproducten niet gemaakt, maar bevat wel
+    melk; houd hem onder 5 °C en gooi hem na twee dagen weg.
+allergens: [noten, melk]
+cross_refs: [R165, R164, R187]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De naam zriga wordt in de Maghreb voor meer dan één drank gebruikt en dit
+      boek merkt de toeschrijving aan Marrakech als onzeker aan. Een Marokkaanse
+      kok moet bevestigen welke drank in Marrakech zriga heet en of deze
+      beschrijving klopt.
+    - >-
+      De Arabische spelling is niet opgenomen omdat die van de betekenis
+      afhangt. Laat een Marokkaanse lezer haar aanvullen.
+    - >-
+      Als de naam onjuist blijkt, moet deze drank onder een andere titel in het
+      boek staan of worden vervangen. Dat raakt de telling van tweehonderd
+      recepten en is in de QA-lijst opgenomen.
+sources: [model-knowledge]
+images:
+  hero: {id: R190-hero, status: outstanding}
+  steps:
+    - {id: R190-step-zeven, status: outstanding, caption: "De amandelmelk door de fijne zeef geperst, met het gruis achter"}

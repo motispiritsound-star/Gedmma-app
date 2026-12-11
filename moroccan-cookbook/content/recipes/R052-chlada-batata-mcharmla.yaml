@@ -1,0 +1,167 @@
+id: R052
+slug: chlada-batata-mcharmla
+chapter: salades
+title_nl: Chlada batata mcharmla — aardappelsalade met chermoula
+name_darija: chlada batata
+name_ar: شلادة البطاطا
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 25, rest: 30, rest_label: marineren}
+intro: >-
+  Marokkaanse aardappelsalade heeft niets met mayonaise te maken. De aardappels
+  worden in de schil gekookt, nog warm gepeld en in chermoula gelegd: knoflook,
+  komijn, paprikapoeder, koriander en citroen. Warm marineren maakt het verschil,
+  want een koude aardappel neemt niets meer op. Het is een goedkope salade die op
+  elke mezze past en die bij gegrilde vis bijzonder goed werkt. Vastkokende
+  aardappels zijn hier geen detail: kruimige soorten vallen in de marinade
+  uiteen tot puree.
+equipment:
+  - item: pan
+  - item: vergiet
+  - item: kom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: aardappelen
+        note: vastkokend
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: voor het kookwater
+      - qty: "1"
+        unit: l
+        item: water
+  - group: marinade
+    items:
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,25"
+        unit: tl
+        item: gemalen chili
+      - qty: "4"
+        unit: el
+        item: citroensap
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "0,75"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "80"
+        unit: g
+        item: groene olijven
+        note: ontpit, gehalveerd
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Kook de aardappels in de schil in het gezouten water tot ze net gaar zijn.
+    uses: [aardappelen, water, zout]
+    time: 20-25 minuten
+    heat: middellaag vuur
+    sense: De schil barst hier en daar en de aardappels ruiken zoet.
+    done_when: >-
+      Een mes gaat tot in het hart zonder dat de aardappel uiteenvalt.
+    mistake: >-
+      Doorgekookte aardappels vallen in de marinade uiteen tot puree.
+  - do: >-
+      Giet de aardappels af en pel ze zo warm als u kunt vasthouden.
+    time: 6 minuten
+    sense: De schil laat in stroken los onder de duim.
+    done_when: Alle aardappels zijn gepeld en nog warm.
+  - do: >-
+      Snijd ze in blokken van twee centimeter en leg ze in een kom.
+    time: 4 minuten
+    sense: Het vruchtvlees is vast, lichtgeel en kruimelt aan de randen.
+    done_when: De blokken liggen warm in de kom.
+  - do: >-
+      Plet de knoflook met het zout en meng hem met de koriander, de komijn, het
+      paprikapoeder, de chili, het citroensap en de olijfolie.
+    uses: [knoflook, zout, verse koriander, gemalen komijn, zoete paprikapoeder, gemalen chili, citroensap, olijfolie]
+    time: 5 minuten
+    sense: De chermoula is dik, groen en scherp van geur.
+    done_when: De marinade is gebonden en het zout is opgelost.
+  - do: >-
+      Schep de chermoula voorzichtig door de warme aardappels, met twee lepels en
+      van onder naar boven.
+    time: 3 minuten
+    sense: De blokken kleuren oranjegroen en nemen de marinade zichtbaar op.
+    done_when: Alle blokken zijn bedekt zonder dat ze gebroken zijn.
+    mistake: >-
+      Hard roeren breekt de aardappels. Scheppen, niet roeren.
+  - do: >-
+      Laat de salade een half uur marineren op kamertemperatuur en schep de
+      olijven erdoor.
+    uses: [groene olijven]
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: De marinade trekt in en de aardappels worden donkerder.
+    done_when: De aardappels zijn tot in het midden op smaak.
+  - do: >-
+      Controleer het zout en het zuur en maak de salade af met peterselie en
+      olijfolie.
+    uses: [verse peterselie, olijfolie]
+    time: 3 minuten
+    sense: De salade ruikt naar komijn met citroen en knoflook eronder.
+    done_when: De salade staat op een schaal en is op smaak.
+chefs_secrets:
+  - >-
+    Kook in de schil en pel warm. Aardappels die geschild koken nemen water op en
+    daarna geen marinade meer.
+  - >-
+    Dien deze salade op kamertemperatuur op, niet ijskoud. Koud wordt de
+    olijfolie stijf en de smaak vlak.
+  - >-
+    Houd een beetje chermoula achter om er vlak voor het opdienen nog door te
+    scheppen; de aardappels drinken de eerste portie volledig op.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met tonijn uit blik erdoor wordt het een stevige lunchsalade zoals die in
+      kustplaatsen wordt gemaakt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is in deze vorm plantaardig; de versie met tonijn niet.
+  - kind: budget
+    traditional: true
+    text: >-
+      Een kilo aardappels en een bos koriander voeden zes personen. Dit is een
+      van de goedkoopste gerechten op een feesttafel.
+serving: >-
+  Op kamertemperatuur als onderdeel van een mezze, of als bijgerecht bij
+  gegrilde vis of kip. Brood erbij.
+storage:
+  fridge: Drie dagen in een gesloten bak bij 4 °C.
+  freezer: Niet geschikt; aardappels worden na ontdooien korrelig.
+  reheat: Niet van toepassing; laat de salade op kamertemperatuur komen.
+allergens: []
+cross_refs: [R049, R042, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R052-hero, status: outstanding}
+  steps: []

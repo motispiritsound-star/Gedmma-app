@@ -1,0 +1,199 @@
+id: R068
+slug: kiptajine-met-dadels-en-sesam
+chapter: tajine-kip
+title_nl: Kiptajine met dadels en sesam
+name_darija: tajine djaj bel tmer wa semsem
+name_ar: null
+region: Tafilalet
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 75, rest: 0}
+intro: >-
+  Waar de dadelpalmen staan is dadel geen zeldzaamheid maar voorraad, en dan
+  komt hij ook in hartige gerechten terecht. Dadels zijn zoeter dan
+  pruimen en vallen sneller uiteen, dus ze gaan er laat bij en worden hele
+  stukken gelaten. Veel geroosterd sesamzaad erover geeft het tegenwicht dat
+  dit gerecht nodig heeft. De toeschrijving aan het Tafilalet volgt de
+  dadelcultuur van die streek en is niet met een bron bevestigd.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: koekenpan voor het sesamzaad
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "0,75"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: vulling
+    items:
+      - qty: "250"
+        unit: g
+        item: medjouldadels
+        note: ontpit, gehalveerd
+        substitute: gewone dadels; die zijn droger en kunnen vijf minuten langer mee
+      - qty: "1"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: sesamzaad
+      - qty: "50"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de helft van
+      de kaneel, de zwarte peper en het zout, en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geel.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie en schroei de kipstukken licht aan. Voeg de geraspte
+      ui, de knoflook en het kaneelstokje toe.
+    uses: [olijfolie, uien, knoflook, kaneelstokje]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de ui zakt in.
+    done_when: De ui is geslonken en glanst.
+  - do: >-
+      Giet het water erbij en laat de kip gaar stoven met het deksel erop.
+    uses: [water]
+    time: 45 minuten
+    heat: laag vuur
+    sense: De ui valt uiteen en bindt de saus; het vlees trekt van het bot terug.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot ze dik en donker is.
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkergeel en de olie komt weer vrij.
+    done_when: De saus loopt traag van de lepel.
+  - do: >-
+      Leg de dadelhelften op de kip, besprenkel ze met de honing en strooi de
+      rest van de kaneel erover.
+    uses: [medjouldadels, honing, kaneel]
+    time: 3 minuten
+    sense: De dadels glanzen en worden donkerder waar de saus ze raakt.
+    done_when: Alle dadels liggen op de kip.
+  - do: >-
+      Leg het deksel erop en laat de dadels alleen warm en zacht worden.
+    time: 8 minuten
+    heat: laag vuur
+    sense: >-
+      De dadels worden zacht en kleverig maar houden hun vorm; de saus wordt
+      donkerder en zoeter.
+    done_when: De dadels zijn warm en zacht, nog niet uiteengevallen.
+    mistake: >-
+      Dadels langer meekoken laat ze volledig in de saus oplossen en die wordt
+      dan stroperig en overdadig zoet.
+  - do: >-
+      Rooster het sesamzaad en de amandelen apart in een droge pan.
+    uses: [sesamzaad, geblancheerde amandelen]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het sesamzaad knettert en kleurt strogeel; de amandelen worden goudbruin.
+    done_when: Het sesamzaad is strogeel en de amandelen goudbruin.
+  - do: >-
+      Roer het citroensap voorzichtig door de saus en strooi het sesamzaad, de
+      amandelen en de peterselie erover.
+    uses: [citroensap, verse peterselie]
+    time: 3 minuten
+    sense: Het zuur snijdt door de zoete saus en de garnering ligt bovenop.
+    done_when: De tagine staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Vier eetlopen sesamzaad lijkt veel. Het is de enige rem op de zoetheid van
+    de dadels; wees er royaal mee.
+  - >-
+    Medjouldadels zijn zacht en hebben acht minuten nodig; gewone dadels zijn
+    droger en kunnen er dertien in.
+  - >-
+    Eén eetlepel honing is genoeg. De dadels zijn het zoete element; honing is
+    hier alleen voor de glans.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met walnoten in plaats van amandelen krijgt u een bittere toon die goed bij
+      dadel past.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip komt dit gerecht dicht bij de zoete
+      feesttajines van het zuiden.
+serving: >-
+  In de tagine met brood, als feestelijk gerecht. Zet er iets zuurs naast, zoals
+  gemarineerde olijven.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten, sesam]
+cross_refs: [R064, R009, R058]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Arabische spelling van deze combinatie is niet eenduidig vast te
+      stellen; het veld is leeg gelaten.
+    - >-
+      De toeschrijving aan het Tafilalet volgt de dadelcultuur van die streek en
+      is niet met een bron bevestigd.
+sources: [model-knowledge]
+images:
+  hero: {id: R068-hero, status: outstanding}
+  steps: []

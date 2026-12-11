@@ -1,0 +1,161 @@
+id: R016
+slug: batbout
+chapter: brood
+title_nl: Batbout — pannenbrood met holte
+name_darija: batbout
+name_ar: بطبوط
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 20, rest: 75, rest_label: rijzen}
+intro: >-
+  Batbout wordt niet in de oven gebakken maar in een droge pan, en het blaast
+  tijdens het bakken op tot een zakje met een holte binnenin. Die holte is het
+  doel: batbout wordt opengesneden en gevuld met kefta, gegrilde paprika of
+  sardines, en is daarmee het Marokkaanse broodje bij uitstek. Het deeg is
+  zachter en natter dan dat van khobz, met meer griesmeel. Het bakt in minuten
+  en vraagt geen oven, wat het een klassiek zomerbrood maakt.
+equipment:
+  - item: zware koekenpan of bakplaat
+    alt: een gietijzeren plaat
+    safety: Bak droog en op middellaag vuur; olie belet het opblazen.
+  - item: deegroller
+    alt: een glazen fles
+  - item: twee schone doeken
+ingredients:
+  - group: deeg
+    items:
+      - qty: "250"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "250"
+        unit: g
+        item: tarwebloem
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "340"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: el
+        item: grove griesmeel
+        note: om te bestuiven
+steps:
+  - do: >-
+      Los de gist en de suiker op in het lauwe water en laat het staan tot het
+      schuimt.
+    uses: [gedroogde gist, kristalsuiker, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Er vormt zich schuim op het oppervlak.
+    done_when: Het water schuimt duidelijk.
+  - do: >-
+      Meng de griesmeel, de bloem en het zout, giet het gistwater en de olijfolie
+      erbij en kneed tot een zacht, licht plakkerig deeg.
+    uses: [fijne griesmeel (smida), tarwebloem, zout, olijfolie]
+    time: 12 minuten
+    sense: >-
+      Het deeg is duidelijk zachter en natter dan brooddeeg en plakt licht aan de
+      handen.
+    done_when: Het deeg is glad, elastisch en laat de kom schoon achter.
+    mistake: >-
+      Een stijf deeg blaast niet op. Batbout hoort nat genoeg te zijn om net niet
+      te plakken.
+  - do: >-
+      Verdeel het deeg in acht gelijke stukken en bol ze op. Leg ze op een met
+      grove griesmeel bestoven doek en dek ze af.
+    uses: [grove griesmeel]
+    time: 6 minuten
+    sense: De bollen zijn glad en gespannen.
+    done_when: Er liggen acht gelijke bollen bestoven onder een doek.
+  - do: >-
+      Rol elke bol uit tot een schijf van ongeveer twaalf centimeter en een halve
+      centimeter dik, en leg ze terug onder de doek.
+    time: 8 minuten
+    sense: Het deeg rolt makkelijk uit en trekt nauwelijks terug.
+    done_when: Alle schijven zijn even dik; ongelijke dikte geeft geen holte.
+  - do: Laat de schijven afgedekt rijzen.
+    time: 60 minuten
+    heat: 25-30 °C
+    sense: De schijven worden duidelijk dikker en voelen als een luchtkussen aan.
+    done_when: >-
+      Een schijf is ongeveer anderhalf keer zo dik en een kuiltje loopt half terug.
+  - do: >-
+      Verhit de droge pan en leg twee schijven erin. Bak de eerste kant zonder te
+      verplaatsen.
+    time: 2-3 minuten
+    heat: middellaag vuur
+    sense: >-
+      Er komen bruine stippen op de onderkant en het deeg begint in het midden op
+      te lopen.
+    done_when: De onderkant heeft goudbruine vlekken en het brood ligt los in de pan.
+    mistake: Te hoog vuur bakt de buitenkant vast voordat de stoom de holte kan maken.
+  - do: >-
+      Keer de broden en bak de tweede kant. Het brood blaast nu volledig op.
+    time: 2-3 minuten
+    heat: middellaag vuur
+    sense: >-
+      Het brood zwelt tot een bol en zakt na het bakken weer in tot een plat
+      zakje.
+    done_when: Beide kanten hebben bruine vlekken en het brood is overal droog.
+  - do: >-
+      Stapel de gebakken batbout onder een doek zodat ze zacht blijven.
+    time: 5 minuten
+    sense: De broden blijven door de eigen stoom soepel in plaats van hard te worden.
+    done_when: Alle broden liggen onder de doek en zijn nog warm.
+chefs_secrets:
+  - >-
+    De holte komt van stoom, niet van gist. Een gelijkmatige dikte en een
+    voldoende hete pan doen het werk.
+  - >-
+    Bak droog. Eén veeg olie en u krijgt een platte, gebakken koek in plaats van
+    een zakje.
+  - >-
+    Blaast een brood niet op, druk het dan tijdens het bakken één keer met een
+    doek licht aan in het midden. Dat helpt de stoom zich te verzamelen.
+  - >-
+    Bestuif met grove griesmeel in plaats van bloem; dat voorkomt plakken zonder
+    te verbranden in de pan.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het noorden worden kleine batbout van zes centimeter gemaakt om als hapje
+      te vullen.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met alleen griesmeel en zonder bloem krijgt u een stevigere variant die in
+      sommige streken gebruikelijk is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met de helft volkorenmeel wordt het brood hartiger maar blaast het minder
+      goed op.
+serving: >-
+  Opengesneden en gevuld met kefta, gegrilde sardines, taktouka of eenvoudig
+  met olijfolie en zout. Ook als bestek bij een tagine.
+storage:
+  fridge: Twee dagen in een gesloten zak.
+  freezer: Twee maanden bij -18 °C; batbout ontdooit snel.
+  reheat: Dertig seconden per kant in een droge pan.
+allergens: [gluten]
+cross_refs: [R013, R017, R148]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R016-hero, status: outstanding}
+  steps:
+    - {id: R016-step-opblazen, status: outstanding, caption: Het brood dat in de droge pan opblaast tot een bol}

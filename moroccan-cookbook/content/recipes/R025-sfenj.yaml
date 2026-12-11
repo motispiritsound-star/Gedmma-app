@@ -1,0 +1,164 @@
+id: R025
+slug: sfenj
+chapter: brood
+title_nl: Sfenj — gefrituurde deegringen
+name_darija: sfenj
+name_ar: سفنج
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 25, rest: 90, rest_label: rijzen}
+intro: >-
+  Sfenj is de Marokkaanse ochtendring: een nat, ongezoet deeg dat in hete olie
+  wordt gegooid en opblaast tot een krokante buitenkant met een luchtige,
+  draderige kruim. In de medina staan de sfenj-bakkers vroeg op en verkopen ze de
+  ringen aan een touwtje van palmvezel. Het deeg bevat geen suiker en geen ei;
+  alle zoetheid komt van de honing of de suiker die er na het frituren over gaat.
+  Sfenj wordt gegeten zolang hij heet is, en nooit later.
+equipment:
+  - item: ruime pan of wok voor frituren
+    alt: een frituurpan met thermostaat
+    safety: >-
+      Vul de pan maximaal tot de helft. Werk met droge handen en laat hete olie
+      nooit onbeheerd achter.
+  - item: keukenthermometer
+    alt: een stukje deeg als test
+  - item: schuimspaan
+  - item: rooster of vergiet
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "10"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "380"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "1"
+        unit: l
+        item: frituurolie
+  - group: topping
+    items:
+      - qty: "4"
+        unit: el
+        item: honing
+      - qty: "3"
+        unit: el
+        item: kristalsuiker
+        note: of in plaats van de honing
+steps:
+  - do: >-
+      Los de gist op in het lauwe water en laat het staan tot het schuimt.
+    uses: [gedroogde gist, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Er vormt zich een dikke schuimkraag.
+    done_when: Het water schuimt duidelijk.
+  - do: >-
+      Meng de bloem met het zout, giet het gistwater erbij en sla het deeg met de
+      hand door tot het glad is. Het deeg is te nat om te kneden.
+    uses: [tarwebloem, zout]
+    time: 12 minuten
+    sense: >-
+      Het deeg is kleverig en trekt draden; het laat zich niet oppakken zonder
+      vochtige handen.
+    done_when: Het deeg trekt lange draden en glanst.
+    mistake: >-
+      Bloem bijvoegen geeft zware, vette sfenj. Nat deeg is wat de luchtige
+      kruim maakt.
+  - do: Dek de kom af en laat het deeg rijzen tot het verdubbeld is en bubbelt.
+    time: 90 minuten
+    heat: 25-30 °C
+    sense: Het deeg is vol grote luchtbellen en zakt in als u ertegen tikt.
+    done_when: Het deeg is verdubbeld en het oppervlak is bezaaid met bellen.
+  - do: >-
+      Verhit de olie tot de juiste temperatuur en test met een klein stukje deeg.
+    uses: [frituurolie]
+    time: 10 minuten
+    heat: 175 °C
+    sense: Een stukje deeg komt binnen drie seconden bovendrijven met veel belletjes.
+    done_when: >-
+      De thermometer wijst 175 °C en een proefstukje kleurt in een minuut goudbruin.
+    mistake: >-
+      Te koude olie laat de ringen vol vet trekken; te hete olie bakt de
+      buitenkant donker met een rauwe kern.
+  - do: >-
+      Maak uw handen nat, neem een handvol deeg, maak met de vingers een gat in
+      het midden en rek de ring voorzichtig op.
+    time: 20 seconden per stuk
+    sense: Het deeg rekt soepel uit zonder te scheuren; het gat blijft open staan.
+    done_when: De ring is ongeveer twaalf centimeter met een gat van drie centimeter.
+  - do: >-
+      Laat de ringen voorzichtig in de olie zakken, twee of drie per keer, en
+      keer ze als de onderkant goudbruin is.
+    time: 2-3 minuten per kant
+    heat: 175 °C
+    sense: >-
+      De ringen blazen op, draaien zich half om en kleuren goudbruin met lichte
+      blaren.
+    done_when: Beide kanten zijn diep goudbruin en de ring voelt licht aan.
+  - do: >-
+      Laat de sfenj kort uitlekken op een rooster, niet op keukenpapier.
+    time: 1 minuut
+    sense: De olie druppelt eraf en de buitenkant blijft knapperig.
+    done_when: Er druppelt geen olie meer van de ring.
+    mistake: >-
+      Op keukenpapier stapelen laat de stoom niet weg en de sfenj wordt binnen
+      een minuut slap.
+  - do: >-
+      Dompel de warme ringen in de honing of rol ze door de suiker, en dien ze
+      meteen op.
+    uses: [honing, kristalsuiker]
+    time: 2 minuten
+    sense: De honing loopt in de poreuze kruim; de suiker blijft korrelig liggen.
+    done_when: De sfenj staan heet en bedekt op tafel.
+chefs_secrets:
+  - >-
+    Houd een schaaltje water naast u. Natte handen zijn het enige dat dit deeg
+    hanteerbaar maakt; bloem bederft het.
+  - >-
+    Frituur op 175 °C en laat de olie tussen de porties terugkomen op
+    temperatuur. Twee ringen tegelijk is beter dan vier.
+  - >-
+    Sfenj is een gerecht van minuten. Na een kwartier is hij slap; maak hem
+    daarom pas als iedereen aan tafel zit.
+  - >-
+    Het deeg bevat geen suiker. Dat is geen vergetelheid: zonder suiker wordt de
+    kruim draderig in plaats van cakeachtig.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken wordt een ei door het deeg gedaan, wat een rijkere en
+      iets steviger sfenj geeft.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met een handvol rozijnen of een snuf anijs door het deeg krijgt u een
+      variant die vooral bij de thee past.
+serving: >-
+  Heet uit de pan, met honing of suiker, en een glas munthee. In veel huizen het
+  vaste ontbijt van de vrijdagochtend of van een feestdag.
+storage:
+  fridge: Niet aanraden; sfenj is na enkele uren niet meer wat hij was.
+  freezer: Twee weken bij -18 °C, maar de structuur gaat verloren.
+  reheat: Vijf minuten in een oven van 180 °C; nooit in de magnetron.
+  safety: >-
+    Laat gebruikte frituurolie volledig afkoelen voor u haar weggooit, en nooit
+    door de gootsteen.
+allergens: [gluten]
+cross_refs: [R001, R018, R169]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R025-hero, status: outstanding}
+  steps:
+    - {id: R025-step-ring, status: outstanding, caption: De ring die met natte vingers wordt opgerekt}

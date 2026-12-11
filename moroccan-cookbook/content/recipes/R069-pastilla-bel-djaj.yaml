@@ -1,0 +1,303 @@
+id: R069
+slug: pastilla-bel-djaj
+chapter: tajine-kip
+title_nl: Pastilla bel djaj — kippastilla met amandelen en kaneel
+name_darija: pastilla bel djaj
+name_ar: بسطيلة بالدجاج
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 75, cook: 95, rest: 60, rest_label: afkoelen}
+intro: >-
+  Pastilla is het paradegerecht van de Marokkaanse keuken: laagjes haardun deeg
+  rond gekruide kip, een laag geroerd ei in de kooksaus, en een laag geroosterde
+  amandelen met kaneel en poedersuiker. Zout, zoet en warm specerijenaroma in
+  één hap, en bovenop een strooipatroon van poedersuiker en kaneel. Het vraagt
+  drie aparte bereidingen die apart moeten afkoelen voordat ze bij elkaar komen.
+  Reken op een halve dag, en maak de vullingen een dag vooruit.
+equipment:
+  - item: ruime pan met deksel
+  - item: ronde springvorm of pastillavorm, 26 cm
+    alt: een ovenvaste koekenpan van hetzelfde formaat
+  - item: zeef voor de poedersuiker
+  - item: oven
+  - item: keukenmachine
+    alt: een hakmes voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: hele kip
+        note: in vier stukken
+        substitute: 1,2 kg kippenbouten; duif is de oudere, feestelijkere keuze
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "100"
+        unit: g
+        item: boter
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "6"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+  - group: vulling
+    items:
+      - qty: "6"
+        unit: stuk
+        item: eieren
+      - qty: "250"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "80"
+        unit: g
+        item: poedersuiker
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "150"
+        unit: ml
+        item: frituurolie
+  - group: deeg
+    items:
+      - qty: "14"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, twee lagen per warqa-vel
+      - qty: "80"
+        unit: g
+        item: boter
+        note: gesmolten, om te bestrijken
+      - qty: "1"
+        unit: stuk
+        item: eigeel
+        note: om de rand te sluiten
+  - group: garnering
+    items:
+      - qty: "40"
+        unit: g
+        item: poedersuiker
+      - qty: "1"
+        unit: el
+        item: kaneel
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kurkuma, de kaneel,
+      de zwarte peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het mengsel is diep oranjebruin en ruikt warm en zoet.
+    done_when: De saffraandraadjes zijn tot poeder gewreven.
+  - do: >-
+      Verhit de boter met de olijfolie in de pan, leg de kipstukken erin en voeg
+      het kruidenmengsel, de geraspte ui, de knoflook, het kaneelstokje en de
+      helft van de kruiden toe.
+    uses: [boter, olijfolie, hele kip, uien, knoflook, kaneelstokje, verse peterselie, verse koriander]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui zakt in en de pan wordt diep geelbruin en zeer geurig.
+    done_when: De kip is overal bedekt en de ui is geslonken.
+  - do: >-
+      Giet het water erbij en laat de kip gaar stoven met het deksel erop.
+    uses: [water]
+    time: 55-60 minuten
+    heat: laag vuur
+    sense: Het vlees trekt van het bot terug en de saus wordt dik en donker.
+    done_when: >-
+      Het vlees laat zonder weerstand los van het bot en meet 75 °C.
+  - do: >-
+      Haal de kip uit de pan, laat haar afkoelen en pluis het vlees met twee
+      vorken uiteen. Gooi het vel en de botten weg.
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Het vlees valt in draden uiteen en is diep geel gekleurd.
+    done_when: Al het vlees ligt gepluisd in een schaal, zonder bot of vel.
+  - do: >-
+      Kook de achtergebleven saus in de open pan in tot er een dikke, bijna
+      droge massa over is.
+    time: 15-20 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donkerbruin en zo dik dat de lepel een spoor trekt dat blijft
+      staan.
+    done_when: >-
+      Er staat nog ongeveer 200 ml zeer dikke saus in de pan.
+    mistake: >-
+      Een natte saus maakt het onderste deeg week en de pastilla zakt in elkaar.
+  - do: >-
+      Klop de eieren los, giet ze in de hete dikke saus en roer tot ze net
+      gestold zijn, als een grove roerei.
+    uses: [eieren]
+    time: 6-8 minuten
+    heat: laag vuur
+    sense: >-
+      Het mengsel wordt dik en korrelig en laat de panwand los; er staat geen
+      vrij vocht meer in.
+    done_when: >-
+      Het ei is overal gestold en het mengsel houdt samen op de lepel.
+    mistake: >-
+      Te lang doorroeren maakt het ei droog en rubberig; te kort en er loopt
+      vocht in het deeg.
+  - do: >-
+      Roer de rest van de kruiden erdoor en laat het eimengsel volledig afkoelen.
+    time: 25 minuten
+    heat: kamertemperatuur
+    sense: Het mengsel wordt stijver en de kruiden blijven groen.
+    done_when: Het mengsel is koud en schepbaar.
+  - do: >-
+      Frituur de amandelen goudbruin in de olie, laat ze uitlekken en afkoelen.
+    uses: [geblancheerde amandelen, frituurolie]
+    time: 5 minuten
+    heat: 170 °C
+    sense: De amandelen worden goudbruin en ruiken sterk notig.
+    done_when: De amandelen zijn goudbruin; donkerder worden ze bitter.
+  - do: >-
+      Hak de afgekoelde amandelen grof en meng ze met de poedersuiker, de kaneel
+      en het oranjebloesemwater.
+    uses: [poedersuiker, kaneel, oranjebloesemwater]
+    time: 8 minuten
+    sense: >-
+      Het mengsel is grof en knapperig en plakt licht samen van de bloesem en de
+      suiker.
+    done_when: >-
+      De amandelen zijn grof gebroken, niet tot poeder vermalen.
+    mistake: >-
+      Te fijn gemalen amandelen geven een papperige laag in plaats van de
+      knapperige laag die pastilla kenmerkt.
+  - do: >-
+      Beboter de vorm en leg vijf warqa-vellen overlappend in de vorm, met de
+      randen ruim over de rand hangend. Bestrijk elk vel met gesmolten boter.
+    uses: [warqa-vellen, boter]
+    time: 10 minuten
+    sense: De vellen liggen als een bloem met de punten naar buiten.
+    done_when: De bodem en de wand zijn volledig bedekt en de randen hangen over.
+  - do: >-
+      Verdeel de drie vullingen in lagen: eerst het gepluisde kippenvlees, dan
+      het eimengsel, dan de amandelen. Leg tussen elke laag één vel warqa.
+    time: 10 minuten
+    sense: De lagen zijn duidelijk te onderscheiden en het geheel is stevig.
+    done_when: >-
+      De drie lagen liggen vlak op elkaar met deeg ertussen en de vorm is
+      gevuld tot de rand.
+  - do: >-
+      Klap de overhangende randen over de vulling, leg er nog drie beboterde
+      vellen bovenop, stop die langs de rand naar binnen en strijk de naad vast
+      met het eigeel.
+    uses: [eigeel]
+    time: 8 minuten
+    sense: Het pakket is strak gesloten en voelt stevig als een kussen.
+    done_when: >-
+      De pastilla is overal gesloten en er steekt nergens vulling uit.
+  - do: >-
+      Bestrijk de bovenkant met de rest van de boter en bak de pastilla in de
+      voorverwarmde oven.
+    time: 30-35 minuten
+    heat: 180 °C
+    sense: >-
+      Het deeg loopt op, de laagjes komen los en de bovenkant wordt diep
+      goudbruin en krokant.
+    done_when: >-
+      De bovenkant is goudbruin en het deeg kraakt als u erop tikt.
+  - do: >-
+      Laat de pastilla tien minuten staan, keer haar op een schaal, en zeef de
+      poedersuiker en de kaneel erover in een ruitpatroon.
+    uses: [poedersuiker, kaneel]
+    time: 12 minuten
+    sense: >-
+      De poedersuiker blijft wit op de bruine korst liggen en de kaneel trekt
+      donkere lijnen.
+    done_when: De pastilla staat op een schaal met het patroon erop.
+chefs_secrets:
+  - >-
+    Alle drie de vullingen moeten koud zijn. Dat is de belangrijkste regel; warme
+    vulling maakt het deeg week nog voordat de pastilla de oven in gaat.
+  - >-
+    Kook de saus in tot bijna droog voordat het ei erbij gaat. Een natte
+    eilaag is de meest gemaakte fout bij pastilla.
+  - >-
+    Hak de amandelen grof. De knapperige laag is het contrast dat het gerecht
+    maakt; fijn gemalen amandel is amandelpoeder en doet niets.
+  - >-
+    Monteer de pastilla vlak voor het bakken, niet uren vooruit. De vullingen
+    kunnen een dag in de koelkast; het gemonteerde pakket niet.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met duif in plaats van kip maakt u de oudste en meest feestelijke versie,
+      zoals pastilla in Fez oorspronkelijk werd gemaakt.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Kleine individuele pastilla's van vijftien centimeter zijn op feesten
+      gebruikelijk en bakken in twintig minuten.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met filodeeg in plaats van warqa werkt het goed; gebruik twee lagen per
+      warqa-vel en bestrijk elke laag met boter.
+serving: >-
+  Heet, in punten gesneden, als eerste hoofdgerecht van een feestmaaltijd. Niets
+  erbij; pastilla staat op zichzelf.
+storage:
+  fridge: >-
+    Twee dagen gebakken bij 4 °C, maar het deeg verliest zijn krokantheid.
+  freezer: >-
+    Twee maanden bij -18 °C, ongebakken en gemonteerd; bak hem rechtstreeks uit
+    de vriezer op 170 °C, twintig minuten langer.
+  reheat: >-
+    Vijftien minuten in een oven van 170 °C; nooit in de magnetron.
+  safety: >-
+    Kip moet 75 °C bereiken en het eimengsel volledig gestold zijn. Koel de
+    vullingen binnen twee uur tot koelkasttemperatuur.
+allergens: [gluten, noten, ei, melk]
+cross_refs: [R024, R070, R158]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R069-hero, status: outstanding}
+  steps:
+    - {id: R069-step-lagen, status: outstanding, caption: De drie vullingen die in lagen met deeg ertussen worden opgebouwd}
+    - {id: R069-step-vouwen, status: outstanding, caption: De overhangende randen die over de vulling worden geklapt}
+    - {id: R069-step-patroon, status: outstanding, caption: Het ruitpatroon van poedersuiker en kaneel op de gebakken korst}

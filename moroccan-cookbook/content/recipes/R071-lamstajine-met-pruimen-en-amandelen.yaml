@@ -1,0 +1,230 @@
+id: R071
+slug: lamstajine-met-pruimen-en-amandelen
+chapter: tajine-vlees
+title_nl: Lamstajine met pruimen en amandelen
+name_darija: tajine lham bel barkouk wa louz
+name_ar: طاجين اللحم بالبرقوق واللوز
+region: Fez
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 140, rest: 0}
+intro: >-
+  Dit is de feesttajine bij uitstek: lamsvlees dat zo lang stooft dat het van
+  het bot valt, in een donkere saus van ui, saffraan en kaneel, met gestoofde
+  pruimen en geroosterde amandelen erover. Lamsnek of schouder is hier beter dan
+  bout, omdat vet en bindweefsel de saus maken. Twee uur is geen schatting maar
+  een minimum. Wat u niet moet doen, is de pruimen in de pan laten meekoken; die
+  worden apart gestoofd en komen op het eind.
+equipment:
+  - item: ruime pan met deksel of tagine
+  - item: klein pannetje voor de pruimen
+  - item: koekenpan voor de amandelen
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: lamsnek
+        note: in stukken met bot
+        substitute: lamsschouder, of rundvlees in blokjes dat een half uur langer nodig heeft
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "60"
+        unit: g
+        item: boter
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "600"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: siroop
+    items:
+      - qty: "300"
+        unit: g
+        item: gedroogde pruimen
+        note: ontpit
+      - qty: "300"
+        unit: ml
+        item: water
+      - qty: "3"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "120"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de kaneel, de
+      zwarte peper en het zout, en wrijf dit door het vlees.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, lamsnek]
+    time: 6 minuten
+    sense: Het vlees kleurt diep geelbruin en de specerijen plakken eraan.
+    done_when: Alle stukken zijn gelijkmatig bedekt.
+  - do: >-
+      Verhit de boter met de olijfolie en schroei het vlees in porties rondom
+      bruin.
+    uses: [boter, olijfolie]
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vlees sist hard, kleurt donkerbruin en laat bruine aanbaksels op de
+      bodem achter.
+    done_when: Alle stukken zijn rondom bruin.
+    mistake: >-
+      De pan te vol doen laat het vlees koken in plaats van bruinen; dan mist de
+      saus zijn diepte.
+  - do: >-
+      Voeg de geraspte ui, de knoflook en het kaneelstokje toe en laat ze
+      meebakken tot de ui is geslonken.
+    uses: [uien, knoflook, kaneelstokje]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui lost de aanbaksels van de bodem op en de pan wordt donkerbruin.
+    done_when: De bodem is schoon en de ui is geslonken.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en schep het schuim eraf.
+    uses: [water]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert.
+    done_when: Het schuim is weg en de pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, leg het deksel erop en laat het vlees stoven tot het
+      van het bot valt. Keer de stukken halverwege.
+    time: 100-110 minuten
+    heat: laag vuur
+    sense: >-
+      De saus wordt donker en dik, de ui verdwijnt volledig en het vlees trekt
+      zichtbaar samen rond het bot.
+    done_when: >-
+      Het vlees laat zonder weerstand van het bot los en valt bij aanraking
+      uiteen.
+    mistake: >-
+      Lamsvlees dat na anderhalf uur nog taai is, heeft niet te lang maar te
+      kort gestoofd. Geef het meer tijd, geen hoger vuur.
+  - do: >-
+      Stoof de pruimen apart in het water met de honing en de kaneel tot ze
+      zacht zijn en het vocht stroperig wordt.
+    uses: [gedroogde pruimen, water, honing, kaneel]
+    time: 18 minuten
+    heat: laag vuur
+    sense: De pruimen zwellen op en glanzen; het vocht wordt donkerbruin en dik.
+    done_when: >-
+      De pruimen zijn zacht maar heel en de siroop loopt traag van de lepel.
+  - do: >-
+      Roer het oranjebloesemwater door de pruimen, van het vuur af.
+    uses: [oranjebloesemwater]
+    time: 1 minuut
+    sense: De bloesemgeur komt los boven het pannetje.
+    done_when: De siroop ruikt naar bloesem en pruim.
+  - do: >-
+      Haal het deksel van de pan en laat de saus inkoken tot ze dik en glanzend
+      is.
+    time: 15-20 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt een dikke, donkerbruine laag waarin de boter weer apart te
+      zien is.
+    done_when: De saus valt in dikke slierten van de lepel.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goudbruin en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Schik het vlees op een schaal, schep de pruimen met hun siroop erover en
+      strooi de amandelen en het sesamzaad erop.
+    time: 4 minuten
+    sense: De saus glanst donker en de pruimen liggen er als een laag bovenop.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Neem nek of schouder, geen bout. Het collageen in die delen lost na twee uur
+    stoven op en geeft de saus zijn volle, plakkende textuur.
+  - >-
+    Stoof de pruimen apart. Dat is bij deze tajine de hele scheiding tussen
+    elegant en overdadig.
+  - >-
+    Schroei het vlees echt bruin in porties. Dat kost tien minuten extra en
+    geeft de saus een diepte die u er later niet meer in krijgt.
+  - >-
+    Houd het vuur laag en de deksel op. Een tajine die hard kookt stoot zijn
+    vocht uit en het vlees wordt dan draderig in plaats van zacht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde abrikozen naast de pruimen wordt de tajine lichter en
+      zuurder; dat komt in het zuiden vaker voor.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rundvlees in blokjes werkt het gerecht ook; reken op twee en een half
+      uur stoven.
+  - kind: budget
+    traditional: false
+    text: >-
+      Lamsnek is het goedkoopste deel dat hiervoor geschikt is en geeft tegelijk
+      het beste resultaat.
+serving: >-
+  Op een schaal met brood, als hoofdgerecht van een feestmaaltijd. Een zure
+  salade ernaast houdt het zoete in balans.
+storage:
+  fridge: Vier dagen bij 4 °C; de tajine wordt beter van een nacht staan.
+  freezer: Drie maanden bij -18 °C.
+  reheat: >-
+    Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: >-
+    Lamsvlees aan het bot is na twee uur stoven ruim boven 75 °C. Koel restanten
+    binnen twee uur tot koelkasttemperatuur.
+allergens: [noten, sesam, melk, sulfiet]
+cross_refs: [R058, R075, R089]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R071-hero, status: outstanding}
+  steps: []

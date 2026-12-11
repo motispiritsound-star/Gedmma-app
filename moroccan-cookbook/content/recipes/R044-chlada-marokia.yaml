@@ -1,0 +1,149 @@
+id: R044
+slug: chlada-marokia
+chapter: salades
+title_nl: Chlada marokia — tomaat, ui en peterselie
+name_darija: chlada marokia
+name_ar: شلادة مغربية
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 0, rest: 15, rest_label: koelen}
+intro: >-
+  De eenvoudigste salade van het boek en misschien de meest gegeten: tomaat,
+  ui en peterselie, zeer fijn gesneden, met citroen, olijfolie en zout. De
+  techniek zit volledig in het snijden. Alles moet klein en gelijk zijn, zodat
+  één lepel alle ingrediënten bevat. In Marokko wordt deze salade bij gegrild
+  vlees gegeten, in brood geschept bij een sandwich, en als frisse tegenhanger
+  naast zwaardere mezze gezet.
+equipment:
+  - item: scherp mes
+    safety: Fijn snijden vraagt een scherp mes; een bot mes glijdt van de tomaat af.
+  - item: snijplank
+  - item: zeef
+    alt: niet nodig als u de tomaten niet ontzaadt
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: tomaten
+        note: vast en rijp
+      - qty: "1"
+        unit: stuk
+        item: rode ui
+        note: zeer fijn gesnipperd
+        substitute: lente-ui voor een mildere salade
+      - qty: "1"
+        unit: stuk
+        item: groene paprika
+        note: zeer fijn gesneden
+      - qty: "1"
+        unit: bos
+        item: verse peterselie
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+  - group: marinade
+    items:
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "0,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,25"
+        unit: tl
+        item: zwarte peper
+steps:
+  - do: >-
+      Snijd de tomaten in vieren, haal de zaadlijsten eruit en snijd het
+      vruchtvlees in blokjes van een halve centimeter.
+    uses: [tomaten]
+    time: 10 minuten
+    sense: Het vruchtvlees is vast en laat weinig sap op de plank achter.
+    done_when: De blokjes zijn klein en gelijk; er staat geen plas sap op de plank.
+    mistake: >-
+      Zaadlijsten erin laten geeft een waterige salade die binnen tien minuten
+      in een plas ligt.
+  - do: >-
+      Snipper de rode ui zo fijn als u kunt en spoel hem kort onder koud water om
+      de scherpte eraf te halen.
+    uses: [rode ui]
+    time: 5 minuten
+    sense: De ui ruikt na het spoelen zoet in plaats van bijtend.
+    done_when: De ui is fijn en het spoelwater is weggelopen.
+  - do: >-
+      Snijd de groene paprika in even kleine blokjes als de tomaat.
+    uses: [groene paprika]
+    time: 4 minuten
+    sense: De paprika is knapperig en diep groen.
+    done_when: De blokjes zijn even groot als de tomatenblokjes.
+  - do: >-
+      Hak de peterselie en de koriander fijn, maar niet tot moes.
+    uses: [verse peterselie, verse koriander]
+    time: 4 minuten
+    sense: De kruiden ruiken fel en blijven los op de plank liggen.
+    done_when: De kruiden zijn fijn maar nog zichtbaar als blaadjes.
+  - do: >-
+      Meng alles in een kom met het citroensap, de olijfolie, het zout, de komijn
+      en de zwarte peper.
+    uses: [citroensap, olijfolie, zout, gemalen komijn, zwarte peper]
+    time: 3 minuten
+    sense: De salade wordt glanzend en de kleuren liggen door elkaar.
+    done_when: Alles is gelijkmatig gemengd en op smaak.
+  - do: >-
+      Zet de salade een kwartier koud en schep haar nog een keer om voor het
+      opdienen.
+    time: 15 minuten
+    heat: koelkast, 4 °C
+    sense: Er zakt wat dressing naar de bodem; de salade is koel en fris.
+    done_when: De salade is koud en de dressing is opgeschept.
+chefs_secrets:
+  - >-
+    Zout pas kort voor het opdienen definitief. Zout trekt water uit de tomaat
+    en een salade die een uur gezouten staat zwemt.
+  - >-
+    Spoel de gesnipperde ui. Dat is het verschil tussen een frisse salade en een
+    salade waarin u alleen ui smaakt.
+  - >-
+    Snijd met de hand en niet met een machine. De machine maakt sap waar u
+    blokjes wilt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met komkommer erbij wordt het de zomerversie die aan de kust gebruikelijk
+      is.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met een handvol gehakte groene olijven en wat ingemaakte citroen wordt het
+      een zoutere salade die goed bij vis past.
+serving: >-
+  Koud bij gegrild vlees of kefta, in een batbout geschept, of als frisse
+  tegenhanger naast zaalouk en taktouka.
+storage:
+  fridge: >-
+    Eén dag bij 4 °C, maar de salade verliest dan haar knapperigheid; maak haar
+    liever vers.
+  freezer: Niet geschikt.
+  reheat: Niet van toepassing.
+allergens: []
+cross_refs: [R040, R042, R148]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R044-hero, status: outstanding}
+  steps: []

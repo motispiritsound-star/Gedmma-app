@@ -1,0 +1,172 @@
+id: R142
+slug: dra-mchwi
+chapter: streetfood
+title_nl: Dra mchwi — maiskolf van de kolen
+name_darija: dra mchwi
+name_ar: درة مشوية
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 25, rest: 0}
+intro: >-
+  Aan het einde van de zomer staan er in elke Marokkaanse stad karretjes met
+  een rooster vol maiskolven boven houtskool. De kolf wordt zwart aan de
+  buitenkant en blijft zoet aan de binnenkant, en wordt onderweg gegeten met
+  niets anders dan zout water erover. Het is seizoenswerk: buiten augustus en
+  september zijn de kolven zetmeelrijk en taai, en dan verdwijnen de karretjes
+  tot het volgende jaar.
+equipment:
+  - item: houtskoolgrill
+    alt: een gasvlam met de kolf erboven op een rooster
+    safety: >-
+      Grill buiten en in de open lucht, draai de kolven met een tang en houd
+      iets om te blussen binnen bereik.
+  - item: tang
+  - item: schaal met zout water
+    alt: een kwastje en een kopje pekel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "4"
+        unit: stuk
+        item: maiskolf
+        note: jong, met volle korrels
+        where: >-
+          Koop kolven met een vochtig, groen blad en een lichte, vochtige
+          baard; droge baard betekent oude mais.
+  - group: garnering
+    items:
+      - qty: "500"
+        unit: ml
+        item: water
+      - qty: "3"
+        unit: el
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: citroen
+        note: in parten
+      - qty: "1"
+        unit: tl
+        item: paprikapoeder (scherp)
+        optional: true
+steps:
+  - do: >-
+      Steek de houtskool aan en laat hem tot gloeiende as uitbranden.
+    time: 25 minuten
+    sense: >-
+      De kolen zijn grijs van buiten en oranje van binnen; boven het rooster
+      kunt u uw hand drie seconden houden.
+    done_when: Er is geen vlam meer, alleen gloeiende kolen.
+    mistake: >-
+      Boven vlammen verkoolt de buitenste korrellaag terwijl de kolf binnen
+      rauw blijft.
+  - do: >-
+      Trek de bladen en de baard van de kolven en breek de steel af.
+    uses: [maiskolf]
+    time: 8 minuten
+    sense: >-
+      De korrels zijn bleekgeel, dicht op elkaar en spatten melkachtig sap uit
+      als u er met een nagel in drukt.
+    done_when: De kolven zijn kaal en schoon, zonder baardresten.
+  - do: >-
+      Los het zout op in het water en zet de schaal naast de grill.
+    uses: [water, zout]
+    time: 4 minuten
+    sense: Het water is helder en smaakt duidelijk zout.
+    done_when: Al het zout is opgelost.
+  - do: >-
+      Leg de kolven op het rooster en laat de eerste kant blakeren.
+    time: 4 minuten
+    heat: gloeiende kolen
+    sense: >-
+      De korrels kleuren goudbruin met zwarte plekken; er klinkt af en toe een
+      knal als een korrel openbarst.
+    done_when: De onderste rij korrels is bruin met zwarte punten.
+  - do: >-
+      Draai de kolf een kwartslag en herhaal dat tot alle kanten geblakerd
+      zijn.
+    time: 12 minuten
+    heat: gloeiende kolen
+    sense: >-
+      De kolf wordt dieper geel en krimpt licht; de geur gaat van gras naar
+      geroosterd en zoet.
+    done_when: De kolf is rondom bruin met zwarte plekken.
+    mistake: >-
+      Te lang op één kant geeft een verkoolde streep en een rauwe rij ernaast;
+      draai elke drie minuten.
+  - do: >-
+      Dompel de hete kolf in het zoute water of bestrijk hem rondom met de
+      pekel.
+    time: 3 minuten
+    sense: >-
+      Het water sist en verdampt direct op de hete korrels en laat een dun wit
+      zoutlaagje achter.
+    done_when: De kolf is rondom vochtig en zout.
+  - do: >-
+      Leg hem nog een minuut terug op het rooster zodat het zout indroogt.
+    time: 2 minuten
+    heat: gloeiende kolen
+    sense: Het oppervlak wordt droog en mat en de korrels glanzen niet meer.
+    done_when: De kolf is droog aan de buitenkant.
+  - do: >-
+      Dien de kolven direct op met de citroenparten en eventueel het
+      paprikapoeder.
+    uses: [citroen, paprikapoeder (scherp)]
+    time: 2 minuten
+    sense: >-
+      De kolf is te heet om vast te houden en ruikt naar rook; de korrels geven
+      onder de tanden mee.
+    done_when: De kolven staan heet op tafel of gaan in de hand.
+chefs_secrets:
+  - >-
+    Zout water, geen boter. Dat is wat de karretjes doen en het is ook wat de
+    zoetheid van de korrel het best uitlaat komt.
+  - >-
+    Koop kolven met een vochtige baard. Een droge baard betekent oude mais, en
+    oude mais wordt op de kolen taai.
+  - >-
+    Draai elke drie minuten een kwartslag; vier kanten, twaalf minuten, en
+    niets verbrandt.
+  - >-
+    De kolf is het lekkerst binnen vijf minuten na het grillen; daarna worden de
+    korrels stug.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige steden met komijn en paprikapoeder over de kolf, elders
+      uitsluitend met zout water.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      De kolven in hun eigen blad op de kolen gelegd; zij stomen dan eerst en
+      blakeren pas aan het eind.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Boven een gasvlam op een rooster, met dezelfde kwartslagen; de rooksmaak
+      is dan afwezig.
+serving: >-
+  Heet uit de hand, direct van de kolen, met een partje citroen. Onderweg
+  gegeten, nooit aan tafel.
+storage:
+  fridge: >-
+    Eén dag bij 4 °C, maar de korrels worden stug; dit gerecht is niet bedoeld
+    om te bewaren.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: Kort op de grill tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R141, R146, R014]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R142-hero, status: outstanding}
+  steps: []

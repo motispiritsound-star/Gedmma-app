@@ -1,0 +1,273 @@
+id: R169
+slug: chebakia
+chapter: gebak
+title_nl: Chebakia — sesamrozetten in honing
+name_darija: chebakia
+name_ar: شباكية
+region: Fez en Marrakech, Ramadan
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times:
+  prep: 90
+  cook: 60
+  rest: 60
+  rest_label: deeg laten rusten
+intro: >-
+  Chebakia hoort bij de ramadan zoals dadels erbij horen: naast de harira, in
+  een berg op een schaal, weken van tevoren gemaakt. Het deeg wordt gekruid met
+  anijs, venkel, kaneel en geroosterde sesam, tot bloemvormige rozetten
+  gevouwen, goudbruin gefrituurd en nog heet in warme honing gedompeld. Daar
+  zuigt het zich mee vol. Het vouwen is het enige echte werk; in Marokkaanse
+  huizen zitten er meestal meerdere vrouwen bij elkaar, en met zijn drieën duurt
+  het half zo lang.
+equipment:
+  - item: grote frituurpan of hoge pan
+    safety: >-
+      Vul de pan hooguit tot de helft, laat de olie nooit onbeheerd en houd een
+      deksel binnen handbereik om vlammen te smoren.
+  - item: tweede pan voor de honing
+    alt: een hittebestendige schaal op een pan met heet water
+  - item: deegroller
+  - item: raderwieltje of scherp mes
+  - item: schuimspaan en rooster
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "100"
+        unit: g
+        item: sesamzaad
+        note: geroosterd en gemalen
+      - qty: "60"
+        unit: g
+        item: geblancheerde amandelen
+        note: geroosterd en gemalen
+      - qty: "1"
+        unit: tl
+        item: anijszaad
+        note: gemalen
+      - qty: "1"
+        unit: tl
+        item: venkelzaad
+        note: gemalen
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,2"
+        unit: g
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "80"
+        unit: g
+        item: boter
+        note: gesmolten
+      - qty: "60"
+        unit: ml
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: azijn
+        note: witte azijn
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "150"
+        unit: ml
+        item: water
+        note: lauw, naar behoefte
+  - group: siroop
+    items:
+      - qty: "700"
+        unit: g
+        item: honing
+        substitute: 500 g honing met 200 g suikerstroop, zoals vaak wordt gedaan
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "60"
+        unit: g
+        item: sesamzaad
+        note: geroosterd, heel
+      - qty: "1"
+        unit: l
+        item: frituurolie
+nutrition_hints:
+  exclude: [frituurolie]
+  add_absorbed:
+    frituurolie: 180
+steps:
+  - do: >-
+      Rooster de sesam en de amandelen in een droge pan tot ze geuren en maal ze
+      daarna fijn. Houd 60 g hele sesam apart voor de afwerking.
+    uses: [sesamzaad, geblancheerde amandelen]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De sesam springt en kleurt lichtgoud; de keuken ruikt notig.
+    done_when: De gemalen massa is vochtig en plakt licht samen.
+    mistake: >-
+      Te donker roosteren maakt het hele gebak bitter, en dat kunt u later niet
+      meer wegwerken.
+  - do: >-
+      Meng de bloem met de gemalen sesam en amandelen, de anijs, venkel, kaneel,
+      kurkuma, verkruimelde saffraan, het zout en de gist.
+    uses: [tarwebloem, sesamzaad, geblancheerde amandelen, anijszaad, venkelzaad, kaneel, kurkuma, saffraandraadjes, zout, gedroogde gist]
+    time: 3 minuten
+    sense: Het meel kleurt diep geeloranje en ruikt naar anijs.
+    done_when: De kleur is overal gelijk, zonder lichte plekken.
+  - do: >-
+      Voeg de gesmolten boter, de olijfolie, de azijn en het oranjebloesemwater
+      toe en wrijf alles met uw vingertoppen door het meel.
+    uses: [boter, olijfolie, azijn, oranjebloesemwater]
+    time: 5 minuten
+    sense: Het mengsel wordt kruimelig en valt uit elkaar als natte zandkorrels.
+    done_when: Een handvol blijft even samengeknepen staan en valt dan uiteen.
+  - do: >-
+      Giet het lauwe water er in kleine beetjes bij en kneed tot een stevig,
+      soepel deeg. Voeg alleen water toe zolang het deeg droog blijft.
+    uses: [water]
+    time: 10 minuten
+    sense: Het deeg wordt glad en vast, steviger dan brooddeeg en niet plakkerig.
+    done_when: Het deeg veert langzaam terug als u er met een vinger in drukt.
+    mistake: >-
+      Te slap deeg verliest de vorm in de olie; de rozetten gaan dan open.
+  - do: >-
+      Verdeel het deeg in vier stukken, dek ze af en laat ze rusten.
+    time: 60 minuten
+    heat: kamertemperatuur
+    sense: Het deeg ontspant, wordt zachter en laat zich makkelijker uitrollen.
+    done_when: Een stuk deeg laat zich zonder terugveren uitrollen.
+  - do: >-
+      Rol een stuk deeg zo dun mogelijk uit en snijd er rechthoeken van ongeveer
+      7 bij 5 cm uit. Maak in elke rechthoek vier evenwijdige sneden, zonder de
+      randen door te snijden.
+    time: 15 minuten per stuk
+    sense: Het deeg is bijna doorschijnend; de sneden blijven open liggen.
+    done_when: Elke rechthoek heeft vier gelijke sneden en twee hele randen.
+  - do: >-
+      Rijg uw vingers om en om door de sneden, pak de uiteinden samen en draai
+      ze om elkaar tot een rozet. Knijp de punten stevig dicht.
+    time: 20-30 seconden per stuk
+    sense: Het deeg vouwt zich open tot een bloemvorm met vier losse lussen.
+    done_when: De rozet houdt zijn vorm als u hem loslaat en de punten blijven dicht.
+    mistake: >-
+      De punten niet stevig genoeg dichtknijpen. In de hete olie vouwt de rozet
+      zich dan weer open.
+  - do: >-
+      Verwarm de honing met het oranjebloesemwater in een ruime pan tot vlak
+      onder het kookpunt en houd hem warm.
+    uses: [honing, oranjebloesemwater]
+    time: 10 minuten
+    heat: laag vuur, 60-70 °C
+    sense: De honing wordt dun en helder en er stijgt lichte damp op.
+    done_when: De honing loopt in een dunne straal van de lepel.
+    mistake: Koken maakt de honing bitter en donker.
+  - do: >-
+      Verhit de frituurolie en bak de rozetten in porties goudbruin, terwijl u
+      ze af en toe keert.
+    uses: [frituurolie]
+    time: 5-7 minuten per portie
+    heat: 160 °C
+    sense: >-
+      De rozetten borrelen rustig en komen bovendrijven; de kleur gaat van
+      bleek naar diep goudbruin.
+    done_when: De rozet is overal gelijkmatig bruin en voelt stevig aan de schuimspaan.
+    mistake: >-
+      Te hete olie geeft een donkere buitenkant met rauw deeg erin. Bak liever
+      langer op 160 °C.
+  - do: >-
+      Schep de rozetten rechtstreeks uit de olie in de warme honing en laat ze
+      daarin liggen.
+    uses: [honing]
+    time: 5-7 minuten per portie
+    heat: laag vuur
+    sense: >-
+      Er stijgen luchtbelletjes op terwijl het gebak honing opzuigt; het
+      verzwaart zichtbaar.
+    done_when: De rozet is dieper van kleur en zinkt langzaam naar de bodem.
+  - do: >-
+      Schep de chebakia met een schuimspaan op een rooster, bestrooi meteen met
+      de hele sesam en laat uitlekken.
+    uses: [sesamzaad]
+    time: 30 minuten uitlekken
+    heat: kamertemperatuur
+    sense: De sesam plakt vast aan de nog kleverige honing.
+    done_when: Er druppelt geen honing meer van de rozetten.
+chefs_secrets:
+  - >-
+    Hete chebakia in warme honing, nooit koude in koude. Het temperatuurverschil
+    is wat de honing naar binnen trekt in plaats van eromheen te blijven zitten.
+  - >-
+    Het deeg hoort steviger te zijn dan u verwacht. Een zacht deeg laat zich
+    prettig vouwen en valt in de olie uit elkaar.
+  - >-
+    Maak chebakia een of twee weken voor de ramadan. In een goed gesloten blik
+    wordt hij alleen maar beter, omdat de honing dieper intrekt.
+  - >-
+    Lukt het vouwen niet, snijd dan rechthoeken met vier sneden en laat ze plat.
+    Ze smaken hetzelfde; alleen de rozetvorm vraagt oefening.
+variations:
+  - kind: budget
+    traditional: true
+    text: >-
+      Veel huishoudens mengen honing met suikerstroop. Dat is gebruikelijk,
+      scheelt aanzienlijk en gaat nauwelijks ten koste van de smaak.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech gaat er vaak meer anijs en minder kaneel door het deeg dan in
+      Fez, en wordt de rozet kleiner gevouwen.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder oranjebloesemwater kunt u een geraspte sinaasappelschil gebruiken.
+      Het is een andere geur, maar het werkt.
+serving: >-
+  Chebakia staat tijdens de ramadan naast de harira, met dadels en een glas
+  melk. Buiten de vastenmaand hoort hij bij de thee, in een kleine berg op een
+  schaal. Reken op twee stuks per persoon; ze zijn zoet en vullend.
+storage:
+  fridge: >-
+    Niet in de koelkast; de honing wordt dan hard en het gebak taai.
+  freezer: >-
+    Drie maanden bij -18 °C, maar de structuur wordt na ontdooien zachter.
+  reheat: >-
+    Niet nodig. Laat bevroren chebakia een uur op kamertemperatuur komen.
+  safety: >-
+    Luchtdicht, droog en donker bewaard blijft chebakia drie weken goed. Honing
+    en suiker conserveren hem.
+allergens: [gluten, noten, sesam, melk]
+cross_refs: [R028, R170]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero:
+    id: R169-hero
+    status: outstanding
+  steps:
+    - id: R169-step-snijden
+      status: outstanding
+      caption: Vier evenwijdige sneden, de randen heel gelaten
+    - id: R169-step-vouwen
+      status: outstanding
+      caption: De vingers door de sneden rijgen en de uiteinden samendraaien
+    - id: R169-step-honing
+      status: outstanding
+      caption: Heet uit de olie, rechtstreeks in de warme honing

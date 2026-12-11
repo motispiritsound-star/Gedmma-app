@@ -1,0 +1,212 @@
+id: R084
+slug: lamstajine-met-pompoen-en-dadels
+chapter: tajine-vlees
+title_nl: Lamstajine met pompoen en dadels
+name_darija: tajine lham bel qar3a wa tmer
+name_ar: null
+region: Souss
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 120, rest: 0}
+intro: >-
+  Pompoen en dadel zijn twee zoete ingrediënten die elkaar in de weg zouden
+  kunnen zitten, maar hier werken ze in lagen: de pompoen smelt in de saus en
+  geeft haar lichaam, de dadels blijven heel en geven kleine, intens zoete
+  beten. Het gerecht hoort bij de zuidelijke keuken, waar dadels geen luxe zijn
+  maar voorraad. Komijn en gember houden het geheel hartig; zonder die twee zou
+  deze tajine eerder een dessert zijn dan een hoofdgerecht.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsnek, iets vetter en even geschikt
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "450"
+        unit: ml
+        item: water
+      - qty: "600"
+        unit: g
+        item: pompoen
+        note: geschild, in grove blokken
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "180"
+        unit: g
+        item: gedroogde dadels
+        note: ontpit
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de komijn, de kaneel, de
+      peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, gemalen komijn, kaneel, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is goudbruin en ruikt scherp naar komijn en gember.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf tweederde van het mengsel door het vlees.
+    uses: [lamsschouder]
+    time: 5 minuten
+    sense: De stukken zijn overal bruin gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie, laat de ui en de knoflook zacht worden en leg het vlees
+      erbij.
+    uses: [olijfolie, uien, knoflook]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: De ui is glazig en het vlees verliest zijn rode kleur.
+    done_when: De ui is doorschijnend en het vlees is rondom verkleurd.
+  - do: >-
+      Giet het water erbij met de rest van het kruidenmengsel, dek de pan af en
+      laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 85-95 minuten
+    heat: laag vuur
+    sense: De saus wordt donkergoud en het vlees trekt samen.
+    done_when: Het vlees laat bij een vork van het bot los.
+  - do: >-
+      Leg de blokken pompoen in de pan en schep saus eroverheen.
+    uses: [pompoen]
+    time: 5 minuten
+    sense: De blokken liggen half in de saus en zijn nog fel oranje.
+    done_when: Alle blokken liggen in de pan met saus erover.
+  - do: >-
+      Laat de pompoen met het deksel erop gaarkoken tot hij begint te smelten.
+    time: 18-22 minuten
+    heat: laag vuur
+    sense: >-
+      De buitenkant van de blokken wordt zacht en vaag; de saus kleurt dieper
+      oranje en wordt dikker.
+    done_when: >-
+      Een mespunt gaat zonder weerstand door een blok en de randen zijn rond.
+    mistake: >-
+      Pompoen in kleine blokjes verdwijnt helemaal in de saus; houd ze grof.
+  - do: >-
+      Leg de dadels erbij, dek af en laat ze net zacht worden.
+    uses: [gedroogde dadels]
+    time: 8-10 minuten
+    heat: laag vuur
+    sense: De dadels zwellen op en worden glanzend, maar houden hun vorm.
+    done_when: De dadels zijn zacht en nog heel.
+    mistake: >-
+      Dadels die te lang meekoken lossen op en maken de saus klef zoet.
+  - do: >-
+      Laat de saus met het deksel eraf inkoken tot zij dik is.
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: De saus is dieporanje, glanst en loopt dik van een lepel.
+    done_when: De saus bedekt de bodem in een dikke laag.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Schik vlees, pompoen en dadels in de schaal en strooi de amandelen, het
+      sesamzaad en de koriander erover.
+    uses: [verse koriander]
+    time: 4 minuten
+    sense: De schaal is oranje met donkere dadels en lichte amandelen.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Snijd de pompoen in grove blokken van vier centimeter. Kleiner en hij lost
+    volledig op in de saus.
+  - >-
+    De dadels gaan er pas in de laatste tien minuten in. Zij hoeven alleen warm
+    en zacht te worden, niet te garen.
+  - >-
+    Twee theelepels gember en anderhalve komijn zijn hier geen bijzaak; zij
+    houden een gerecht met pompoen en dadel aan de hartige kant.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een scheut arganolie in plaats van een deel van de olijfolie, zoals in
+      de Souss gebruikelijk is.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder vlees met kikkererwten en een extra ui; de stooftijd daalt dan naar
+      veertig minuten.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met verse dadels in het najaar; die hoeven maar vijf minuten mee en
+      blijven stevig.
+serving: >-
+  Uit de tajine met khobz. Een scherpe salade met ingemaakte citroen of rauwe
+  wortel geeft tegenwicht aan het zoete. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C; de pompoen wordt week maar blijft goed.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten, sesam]
+cross_refs: [R063, R068, R089]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De combinatie pompoen en dadel in één vleestajine is in de zuidelijke
+      keuken aannemelijk, maar wij hebben geen eenduidige bron voor een vaste
+      naam of een vaste streek. De toeschrijving aan de Souss en de Darija-naam
+      moeten door een Marokkaanse kok of een regionale bron worden bevestigd;
+      de Arabische schrijfwijze is daarom weggelaten.
+sources: [model-knowledge]
+images:
+  hero: {id: R084-hero, status: outstanding}
+  steps: []

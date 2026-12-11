@@ -1,0 +1,172 @@
+id: R011
+slug: beid-wa-matisha
+chapter: ontbijt
+title_nl: Beid wa matisha — eieren in pittige tomatensaus
+name_darija: beid wa matisha
+name_ar: بيض وماطيشة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 25, rest: 0}
+intro: >-
+  Dit is het gerecht dat in heel Noord-Afrika in varianten bestaat: tomaten die
+  tot een dikke saus inkoken, met eieren die er bovenop garen. De Marokkaanse
+  versie leunt op komijn, paprikapoeder en verse koriander, en wordt in een
+  tagine of een kleine gietijzeren pan op tafel gezet. De saus moet dik zijn
+  voordat de eieren erin gaan, anders worden ze waterig. Met brood erbij is het
+  ontbijt, lunch of een lichte avondmaaltijd.
+equipment:
+  - item: brede pan of aardewerken tagine
+    alt: een gietijzeren koekenpan met deksel
+  - item: deksel
+ingredients:
+  - group: saus
+    items:
+      - qty: "800"
+        unit: g
+        item: tomaten
+        note: rijp, geraspt of ontveld
+        substitute: twee blikken tomaten uit blik van 400 g buiten het seizoen
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: stuk
+        item: groene paprika
+        note: in reepjes
+      - qty: "1"
+        unit: stuk
+        item: verse rode peper
+        note: naar smaak
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+  - group: hoofdbestanddelen
+    items:
+      - qty: "6"
+        unit: stuk
+        item: eieren
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Verhit de olijfolie en bak de ui met de paprikareepjes zacht zonder ze te
+      laten kleuren.
+    uses: [olijfolie, uien, groene paprika]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en zakt in; de paprika buigt slap.
+    done_when: De ui is doorschijnend en ruikt zoet, niet scherp.
+    mistake: Bruine ui geeft de saus een zware, geroosterde toon die hier niet past.
+  - do: Voeg de knoflook, de rode peper, de komijn en het paprikapoeder toe.
+    uses: [knoflook, verse rode peper, gemalen komijn, zoete paprikapoeder]
+    time: 1 minuut
+    heat: middellaag vuur
+    sense: De specerijen slaan geurig uit en de olie kleurt rood.
+    done_when: U ruikt komijn en knoflook duidelijk; de knoflook is niet bruin.
+  - do: >-
+      Roer de tomaten en de tomatenpuree erdoor met het zout en de zwarte peper,
+      en laat de saus inkoken.
+    uses: [tomaten, tomatenpuree, zout, zwarte peper]
+    time: 12-15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus verliest zijn waterigheid, wordt donkerrood en de olie komt aan de
+      randen weer vrij.
+    done_when: >-
+      Een spoor door de saus blijft even open staan en er loopt geen water meer in.
+    mistake: >-
+      Te dunne saus laat de eieren eronder wegzakken en geeft een waterig
+      resultaat.
+  - do: >-
+      Maak met de achterkant van een lepel zes kuiltjes in de saus en breek in elk
+      kuiltje een ei.
+    uses: [eieren]
+    time: 2 minuten
+    heat: laag vuur
+    sense: Het eiwit vult het kuiltje en begint aan de randen wit te worden.
+    done_when: Alle zes eieren liggen in hun eigen kuiltje met hele dooiers.
+  - do: Leg het deksel op de pan en laat de eieren garen.
+    time: 6-8 minuten
+    heat: laag vuur
+    sense: >-
+      Het eiwit wordt wit en vast; op de dooier komt een dun mat laagje terwijl de
+      kern zacht blijft.
+    done_when: Het eiwit is overal gestold, ook direct rond de dooier.
+    mistake: >-
+      Hoog vuur onder het deksel laat de saus aanbranden voordat het eiwit gaar is.
+  - do: >-
+      Strooi de koriander erover en zet de pan op tafel met brood ernaast.
+    uses: [verse koriander]
+    time: 1 minuut
+    sense: De koriander kleurt donkerder in de hitte en ruikt fel en fris.
+    done_when: De pan staat op tafel terwijl de saus nog pruttelt.
+chefs_secrets:
+  - >-
+    Rasp de tomaten op een grove rasp en gooi het vel weg. U krijgt pulp zonder
+    te hoeven ontvellen en de saus bindt sneller.
+  - >-
+    Zout de saus volledig op smaak voordat de eieren erin gaan. Daarna kunt u
+    niet meer roeren zonder alles te breken.
+  - >-
+    Wie het pittig wil, laat de zaadjes in de peper. Wie het mild wil, legt de
+    hele peper erin en vist hem er op het eind uit.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het noorden gaat er soms een handvol groene olijven door de saus, wat
+      hem zouter en scherper maakt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf vegetarisch; laat de eieren weg en u heeft
+      taktouka om bij brood te eten.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met merguez of reepjes khlii in de saus wordt het een stevig gerecht voor de
+      avond.
+serving: >-
+  Rechtstreeks uit de pan, met warm khobz of batbout om de saus op te nemen.
+  Munthee of een glas lben erbij.
+storage:
+  fridge: >-
+    De saus zonder eieren vier dagen bij 4 °C. Met eieren één dag.
+  freezer: De saus apart twee maanden bij -18 °C; met eieren niet geschikt.
+  reheat: >-
+    Warm de saus door tot 75 °C en breek dan verse eieren erin.
+  safety: >-
+    Het eiwit moet volledig gestold zijn. Serveer geen lopend eiwit aan
+    zwangeren, jonge kinderen of ouderen.
+allergens: [ei]
+cross_refs: [R003, R016, R044]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R011-hero, status: outstanding}
+  steps: []

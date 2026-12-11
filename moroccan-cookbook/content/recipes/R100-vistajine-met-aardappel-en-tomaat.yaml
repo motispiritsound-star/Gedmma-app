@@ -1,0 +1,227 @@
+id: R100
+slug: vistajine-met-aardappel-en-tomaat
+chapter: vis
+title_nl: Vistajine met aardappel en tomaat
+name_darija: tajine l'hout bel batata
+name_ar: طاجين الحوت بالبطاطا
+region: Safi
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 50, rest: 60, rest_label: vis marineren}
+intro: >-
+  Safi leeft van de sardinevloot, en deze tajine is er het zondagse gerecht van:
+  een bodem van dun gesneden aardappel, daarop vis, daarop tomaat en paprika,
+  en verder niets dan chermoula en olijfolie. De kunst zit in de dikte van de
+  aardappelschijven. Drie millimeter is goed, want dan zijn zij precies gaar
+  wanneer de vis dat is. Dikkere schijven blijven hard of dwingen u de vis te
+  lang te laten staan, en dan valt hij uiteen.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een ovenschaal onder folie, in een oven van 180 °C
+    safety: >-
+      Zet aardewerk nooit zonder vlamverdeler op gas en laat de tajine niet
+      droogkoken; beide doen de bodem barsten.
+  - item: mandoline
+    alt: een scherp mes en een rustige hand
+    safety: >-
+      Gebruik bij een mandoline altijd de handbeschermer; de schijven zijn
+      scherper dan elk keukenmes.
+  - item: vlamverdeler
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: kabeljauw
+        note: in moten van 3 cm
+        substitute: zeewolf, zeebrasem of rode mul; elke stevige witte vis past
+      - qty: "700"
+        unit: g
+        item: aardappelen
+        note: in schijven van 3 mm
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: in schijven
+      - qty: "1"
+        unit: stuk
+        item: groene paprika
+        note: in ringen
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: in dunne ringen
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in reepjes
+      - qty: "12"
+        unit: stuk
+        item: groene olijven
+        note: ontpit
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de koriander en de knoflook met het zout fijn en roer de komijn, de
+      paprika, de fijngewreven saffraan, het citroensap en vier eetlepels olie
+      erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, zoete paprikapoeder, saffraandraadjes, citroensap, olijfolie]
+    time: 10 minuten
+    sense: De chermoula is diepgroen met rode spikkels en ruikt scherp naar citroen.
+    done_when: De marinade is glad en gelijkmatig van kleur.
+  - do: >-
+      Bestrijk de moten vis met de helft van de chermoula en laat ze afgedekt in
+      de koelkast staan.
+    uses: [kabeljauw]
+    time: 60 minuten
+    sense: De vis is overal groen bedekt en het vlees voelt iets vaster aan.
+    done_when: De vis heeft een uur gekoeld gemarineerd.
+  - do: >-
+      Snijd de aardappelen in schijven van drie millimeter en meng ze met twee
+      eetlepels van de resterende chermoula.
+    uses: [aardappelen]
+    time: 12 minuten
+    sense: De schijven zijn zo dun dat zij licht doorbuigen als u ze optilt.
+    done_when: Alle schijven zijn gelijk van dikte en gekruid.
+    mistake: >-
+      Dikke schijven blijven hard terwijl de vis al gaar is; dat is de meest
+      gemaakte fout in dit gerecht.
+  - do: >-
+      Leg de uienringen op de bodem van de tajine, daarop de aardappelschijven
+      in twee overlappende lagen, en giet er twee eetlepels olijfolie over.
+    uses: [uien, olijfolie]
+    time: 8 minuten
+    sense: De bodem is volledig bedekt en de schijven overlappen als dakpannen.
+    done_when: De aardappellaag is gelijkmatig en bedekt de hele bodem.
+  - do: >-
+      Giet het water langs de rand erbij, dek de tajine af en laat de aardappel
+      voorkoken.
+    uses: [water]
+    time: 20 minuten
+    heat: laag vuur met vlamverdeler
+    sense: Uit de deksel komt gelijkmatig stoom en de schijven worden doorschijnend.
+    done_when: Een mespunt gaat halverwege in de bovenste laag aardappel.
+  - do: >-
+      Leg de gemarineerde moten op de aardappel en strijk de rest van de
+      chermoula erover.
+    time: 5 minuten
+    sense: De vis ligt in één laag en raakt de bodem niet.
+    done_when: Alle moten liggen op de aardappel met chermoula erop.
+  - do: >-
+      Leg de tomatenschijven en de paprikaringen als een dek over de vis en giet
+      er twee eetlepels olijfolie over.
+    uses: [tomaten, groene paprika, olijfolie]
+    time: 5 minuten
+    sense: De vis is volledig bedekt met een laag tomaat en paprika.
+    done_when: Geen stuk vis ligt nog bloot.
+  - do: >-
+      Dek de tajine af en laat alles zachtjes garen zonder te roeren.
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De tomaten zakken in tot een rode saus die door de aardappel wordt
+      opgenomen.
+    done_when: >-
+      De vis is ondoorzichtig, laat in schilfers los en is 63 °C in de kern.
+    mistake: >-
+      Omscheppen breekt de lagen; een vistajine blijft van begin tot eind
+      ongeroerd.
+  - do: >-
+      Leg de reepjes ingemaakte citroen en de olijven erbij en laat de tajine
+      onbedekt iets inkoken.
+    uses: [ingemaakte citroen, groene olijven]
+    time: 6 minuten
+    heat: laag vuur
+    sense: De saus ruikt zilt en er staat een dunne rode laag tussen de lagen.
+    done_when: Er staat geen waterige saus meer op de bodem.
+  - do: >-
+      Strooi de gehakte koriander erover en zet de tajine op tafel.
+    uses: [verse koriander]
+    time: 2 minuten
+    sense: Het groen ligt fel op de rode saus.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Drie millimeter. Dat is de hele technische inhoud van dit recept; met een
+    mandoline haalt u die dikte, met een mes moet u opletten.
+  - >-
+    Kook de aardappel twintig minuten voor zonder de vis. Vis heeft een half uur
+    nodig, aardappel bijna het dubbele.
+  - >-
+    De aardappel is hier ook het rooster dat de vis van de bodem houdt. Dat is
+    de reden dat de onderste laag royaal moet zijn.
+  - >-
+    Houd een paar eetlepels chermoula apart om over de vis te strijken nadat hij
+    in de tajine ligt. Dat geeft de verse, rauwe laag bovenop.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met wortel en bleekselderij in plaats van aardappel, zoals in Essaouira;
+      lichter en zonder zetmeel.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met sardines in plaats van moten witte vis; die hoeven maar een kwartier
+      en liggen op dezelfde aardappellaag.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een ovenschaal onder folie in een oven van 180 °C, veertig minuten, met
+      dezelfde opbouw in lagen.
+serving: >-
+  Uit de tajine op tafel met khobz. Een volledige maaltijd; er hoeft niets meer
+  bij dan een eenvoudige salade. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Bereide vis één dag bij 4 °C.
+  freezer: Niet aan te raden; aardappel en vis worden beide korrelig.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: >-
+    Marineer de vis in de koelkast, nooit op het aanrecht, en gebruik een schone
+    schaal voor de gegaarde vis.
+allergens: [vis]
+cross_refs: [R093, R096, R197]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R100-hero, status: outstanding}
+  steps:
+    - {id: R100-step-lagen, status: outstanding, caption: "De lagen aardappel, vis en tomaat in doorsnede"}

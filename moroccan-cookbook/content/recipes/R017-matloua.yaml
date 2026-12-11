@@ -1,0 +1,153 @@
+id: R017
+slug: matloua
+chapter: brood
+title_nl: Matloua — dik griesmeelbrood uit de pan
+name_darija: matlou3
+name_ar: مطلوع
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 30, rest: 80, rest_label: rijzen}
+intro: >-
+  Matloua is het dikke, zachte pannenbrood dat met de hand wordt uitgespreid in
+  plaats van uitgerold, en dat in een droge pan langzaam gaart. Het is dikker
+  dan batbout en heeft geen holte maar een luchtige, sponzige kruim die saus
+  opneemt als een doek. Veel huishoudens bakken matloua als de oven niet
+  gebruikt wordt, of bij het ontbijt met boter en honing. Het deeg is nat, en
+  dat is precies de bedoeling.
+equipment:
+  - item: zware koekenpan, 24 cm
+    alt: een gietijzeren plaat
+  - item: grote kom
+  - item: schone doek
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "200"
+        unit: g
+        item: tarwebloem
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "400"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "3"
+        unit: el
+        item: olijfolie
+        note: deels om de handen te vetten
+steps:
+  - do: >-
+      Los de gist en de suiker op in het lauwe water en wacht tot het mengsel
+      schuimt.
+    uses: [gedroogde gist, kristalsuiker, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Het water wordt troebel met een schuimlaag erop.
+    done_when: Het schuim bedekt het hele oppervlak.
+  - do: >-
+      Meng de griesmeel, de bloem en het zout en giet het gistwater erbij. Roer
+      met de hand tot een nat, kleverig deeg dat u niet kunt oppakken.
+    uses: [fijne griesmeel (smida), tarwebloem, zout]
+    time: 8 minuten
+    sense: >-
+      Het deeg is eerder een dik beslag dan een deeg en valt in slierten van de
+      hand.
+    done_when: Het mengsel is homogeen en glanzend, zonder droge plekken.
+    mistake: >-
+      Bloem bijvoegen om het hanteerbaar te maken is de klassieke fout; matloua
+      hoort nat te zijn.
+  - do: >-
+      Sla het deeg tien minuten met de vlakke hand in de kom: oppakken, laten
+      vallen, doorslaan.
+    time: 10 minuten
+    sense: Het deeg wordt gladder, elastischer en begint draden te trekken.
+    done_when: Het deeg valt in lange slierten in plaats van in klonten.
+  - do: Dek de kom af en laat het deeg rijzen tot het verdubbeld is.
+    time: 60 minuten
+    heat: 25-30 °C
+    sense: Het deeg loopt op en er zijn grote luchtbellen door de wand van de kom te zien.
+    done_when: Het deeg is in volume verdubbeld en bubbelt aan het oppervlak.
+  - do: >-
+      Vet uw handen met olijfolie, neem een kwart van het deeg en spreid het op
+      een geoliede plaat of werkblad uit tot een ronde schijf van anderhalve
+      centimeter dik.
+    uses: [olijfolie]
+    time: 6 minuten
+    sense: Het deeg glijdt onder geoliede vingers uit zonder te scheuren.
+    done_when: De schijf is rond, ongeveer twintig centimeter en overal gelijk dik.
+  - do: Laat de schijven afgedekt nog kort narijzen.
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Het oppervlak komt bol te staan en er verschijnen belletjes.
+    done_when: De schijven zijn zichtbaar luchtiger geworden.
+  - do: >-
+      Leg een schijf in de droge, voorverwarmde pan en bak de eerste kant onder
+      een deksel.
+    time: 6-7 minuten
+    heat: laag vuur
+    sense: >-
+      De bovenkant droogt op en wordt poreus; de onderkant krijgt gelijkmatig
+      goudbruine vlekken.
+    done_when: De onderkant is goudbruin en het brood laat los van de pan.
+    mistake: >-
+      Op hoog vuur wordt de buitenkant donker terwijl het midden rauw deeg blijft.
+      Dik brood vraagt laag vuur en tijd.
+  - do: Keer het brood en bak de tweede kant, weer onder het deksel.
+    time: 6-7 minuten
+    heat: laag vuur
+    sense: Het brood komt verder op en voelt licht aan voor zijn formaat.
+    done_when: Beide kanten zijn goudbruin en het brood klinkt hol bij kloppen.
+  - do: >-
+      Laat de broden op een rooster afkoelen onder een doek, zodat de korst zacht
+      blijft.
+    time: 10 minuten
+    heat: kamertemperatuur
+    sense: Het brood blijft soepel en buigt zonder te breken.
+    done_when: Het brood is handwarm en nog zacht.
+chefs_secrets:
+  - >-
+    Het doorslaan in de kom vervangt het kneden. Een nat deeg kunt u niet kneden,
+    maar u kunt het wel structuur geven door het te slaan.
+  - >-
+    Werk met geoliede handen, niet met bebloemde. Bloem in dit deeg geeft droge
+    strepen in de kruim.
+  - >-
+    Het deksel is onmisbaar. Zonder deksel droogt de bovenkant uit voordat het
+    midden gaar is.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het zuiden wordt matloua dikker gemaakt en in punten gesneden om bij een
+      stoof te eten.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een oven van 220 °C bakt matloua in ongeveer vijftien minuten, maar de
+      kruim wordt dan droger dan uit de pan.
+serving: >-
+  Warm met boter en honing bij het ontbijt, of als bestek bij een tagine met
+  veel saus. Ook goed bij een eenvoudige salade van tomaat en ui.
+storage:
+  fridge: Niet aanraden; het brood wordt stug.
+  freezer: Twee maanden bij -18 °C, in punten gesneden.
+  reheat: Kort in een droge pan onder een deksel.
+allergens: [gluten]
+cross_refs: [R013, R016, R018]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R017-hero, status: outstanding}
+  steps: []

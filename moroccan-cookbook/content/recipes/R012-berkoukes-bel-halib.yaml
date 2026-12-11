@@ -1,0 +1,139 @@
+id: R012
+slug: berkoukes-bel-halib
+chapter: ontbijt
+title_nl: Berkoukes bel halib — perlpasta in zoete melk
+name_darija: berkoukes bel halib
+name_ar: بركوكس بالحليب
+region: het oosten en Oujda
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 25, rest: 0}
+intro: >-
+  Berkoukes zijn griesmeelbolletjes, groter dan couscous en kleiner dan een
+  erwt, met de hand gerold op dezelfde manier. In het oosten van Marokko worden
+  ze hartig in een soep gebruikt, maar ook zoet in melk gekookt als ontbijt voor
+  kinderen en zieken. De bolletjes blijven stevig in de melk en geven een pap
+  met beet. Kaneel en een lepel honing maken het af; wie het rijker wil, roert
+  er boter door.
+equipment:
+  - item: pan met dikke bodem
+  - item: zeef
+    alt: een schuimspaan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "200"
+        unit: g
+        item: berkoukes (perlpasta)
+        where: Bij Marokkaanse winkels als berkoukes of mhamsa; anders Israëlische couscous.
+        substitute: grove griesmeel geeft een pap zonder bolletjes, dus een ander gerecht
+      - qty: "700"
+        unit: ml
+        item: volle melk
+      - qty: "300"
+        unit: ml
+        item: water
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "70"
+        unit: g
+        item: kristalsuiker
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "25"
+        unit: g
+        item: boter
+  - group: topping
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: honing
+      - qty: "30"
+        unit: g
+        item: rozijnen
+        note: optioneel
+steps:
+  - do: >-
+      Breng het water met het zout aan de kook en kook de berkoukes tot ze bijna
+      gaar zijn.
+    uses: [water, zout, berkoukes (perlpasta)]
+    time: 8-10 minuten
+    heat: middelhoog vuur
+    sense: De bolletjes zwellen op en zakken niet meer naar de bodem.
+    done_when: Een bolletje heeft nog een kleine harde kern.
+    mistake: >-
+      Helemaal gaar koken in water geeft later in de melk een papperige massa
+      zonder beet.
+  - do: >-
+      Giet de berkoukes af en spoel ze kort onder warm water om het losse zetmeel
+      weg te halen.
+    time: 1 minuut
+    sense: Het afgietwater is wit en troebel; het spoelwater wordt helder.
+    done_when: De bolletjes liggen los in de zeef zonder aan elkaar te plakken.
+  - do: >-
+      Breng de melk met het kaneelstokje in dezelfde pan voorzichtig aan de kook.
+    uses: [volle melk, kaneelstokje]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Er stijgt damp op en de melk ruikt naar kaneel; er komen belletjes aan de rand.
+    done_when: De melk is heet maar kookt niet over.
+    mistake: Hoog vuur laat melk aanzetten en de hele pan smaakt dan verbrand.
+  - do: Doe de berkoukes in de melk en laat ze zachtjes verder garen.
+    time: 6-8 minuten
+    heat: laag vuur
+    sense: De melk wordt dikker en romiger terwijl de bolletjes haar opnemen.
+    done_when: De bolletjes zijn zacht met nog een lichte beet.
+  - do: Roer de suiker en de boter erdoor en vis het kaneelstokje eruit.
+    uses: [kristalsuiker, boter]
+    time: 3 minuten
+    heat: laag vuur
+    sense: De pap gaat glanzen en wordt iets vloeibaarder.
+    done_when: De suiker is opgelost en er drijft geen boter meer bovenop.
+  - do: >-
+      Schep de berkoukes in schalen, strooi kaneel erover en geef honing en
+      rozijnen erbij.
+    uses: [kaneel, honing, rozijnen]
+    time: 2 minuten
+    sense: De kaneel blijft als een ring op het romige oppervlak liggen.
+    done_when: De schalen staan dampend op tafel.
+chefs_secrets:
+  - >-
+    Kook de bolletjes eerst in water, niet rechtstreeks in melk. Melk bindt het
+    zetmeel en u krijgt dan een kleverige klomp.
+  - >-
+    Houd een kannetje warme melk bij de hand. De pap dikt binnen minuten na en
+    is dan te stijf om prettig te eten.
+  - >-
+    Een snuf zout in de melk klinkt vreemd bij een zoet gerecht maar maakt de
+    kaneel en de honing veel duidelijker.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Hartige berkoukes met tomaat, linzen en vlees is in dezelfde streek
+      gebruikelijker; die staat in dit boek bij de soepen.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met amandelmelk in plaats van koemelk werkt het gerecht ook, maar het wordt
+      dunner en zoeter.
+serving: >-
+  Warm in diepe schalen bij het ontbijt of als lichte avondmaaltijd. Dadels en
+  munthee ernaast.
+storage:
+  fridge: Twee dagen in een gesloten bak; de pap wordt stijf.
+  freezer: Niet geschikt; de bolletjes worden na ontdooien papperig.
+  reheat: Met een flinke scheut melk op laag vuur tot 75 °C, roerend.
+allergens: [gluten, melk, sulfiet]
+cross_refs: [R005, R010, R031]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R012-hero, status: outstanding}
+  steps: []

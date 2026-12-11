@@ -1,0 +1,235 @@
+id: R140
+slug: keftaspiesen-in-khobz
+chapter: streetfood
+title_nl: Keftaspiesen in khobz
+name_darija: brochettes kefta
+name_ar: كفتة مشوية
+region: Marrakech
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 15, rest: 60, rest_label: gehaktmengsel laten rusten in de koelkast}
+intro: >-
+  Op de avondmarkt van Marrakech hangt de rook van keftaspiesen over het hele
+  plein. Het gehakt wordt met de hand om platte spiezen gekneed, boven houtskool
+  in een paar minuten gegaard en met een stuk brood van de spies getrokken: het
+  brood dient als handschoen en als bord tegelijk. Het vet in het gehakt is
+  geen bijzaak maar het hele mechanisme, want het druipt in de kolen en komt
+  als rook terug.
+equipment:
+  - item: houtskoolgrill
+    alt: een gietijzeren grillpan op hoog vuur
+    safety: >-
+      Steek houtskool nooit aan met spiritus en grill altijd buiten, in de open
+      lucht en met iets om te blussen binnen bereik.
+  - item: platte metalen spiezen
+    alt: houten spiezen, dertig minuten geweekt
+  - item: vleesthermometer
+    alt: een spies in de kern en drie seconden tegen uw lip
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: lamsgehakt
+        substitute: rundergehakt; voeg dan 40 g extra netvet toe
+      - qty: "80"
+        unit: g
+        item: lamsnetvet
+        note: zeer fijn gehakt
+        where: >-
+          Vraag de halal slager om netvet of staartvet; zonder vet wordt kefta
+          droog en valt hij van de spies.
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn geraspt en uitgeknepen
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "4"
+        unit: stuk
+        item: batbout
+        note: of een half rond brood
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: in dunne schijven
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: in dunne ringen
+steps:
+  - do: >-
+      Rasp de ui fijn en knijp hem in uw handen boven de gootsteen volledig uit.
+    uses: [uien]
+    time: 6 minuten
+    sense: >-
+      Er loopt veel scherp sap weg; wat overblijft is een droge, vezelige
+      massa.
+    done_when: De geraspte ui is droog genoeg om te kruimelen.
+    mistake: >-
+      Uiensap in het gehakt maakt het slap en dan glijdt de kefta tijdens het
+      grillen van de spies.
+  - do: >-
+      Kneed het gehakt met het netvet, de ui, de peterselie, de koriander en het
+      kruidenmengsel vijf minuten met één hand door.
+    uses: [lamsgehakt, lamsnetvet, verse peterselie, verse koriander, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), gemalen kaneel, zwarte peper, zout]
+    time: 8 minuten
+    sense: >-
+      De massa wordt plakkerig, komt als één geheel mee en laat een vettige
+      film op uw hand achter.
+    done_when: Het gehakt plakt aan zichzelf en niet meer uiteen.
+  - do: >-
+      Dek de kom af en laat het mengsel een uur in de koelkast rusten.
+    time: 60 minuten
+    sense: >-
+      Het vet wordt hard en de massa stijf; de kruidengeur wordt duidelijk
+      sterker.
+    done_when: Het mengsel is koud en stevig.
+  - do: >-
+      Steek de houtskool aan en laat hem tot gloeiende as uitbranden.
+    time: 25 minuten
+    sense: >-
+      De kolen zijn grijs van buiten en oranje van binnen; boven het rooster
+      kunt u uw hand drie seconden houden.
+    done_when: Er is geen vlam meer, alleen gloeiende kolen.
+  - do: >-
+      Kneed het gehakt met vochtige handen in worsten van een vinger dik om de
+      platte spiezen.
+    time: 12 minuten
+    sense: >-
+      Het gehakt sluit zich rond de spies en vertoont geen scheuren; u voelt de
+      spies in het midden zitten.
+    done_when: Het gehakt zit overal even dik om de spies, zonder luchtholtes.
+    mistake: >-
+      Ronde spiezen laten de kefta meedraaien; platte spiezen houden hem op zijn
+      plaats.
+  - do: >-
+      Leg de spiezen op het rooster en grill ze aan de eerste kant.
+    time: 4 minuten
+    heat: gloeiende kolen
+    sense: >-
+      Het vet druipt en vlamt kort op; de onderkant wordt bruin en laat van het
+      rooster los.
+    done_when: De onderkant is bruin en de spies laat los zonder te plakken.
+  - do: >-
+      Draai de spiezen een kwartslag en grill ze verder, drie keer in totaal.
+    time: 8 minuten
+    heat: gloeiende kolen
+    sense: >-
+      De kefta krimpt en wordt stevig; de buitenkant is donkerbruin met zwarte
+      randen en ruikt naar rook en kaneel.
+    done_when: >-
+      De kern is 71 °C en het sap dat eruit komt is helder, niet roze.
+  - do: >-
+      Warm de brooden een halve minuut aan de rand van de grill op.
+    uses: [batbout]
+    time: 3 minuten
+    heat: rand van de grill
+    sense: Het brood blaast licht op en ruikt geroosterd.
+    done_when: De brooden zijn warm en soepel.
+  - do: >-
+      Houd een brood om de kefta en trek de spies eruit, zodat het vlees in het
+      brood achterblijft.
+    time: 3 minuten
+    sense: >-
+      Het brood vangt het vet op en kleurt aan de binnenkant; de kefta glijdt
+      in één beweging van de spies.
+    done_when: Elk brood bevat de kefta van een hele spies.
+  - do: >-
+      Leg de tomaat en de uienringen erbij, bestrooi met komijn en zout en dien
+      direct op.
+    uses: [tomaten, uien, gemalen komijn, zout]
+    time: 2 minuten
+    sense: De komijn blijft aan het hete vet kleven.
+    done_when: De brooden staan op tafel of gaan direct in de hand.
+chefs_secrets:
+  - >-
+    Netvet of staartvet is verplicht. Mager gehakt valt op de grill in stukken
+    en droogt uit voordat het bruin is.
+  - >-
+    Knijp de geraspte ui uit. Dit is de enige stap die bepaalt of de kefta op
+    de spies blijft zitten.
+  - >-
+    Platte spiezen, geen ronde. Met ronde spiezen draait het gehakt mee en
+    grilt u altijd dezelfde kant.
+  - >-
+    Een uur koud rusten laat het vet verstijven, waardoor het gehakt zich beter
+    om de spies laat kneden.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech met een scheut harissa door het gehakt, elders met meer
+      kaneel en minder scherpte.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gemengd rund- en lamsgehakt in gelijke delen, wat milder is en
+      gangbaar in de steden.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een gietijzeren grillpan zonder spiezen, als platte worstjes van een
+      vinger dik; de rooksmaak ontbreekt dan.
+serving: >-
+  In warm brood met tomaat, ui, komijn en zout, en harissa voor wie wil. Uit de
+  hand, direct van de grill, met een glas muntthee erna.
+storage:
+  fridge: >-
+    Het ongegrilde mengsel houdt één dag bij 4 °C; gegrilde kefta twee dagen.
+  freezer: >-
+    De gevormde spiezen twee maanden bij -18 °C; laat ze ontdooien in de
+    koelkast voordat u ze grilt.
+  reheat: Kort op de grill of in een pan tot 75 °C in de kern.
+  safety: >-
+    Gehakt moet tot 71 °C in de kern doorgaren; houd rauw gehakt onder 4 °C en
+    gebruik een aparte schaal voor het gegrilde vlees.
+allergens: [gluten]
+cross_refs: [R078, R016, R144]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R140-hero, status: outstanding}
+  steps:
+    - {id: R140-step-kneden, status: outstanding, caption: Het gehakt dat met vochtige handen om de platte spies wordt gekneed}
+    - {id: R140-step-grillen, status: outstanding, caption: De spiezen boven gloeiende kolen met het vet dat erin druipt}

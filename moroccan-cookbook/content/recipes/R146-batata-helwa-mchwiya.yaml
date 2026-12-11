@@ -1,0 +1,165 @@
+id: R146
+slug: batata-helwa-mchwiya
+chapter: streetfood
+title_nl: Batata helwa mchwiya — geroosterde zoete aardappel
+name_darija: batata helwa mchwiya
+name_ar: null
+region: heel Marokko, winter
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 65, rest: 5, rest_label: laten nagaren in de restwarmte}
+intro: >-
+  Zodra het koud wordt staan er in de Marokkaanse steden karretjes met een
+  koepelvormige oven waarin zoete aardappelen liggen te roosteren, en de
+  verkoper schept ze met een schep uit de hete as. Er komt niets bij: geen
+  boter, geen suiker, alleen de karamel die uit de aardappel zelf naar buiten
+  komt en op de schil aankoekt. Het is warm eten voor koude handen, verkocht
+  per gewicht in een stuk krantenpapier.
+equipment:
+  - item: oven met bakplaat
+    alt: een houtskoolgrill met deksel, dan in de as
+  - item: aluminiumfolie
+  - item: tang
+    safety: >-
+      De aardappelen zijn na een uur gloeiend heet en de karamel die eruit loopt
+      plakt aan de huid; gebruik altijd een tang.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: zoete aardappel
+        note: gelijke knollen van 300 g
+        where: >-
+          Kies knollen met een gave, onbeschadigde schil; ingedroogde uiteinden
+          wijzen op lange bewaring.
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+        note: gemalen
+        optional: true
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        optional: true
+steps:
+  - do: >-
+      Boen de knollen onder stromend water schoon en laat de schil heel.
+    uses: [zoete aardappel]
+    time: 6 minuten
+    sense: >-
+      De schil wordt dof en schoon; waar u krast komt feloranje vlees
+      tevoorschijn.
+    done_when: De schil is overal schoon en onbeschadigd.
+    mistake: >-
+      Een beschadigde schil laat het sap weglopen in plaats van binnen te
+      karamelliseren.
+  - do: >-
+      Droog ze af en prik elke knol vier keer in met een vork.
+    time: 4 minuten
+    sense: De vork gaat met weerstand een halve centimeter in het harde vlees.
+    done_when: Elke knol heeft vier gaatjes.
+  - do: >-
+      Verwarm de oven voor op 220 °C en leg een stuk folie op de bakplaat.
+    time: 15 minuten
+    heat: oven 220 °C
+    sense: De oven is heet en de folie ligt vlak op de plaat.
+    done_when: De oven staat op 220 °C.
+  - do: >-
+      Leg de knollen met ruimte ertussen op de plaat en zet die in de oven.
+    time: 3 minuten
+    heat: oven 220 °C
+    sense: De knollen liggen los van elkaar en raken de wanden niet.
+    done_when: Alle knollen liggen op de plaat in de oven.
+  - do: >-
+      Rooster ze veertig minuten zonder ze aan te raken.
+    time: 40 minuten
+    heat: oven 220 °C
+    sense: >-
+      De schil wordt donkerbruin en droog en trekt rimpels; de keuken gaat naar
+      karamel ruiken.
+    done_when: De schil is gerimpeld en donker en laat van het vlees los.
+  - do: >-
+      Draai ze om en rooster ze verder tot er stroop uit de gaatjes komt.
+    time: 20-25 minuten
+    heat: oven 220 °C
+    sense: >-
+      Uit de prikgaatjes loopt donkere, kleverige stroop die op de folie
+      aankoekt en zwart wordt.
+    done_when: Een spies glijdt zonder weerstand tot in de kern.
+    mistake: >-
+      Te vroeg eruit halen geeft zoete maar vezelige aardappel; de stroop is
+      het teken dat het zetmeel is omgezet.
+  - do: >-
+      Zet de oven uit en laat de knollen vijf minuten in de restwarmte staan.
+    time: 5 minuten
+    sense: De schil droogt verder en de stroop wordt dikker en donkerder.
+    done_when: De knollen zijn nog heet maar hebben opgehouden met sissen.
+  - do: >-
+      Breek ze met een tang open en dien ze direct op, eventueel met kaneel en
+      zout.
+    uses: [kaneel, zout]
+    time: 3 minuten
+    sense: >-
+      Het vlees is dieporanje, nat en stroperig en dampt; de schil laat er in
+      één vel van af.
+    done_when: De knollen liggen open en dampend op tafel.
+chefs_secrets:
+  - >-
+    Hoog en lang roosteren, niet matig en kort. De zoetheid komt van zetmeel dat
+    in een uur tot stroop wordt omgezet.
+  - >-
+    Prik de knollen in. Dat is de enige manier waarop u ziet dat het zetmeel is
+    omgezet, want de stroop komt door die gaatjes.
+  - >-
+    Niets toevoegen. Boter, suiker en honing dekken precies de karamel af
+    waarvoor u een uur hebt gewacht.
+  - >-
+    Kies knollen van gelijke grootte; één kleine knol tussen vier grote is
+    verbrand voordat de rest gaar is.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Op de karretjes in de as van de koepeloven, waardoor de schil rokerig
+      wordt; in de oven ontbreekt die rooksmaak.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met pompoen in parten, die veertig minuten nodig heeft en minder stroop
+      geeft.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In de as van een houtskoolgrill met deksel, veertig tot vijftig minuten,
+      een keer omgedraaid; dat komt het dichtst bij de kar.
+serving: >-
+  Heet, in een stuk papier, in tweeën gebroken en met de hand uit de schil
+  gegeten. Als tussendoortje in de winter, nooit als nagerecht aan tafel.
+storage:
+  fridge: Drie dagen bij 4 °C, in de schil en afgedekt.
+  freezer: >-
+    Twee maanden bij -18 °C, het vlees uit de schil geschept; de structuur
+    wordt dan zachter.
+  reheat: In een oven van 200 °C tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R133, R142, R141]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Geroosterde zoete aardappel wordt in de winter in Marokkaanse steden
+      verkocht, maar voor de benaming batata helwa mchwiya hebben wij geen
+      bronbevestiging gevonden; de Arabische naam is daarom weggelaten. Laat een
+      Marokkaanse kok de gangbare naam vaststellen.
+sources: [model-knowledge]
+images:
+  hero: {id: R146-hero, status: outstanding}
+  steps: []

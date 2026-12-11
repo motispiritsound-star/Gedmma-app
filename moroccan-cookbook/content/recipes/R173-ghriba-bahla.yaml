@@ -1,0 +1,192 @@
+id: R173
+slug: ghriba-bahla
+chapter: gebak
+title_nl: Ghriba bahla — kruimelige zandkoekjes
+name_darija: ghriba bahla
+name_ar: غريبة بهلة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 22, rest: 20, rest_label: deeg laten rusten}
+intro: >-
+  Bahla betekent in het Darija ongeveer dwaas of onnozel, en dit koekje heet zo
+  omdat het nergens op lijkt: geen amandel, geen ei, geen vorm, alleen bloem,
+  olie en suiker die bij het bakken uiteenvalt in zand. Juist die kruimel is
+  het doel. Een ghriba bahla die zijn vorm houdt is te vast gekneed. Het is het
+  goedkoopste koekje van dit kapittel en in veel huizen het eerste dat een kind
+  zelf mag maken.
+equipment:
+  - item: grote mengschaal
+  - item: bakplaat met bakpapier
+  - item: zeef
+    alt: een fijne vergiet
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "200"
+        unit: ml
+        item: zonnebloemolie
+        substitute: gesmolten ongezouten boter; dan is het koekje voller van smaak
+      - qty: "150"
+        unit: g
+        item: poedersuiker
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+      - qty: "1"
+        unit: tl
+        item: bakpoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen anijs
+      - qty: "1"
+        unit: snuf
+        item: zout
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "20"
+        unit: stuk
+        item: geblancheerde amandelen
+        optional: true
+steps:
+  - do: >-
+      Rooster het sesamzaad droog in een pan tot het ruikt en licht kleurt.
+    uses: [sesamzaad]
+    time: 4 minuten
+    heat: middelhoog
+    sense: >-
+      De zaadjes gaan springen en worden strogeel; de keuken ruikt naar
+      geroosterde sesam.
+    done_when: De zaadjes zijn strogeel, niet bruin.
+    mistake: >-
+      Sesam verbrandt in seconden; haal de pan van het vuur bij de eerste
+      kleur.
+  - do: >-
+      Zeef de bloem met het bakpoeder, de poedersuiker, de anijs en het zout in
+      een grote schaal.
+    uses: [tarwebloem, bakpoeder, poedersuiker, gemalen anijs, zout]
+    time: 5 minuten
+    sense: Het poeder ligt luchtig en hoog in de schaal.
+    done_when: Alles is gezeefd en los.
+  - do: >-
+      Giet de olie er in één keer bij en wrijf hem met uw vingertoppen door de
+      bloem.
+    uses: [zonnebloemolie]
+    time: 6 minuten
+    sense: >-
+      Het mengsel wordt zanderig en valt uit uw hand als vochtig zand; het
+      houdt nog geen vorm.
+    done_when: Alle bloem is vochtig en er zit geen droog poeder meer in.
+    mistake: >-
+      Kneden in plaats van wrijven maakt het koekje hard en taai in plaats van
+      kruimelig.
+  - do: >-
+      Voeg het oranjebloesemwater en de geroosterde sesam toe en breng het
+      mengsel net samen.
+    uses: [oranjebloesemwater]
+    time: 3 minuten
+    sense: >-
+      Het deeg blijft los maar een handvol knijpt tot een bal die bij een tik
+      weer uiteenvalt.
+    done_when: Een geknepen bal houdt even stand en breekt dan.
+  - do: >-
+      Laat het deeg twintig minuten staan zodat de bloem de olie opneemt.
+    time: 20 minuten
+    sense: Het deeg oogt minder vettig en voelt droger aan.
+    done_when: Er staat geen olie meer op de bodem van de schaal.
+  - do: >-
+      Knijp ballen van veertig gram en leg ze zonder te drukken op de plaat,
+      met een amandel bovenop.
+    uses: [geblancheerde amandelen]
+    time: 8 minuten
+    sense: >-
+      De ballen zijn ruw aan de buitenkant en vertonen aan de rand al kleine
+      scheuren.
+    done_when: Er liggen ongeveer twintig ruwe ballen klaar.
+  - do: >-
+      Bak de koekjes in een oven van 160 °C tot zij lichtgoud zijn en vanzelf
+      zijn opengebarsten.
+    time: 20-22 minuten
+    heat: oven 160 °C
+    sense: >-
+      De koekjes zakken iets uit en scheuren over de hele bovenkant; de kleur
+      is zandgeel, niet bruin.
+    done_when: De koekjes zijn zandgeel en overal gebarsten.
+    mistake: >-
+      Te heet bakken kleurt de buitenkant terwijl het hart nog rauw naar bloem
+      smaakt.
+  - do: >-
+      Laat de koekjes volledig op de plaat afkoelen voordat u ze aanraakt.
+    time: 30 minuten
+    sense: >-
+      Warm zijn zij zo breekbaar dat zij in uw hand uiteenvallen; koud houden
+      zij net stand.
+    done_when: De koekjes zijn koud en laten zich voorzichtig optillen.
+chefs_secrets:
+  - >-
+    Wrijf de olie door de bloem met uw vingertoppen en kneed nooit. Elke
+    kneedbeweging kost kruimel.
+  - >-
+    Laat het deeg twintig minuten staan. Bloem heeft tijd nodig om olie op te
+    nemen; anders bakken de koekjes vettig.
+  - >-
+    Bak laag en langer op 160 °C. Deze koekjes moeten droog worden, niet
+    gekleurd.
+  - >-
+    Een geknepen bal die bij een tik uiteenvalt is precies goed. Een bal die
+    heel blijft wordt een hard koekje.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gesmolten smen in plaats van olie, in dezelfde hoeveelheid; dat geeft
+      de volle boersmaak van het platteland.
+  - kind: budget
+    traditional: true
+    text: >-
+      Zonder amandel en zonder sesam; dan is dit het goedkoopste koekje van het
+      boek.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met de helft volkorenmeel voor een noterig, iets zwaarder koekje.
+serving: >-
+  Koud bij thee of koffie, in een hoge stapel op een platte schaal. Houd een
+  bordje onder het koekje: het kruimelt bij de eerste hap.
+storage:
+  fridge: Niet nodig; in een gesloten trommel twee tot drie weken.
+  freezer: Niet aanbevolen; de kruimel wordt na ontdooien zanderig en nat.
+  reheat: Niet van toepassing; deze koekjes worden koud gegeten.
+  safety: >-
+    Het deeg bevat geen ei en geen zuivel; het risico zit alleen in vochtig
+    bewaren, waardoor de koekjes beschimmelen.
+allergens: [gluten, sesam, noten]
+cross_refs: [R172, R174, R175]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De verhouding tweehonderd milliliter olie op vijfhonderd gram bloem
+      bepaalt of het koekje kruimelt of verzandt. Zij is beredeneerd en moet in
+      een testkeuken worden bevestigd.
+    - >-
+      De betekenis van bahla als dwaas of onnozel is de uitleg die in
+      Marokkaanse keukens gangbaar is. Een taalkundige bron is hier niet
+      geraadpleegd; laat een Marokkaanse lezer dit nakijken.
+sources: [model-knowledge]
+images:
+  hero: {id: R173-hero, status: outstanding}
+  steps:
+    - {id: R173-step-wrijven, status: outstanding, caption: "De olie met de vingertoppen door de bloem gewreven tot vochtig zand"}
+    - {id: R173-step-gebarsten, status: outstanding, caption: "De gebakken koekjes, zandgeel en over de hele bovenkant gescheurd"}

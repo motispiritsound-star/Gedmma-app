@@ -1,0 +1,189 @@
+id: R192
+slug: mhalbi
+chapter: desserts
+title_nl: Mhalbi — melkpudding met oranjebloesem
+name_darija: mhalbi
+name_ar: محلبي
+region: Fez
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 15, rest: 180, rest_label: koud laten opstijven}
+intro: >-
+  Mhalbi is de gladde tegenhanger van rijstpudding: geen korrel te bekennen,
+  alleen melk die met maizena is gebonden tot een pudding die net op het mes
+  blijft staan. Hij wordt koud gegeten, met kaneel in een patroon over de
+  bovenkant en gehakte amandel erop. In Fez staat hij op bruiloften in kleine
+  glazen. Het binden vraagt aandacht: de maizena moet koud worden aangemaakt,
+  anders ontstaan er klonten die er niet meer uit gaan.
+equipment:
+  - item: steelpan met dikke bodem
+  - item: garde
+  - item: vier glazen of schaaltjes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: l
+        item: volle melk
+      - qty: "80"
+        unit: g
+        item: maizena
+      - qty: "120"
+        unit: g
+        item: kristalsuiker
+      - qty: "1"
+        unit: snuf
+        item: zout
+      - qty: "3"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "0,5"
+        unit: tl
+        item: mastiek (gum arabic)
+        note: fijngestampt met suiker
+        optional: true
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "3"
+        unit: el
+        item: geblancheerde amandelen
+        note: grof gehakt
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+        optional: true
+steps:
+  - do: >-
+      Maak de maizena koud aan met tweehonderd milliliter van de melk.
+    uses: [maizena, volle melk]
+    time: 4 minuten
+    sense: >-
+      Het mengsel is wit, dun en volledig glad; er blijven geen klontjes aan de
+      garde hangen.
+    done_when: Het mengsel is glad en klontvrij.
+    mistake: >-
+      Maizena in warme melk strooien geeft klonten die er met geen garde meer
+      uit gaan.
+  - do: >-
+      Breng de rest van de melk met de suiker, het zout en de mastiek net aan
+      de kook.
+    uses: [kristalsuiker, zout, mastiek (gum arabic)]
+    time: 6 minuten
+    heat: middelzacht
+    sense: >-
+      De melk trilt aan de rand en er stijgt damp op; de suiker is volledig
+      opgelost.
+    done_when: De melk is heet en de suiker is opgelost.
+    safety: >-
+      Blijf bij de pan; melk kookt in seconden over de rand.
+  - do: >-
+      Giet het maizenamengsel in een straal bij de hete melk, onder
+      voortdurend kloppen.
+    time: 4 minuten
+    heat: middelzacht
+    sense: >-
+      De melk wordt binnen een minuut zichtbaar dikker en de garde laat sporen
+      achter.
+    done_when: De melk is dikker en de garde laat sporen na.
+  - do: >-
+      Laat de pudding drie minuten zacht doorkoken terwijl u blijft kloppen.
+    time: 4 minuten
+    heat: zacht
+    sense: >-
+      De pudding bolt op bij het koken en de smaak van rauwe maizena verdwijnt;
+      hij loopt dik van de garde.
+    done_when: De pudding is dik en loopt traag van de garde.
+    mistake: >-
+      Te kort koken laat een melige maizenasmaak achter die koud nog sterker
+      is.
+  - do: >-
+      Haal de pan van het vuur en roer het oranjebloesemwater erdoor.
+    uses: [oranjebloesemwater]
+    time: 2 minuten
+    sense: De pudding ruikt direct naar oranjebloesem en wordt iets dunner.
+    done_when: Het oranjebloesemwater is opgenomen.
+  - do: >-
+      Verdeel de pudding over de glazen en strijk de bovenkant glad.
+    time: 4 minuten
+    sense: Het oppervlak is vlak en glanzend en er zitten geen luchtbellen in.
+    done_when: De glazen zijn gevuld en het oppervlak is glad.
+  - do: >-
+      Zet de glazen drie uur in de koelkast tot de pudding stevig is.
+    time: 180 minuten
+    heat: koelkast
+    sense: >-
+      De pudding is koud en stevig; een lepel laat een rand achter die blijft
+      staan.
+    done_when: De pudding is stevig en koud.
+  - do: >-
+      Bestrooi de glazen met kaneel, amandel en zo nodig sesam.
+    uses: [kaneel, geblancheerde amandelen, sesamzaad]
+    time: 4 minuten
+    sense: >-
+      De kaneel ligt als een scherp patroon op het witte oppervlak en zakt niet
+      weg.
+    done_when: Alle glazen zijn bestrooid.
+    mistake: >-
+      Bestrooien voor het koelen laat de kaneel in de pudding wegzakken.
+chefs_secrets:
+  - >-
+    Maak de maizena altijd koud aan met een deel van de melk. Dat is het hele
+    verschil tussen glad en klonterig.
+  - >-
+    Kook de pudding na het binden drie minuten door. Rauwe maizena smaakt koud
+    melig.
+  - >-
+    Bestrooi pas na het koelen. Op warme pudding zakt de kaneel weg en
+    verdwijnt het patroon.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rijstmeel in plaats van maizena, zoals in oudere huizen; dan is de
+      pudding iets minder glad en voller van smaak.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater en gedroogde rozenknoppen
+      bovenop.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met plantaardige drank in plaats van melk en tien gram extra maizena.
+serving: >-
+  Koud in kleine glazen, op feesten of na een maaltijd. Zet de glazen met het
+  kaneelpatroon naar boven op het blad.
+storage:
+  fridge: >-
+    Gedekt in de koelkast twee dagen; bestrooi pas bij het opdienen.
+  freezer: Niet aanbevolen; de binding breekt en de pudding wordt waterig.
+  reheat: Niet van toepassing; mhalbi wordt koud gegeten.
+  safety: >-
+    Houd de pudding onder 5 °C en laat haar niet urenlang op kamertemperatuur
+    staan; melkgerechten gaan binnen twee dagen op.
+allergens: [melk, noten, sesam]
+cross_refs: [R191, R167, R174]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Tachtig gram maizena op een liter melk geeft een pudding die op het mes
+      blijft staan. Hoe stevig mhalbi in Marokko hoort te zijn, verschilt per
+      huis; laat een Marokkaanse kok de dikte vaststellen.
+    - >-
+      De toeschrijving aan Fez berust op het gebruik bij stadse feesten en is
+      als onzeker aangemerkt; mhalbi wordt in het hele land gemaakt.
+sources: [model-knowledge]
+images:
+  hero: {id: R192-hero, status: outstanding}
+  steps:
+    - {id: R192-step-binden, status: outstanding, caption: "Het koud aangemaakte maizenamengsel in een straal bij de hete melk"}
+    - {id: R192-step-kaneel, status: outstanding, caption: "Het kaneelpatroon over de koude, stevige pudding"}

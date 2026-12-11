@@ -1,0 +1,216 @@
+id: R133
+slug: zoete-aardappeltajine-met-kaneel
+chapter: vegetarisch
+title_nl: Zoete-aardappeltajine met kaneel
+name_darija: tajine batata helwa
+name_ar: null
+region: heel Marokko
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 45, rest: 0}
+intro: >-
+  Zoete aardappel vraagt om tegenwicht, want op zichzelf wordt zij in een
+  tajine al snel te zoet. Dat tegenwicht komt hier van gember, zwarte peper en
+  een flinke hoeveelheid ui die karamelliseert in plaats van alleen zacht te
+  worden. Kaneel versterkt de zoetheid wel, maar verschuift die ook naar iets
+  warms en aromatisch, waardoor het gerecht aan de hoofdgerechtkant van de
+  tafel blijft en niet naar het nagerecht afglijdt.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: dunschiller
+  - item: houten spatel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: zoete aardappel
+        note: in blokken van 4 cm
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: in halve ringen
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "300"
+        unit: ml
+        item: water
+      - qty: "1"
+        unit: el
+        item: citroensap
+  - group: kruidenmengsel
+    items:
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+        note: gemalen
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,75"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: amandelen
+        note: geblancheerd en gebakken
+      - qty: "15"
+        unit: stuk
+        item: groene olijven
+steps:
+  - do: >-
+      Schil de zoete aardappelen en snijd ze in gelijke blokken van vier
+      centimeter.
+    uses: [zoete aardappel]
+    time: 12 minuten
+    sense: >-
+      Het vlees is feloranje en vochtig en kleurt aan de lucht binnen enkele
+      minuten donkerder.
+    done_when: Alle blokken zijn ongeveer even groot.
+    mistake: >-
+      Ongelijke blokken geven een pan waarin de helft uiteenvalt en de andere
+      helft nog hard is.
+  - do: >-
+      Verhit de olijfolie en laat de ui op middellaag vuur bakken tot hij
+      kleurt.
+    uses: [olijfolie, uien]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De ringen zakken in, worden eerst glazig en krijgen daarna goudbruine
+      randen; de geur wordt duidelijk zoet.
+    done_when: De ui is goudbruin maar nergens donker.
+  - do: >-
+      Doe de knoflook erbij en bak hem een minuut mee.
+    uses: [knoflook]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De knoflook ruikt zoet en blijft bleek tussen de bruine ui.
+    done_when: De knoflook is zacht.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [kaneel, gemalen gember, zwarte peper, kurkuma, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt roodbruin en de kaneel overheerst de geur van de pan.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat erdoor en laat die inkoken.
+    uses: [tomaten]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Leg de blokken zoete aardappel in de pan, giet het water erbij en breng
+      het aan de kook.
+    uses: [water]
+    time: 4 minuten
+    heat: hoog vuur
+    sense: De saus komt tot halverwege de blokken en kleurt dieporanje.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de zoete aardappel garen
+      zonder te roeren.
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: >-
+      De blokken worden donkerder oranje en doorschijnend aan de randen; de
+      saus wordt dik van het vrijkomende zetmeel.
+    done_when: Een mespunt gaat zonder weerstand door een blok.
+    mistake: >-
+      Roeren maakt puree van zoete aardappel; schud hoogstens aan het handvat
+      van de pan.
+  - do: >-
+      Roer het citroensap voorzichtig door de saus aan de rand van de pan en
+      laat het geheel met het deksel eraf inkoken.
+    uses: [citroensap]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt stroperig en donker; het zuur maakt de zoete geur scherper.
+    done_when: Er staat een dikke saus op de bodem, geen water.
+  - do: >-
+      Strooi de koriander, de amandelen en de olijven erover en dien op.
+    uses: [verse koriander, amandelen, groene olijven]
+    time: 3 minuten
+    sense: De amandelen knappen tussen de zachte blokken.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Laat de ui echt bruin worden. Dat is de enige bitterheid in dit gerecht en
+    zonder die bitterheid wordt het te zoet.
+  - >-
+    Een ruime hoeveelheid zwarte peper hoort hier bij de zoetheid, niet bij de
+    hitte; driekwart theelepel is geen vergissing.
+  - >-
+    Het citroensap gaat er pas aan het eind in en nooit aan het begin; zuur
+    vertraagt het gaar worden van zoete aardappel.
+  - >-
+    Een olijf naast een zoet blok is het hele punt van deze combinatie; laat ze
+    niet weg.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met pompoen naast de zoete aardappel, zoals in het zuiden gebeurt waar
+      beide tegelijk op de markt liggen.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gewone aardappel voor de helft van het gewicht, wat het gerecht
+      minder zoet maakt.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      De blokken eerst dertig minuten geroosterd in een oven van 220 °C en
+      daarna tien minuten in de saus; dat geeft een dieper gebrande smaak.
+serving: >-
+  Als warme schaal met khobz, of naast een gerecht met zuur en zout zoals
+  olijven en ingemaakte citroen, dat hier beter werkt dan nog iets zoets.
+storage:
+  fridge: Vier dagen bij 4 °C; de smaak wordt zoeter van staan.
+  freezer: Twee maanden bij -18 °C; de blokken worden na ontdooien zacht.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten]
+cross_refs: [R123, R120, R082]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Zoete aardappel is in Marokko vooral marktgroente en wordt het vaakst
+      geroosterd gegeten; wij hebben geen bron gevonden die een tajine van
+      zoete aardappel als vastgelegd gerecht beschrijft en de Arabische naam is
+      daarom weggelaten. Laat een Marokkaanse kok nagaan of batata helwa in een
+      tajine gebruikelijk is.
+sources: [model-knowledge]
+images:
+  hero: {id: R133-hero, status: outstanding}
+  steps: []

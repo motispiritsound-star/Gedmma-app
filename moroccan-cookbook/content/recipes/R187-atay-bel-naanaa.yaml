@@ -1,0 +1,183 @@
+id: R187
+slug: atay-bel-naanaa
+chapter: desserts
+title_nl: Atay bel na'na' — Marokkaanse muntthee
+name_darija: atay bel na3na3
+name_ar: أتاي بالنعناع
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 10, cook: 15, rest: 0}
+intro: >-
+  Muntthee is in Marokko geen drank maar een handeling: wie binnenkomt krijgt
+  thee, en wie thee zet doet dat waar iedereen bij zit. Groene gunpowderthee
+  wordt eerst omgespoeld om de bitterheid eraf te halen, dan getrokken, dan met
+  munt en suiker aangevuld en van hoogte in de glazen geschonken zodat er een
+  schuimkraag op staat. Het inschenken van hoogte is geen vertoon maar lucht in
+  de thee, die de smaak opent.
+equipment:
+  - item: metalen theepot met tuit
+    alt: een gewone theepot; het schenken van hoogte lukt dan minder goed
+    safety: >-
+      Een metalen berrad wordt heet over de hele kan; gebruik een doek om het
+      handvat te pakken en zet de pot op een onderzetter.
+  - item: smalle theeglazen
+  - item: waterkoker of ketel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "2"
+        unit: el
+        item: groene thee (gunpowder)
+        where: >-
+          Marokkaanse winkels verkopen gunpowder per pak; de korrels moeten hard
+          en gesloten zijn.
+      - qty: "1"
+        unit: bos
+        item: verse munt
+        note: Marokkaanse munt, met steel
+        substitute: gedroogde munt, twee eetlepels; minder fris van smaak
+      - qty: "80"
+        unit: g
+        item: kristalsuiker
+        note: naar smaak, vaak meer
+      - qty: "1"
+        unit: l
+        item: water
+        note: net gekookt
+steps:
+  - do: >-
+      Verwarm de theepot door hem met heet water om te spoelen en giet dat weg.
+    uses: [water]
+    time: 2 minuten
+    sense: De pot is warm in de hand en de binnenkant is nat en schoon.
+    done_when: De pot is warm en leeg.
+  - do: >-
+      Doe de thee in de pot, giet er een half glas kokend water op en zwenk dat
+      twintig seconden.
+    uses: [groene thee (gunpowder), water]
+    time: 2 minuten
+    heat: kokend water
+    sense: >-
+      Het water wordt direct geelgroen en schuimt licht; de korrels beginnen
+      open te gaan.
+    done_when: Het water is geelgroen en de korrels zijn gezwollen.
+  - do: >-
+      Giet dit eerste water weg en houd de natte bladeren in de pot.
+    time: 1 minuut
+    sense: >-
+      De bladeren liggen open en nat op de bodem en ruiken grasachtig in plaats
+      van bitter.
+    done_when: Het eerste water is weggegoten.
+    mistake: >-
+      Dit water bewaren maakt de thee bitter; de eerste spoeling haalt juist de
+      bitterheid eraf.
+  - do: >-
+      Vul de pot met kokend water en laat de thee drie minuten trekken.
+    uses: [water]
+    time: 4 minuten
+    heat: kokend water
+    sense: >-
+      De thee wordt helder goudgroen en de bladeren zinken naar de bodem.
+    done_when: De thee is goudgroen en de bladeren liggen onderin.
+  - do: >-
+      Was de munt, duw de bos met de steel naar beneden in de pot en voeg de
+      suiker toe.
+    uses: [verse munt, kristalsuiker]
+    time: 3 minuten
+    sense: >-
+      De munt zakt onder het oppervlak en de pot ruikt binnen enkele seconden
+      naar munt.
+    done_when: De munt is ondergedompeld en de suiker ligt in de pot.
+    mistake: >-
+      Munt in kokend water koken maakt de thee donker en bitter; zij trekt
+      alleen mee.
+  - do: >-
+      Zet de pot twee minuten op zacht vuur, zonder te laten koken.
+    time: 3 minuten
+    heat: zacht
+    sense: >-
+      Er stijgt damp op en aan de rand verschijnen kleine belletjes, maar de
+      thee komt niet aan de kook.
+    done_when: De thee dampt zonder te koken.
+  - do: >-
+      Schenk een glas vol, giet het terug in de pot en herhaal dat drie keer.
+    time: 3 minuten
+    sense: >-
+      De suiker is opgelost en de kleur van de thee is overal gelijk; op het
+      glas staat schuim.
+    done_when: De suiker is opgelost en de thee is egaal van kleur.
+  - do: >-
+      Schenk de thee van een hand hoogte in de glazen, tot er een schuimkraag
+      op staat.
+    time: 2 minuten
+    sense: >-
+      De straal valt lang en smal en slaat schuim op; op elk glas staat een
+      laag belletjes.
+    done_when: Op elk glas staat een schuimkraag.
+    safety: >-
+      Schenk boven een blad of de tafel en niet boven uw hand; de thee is
+      bijna kokend.
+chefs_secrets:
+  - >-
+    Spoel de thee één keer om en gooi dat water weg. Dat is het enige verschil
+    tussen frisse en bittere muntthee.
+  - >-
+    Laat de munt nooit koken. Zij gaat er na het trekken in en blijft maximaal
+    een paar minuten op zacht vuur.
+  - >-
+    Schenk drie keer heen en terug voordat u uitschenkt. Dat mengt de suiker en
+    de thee beter dan roeren.
+  - >-
+    Schenk van hoogte. De lucht die in de straal komt, maakt de schuimkraag en
+    daarmee de smaak.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de winter met verbena, salie of absintkruid naast de munt, zoals in de
+      koude maanden in veel huizen gebeurt.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een stukje suikerbrood in plaats van kristalsuiker, zoals dat op het
+      platteland nog wordt gebruikt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder suiker, met de munt apart in het glas; dat is geen Marokkaanse
+      gewoonte maar wel een gangbare wens.
+serving: >-
+  In smalle glazen, drie rondes na elkaar, bij gebak of na het eten. Het eerste
+  glas is het sterkste, het derde het zoetste.
+storage:
+  fridge: >-
+    Overgebleven thee één dag gedekt in de koelkast; schenk hem koud met
+    ijsblokjes.
+  freezer: Niet van toepassing.
+  reheat: >-
+    Verwarm zonder te koken; opnieuw koken maakt de thee bitter en vlak van
+    smaak.
+  safety: >-
+    Was de munt onder stromend water voor gebruik; verse kruiden kunnen aarde
+    en bacteriën meebrengen.
+allergens: []
+cross_refs: [R188, R172, R169]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De hoeveelheid suiker verschilt per huis en per streek sterk; tachtig gram
+      op een liter is aan de lage kant van wat in Marokko gangbaar is. Laat een
+      Marokkaanse gastvrouw bevestigen welke hoeveelheid als normaal geldt.
+sources: [model-knowledge]
+images:
+  hero: {id: R187-hero, status: outstanding}
+  steps:
+    - {id: R187-step-spoelen, status: outstanding, caption: "Het eerste water dat van de theeblaadjes wordt weggegoten"}
+    - {id: R187-step-munt, status: outstanding, caption: "De bos munt met de steel naar beneden in de pot geduwd"}
+    - {id: R187-step-schenken, status: outstanding, caption: "De thee van een hand hoogte ingeschonken met een schuimkraag op het glas"}

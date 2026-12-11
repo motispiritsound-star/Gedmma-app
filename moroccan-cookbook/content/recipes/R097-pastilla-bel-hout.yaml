@@ -1,0 +1,299 @@
+id: R097
+slug: pastilla-bel-hout
+chapter: vis
+title_nl: Pastilla bel hout — zeevruchtenpastilla
+name_darija: pastilla bel hout
+name_ar: بسطيلة بالحوت
+region: Casablanca en Essaouira
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 70, cook: 40, rest: 20, rest_label: vulling laten afkoelen}
+intro: >-
+  De zeevruchtenversie van pastilla is jonger dan de klassieke met duif of kip
+  en volgt een andere logica: geen poedersuiker, geen kaneel, geen amandelen.
+  In plaats daarvan chermoula, vermicelli en drie soorten zeevruchten, en de
+  enige zoetheid komt van de gebakken warqa zelf. Het is een gerecht van de
+  kustrestaurants en van feestelijke familietafels in Casablanca. De vulling
+  moet volledig koud zijn voordat zij in het deeg gaat; warme vulling maakt de
+  bodem binnen enkele minuten week.
+equipment:
+  - item: ronde springvorm of pastillavorm van 26 cm
+    alt: een ovenvaste koekenpan van dezelfde maat
+  - item: brede koekenpan
+  - item: zeef
+  - item: bakkwast
+    alt: een stuk keukenpapier met boter eraan
+  - item: oven
+    safety: >-
+      Warqa is dun en brandt snel. Blijf bij de oven in de laatste vijf minuten
+      en zet de vorm nooit op de bovenste richel.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "10"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, twee vellen per laag omdat het dunner is
+      - qty: "80"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten, om te bestrijken
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: losgeklopt, om te sluiten
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: verse witte vis
+        note: zonder graat, in blokken
+        substitute: kabeljauw of zeewolf; stevige vis valt minder uiteen
+      - qty: "250"
+        unit: g
+        item: garnalen
+        note: gepeld
+      - qty: "250"
+        unit: g
+        item: pijlinktvis
+        note: in ringen
+      - qty: "100"
+        unit: g
+        item: vermicelli (sh'ria)
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "1"
+        unit: stuk
+        item: groene paprika
+        note: in kleine blokjes
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: fijngehakt
+      - qty: "12"
+        unit: stuk
+        item: groene olijven
+        note: ontpit, gehalveerd
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "0,5"
+        unit: bos
+        item: verse peterselie
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de koriander, de peterselie en de knoflook met het zout fijn en roer
+      de komijn, beide soorten paprika, het citroensap en drie eetlepels olie
+      erdoor.
+    uses: [verse koriander, verse peterselie, knoflook, zout, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), citroensap, olijfolie]
+    time: 10 minuten
+    sense: De chermoula is diepgroen, dik en ruikt scherp naar knoflook en komijn.
+    done_when: Er zijn geen hele blaadjes meer te zien.
+  - do: >-
+      Schep tweederde van de chermoula door de vis, de garnalen en de inktvis en
+      laat alles in de koelkast staan.
+    uses: [verse witte vis, garnalen, pijlinktvis]
+    time: 20 minuten
+    sense: De zeevruchten zijn groen bedekt en het vlees voelt vaster aan.
+    done_when: Alles is gemarineerd en gekoeld.
+  - do: >-
+      Kook de vermicelli volgens de aanwijzing op het pak, giet hem af, spoel hem
+      koud en knip hem met een schaar in korte stukken.
+    uses: [vermicelli (sh'ria)]
+    time: 10 minuten
+    sense: De draden zijn zacht maar nog veerkrachtig en kleven niet aan elkaar.
+    done_when: De vermicelli is afgekoeld en in korte stukken geknipt.
+    mistake: >-
+      Lange draden maken het aansnijden van de pastilla onmogelijk.
+  - do: >-
+      Verhit vier eetlepels olijfolie en laat de ui met de paprika zacht worden.
+    uses: [olijfolie, uien, groene paprika]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de paprika verliest zijn rauwe geur.
+    done_when: De ui is doorschijnend en de paprika is zacht.
+  - do: >-
+      Voer het vuur op, doe de inktvisringen erbij en bak ze tot het vocht dat
+      zij afgeven weer verdampt is.
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Eerst loopt de pan vol vocht; daarna wordt het droog en beginnen de ringen
+      te sissen.
+    done_when: Er staat geen vocht meer in de pan en de ringen zijn zacht.
+    mistake: >-
+      Inktvis die in zijn eigen vocht blijft koken wordt rubberachtig; laat het
+      verdampen.
+  - do: >-
+      Doe de vis en de garnalen erbij met de rest van de chermoula en bak alles
+      kort tot de vis net ondoorzichtig is.
+    time: 5 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De vis valt in grove schilfers uiteen en de garnalen worden roze en krullen
+      op.
+    done_when: De vis is ondoorzichtig en de garnalen zijn roze.
+  - do: >-
+      Giet het mengsel in een zeef boven een kom en laat al het vocht
+      weglopen.
+    time: 8 minuten
+    sense: Er loopt een flinke hoeveelheid groen vocht in de kom.
+    done_when: Er druipt geen vocht meer uit de zeef.
+    mistake: >-
+      Vochtige vulling maakt de bodem van de pastilla week; dit is de
+      belangrijkste stap van het recept.
+  - do: >-
+      Meng de uitgelekte zeevruchten met de vermicelli, de ingemaakte citroen en
+      de olijven en laat de vulling volledig afkoelen.
+    uses: [ingemaakte citroen, groene olijven]
+    time: 20 minuten
+    sense: De vulling is lauw tot koud en plakt licht aan elkaar.
+    done_when: De vulling voelt koud aan de handrug.
+  - do: >-
+      Bestrijk de vorm met gesmolten boter en leg vijf vellen warqa als een ster
+      in de vorm, met de randen ruim over de kant.
+    uses: [ongezouten boter, warqa-vellen]
+    time: 10 minuten
+    sense: De vellen overlappen in het midden en hangen rondom over de rand.
+    done_when: De bodem is dubbel bedekt en er hangt overal rand over.
+  - do: >-
+      Schep de vulling erin, druk haar vlak aan en leg twee vellen bovenop.
+    time: 6 minuten
+    sense: De vulling ligt in een gelijkmatige laag van ongeveer drie centimeter.
+    done_when: De vulling is vlak en volledig bedekt.
+  - do: >-
+      Klap de overhangende randen naar binnen, strijk ze met het losgeklopte ei
+      vast en leg de laatste drie vellen als een dek erover.
+    uses: [eieren]
+    time: 8 minuten
+    sense: Het pakket is rondom gesloten en er komt geen vulling meer uit.
+    done_when: De pastilla is dicht en vastgestreken.
+  - do: >-
+      Bestrijk de bovenkant met boter, strooi het sesamzaad erover en bak de
+      pastilla in de oven.
+    uses: [sesamzaad]
+    time: 30-35 minuten
+    heat: oven op 190 °C
+    sense: >-
+      De bovenkant kleurt goudbruin, blaast licht op en de rand wordt donkerder
+      dan het midden.
+    done_when: De hele bovenkant is goudbruin en knapperig.
+  - do: >-
+      Keer de pastilla voorzichtig op een schaal, bak de onderkant nog kort en
+      strooi de peterselie erover.
+    uses: [verse peterselie]
+    time: 8 minuten
+    heat: oven op 190 °C
+    sense: De tweede zijde kleurt in enkele minuten goudbruin.
+    done_when: Beide zijden zijn goudbruin en de pastilla is heet.
+    mistake: >-
+      Aansnijden binnen vijf minuten laat de vulling uitlopen; laat haar even
+      zetten.
+chefs_secrets:
+  - >-
+    Geen poedersuiker en geen kaneel. Dit is de hartige pastilla; de zoete
+    afwerking hoort bij de versie met kip of duif.
+  - >-
+    Laat de vulling uitlekken en volledig afkoelen. Negen van de tien zachte
+    bodems komen door warme of vochtige vulling.
+  - >-
+    Bak de inktvis droog voordat de vis erbij gaat. Inktvis geeft zijn vocht
+    laat af en alleen de pan kan dat nog weg krijgen.
+  - >-
+    Werk met warqa onder een vochtige doek. De vellen drogen in enkele minuten
+    uit en scheuren dan bij het inklappen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Essaouira met mosselen in plaats van garnalen, afhankelijk van de
+      vangst van de dag.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met filodeeg in plaats van warqa; neem twee vellen per laag en bestrijk
+      ze royaler met boter.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met alleen witte vis en vermicelli, zonder garnalen en inktvis; het
+      gerecht blijft herkenbaar en kost een derde.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In een ovenvaste koekenpan in plaats van een springvorm, zoals thuis vaak
+      gebeurt; het keren gaat dan gemakkelijker.
+serving: >-
+  Heel op tafel, in parten gesneden, met citroen. Als voorgerecht bij een
+  feestmaaltijd of als hoofdgerecht met een salade. Wordt gedeeld uit één schaal.
+storage:
+  fridge: >-
+    Bereide vis één dag bij 4 °C. De korst wordt week; dat is onvermijdelijk.
+  freezer: >-
+    Ongebakken en gevuld één maand bij -18 °C; bak hem dan vanuit bevroren
+    toestand tien minuten langer.
+  reheat: >-
+    Een kwartier in een oven van 180 °C tot 75 °C in de kern; nooit in de
+    microgolf.
+  safety: >-
+    Koel de vulling snel en in een platte schaal, niet in een diepe pan. Zet
+    gevulde, ongebakken pastilla niet langer dan een halve dag in de koelkast.
+allergens: [vis, schaaldieren, weekdieren, gluten, melk, ei, sesam]
+cross_refs: [R069, R093, R197]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De zeevruchtenpastilla is duidelijk jonger dan de klassieke pastilla, maar
+      wij hebben geen eenduidige bron voor haar ontstaan of voor de vraag welke
+      stad haar als eerste op de kaart zette. De toeschrijving aan Casablanca en
+      Essaouira is aannemelijk maar niet bevestigd; laat een Marokkaanse kok of
+      een regionale bron dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R097-hero, status: outstanding}
+  steps:
+    - {id: R097-step-uitlekken, status: outstanding, caption: De vulling die in een zeef uitlekt}
+    - {id: R097-step-warqa, status: outstanding, caption: De vellen warqa als een ster in de vorm}
+    - {id: R097-step-sluiten, status: outstanding, caption: De randen die naar binnen worden geklapt}

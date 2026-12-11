@@ -1,0 +1,66 @@
+# Things no further production work in this environment can resolve.
+items:
+  - kind: Photography
+    detail: >-
+      No image-generation tool is available here, and no photographs exist. Every
+      required image has a written prompt and a manifest entry, and the layout
+      reserves the right space, but the book cannot be published looking like this.
+    blocks: publication
+  - kind: Kitchen testing
+    detail: >-
+      No recipe has been cooked. All 200 carry kitchen_tested false. Quantities,
+      timings and yields are reasoned, not observed. A premium cookbook needs a
+      real test kitchen pass; the dough and pastry recipes (msemen, warqa, rziza,
+      chebakia, kaab el ghazal, baghrir) need it most, because hydration and pan
+      temperature cannot be reasoned to.
+    blocks: publication
+  - kind: Culinary consultancy
+    detail: >-
+      A Moroccan cook or culinary historian should read the manuscript for
+      authenticity, regional attribution and the Darija names. Budget for it.
+    blocks: publication
+  - kind: Dutch copy-edit
+    detail: >-
+      The Dutch is written to a careful standard but has not been read by a
+      native Dutch editor. 200 recipes is roughly 200,000 words; a professional
+      copy-edit is a separate commission.
+    blocks: publication
+  - kind: Nutrition review
+    detail: >-
+      Values are computed estimates from a generic composition table with a crude
+      cooking-yield model. A registered dietitian should review the method and the
+      wording of the disclaimer before the book is sold.
+    blocks: nothing, but affects claims
+  - kind: Food-safety sign-off
+    detail: >-
+      Four recipes in the essentials chapter describe traditional home preserving
+      that no modern standard covers: R197 hamd marqad (preserved lemons, salt
+      printed as a minimum), R198 smen (salted butter ripened at about 16 C),
+      R199 khlii (meat dried then held under fat, a real Clostridium botulinum
+      risk if the meat does not dry through or does not stay submerged) and R200
+      dersa (raw garlic in oil, limited here to two days refrigerated). The book
+      states each risk plainly, keeps the conservative variant alongside the
+      traditional method, and refers the reader of R199 to the NVWA before
+      making it. A food-safety professional must review that wording for a
+      European consumer market and decide whether R199 may be printed as an
+      instruction, in adapted form, or only as a description.
+    blocks: publication of those four recipes
+  - kind: Halal ruling on land snails
+    detail: >-
+      R136 babbouche is a snail soup sold on the street in Marrakech and eaten
+      widely in Morocco, but the schools of Islamic jurisprudence judge land
+      snails differently and we are not in a position to rule on it. The recipe
+      says so plainly and refers the reader to their own authority. The brief
+      requires every recipe to be halal, so the publisher must either obtain a
+      ruling it is willing to print or drop the recipe; a replacement from the
+      street-food chapter would then be needed to keep the count at 200.
+    blocks: publication of that recipe
+  - kind: Naming of R190 zriga
+    detail: >-
+      The drink in R190 is written as a cold almond milk and attributed to
+      Marrakech with region_confidence low, because the name zriga is used for
+      more than one drink across the Maghreb and we have no source that fixes it.
+      A Moroccan cook must confirm the name. If it turns out to be wrong, the
+      recipe needs a different title or a replacement, which touches the count of
+      exactly 200 recipes.
+    blocks: publication of that recipe

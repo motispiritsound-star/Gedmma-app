@@ -1,0 +1,214 @@
+id: R092
+slug: lamstajine-met-olijven-en-ingemaakte-citroen
+chapter: tajine-vlees
+title_nl: Lamstajine met olijven en ingemaakte citroen
+name_darija: tajine lham bel zitoun wa hamd
+name_ar: طاجين لحم بالزيتون والحامض
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 145, rest: 0}
+intro: >-
+  Olijven en ingemaakte citroen zijn even goed bij lamsvlees als bij kip, maar
+  de bereiding verschilt wezenlijk: lamsvlees stooft twee keer zo lang, en
+  daarom moeten de olijven en de citroen nog later in het proces mee dan bij
+  gevogelte. De saus is een m'qualli, geel en zilt, zonder tomaat. Drie soorten
+  olijven naast elkaar geven drie soorten zout en bitter; dat is de reden dat
+  Marokkaanse keukens er zelden maar één gebruiken.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: zeef
+  - item: klein pannetje om de olijven te blancheren
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsnek, iets vetter en even geschikt
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "600"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "100"
+        unit: g
+        item: groene olijven
+        note: ontpit
+      - qty: "80"
+        unit: g
+        item: rode olijven
+        note: ontpit
+      - qty: "60"
+        unit: g
+        item: zwarte olijven
+        note: ontpit
+      - qty: "2"
+        unit: stuk
+        item: ingemaakte citroen
+        note: één in reepjes, één in parten
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kurkuma, de peper en
+      het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is diep geeloranje en ruikt warm en scherp.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf het mengsel door het vlees en laat het staan.
+    uses: [lamsschouder]
+    time: 6 minuten
+    sense: De stukken zijn overal geel gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie met de smen en laat de geraspte ui met de knoflook
+      zacht worden zonder te laten kleuren.
+    uses: [olijfolie, smen, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui valt uiteen tot een papje en blijft bleek.
+    done_when: De ui is doorschijnend en nog bleek.
+    mistake: >-
+      Gebruinde ui maakt de saus donker; een m'qualli hoort geel te blijven.
+  - do: >-
+      Leg het vlees in de pan en laat het op laag vuur net stijf worden, zonder
+      aanbraden.
+    time: 8 minuten
+    heat: laag vuur
+    sense: Het vlees verkleurt van rood naar bleek geelgrijs en laat vocht.
+    done_when: Geen stuk is aan de buitenkant nog rood.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 100-110 minuten
+    heat: laag vuur
+    sense: De saus wordt helder goudgeel en dikker; de pan pruttelt nauwelijks.
+    done_when: Het vlees laat bij een vork van het bot los.
+  - do: >-
+      Blancheer de olijven twee minuten in ruim kokend water en laat ze in een
+      zeef uitlekken.
+    uses: [groene olijven, rode olijven, zwarte olijven]
+    time: 6 minuten
+    heat: hoog vuur
+    sense: Het kookwater wordt troebel en groengrijs; de olijven ruiken milder.
+    done_when: De olijven zijn geblancheerd en uitgelekt.
+    mistake: >-
+      Olijven die niet geblancheerd zijn maken de hele saus bitter en veel te
+      zout.
+  - do: >-
+      Leg de reepjes ingemaakte citroen en de olijven in de pan en laat alles
+      samen doorwarmen.
+    uses: [ingemaakte citroen]
+    time: 15 minuten
+    heat: laag vuur
+    sense: De saus ruikt onmiddellijk zilt en scherp en kleurt iets donkerder.
+    done_when: De olijven zijn warm en de saus smaakt zout genoeg.
+  - do: >-
+      Laat de saus met het deksel eraf inkoken tot zij dik om het vlees staat.
+    time: 15-18 minuten
+    heat: middellaag vuur
+    sense: De saus wordt stroperig en loopt dik van een lepel.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Roer het citroensap en de helft van de kruiden erdoor, van het vuur af.
+    uses: [citroensap, verse koriander, verse peterselie]
+    time: 3 minuten
+    sense: Het zuur komt fris boven de zilte saus uit.
+    done_when: De saus smaakt zilt en licht zuur.
+  - do: >-
+      Schik het vlees in de schaal, leg de parten ingemaakte citroen en de
+      olijven eromheen en strooi de rest van de kruiden erover.
+    time: 5 minuten
+    sense: De gele saus staat glanzend tussen groene, rode en zwarte olijven.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Blancheer de olijven altijd twee minuten. Dat haalt het overtollige zout en
+    de bitterheid eruit zonder de smaak weg te nemen.
+  - >-
+    Drie soorten olijven in plaats van één. Groen voor het zout, rood voor de
+    volte, zwart voor de bitterheid; samen geven zij de saus diepte.
+  - >-
+    Slechts één theelepel zout in het kruidenmengsel. De olijven en de citroen
+    brengen de rest mee, en u kunt dat achteraf niet herstellen.
+  - >-
+    De schil van de ingemaakte citroen is de smaak, het vruchtvlees is het
+    zout. Schraap het vlees eruit als uw citroenen erg zout zijn.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rundvlees in blokjes, in het noorden gebruikelijk; reken op een half
+      uur extra stoven.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met alleen groene olijven als u geen drie soorten hebt; neem dan
+      tweehonderdveertig gram in totaal.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek en één ingemaakte citroen in plaats van twee; het gerecht
+      blijft herkenbaar.
+serving: >-
+  Uit de tajine met warm khobz om de saus op te nemen. Een zoete salade van
+  sinaasappel met kaneel erna geeft een mooi contrast met het zilte.
+storage:
+  fridge: Vier dagen bij 4 °C; de saus wordt zouter van staan.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [melk]
+cross_refs: [R053, R087, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R092-hero, status: outstanding}
+  steps: []

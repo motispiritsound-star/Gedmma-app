@@ -1,0 +1,209 @@
+id: R091
+slug: lham-mhammer
+chapter: tajine-vlees
+title_nl: Lham m'hammer — geroosterd lamsvlees met komijn en paprika
+name_darija: lham m'hammer
+name_ar: لحم محمر
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 160, rest: 10, rest_label: rusten na het roosteren}
+intro: >-
+  M'hammer betekent roodgemaakt, en dat is precies wat hier gebeurt: het vlees
+  wordt eerst zacht gestoofd in een pan met knoflook, komijn en paprika, en
+  daarna uit de saus gehaald en in smen geroosterd tot het een donkerrode,
+  glanzende korst heeft. Die twee bewerkingen zijn het hele recept. De saus
+  wordt afzonderlijk ingekookt tot een dikke jus en pas bij het opdienen over
+  of naast het vlees geschept, zodat de korst niet week wordt.
+equipment:
+  - item: brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: ovenschaal
+    alt: een koekenpan, als u op de plaat roostert
+  - item: oven
+    safety: >-
+      Smen spettert als het heet wordt. Zet de schaal op de middelste richel en
+      houd uw gezicht weg bij het openen van de oven.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: lamsschouder
+        note: in vier grote stukken
+        substitute: lamsnek of lamsribben, een half uur korter
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "600"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "2,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: topping
+    items:
+      - qty: "70"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        note: apart op tafel
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de komijn, de paprika, de gember,
+      de peper en het zout.
+    uses: [saffraandraadjes, gemalen komijn, zoete paprikapoeder, gemalen gember, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is dieprood en ruikt sterk naar komijn.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf het mengsel grondig door het vlees en laat het staan.
+    uses: [lamsschouder]
+    time: 8 minuten
+    sense: De stukken zijn overal dieprood gekleurd en plakken.
+    done_when: Alle stukken zijn bedekt, ook rond het bot.
+  - do: >-
+      Verhit de olijfolie en laat de geraspte ui met de knoflook zacht worden
+      zonder te laten kleuren.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui valt uiteen tot een dikke papje en ruikt zoet.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Leg het vlees in de pan, giet het water erbij en breng alles aan de kook.
+    uses: [water]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Er komt schuim op dat u met een lepel verwijdert.
+    done_when: Het schuim is weg en de pan kookt gelijkmatig.
+  - do: >-
+      Dek de pan af en laat het vlees zachtjes stoven tot het volledig zacht is.
+    time: 105-115 minuten
+    heat: laag vuur
+    sense: >-
+      De saus wordt dieprood en dik; het vlees trekt samen en laat het bot
+      bloot.
+    done_when: >-
+      Een vork gaat zonder weerstand in het vlees, dat nog wel heel blijft.
+    mistake: >-
+      Vlees dat uiteenvalt laat zich niet meer roosteren; haal het eruit zodra
+      het zacht is.
+  - do: >-
+      Haal het vlees voorzichtig uit de pan en leg het in de ovenschaal.
+    time: 5 minuten
+    sense: De stukken zijn donkerrood en zacht; ze houden net hun vorm.
+    done_when: Het vlees ligt in de schaal en de saus blijft in de pan.
+  - do: >-
+      Verdeel de smen over het vlees en rooster het in een hete oven tot de korst
+      donker en knapperig is.
+    uses: [smen]
+    time: 20-25 minuten
+    heat: oven op 220 °C
+    sense: >-
+      De smen smelt en bruist; het vlees kleurt donkerrood tot bijna bruin en
+      de randen worden krokant.
+    done_when: Het vlees glanst donkerrood en de randen zijn knapperig.
+  - do: >-
+      Laat de saus in de pan met het deksel eraf inkoken tot een dikke jus.
+    time: 20 minuten
+    heat: middellaag vuur
+    sense: De jus wordt donker, stroperig en loopt dik van een lepel.
+    done_when: De jus bedekt de bodem in een dikke laag.
+  - do: >-
+      Haal het vlees uit de oven en laat het rusten onder losjes aangelegde folie.
+    time: 10 minuten
+    sense: Het vlees ontspant; de korst blijft knapperig.
+    done_when: Het vlees heeft tien minuten gerust.
+  - do: >-
+      Schep de jus op een warme schaal, leg het vlees erop, strooi de peterselie
+      erover en zet komijn en zout apart op tafel.
+    uses: [verse peterselie, gemalen komijn, zout]
+    time: 5 minuten
+    sense: Het donkere vlees ligt op een dikke, glanzende jus.
+    done_when: De schaal staat heet op tafel met komijnzout ernaast.
+    mistake: >-
+      Jus over de korst gieten maakt haar binnen een minuut week; schep haar
+      eronder.
+chefs_secrets:
+  - >-
+    Stoven en roosteren zijn twee aparte stappen met twee aparte doelen: het
+    eerste maakt zacht, het tweede maakt korst. Sla er geen van over.
+  - >-
+    Smen in plaats van olie voor het roosteren. Het geeft de licht zure,
+    gefermenteerde smaak die van m'hammer m'hammer maakt.
+  - >-
+    Leg de jus onder het vlees, niet erover. Zo blijft de korst knapperig tot op
+    het bord.
+  - >-
+    Tweeënhalve theelepel komijn is hier normaal. Dit gerecht hoort scherp naar
+    komijn te ruiken voordat u het eerste stuk neemt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met lamsribben in plaats van schouder, zoals bij de slagers in de medina
+      gebruikelijk is; een half uur korter stoven.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Roosteren in een koekenpan met de smen in plaats van in de oven; draai de
+      stukken dan elke drie minuten.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek, die goedkoper en vetter is en de beste jus geeft.
+serving: >-
+  Op een warme schaal met de jus eronder, met khobz en komijnzout apart. Een
+  scherpe tomatensalade of ingemaakte olijven ernaast. Wordt met de hand gedeeld.
+storage:
+  fridge: Drie dagen bij 4 °C, met de jus apart bewaard.
+  freezer: Drie maanden bij -18 °C.
+  reheat: >-
+    Afgedekt in een oven van 180 °C tot 75 °C in de kern, de laatste vijf
+    minuten onbedekt om de korst terug te krijgen.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [melk]
+cross_refs: [R054, R076, R077]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R091-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,237 @@
+id: R101
+slug: vistajine-met-artisjok-en-erwtjes
+chapter: vis
+title_nl: Vistajine met artisjok en erwtjes
+name_darija: tajine l'hout bel kharchouf
+name_ar: null
+region: Rabat, lente
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 45, rest: 45, rest_label: vis marineren}
+intro: >-
+  Wat met lamsvlees werkt, werkt in het lenteseizoen ook met vis: artisjok en
+  erwtjes in een gele saus van saffraan en gember, zonder tomaat. Het verschil
+  zit in de tijd. De artisjokharten moeten vrijwel gaar zijn voordat de vis in
+  de pan gaat, want die heeft maar twintig minuten nodig. Het resultaat is
+  lichter dan de vleesversie en past bij de Atlantische kust rond Rabat, waar
+  de lenteoogst en de visvangst in dezelfde weken op de markt liggen.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: kom met citroenwater
+    alt: alleen nodig bij verse artisjokken
+  - item: vijzel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: zeewolf
+        note: in moten van 3 cm
+        substitute: kabeljauw of zeeduivel; stevige vis valt minder uiteen
+      - qty: "8"
+        unit: stuk
+        item: artisjokharten
+        note: vers of uit de pot
+      - qty: "300"
+        unit: g
+        item: verse erwtjes
+        note: gedopt
+        substitute: diepvrieserwtjes, die vijf minuten korter nodig hebben
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "300"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "0,5"
+        unit: bos
+        item: verse koriander
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in reepjes
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Wrijf de koriander en de knoflook met het zout fijn en roer de komijn, het
+      citroensap en twee eetlepels olijfolie erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, citroensap, olijfolie]
+    time: 8 minuten
+    sense: De marinade is diepgroen en dun genoeg om in te wrijven.
+    done_when: De marinade is glad en gelijkmatig van kleur.
+  - do: >-
+      Bestrijk de moten vis ermee en laat ze afgedekt in de koelkast staan.
+    uses: [zeewolf]
+    time: 45 minuten
+    sense: De vis is overal groen bedekt en het vlees voelt iets vaster aan.
+    done_when: De vis heeft drie kwartier gekoeld gemarineerd.
+  - do: >-
+      Snijd verse artisjokharten in vieren en houd ze in citroenwater; harten uit
+      de pot laat u uitlekken en afspoelen.
+    uses: [artisjokharten]
+    time: 12 minuten
+    sense: Het snijvlak van een verse artisjok wordt binnen een minuut bruin.
+    done_when: De harten liggen onder water of uitgelekt klaar.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kurkuma, de peper en
+      het zout voor de saus.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is diep geeloranje en ruikt warm en aards.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Verhit drie eetlepels olijfolie en laat de ui zacht worden zonder te laten
+      kleuren.
+    uses: [olijfolie, uien]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en blijft bleek; de pan ruikt zoet.
+    done_when: De ui is doorschijnend en nog bleek.
+    mistake: >-
+      Gebruinde ui maakt de saus donker, en deze saus hoort geel te blijven.
+  - do: >-
+      Strooi het kruidenmengsel erover, giet het water erbij en breng alles aan
+      een zachte kook.
+    uses: [water]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De saus is helder geel en pruttelt zacht.
+    done_when: De saus kookt gelijkmatig en is geel van kleur.
+  - do: >-
+      Leg de artisjokharten in de saus, dek de pan af en laat ze bijna gaar
+      worden.
+    time: 18-22 minuten
+    heat: laag vuur
+    sense: De harten worden mat en lichtgeel en nemen de saffraan op.
+    done_when: Een mespunt gaat bijna zonder weerstand door een hart.
+    mistake: >-
+      Artisjok die samen met de vis in de pan gaat blijft hard; zij heeft drie
+      keer zo lang nodig.
+  - do: >-
+      Leg de moten vis tussen de artisjokken, schep saus eroverheen en dek de pan
+      weer af.
+    time: 14-16 minuten
+    heat: laag vuur
+    sense: >-
+      De vis wordt van doorschijnend ondoorzichtig wit en laat aan de randen los.
+    done_when: >-
+      De vis laat in schilfers los en is 63 °C in de kern.
+  - do: >-
+      Strooi de erwtjes eromheen en laat ze met het deksel eraf net gaar worden.
+    uses: [verse erwtjes]
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: >-
+      De erwtjes worden feller groen en de saus trekt samen tot een dunne,
+      glanzende laag.
+    done_when: De erwtjes zijn zacht maar nog rond en groen.
+  - do: >-
+      Leg de reepjes ingemaakte citroen erbij, sprenkel het citroensap erover en
+      strooi de koriander erop.
+    uses: [ingemaakte citroen, citroensap, verse koriander]
+    time: 4 minuten
+    heat: laag vuur
+    sense: De saus ruikt zilt en fris boven de zoete uienbasis uit.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Werk in twee tempo's: eerst de artisjok twintig minuten alleen, dan de vis
+    erbij. Alles tegelijk mislukt altijd.
+  - >-
+    Houd de saus geel. Geen tomaat en geen paprika; dat onderscheidt dit gerecht
+    van de rode vistajines van Safi en Casablanca.
+  - >-
+    Erwtjes op het laatst en met het deksel eraf. Zo blijven ze groen en kookt de
+    saus tegelijk in.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kardoen in plaats van artisjokharten, zoals bij de vleesversie in Fez;
+      de stooftijd blijft gelijk.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Buiten het seizoen met diepvrieserwtjes en artisjokharten uit de pot; de
+      structuur is zachter maar het gerecht blijft goed.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de goedkoopste stevige witte vis van de dag; de saus en de groenten
+      zijn hier de hoofdzaak.
+serving: >-
+  In een platte schaal met khobz, als lentegerecht. Een eenvoudige
+  komkommersalade ernaast is genoeg. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Bereide vis één dag bij 4 °C.
+  freezer: Niet aan te raden; vis, artisjok en erwtjes worden alle drie week.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: >-
+    Marineer de vis in de koelkast en gebruik een schone schaal voor de gegaarde
+    vis.
+allergens: [vis]
+cross_refs: [R072, R060, R093]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Artisjok met erwtjes is een bekende lentecombinatie in de Marokkaanse
+      keuken, maar vooral met vlees. Of de visversie in Rabat een eigen
+      traditie heeft, en onder welke naam, hebben wij niet kunnen vaststellen;
+      de Arabische naam is daarom weggelaten. Laat een Marokkaanse kok of een
+      regionale bron dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R101-hero, status: outstanding}
+  steps: []

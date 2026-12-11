@@ -1,0 +1,161 @@
+id: R024
+slug: warqa
+chapter: brood
+title_nl: Warqa — Marokkaanse deegvellen voor pastilla en briouats
+name_darija: warqa
+name_ar: ورقة
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 60, cook: 30, rest: 40, rest_label: rusten}
+intro: >-
+  Warqa betekent blad, en dat is precies wat het is: een vel deeg zo dun dat u
+  er een krant door kunt lezen. Het wordt niet uitgerold maar met een bal zacht,
+  kleverig deeg op een omgekeerde hete pan getikt, waarbij elke tik een
+  doorschijnend plekje achterlaat tot er een rond vel ontstaat. Het is de
+  moeilijkste techniek in dit boek en vraagt oefening. Wie de tijd niet heeft,
+  gebruikt filodeeg; het resultaat is anders maar werkbaar.
+equipment:
+  - item: omgekeerde pan of warqa-plaat
+    alt: een gladde, omgekeerde koekenpan met dikke bodem
+    safety: U werkt met de hand dicht bij een heet oppervlak. Houd een schaal koud water binnen bereik.
+  - item: grote kom
+  - item: vochtige doek
+  - item: bakpapier
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+        note: bloem met veel gluten
+      - qty: "50"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "380"
+        unit: ml
+        item: water
+        note: lauw, in delen
+      - qty: "2"
+        unit: el
+        item: zonnebloemolie
+      - qty: "1"
+        unit: tl
+        item: azijn
+        note: maakt het deeg rekbaarder
+steps:
+  - do: >-
+      Meng de bloem, de griesmeel en het zout en voeg het water in delen toe tot
+      een zeer slap, kleverig deeg dat u nog net kunt oppakken.
+    uses: [tarwebloem, fijne griesmeel (smida), zout, water]
+    time: 10 minuten
+    sense: >-
+      Het deeg is veel natter dan brooddeeg en loopt tussen uw vingers door als
+      dik beslag.
+    done_when: Het deeg valt in een trage, samenhangende sliert van de hand.
+    mistake: >-
+      Een deeg dat u comfortabel kunt kneden is te stijf. Warqa-deeg hoort
+      oncomfortabel nat te zijn.
+  - do: >-
+      Sla en trek het deeg in de kom: pak het op, laat het terugvallen, en herhaal
+      tot het glanst en lange draden trekt. Voeg de olie en de azijn toe.
+    uses: [zonnebloemolie, azijn]
+    time: 20 minuten
+    sense: >-
+      Het deeg wordt zijdeachtig, trekt draden van twintig centimeter en laat de
+      kom schoner achter dan in het begin.
+    done_when: Het deeg hangt in lange, onbroken draden aan uw hand.
+    mistake: Te kort doorslaan geeft een deeg dat op de plaat scheurt in plaats van kleeft.
+  - do: Dek het deeg af met een vochtige doek en laat het rusten.
+    time: 40 minuten
+    heat: kamertemperatuur
+    sense: Het deeg wordt slapper en nog kleveriger.
+    done_when: Het deeg loopt langzaam uit als u de kom scheef houdt.
+  - do: >-
+      Zet de omgekeerde pan op het vuur en laat hem warm worden tot een druppel
+      water er in drie seconden verdampt.
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: Een druppel water danst kort en verdwijnt zonder te spetteren.
+    done_when: Water verdampt in ongeveer drie seconden; heter en het deeg plakt vast.
+    mistake: >-
+      Een te hete plaat laat het deeg direct stollen en scheuren; dan krijgt u
+      losse snippers in plaats van een vel.
+  - do: >-
+      Neem een handvol deeg en tik het met korte, snelle bewegingen op de hete
+      plaat, in een spiraal van buiten naar binnen, zodat elke tik een dun
+      plekje achterlaat dat aan het vorige vastkleeft.
+    time: 1-2 minuten per vel
+    sense: >-
+      Elke tik laat een doorschijnende vlek achter; de vlekken groeien aan elkaar
+      tot een rond vel.
+    done_when: >-
+      Het vel is rond, ongeveer dertig centimeter en overal gesloten.
+  - do: >-
+      Laat het vel een paar seconden drogen en haal het dan met de vingers vanaf
+      de rand van de plaat.
+    time: 20 seconden per vel
+    sense: >-
+      Het vel wordt mat en de randen komen van de plaat los; het voelt als zacht
+      papier.
+    done_when: Het vel laat in één geheel los zonder te scheuren.
+    mistake: >-
+      Te lang laten liggen maakt het vel bros en het breekt dan bij het vouwen.
+  - do: >-
+      Stapel de vellen met bakpapier ertussen onder een vochtige doek.
+    time: 2 minuten
+    sense: De vellen blijven soepel in plaats van uit te drogen.
+    done_when: Alle vellen liggen gestapeld en afgedekt.
+  - do: >-
+      Gebruik de vellen meteen, of wikkel de stapel in plastic en bewaar hem
+      gekoeld.
+    time: 3 minuten
+    sense: De stapel voelt zacht en buigzaam aan.
+    done_when: De vellen zijn verwerkt of ingepakt.
+chefs_secrets:
+  - >-
+    De plaat hoort niet heet genoeg te zijn om te bakken, alleen om te drogen.
+    Dat is het verschil tussen warqa en een pannenkoek.
+  - >-
+    Oefen op kleine vellen van vijftien centimeter voordat u aan grote begint.
+    De beweging is belangrijker dan het formaat.
+  - >-
+    Een gescheurd vel is geen verloren vel. Voor briouats en pastilla worden de
+    vellen toch gestapeld; gebruik de beschadigde onderin.
+  - >-
+    De azijn is geen traditioneel ingrediënt in elk huis, maar hij maakt het deeg
+    merkbaar rekbaarder en vergeeflijker voor wie het voor het eerst doet.
+variations:
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Filodeeg is de gangbare vervanging. Gebruik twee lagen per warqa-vel en
+      bestrijk ze met gesmolten boter; het resultaat is krokanter en minder soepel.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Met een echte warqa-plaat, een vlakke metalen schijf op een laag vuur,
+      gaat het sneller en gelijkmatiger dan met een omgekeerde pan.
+serving: >-
+  Warqa is geen gerecht maar een bouwsteen: voor pastilla, briouats, rziza en
+  zoete pakketjes met amandelpasta.
+storage:
+  fridge: >-
+    Drie dagen, in plastic gewikkeld met bakpapier tussen de vellen.
+  freezer: >-
+    Twee maanden bij -18 °C; laat de stapel in de koelkast ontdooien, nooit op de
+    warmte.
+  reheat: Niet van toepassing; de vellen worden in een gerecht verwerkt.
+allergens: [gluten]
+cross_refs: [R027, R158, R172]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R024-hero, status: outstanding}
+  steps:
+    - {id: R024-step-tikken, status: outstanding, caption: Het deeg dat in een spiraal op de hete plaat wordt getikt}
+    - {id: R024-step-losmaken, status: outstanding, caption: Het doorschijnende vel dat vanaf de rand wordt losgemaakt}

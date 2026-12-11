@@ -1,0 +1,184 @@
+id: R163
+slug: tamr-mahchi
+chapter: ramadan
+title_nl: Tmer mahchi bel louz — dadels gevuld met amandelspijs
+name_darija: tmer mahchi bel louz
+name_ar: تمر محشي باللوز
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 35, cook: 0, rest: 60, rest_label: laten opstijven voor het opdienen}
+intro: >-
+  De vasten wordt verbroken met een dadel, en op een tafel waar bezoek komt is
+  die dadel gevuld: opengesneden, ontpit en volgestopt met amandelspijs van
+  gemalen amandelen, poedersuiker en oranjebloesemwater. Er komt geen vuur bij
+  kijken en er is niets aan te bederven behalve de verhouding, want te veel
+  suiker maakt de spijs korrelig en te weinig boter laat haar uiteenvallen.
+equipment:
+  - item: scherp mesje
+  - item: kom
+  - item: platte schaal
+    alt: papieren vormpjes voor elke dadel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "24"
+        unit: stuk
+        item: medjouldadels
+        note: groot en zacht
+        where: >-
+          Kies zachte dadels met een gave schil; droge dadels scheuren bij het
+          openen.
+  - group: vulling
+    items:
+      - qty: "200"
+        unit: g
+        item: amandelpoeder
+        substitute: geblancheerde amandelen, zelf fijngemalen; iets grover van structuur
+      - qty: "80"
+        unit: g
+        item: poedersuiker
+      - qty: "30"
+        unit: g
+        item: boter
+        note: zacht, op kamertemperatuur
+      - qty: "1,5"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+      - qty: "24"
+        unit: stuk
+        item: geblancheerde amandelen
+        note: heel, ongebakken
+      - qty: "1"
+        unit: tl
+        item: sesamzaad
+        note: geroosterd
+        optional: true
+steps:
+  - do: >-
+      Meng het amandelpoeder met de poedersuiker, de kaneel en het zout.
+    uses: [amandelpoeder, poedersuiker, gemalen kaneel, zout]
+    time: 5 minuten
+    sense: >-
+      Het mengsel is licht, droog en egaal beige en ruikt naar marsepein.
+    done_when: Er zitten geen klontjes poedersuiker meer in.
+  - do: >-
+      Kneed de zachte boter en het oranjebloesemwater erdoor tot een stevige
+      spijs.
+    uses: [boter, oranjebloesemwater]
+    time: 8 minuten
+    sense: >-
+      De spijs wordt samenhangend en licht vettig; zij laat zich tot een bal
+      rollen die niet uiteenvalt.
+    done_when: De spijs plakt aan zichzelf en niet aan uw handen.
+    mistake: >-
+      Te veel vocht maakt de spijs plakkerig; voeg het oranjebloesemwater per
+      halve eetlepel toe.
+  - do: >-
+      Snijd elke dadel aan één lange zijde open en haal de pit eruit.
+    uses: [medjouldadels]
+    time: 12 minuten
+    sense: >-
+      De dadel blijft aan de andere zijde heel en opent als een bootje; de pit
+      laat met een draaiende beweging los.
+    done_when: Alle dadels zijn open en ontpit, zonder door te snijden.
+    mistake: >-
+      Helemaal doorsnijden laat de vulling er aan de onderkant uit vallen.
+  - do: >-
+      Rol van de spijs vierentwintig staafjes ter grootte van de dadelholte.
+    time: 10 minuten
+    sense: >-
+      De staafjes houden hun vorm en zijn iets korter dan de dadel zelf.
+    done_when: Er liggen vierentwintig gelijke staafjes klaar.
+  - do: >-
+      Druk een staafje in elke dadel en knijp de dadel er losjes om.
+    time: 10 minuten
+    sense: >-
+      De spijs komt een paar millimeter boven de dadel uit en de randen sluiten
+      er licht om.
+    done_when: Alle dadels zijn gevuld en de spijs is zichtbaar.
+  - do: >-
+      Druk in elke dadel een hele amandel in de zichtbare spijs.
+    uses: [geblancheerde amandelen]
+    time: 6 minuten
+    sense: De amandel zit vast in de spijs en wijst recht omhoog.
+    done_when: Elke dadel heeft een amandel in het midden.
+  - do: >-
+      Zet de dadels een uur koel weg zodat de spijs opstijft.
+    time: 60 minuten
+    sense: >-
+      De spijs wordt stevig en valt niet meer uit de dadel als u haar optilt.
+    done_when: De spijs is stevig en de dadels zijn koel.
+  - do: >-
+      Zeef de poedersuiker erover, strooi eventueel sesamzaad erbij en schik ze
+      op een platte schaal.
+    uses: [poedersuiker, sesamzaad]
+    time: 5 minuten
+    sense: >-
+      De poedersuiker ligt als een dun wit laagje op de donkere dadels.
+    done_when: De dadels liggen gegarneerd op de schaal.
+chefs_secrets:
+  - >-
+    Zachte dadels, niet gedroogde. Een droge dadel scheurt bij het openen en
+    laat de spijs niet vasthouden.
+  - >-
+    Boter in de spijs, niet water. Boter bindt en houdt haar stevig; water
+    maakt haar binnen een dag korrelig.
+  - >-
+    Snijd aan één zijde open en laat de andere heel. De dadel moet een bakje
+    blijven.
+  - >-
+    Maak ze een dag vooruit; de spijs trekt in de dadel en wordt dan beter van
+    smaak.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met walnoten in plaats van amandelen in de spijs, zoals in sommige
+      streken; die geven een bitterder toon.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met een halve walnoot of een pistache op de spijs in plaats van een
+      amandel.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met gewone dadels in plaats van medjouldadels; neem er dan dertig, want
+      zij zijn kleiner.
+serving: >-
+  Bij het verbreken van de vasten naast gewone dadels en een glas melk, of bij
+  de thee als er bezoek komt.
+storage:
+  fridge: >-
+    Tien dagen bij 4 °C in een gesloten bak; zet ze een half uur voor het
+    opdienen buiten de koelkast.
+  freezer: Drie maanden bij -18 °C, in één laag met papier ertussen.
+  reheat: Niet van toepassing; dit gerecht wordt koud of op kamertemperatuur gegeten.
+  safety: >-
+    De spijs bevat boter en blijft daarom gekoeld; buiten de koelkast maximaal
+    vier uur.
+allergens: [noten, melk, sesam]
+cross_refs: [R164, R180, R157]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R163-hero, status: outstanding}
+  steps: []

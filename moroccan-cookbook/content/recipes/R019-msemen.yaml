@@ -1,0 +1,242 @@
+id: R019
+slug: msemen
+chapter: brood
+title_nl: Msemen — vierkant bladerdeegbrood
+name_darija: msemen
+name_ar: مسمن
+region: heel Marokko
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times:
+  prep: 45
+  cook: 25
+  rest: 45
+  rest_label: rusten
+intro: >-
+  Msemen is geen bladerdeeg en er zit geen koude boter in. De lagen ontstaan
+  doordat u een bal deeg met uw handpalm uitrekt tot u er doorheen kunt kijken,
+  hem bestrooit met griesmeel en gesmolten vet, en hem twee keer dubbelvouwt.
+  Het griesmeel houdt de lagen uit elkaar; het vet bakt ze los. In vrijwel elk
+  Marokkaans huis wordt dit met de hand gedaan, op een ingevet werkblad, zonder
+  deegroller. Het duurt twee of drie keer voordat u het ritme te pakken hebt.
+  Daarna kunt u het uw leven lang.
+equipment:
+  - item: groot glad werkblad
+    alt: een omgekeerde ovenplaat of een marmeren plaat
+  - item: zware koekenpan met dikke bodem of een gietijzeren bakplaat
+    alt: een goede antiaanbakpan
+    safety: >-
+      De pan moet heet zijn maar niet roken. Rokende olie is te heet, verbrandt
+      het griesmeel en maakt het brood bitter.
+  - item: kom voor het vetmengsel
+  - item: deegschraper
+    alt: een breed mes
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: fijne griesmeel (smida)
+        where: Elke Marokkaanse of Turkse winkel heeft fijne smida. Supermarktgriesmeel is vaak te grof.
+      - qty: "200"
+        unit: g
+        item: tarwebloem
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "320"
+        unit: ml
+        item: water
+        note: lauw, handwarm
+  - group: vulling
+    items:
+      - qty: "100"
+        unit: ml
+        item: zonnebloemolie
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten
+        substitute: smen, voor een vollere en zoutere smaak
+      - qty: "120"
+        unit: g
+        item: fijne griesmeel (smida)
+        note: om te bestrooien
+steps:
+  - do: >-
+      Meng de griesmeel, bloem, zout en suiker in een ruime kom. Giet het lauwe
+      water er in delen bij en kneed tot alles samenkomt.
+    uses: [fijne griesmeel, tarwebloem, zout, kristalsuiker, water]
+    time: 5 minuten
+    sense: Het deeg is eerst rul en plakkerig en komt dan los van de kom.
+    done_when: Er blijft geen droog meel meer op de bodem liggen.
+  - do: >-
+      Kneed het deeg op een licht ingevet werkblad door het van u af te duwen,
+      dubbel te vouwen en een kwartslag te draaien. Blijf doorgaan, ook als het
+      lang plakkerig blijft.
+    uses: [zonnebloemolie]
+    time: 12-15 minuten
+    sense: >-
+      Het deeg gaat van plakkerig naar glad en veerkrachtig en laat uiteindelijk
+      niets meer achter op uw handen.
+    done_when: >-
+      U kunt een stukje uitrekken tot een vlies waar licht doorheen schijnt
+      zonder dat het scheurt.
+    mistake: >-
+      Extra bloem toevoegen omdat het plakt. Dat maakt het deeg stug en het laat
+      zich straks niet meer uitrekken.
+  - do: >-
+      Verdeel het deeg in twaalf gelijke bollen van ongeveer 65 g. Rol elke bol
+      strak op het werkblad tot een gladde kogel en zet ze op een ingevet bord.
+    uses: [zonnebloemolie]
+    time: 6 minuten
+    sense: De bollen voelen soepel en glanzen van de olie.
+    done_when: Elke bol is rondom glad, zonder naad of scheurtje aan de onderkant.
+  - do: >-
+      Meng de gesmolten boter met de helft van de zonnebloemolie in een kommetje.
+      Dek de bollen af en laat ze rusten.
+    uses: [ongezouten boter, zonnebloemolie]
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Het vetmengsel blijft vloeibaar; de bollen zakken een beetje uit.
+    done_when: Een bol veert niet meer meteen terug als u er met een vinger op drukt.
+  - do: >-
+      Vet het werkblad royaal in. Leg een bol in het midden en duw hem met uw
+      vlakke hand van binnen naar buiten uit, steeds draaiend, tot een vrijwel
+      doorzichtig vel.
+    uses: [zonnebloemolie]
+    time: 1-2 minuten per bol
+    sense: >-
+      Het vel wordt zo dun dat u de kleur van het werkblad er doorheen ziet. De
+      randen zijn dikker dan het midden.
+    done_when: Het vel is ongeveer 40 cm breed en u ziet uw hand er vaag doorheen.
+    mistake: >-
+      Doorduwen op een gat. Een klein scheurtje is niet erg, maar trek niet
+      verder aan de rand van een gat.
+  - do: >-
+      Besprenkel het vel met het boter-oliemengsel en bestrooi het gelijkmatig
+      met een royale eetlepel griesmeel.
+    uses: [ongezouten boter, zonnebloemolie, fijne griesmeel]
+    time: 20 seconden
+    sense: Het griesmeel blijft als een dun laagje zand liggen en zuigt het vet op.
+    done_when: Het hele vel glanst en is overal licht bestoven, ook de randen.
+  - do: >-
+      Vouw het vel in drieën tot een lange band, besprenkel opnieuw met vet en
+      griesmeel, en vouw de band nog eens in drieën tot een vierkant pakketje.
+    uses: [ongezouten boter, fijne griesmeel]
+    time: 30 seconden
+    sense: U voelt de lagen onder uw vingers als losse vellen papier.
+    done_when: Het pakketje is ongeveer 10 bij 10 cm en houdt zijn vorm.
+  - do: >-
+      Leg de pakketjes op een ingevet bord met de naad naar beneden en laat ze
+      rusten terwijl u de rest vormt.
+    uses: [zonnebloemolie]
+    time: 10-15 minuten
+    sense: Het deeg ontspant en het pakketje wordt iets breder en platter.
+    done_when: Het pakketje laat zich zonder weerstand verder uitduwen.
+  - do: >-
+      Verhit de pan. Duw een pakketje op het ingevette werkblad voorzichtig uit
+      tot een vierkant van ongeveer 16 bij 16 cm, zonder de lagen plat te persen.
+    uses: [zonnebloemolie]
+    time: 30 seconden per stuk
+    heat: middelhoog vuur
+    sense: >-
+      Het deeg rekt gemakkelijk uit. U ziet de lagen aan de zijkant als smalle
+      strepen.
+    done_when: Het vierkant is gelijkmatig dik en de lagen zijn aan de rand nog zichtbaar.
+  - do: >-
+      Leg de msemen in de droge hete pan. Druk tijdens het bakken met uw
+      vingertoppen op het oppervlak, zodat de lagen zich openen, en keer het
+      brood.
+    time: 2-3 minuten per kant
+    heat: middelhoog vuur
+    sense: >-
+      Het brood bolt op plekken op, kleurt goudbruin in vlekken en u hoort het
+      vet tussen de lagen sissen.
+    done_when: >-
+      Beide kanten zijn goudbruin gevlekt en het brood voelt veerkrachtig, niet
+      hard.
+    mistake: >-
+      Te laag vuur droogt de msemen uit tot een taai koekje in plaats van ze
+      snel goudbruin te bakken.
+  - do: >-
+      Stapel de gebakken msemen op elkaar onder een schone doek, zodat ze elkaar
+      zacht houden.
+    time: tot het serveren
+    sense: Er ontstaat damp tussen de broden; de randen worden soepel.
+    done_when: De stapel voelt warm en soepel aan.
+chefs_secrets:
+  - >-
+    Hoe langer u kneedt, hoe dunner u straks kunt uitrekken. Vijftien minuten is
+    geen overdrijving; het gluten moet zo ver ontwikkeld zijn dat het deeg zich
+    als een vlies gedraagt.
+  - >-
+    Gebruik olie op het werkblad, nooit bloem. Bloem laat de lagen aan elkaar
+    plakken en juist het vet zorgt dat ze straks loskomen.
+  - >-
+    Het griesmeel is geen smaakmaker maar een scheider. Weglaten betekent één
+    dikke pannenkoek in plaats van twaalf lagen.
+  - >-
+    Een gietijzeren plaat houdt de temperatuur beter vast dan een dunne pan en
+    geeft de typische gevlekte korst.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Meloui is hetzelfde deeg, maar opgerold tot een slak in plaats van
+      gevouwen tot een vierkant. Zie recept 20.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Voor msemen m'3amer gaat er voor het vouwen een laag gebakken ui, tomaat
+      en kefta op het vel. Zie recept 21.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Zonder gladde werkbank kunt u uitrekken op een ingevet stuk bakpapier dat
+      met tape op tafel is geplakt.
+serving: >-
+  Warm, met honing en gesmolten boter, of met amlou en verse munthee. Bij het
+  ontbijt wordt msemen gescheurd en niet gesneden. In veel huizen staat er ook
+  een schaaltje olijfolie naast. Koud is msemen taai, dus bak wat u die ochtend
+  opeet en vries de rest in.
+storage:
+  fridge: >-
+    Twee dagen in een gesloten bak. Koud wordt msemen stug; warm hem altijd
+    even op.
+  freezer: >-
+    Drie maanden, gebakken of ongebakken, met bakpapier tussen de lagen.
+  reheat: >-
+    Dertig seconden per kant in een droge hete pan. Niet in de magnetron; dan
+    wordt hij rubberig.
+allergens: [gluten, melk]
+cross_refs: [R020, R021, R002]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De verhouding griesmeel tot bloem verschilt per huishouden en per regio
+      (sommige koks gebruiken uitsluitend griesmeel). De hier gekozen 60/40 is
+      een gangbare middenweg en moet door een Marokkaanse bakker worden getoetst.
+sources: [model-knowledge]
+images:
+  hero:
+    id: R019-hero
+    status: outstanding
+  steps:
+    - id: R019-step-uitrekken
+      status: outstanding
+      caption: Het deeg met de vlakke hand uitduwen tot een doorzichtig vel
+    - id: R019-step-vouwen
+      status: outstanding
+      caption: Twee keer in drieën vouwen tot een vierkant pakketje
+    - id: R019-step-bakken
+      status: outstanding
+      caption: In de droge pan, met de vingertoppen de lagen openduwen

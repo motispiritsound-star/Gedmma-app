@@ -1,0 +1,256 @@
+id: R160
+slug: briouat-bel-kefta-wa-beid
+chapter: ramadan
+title_nl: Briouat bel kefta wa beid — sigaartjes met gehakt en ei
+name_darija: briouat bel kefta wa beid
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 60, cook: 25, rest: 40, rest_label: vulling laten afkoelen}
+intro: >-
+  In de ramadan staat op elke tafel een schaal briouat naast de harira, en de
+  variant met gehakt en hardgekookt ei is de stevigste van allemaal: één
+  sigaartje met een stuk ei erin is een hap die telt na een dag vasten. Anders
+  dan de driehoekjes van de markt worden deze als strakke rolletjes gevouwen,
+  zodat het ei in het midden blijft zitten en niet wegglijdt bij het frituren.
+equipment:
+  - item: ruime pan met zware bodem
+    alt: een frituurpan met thermostaat
+    safety: >-
+      Vul de pan nooit verder dan een derde met olie en laat de rolletjes met
+      een schuimspaan in de olie zakken.
+  - item: vochtige theedoek
+    alt: huishoudfolie over de vellen warqa
+  - item: schuimspaan
+  - item: keukenthermometer
+    alt: een snipper warqa die in vijftien seconden goud moet worden
+ingredients:
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: rundergehakt
+        substitute: lamsgehakt; giet dan het uitgebakken vet af
+      - qty: "4"
+        unit: stuk
+        item: eieren
+        note: hardgekookt, in acht parten
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "6"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "15"
+        unit: stuk
+        item: groene olijven
+        note: ontpit, fijngehakt
+  - group: deeg
+    items:
+      - qty: "12"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg in repen, dubbel gelegd
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+        note: voor het plakpapje
+      - qty: "3"
+        unit: el
+        item: water
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+steps:
+  - do: >-
+      Bak de ui in de olijfolie tot hij zacht en bleek is.
+    uses: [uien, olijfolie]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en zoet van geur en kleurt nergens bruin.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Voeg het gehakt met de specerijen en het zout toe en bak het rul.
+    uses: [rundergehakt, gemalen komijn, zoete paprikapoeder, gemalen kaneel, zwarte peper, zout]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het gehakt gaat van roze naar grijsbruin en valt in fijne korrels
+      uiteen.
+    done_when: >-
+      Het gehakt is door en door grijsbruin en de kern is 71 °C.
+  - do: >-
+      Roer de peterselie en de gehakte olijven erdoor en laat het vocht
+      volledig verdampen.
+    uses: [verse peterselie, groene olijven]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De kruiden slinken en de bodem van de pan blijft droog als u er een pad
+      door trekt.
+    done_when: Er staat geen vrij vocht meer in de pan.
+    mistake: >-
+      Een vochtige vulling laat de warqa van binnenuit weken en het rolletje
+      loopt in de olie leeg.
+  - do: >-
+      Laat de vulling veertig minuten afkoelen.
+    time: 40 minuten
+    sense: De vulling is lauw en plakt licht aan elkaar.
+    done_when: De vulling is niet warmer dan uw hand.
+  - do: >-
+      Maak een papje van de bloem en het water.
+    uses: [tarwebloem, water]
+    time: 3 minuten
+    sense: Het papje is glad en net zo dik als dunne yoghurt.
+    done_when: Er zitten geen klontjes in het papje.
+  - do: >-
+      Snijd de warqa-vellen in repen van tien centimeter breed en houd ze onder
+      de vochtige doek.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    sense: >-
+      De repen zijn soepel en doorschijnend; onbedekt worden zij binnen drie
+      minuten bros.
+    done_when: Alle repen liggen onder de doek.
+  - do: >-
+      Leg op elke reep een eetlepel vulling in een streep en druk een part ei
+      in het midden van die streep.
+    uses: [eieren]
+    time: 18 minuten
+    sense: >-
+      Het ei zit volledig in het gehakt verzonken; de streep loopt niet tot aan
+      de rand.
+    done_when: Alle repen zijn belegd met vulling en een part ei.
+    mistake: >-
+      Een part ei aan de rand duwt bij het rollen door de warqa heen.
+  - do: >-
+      Vouw de lange zijden naar binnen en rol de reep strak op tot een
+      sigaartje.
+    time: 15 minuten
+    sense: >-
+      Het rolletje is strak en gelijkmatig dik; de vulling zit aan beide
+      uiteinden ingesloten.
+    done_when: Er liggen vierentwintig gelijke sigaartjes op een plaat.
+  - do: >-
+      Strijk de laatste rand met het papje in en druk hem vast.
+    time: 5 minuten
+    sense: De naad plakt onmiddellijk en laat niet meer los.
+    done_when: Alle sigaartjes zijn dichtgeplakt.
+  - do: >-
+      Verhit de olie tot 170 °C.
+    uses: [frituurolie]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Een snipper warqa blaast meteen op en kleurt binnen vijftien seconden
+      goud.
+    done_when: De olie staat op 170 °C.
+  - do: >-
+      Frituur de sigaartjes in porties van zes, rol ze halverwege om en laat ze
+      uitlekken.
+    time: 15 minuten
+    heat: 170 °C
+    sense: >-
+      De vellen blazen op en kleuren in ongeveer anderhalve minuut per kant
+      goudbruin; het borrelen neemt af.
+    done_when: Alle sigaartjes zijn rondom goudbruin en hard.
+  - do: >-
+      Bestrooi ze met komijn en dien ze warm op met de citroenparten.
+    uses: [gemalen komijn, citroenen]
+    time: 4 minuten
+    sense: De komijn blijft aan het hete vet op de vellen kleven.
+    done_when: De schaal staat warm op tafel.
+chefs_secrets:
+  - >-
+    Het ei in het midden van de vulling, niet erbovenop. Het gehakt moet er
+    rondom omheen zitten, anders snijdt het ei door de warqa.
+  - >-
+    Rol strak. Een los sigaartje loopt in de olie leeg en vult zich met vet.
+  - >-
+    Hak de olijven mee in de vulling; het zout dat zij geven vervangt de helft
+    van wat u er anders in strooit.
+  - >-
+    Frituur de sigaartjes op de dag zelf. Gevouwen kunnen zij een nacht in de
+    koelkast, gefrituurd verliezen zij binnen twee uur hun korst.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met geraspte kaas naast het ei in de noordelijke steden, wat de vulling
+      romiger maakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met kip in plaats van gehakt: geplukte gekookte kip met ui en peterselie,
+      op dezelfde manier gerold.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een airfryer op 190 °C, twaalf minuten, met olie bestreken; de vellen
+      blijven dan bleker.
+serving: >-
+  Warm op een schaal naast de harira, met citroen en dadels op tafel. Twee tot
+  drie sigaartjes per persoon bij het verbreken van de vasten.
+storage:
+  fridge: >-
+    De gevouwen sigaartjes één dag bij 4 °C; gefrituurd verliezen zij hun
+    korst binnen twee uur.
+  freezer: >-
+    De gevouwen sigaartjes twee maanden bij -18 °C; frituur ze bevroren in olie
+    van 165 °C.
+  reheat: In een oven van 200 °C tot 75 °C in de kern.
+  safety: >-
+    Gehakt moet 71 °C bereiken en hardgekookte eieren moeten binnen twee uur
+    gekoeld zijn; vouw met koude vulling en koude eieren.
+allergens: [gluten, ei]
+cross_refs: [R145, R024, R162]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Briouat met gehakt en ei zijn in de ramadan gangbaar, maar een vaste naam
+      voor deze combinatie hebben wij niet gevonden; de Arabische naam is daarom
+      weggelaten. Laat een Marokkaanse kok nagaan of briouat bel kefta wa beid
+      als benaming wordt gebruikt.
+sources: [model-knowledge]
+images:
+  hero: {id: R160-hero, status: outstanding}
+  steps:
+    - {id: R160-step-beleggen, status: outstanding, caption: Het part ei dat in de streep gehakt wordt gedrukt}
+    - {id: R160-step-rollen, status: outstanding, caption: De lange zijden die naar binnen worden gevouwen voor het oprollen}

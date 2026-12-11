@@ -1,0 +1,20 @@
+{#- One of the eight registers. `reg` carries its title, the note that says what
+    it does and does not promise, and its groups of entries. -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(reg.id, reg.title, numbering) }}
+{{ m.head(reg.title, reg.standfirst) }}
+{%- if reg.note %}
+<div class="blk" data-kind="note"><p class="idx__intro">{{ reg.note|para }}</p></div>
+{%- endif %}
+{%- for g in reg.groups %}
+<div class="blk" data-kind="idx-{{ loop.index }}">
+{%- if g.label %}<h2 class="idx__h">{{ g.label }}{% if g.part %} <i>(vervolg)</i>{% endif %}</h2>{% endif %}
+<div class="idx{% if reg.cols == 3 %} idx--3{% endif %}">
+{%- for e in g.entries %}
+<div class="idx__e{% if e.sub %} idx__e--sub{% endif %}"><span>{{ e.text }}
+{%- if e.hint %} <i>{{ e.hint }}</i>{% endif %}</span><b>{{ e.page }}</b></div>
+{%- endfor %}
+</div>
+</div>
+{%- endfor %}
+</section>

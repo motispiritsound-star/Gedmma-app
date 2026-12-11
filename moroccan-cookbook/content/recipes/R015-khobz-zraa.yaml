@@ -1,0 +1,144 @@
+id: R015
+slug: khobz-zraa
+chapter: brood
+title_nl: Khobz zraa — volkorenbrood met zemelen
+name_darija: khobz zraa
+name_ar: خبز الزرع
+region: heel Marokko, vooral het platteland
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 28, rest: 110, rest_label: rijzen}
+intro: >-
+  Khobz zraa is het brood van volle tarwe, met de zemelen erin en daarom donker,
+  vezelig en vullend. Op het platteland wordt het van eigen gemalen graan
+  gemaakt en is het het gewone dagelijkse brood; in de stad is het eerder een
+  keuze dan een gewoonte. Zemelen snijden de glutenstrengen door, dus dit deeg
+  wil een voorzichtige hand, meer water en rust. Het resultaat is een brood dat
+  een dag langer goed blijft dan wit brood.
+equipment:
+  - item: grote kom
+  - item: bakplaat
+  - item: oven
+  - item: vork
+ingredients:
+  - group: deeg
+    items:
+      - qty: "350"
+        unit: g
+        item: volkorenmeel
+      - qty: "150"
+        unit: g
+        item: tarwebloem
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "360"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "2"
+        unit: el
+        item: fijne griesmeel (smida)
+        note: om te bestuiven
+steps:
+  - do: >-
+      Roer de gist en de suiker door het lauwe water en wacht tot het mengsel
+      schuimt.
+    uses: [gedroogde gist, kristalsuiker, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Het water wordt troebel en er komt schuim op.
+    done_when: Het oppervlak schuimt over de hele breedte.
+  - do: >-
+      Meng het volkorenmeel, de tarwebloem en het zout en giet het gistwater met
+      de olijfolie erbij.
+    uses: [volkorenmeel, tarwebloem, zout, olijfolie]
+    time: 5 minuten
+    sense: Het deeg is plakkeriger dan wit deeg en voelt ruw aan door de zemelen.
+    done_when: Er is geen droog meel meer in de kom.
+    mistake: >-
+      Extra bloem toevoegen omdat het deeg plakt geeft een droog, zwaar brood.
+      Werk met vochtige handen in plaats daarvan.
+  - do: >-
+      Laat het deeg vijftien minuten rusten voordat u gaat kneden, zodat de
+      zemelen water opnemen.
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: Het deeg wordt zachter en minder plakkerig zonder dat u iets doet.
+    done_when: Het deeg laat makkelijker van de kom los dan net.
+  - do: Kneed het deeg tot het glad en samenhangend is.
+    time: 10 minuten
+    sense: Het deeg wordt veerkrachtig maar blijft korrelig van de zemelen.
+    done_when: Het deeg veert terug als u erin drukt.
+  - do: >-
+      Verdeel het deeg in twee stukken, druk ze plat tot ronde schijven van twee
+      centimeter dik en leg ze op een met griesmeel bestoven plaat. Strooi het
+      sesamzaad erover en druk het licht aan.
+    uses: [fijne griesmeel (smida), sesamzaad]
+    time: 8 minuten
+    sense: Het sesamzaad blijft plakken op het nog vochtige deegoppervlak.
+    done_when: Beide schijven zijn rond, gelijk dik en bestrooid.
+  - do: Dek de schijven af met een doek en laat ze rijzen.
+    time: 75 minuten
+    heat: 25-30 °C
+    sense: De schijven worden duidelijk hoger en voelen luchtig aan.
+    done_when: Een kuiltje loopt langzaam half terug.
+    mistake: Volkorendeeg rijst langzamer; te kort rijzen geeft een compact brood.
+  - do: Prik de broden door met een vork en bak ze in de voorverwarmde oven.
+    time: 25-28 minuten
+    heat: 220 °C
+    sense: De korst wordt donkerbruin en het sesamzaad goudgeel.
+    done_when: Het brood klinkt hol als u op de onderkant klopt.
+  - do: Laat de broden op een rooster afkoelen.
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: De korst wordt knapperig terwijl het brood afkoelt.
+    done_when: Het brood is handwarm.
+chefs_secrets:
+  - >-
+    Die kwartier rust voor het kneden is geen luxe. Droge zemelen snijden
+    glutenstrengen door; gezwollen zemelen doen dat niet.
+  - >-
+    Volkorenmeel neemt meer water op naarmate het ouder is. Houd vijftig
+    milliliter water apart en voeg toe op gevoel.
+  - >-
+    Een schaaltje water op de ovenbodem houdt de korst de eerste minuten zacht,
+    zodat het brood hoger komt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een deel gerstemeel in plaats van tarwebloem komt u in de richting van
+      het brood dat in de bergen wordt gebakken.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Twee eetlopen lijnzaad door het deeg maakt het brood vochtiger en nog
+      vezelrijker, maar is geen traditionele toevoeging.
+serving: >-
+  Bij alle hartige gerechten, en vooral bij linzen, bissara en gestoofde
+  bonen. Ook goed bij verse kaas en olijven.
+storage:
+  fridge: Niet aanraden; brood veroudert in de koelkast sneller.
+  freezer: Drie maanden bij -18 °C, gesneden.
+  reheat: Bevochtigen en vijf minuten in een oven van 180 °C.
+allergens: [gluten, sesam]
+cross_refs: [R013, R014, R036]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R015-hero, status: outstanding}
+  steps: []

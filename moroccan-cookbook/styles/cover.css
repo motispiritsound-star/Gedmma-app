@@ -1,0 +1,108 @@
+/* Covers. Same tokens and the same fonts as the book, so a cover can never
+   drift from the interior. Every concept reserves its photographic area as a
+   visible placeholder: there is no photograph, and a cover that pretended
+   otherwise would be the one page of this project that lied. */
+@import url("tokens.css");
+@import url("fonts.css");
+
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#6f6a62}
+body{font-family:var(--text);color:var(--ink);-webkit-print-color-adjust:exact;
+  print-color-adjust:exact}
+@page{margin:0}
+
+.cover{position:relative;overflow:hidden;background:var(--ivory)}
+.bleed{position:absolute;inset:0;pointer-events:none;
+  outline:.4mm dashed rgba(217,154,43,.55);outline-offset:-3mm}
+.ph{background:var(--sand);
+  background-image:url("../assets/illustrations/zellige-sand.svg");
+  background-size:34mm 34mm;display:flex;align-items:center;justify-content:center;
+  text-align:center}
+.ph__t{font-family:var(--ui);font-size:8pt;letter-spacing:.16em;text-transform:uppercase;
+  color:#8a7558;line-height:1.7;max-width:70%}
+
+.t{font-family:var(--display);font-weight:400;line-height:1.0;letter-spacing:.005em}
+.s{font-family:var(--text);font-style:italic;line-height:1.45}
+.k{font-family:var(--ui);font-weight:600;letter-spacing:.3em;text-transform:uppercase}
+.rule{height:.75pt;background:var(--saffron)}
+
+/* ------------------------------------------------- 1. zellige (emerald) */
+.c1{background:var(--emerald-deep);color:var(--ivory)}
+.c1::before{content:"";position:absolute;inset:0;
+  background:url("../assets/illustrations/zellige-ivory.svg");
+  background-size:34mm 34mm;opacity:.13}
+.c1__in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;padding:26mm 22mm}
+.c1 .ros{width:74mm;height:74mm;margin-bottom:12mm;opacity:.95}
+.c1 .t{font-size:60pt;color:var(--ivory)}
+.c1 .rule{width:36mm;margin:9mm 0}
+.c1 .s{font-size:15pt;color:rgba(247,241,227,.92);max-width:130mm}
+.c1 .k{font-size:8.5pt;color:var(--saffron);margin-top:11mm}
+
+/* --------------------------------------------- 2. tagine (arch, ivory) */
+/* The arch is an outline drawn over the reserved image area, not a mask: a CSS
+   mask has to fetch its SVG, and a file:// page may not. The placeholder takes
+   the same horseshoe curve in CSS, so the two line up. */
+.c2{background:var(--ivory)}
+.c2__in{position:relative;height:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;padding:18mm 20mm 22mm}
+/* 400 x 440 in the drawing, so 145 x 159.5 mm here: the CSS dome and the
+   drawn dome then share the same curve. */
+.c2 .arch{position:relative;width:145mm;height:159.5mm;margin-bottom:9mm}
+.c2 .arch .ph{position:absolute;inset:0;
+  border-radius:50% 50% 0 0 / 45.45% 45.45% 0 0}
+.c2 .arch__f{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.c2 .t{font-size:40pt;color:var(--terracotta);text-align:center}
+.c2 .rule{width:28mm;margin:6mm 0}
+.c2 .s{font-size:12.5pt;color:var(--ink-soft);text-align:center;max-width:122mm}
+.c2 .k{font-size:8pt;color:var(--emerald);margin-top:7mm}
+
+/* ------------------------------------------ 3. table (full-bleed photo) */
+.c3{background:var(--sand)}
+.c3 .ph{position:absolute;inset:0}
+.c3__band{position:absolute;left:0;right:0;bottom:0;background:var(--emerald-deep);
+  color:var(--ivory);padding:17mm 20mm 19mm;text-align:center}
+.c3 .t{font-size:40pt;color:var(--ivory)}
+.c3 .rule{width:26mm;margin:6mm auto}
+.c3 .s{font-size:12.5pt;color:rgba(247,241,227,.92)}
+.c3 .k{font-size:7.6pt;color:var(--saffron);margin-top:6mm}
+
+/* ------------------------------------------------------------ back cover */
+.bc{background:var(--emerald-deep);color:var(--ivory);
+  display:flex;flex-direction:column;padding:26mm 24mm 22mm}
+.bc::before{content:"";position:absolute;inset:0;
+  background:url("../assets/illustrations/zellige-ivory.svg");
+  background-size:34mm 34mm;opacity:.1}
+.bc__in{position:relative;z-index:2;display:flex;flex-direction:column;height:100%}
+.bc .k{font-size:8pt;color:var(--saffron)}
+.bc__blurb{font-size:12pt;line-height:1.55;margin:8mm 0 7mm;color:rgba(247,241,227,.95)}
+.bc__list{list-style:none;margin-bottom:auto}
+.bc__list li{font-size:9.6pt;line-height:1.45;padding-left:6mm;position:relative;
+  margin-bottom:2.6mm;color:rgba(247,241,227,.88)}
+.bc__list li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.8mm;height:1.8mm;
+  background:var(--saffron);transform:rotate(45deg)}
+.bc__note{font-size:8pt;line-height:1.5;color:rgba(247,241,227,.66);
+  border-top:.5pt solid rgba(217,154,43,.5);padding-top:3.4mm;margin-top:7mm}
+.bc__foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:6mm}
+.bc__isbn{width:38mm;height:22mm;background:rgba(247,241,227,.14);
+  border:.5pt dashed rgba(247,241,227,.5);display:flex;align-items:center;
+  justify-content:center;font-family:var(--ui);font-size:6.4pt;letter-spacing:.1em;
+  text-transform:uppercase;color:rgba(247,241,227,.7);text-align:center;padding:2mm}
+
+/* ------------------------------------------------------------ full jacket */
+.jacket{position:relative;display:flex;background:var(--emerald-deep)}
+.jacket .panel{position:relative;overflow:hidden}
+.spine{position:relative;background:var(--emerald-deep);display:flex;
+  align-items:center;justify-content:center;
+  border-left:.4mm dashed rgba(217,154,43,.45);
+  border-right:.4mm dashed rgba(217,154,43,.45)}
+/* Spine text runs top to bottom, as a Dutch-language book on a shelf does.
+   Only the title: the subtitle at this height would run past the foot. */
+.spine__t{writing-mode:vertical-rl;font-family:var(--display);font-size:22pt;
+  color:var(--ivory);letter-spacing:.02em;white-space:nowrap}
+.spine__m{position:absolute;bottom:12mm;left:50%;transform:translateX(-50%);
+  font-family:var(--ui);font-size:7pt;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--saffron);white-space:nowrap;
+  writing-mode:vertical-rl}
+.spine__r{position:absolute;top:12mm;left:50%;transform:translateX(-50%);
+  width:16mm;height:16mm;opacity:.8}

@@ -1,0 +1,194 @@
+id: R062
+slug: kiptajine-met-aardappel-en-olijven
+chapter: tajine-kip
+title_nl: Kiptajine met aardappel en olijven
+name_darija: tajine djaj bel batata wa zitoun
+name_ar: طاجين دجاج بالبطاطا والزيتون
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 70, rest: 0}
+intro: >-
+  Een doordeweekse tajine die op weinig ingrediënten leunt: kip, aardappel,
+  olijven en de gele saffraanbasis. De aardappels nemen de saus op en worden
+  bijna romig aan de buitenkant, de olijven brengen het zout. Omdat de aardappel
+  zetmeel afgeeft bindt de saus zich zonder dat er iets aan toegevoegd hoeft te
+  worden. Het is een van de gerechten waar Marokkaanse huishoudens op
+  terugvallen als er niet veel in huis is.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "800"
+        unit: g
+        item: aardappelen
+        note: in dikke partjes
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "150"
+        unit: g
+        item: groene olijven
+        note: ontpit
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in parten
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de zwarte
+      peper, het zout en de helft van de kruiden, en wrijf dit door de
+      kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, verse koriander, verse peterselie, hele kip]
+    time: 6 minuten
+    sense: De marinade kleeft groen en geel aan de stukken.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie in de tagine en schroei de kipstukken licht aan met het
+      vel naar beneden.
+    uses: [olijfolie]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de pan ruikt naar saffraan.
+    done_when: Het vel is lichtgoud.
+  - do: >-
+      Voeg de geraspte ui en de knoflook toe en laat ze een paar minuten
+      meebakken.
+    uses: [uien, knoflook]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De ui verliest zijn water en de pan wordt dikker en geler.
+    done_when: De ui is geslonken.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en laat de kip twintig
+      minuten stoven met het deksel erop.
+    uses: [water]
+    time: 20 minuten
+    heat: laag vuur
+    sense: De saus wordt diep geel en de ui begint uiteen te vallen.
+    done_when: De kip is aan de buitenkant gaar.
+  - do: >-
+      Schik de aardappelpartjes rondom en tussen de kipstukken, zodat ze in de
+      saus staan.
+    uses: [aardappelen]
+    time: 5 minuten
+    sense: De partjes staan half onder de saus en de pan is vol.
+    done_when: Alle partjes raken de saus.
+    mistake: >-
+      Aardappels die boven de saus liggen blijven hard terwijl de rest gaar is.
+  - do: >-
+      Leg het deksel erop en laat alles samen gaar stoven.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De aardappels worden zacht aan de buitenkant en geven zetmeel af waardoor
+      de saus dikker wordt.
+    done_when: >-
+      Een aardappelpartje valt van de vork en de kip meet 75 °C.
+  - do: >-
+      Voeg de olijven en de parten ingemaakte citroen toe en laat alles vijf
+      minuten doorwarmen met het deksel eraf.
+    uses: [groene olijven, ingemaakte citroen]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De saus kookt licht in en de citroen geeft zijn zout af.
+    done_when: De olijven zijn warm en de saus is dik.
+  - do: >-
+      Roer het citroensap erdoor, strooi de verse koriander erover en zet de
+      tagine op tafel.
+    uses: [citroensap]
+    time: 2 minuten
+    sense: Het zuur tilt de hele pan op.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Snijd de aardappels dik. Dunne partjes vallen uiteen en maken van de saus
+    een puree.
+  - >-
+    Voeg de olijven als laatste toe. Olijven die lang meekoken worden bitter en
+    maken de hele pan zout.
+  - >-
+    Spoel de olijven af als ze uit pot komen. Het pekelwater is scherper dan de
+    olijf zelf en bederft de balans.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rode in plaats van groene olijven wordt de tajine zachter en zoeter
+      van toon.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder kip, met een extra ui en wat meer olijfolie, is dit een goede
+      aardappeltajine.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met alleen kippenbouten en wat meer aardappel voedt dit gerecht zes
+      personen voor weinig geld.
+serving: >-
+  In de tagine met brood. Er hoeft niets bij; de aardappels maken het een
+  complete maaltijd.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Niet aanraden; aardappel wordt na ontdooien korrelig.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: []
+cross_refs: [R053, R061, R052]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R062-hero, status: outstanding}
+  steps: []

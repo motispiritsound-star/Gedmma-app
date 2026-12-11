@@ -1,0 +1,250 @@
+id: R129
+slug: gevulde-paprika-met-rijst-en-peterselie
+chapter: vegetarisch
+title_nl: Gevulde paprika met rijst en peterselie
+name_darija: felfla m3ammra
+name_ar: فلفلة معمرة
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 70, rest: 10, rest_label: narijpen onder folie na de oven}
+intro: >-
+  Waar courgette zijn eigen vocht aan de vulling geeft, doet paprika het
+  omgekeerde: zij houdt de vulling bijeen en levert zoetheid zodra haar wand
+  door de hitte zacht wordt. Daarom gaat er hier meer vloeistof in de vulling
+  dan bij courgette, en daarom staan de paprika's rechtop in de schaal in
+  plaats van te liggen. Peterselie is geen garnering maar het hoofdbestanddeel
+  van de vulling.
+equipment:
+  - item: ovenschaal
+    alt: een brede pan met deksel op laag vuur
+  - item: scherp mesje
+    safety: >-
+      Snijd het kapje van de paprika af met de paprika op een snijplank en het
+      mes van u af.
+  - item: aluminiumfolie
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "4"
+        unit: stuk
+        item: rode paprika
+        note: breed en recht van vorm
+      - qty: "2"
+        unit: stuk
+        item: groene paprika
+      - qty: "4"
+        unit: el
+        item: olijfolie
+  - group: vulling
+    items:
+      - qty: "180"
+        unit: g
+        item: rijst
+        note: rondkorrel, ongekookt
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "3"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "80"
+        unit: g
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: zonder zaad, in blokjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+        note: gemalen
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "3"
+        unit: el
+        item: olijfolie
+  - group: saus
+    items:
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Snijd van vier rode paprika's een kapje af, verwijder de zaadlijsten en
+      houd de kapjes apart.
+    uses: [rode paprika]
+    time: 10 minuten
+    sense: >-
+      De binnenkant is bleek en droog; de zaadlijsten laten met een draaiende
+      beweging los.
+    done_when: Vier paprika's staan rechtop en leeg, met hun kapjes ernaast.
+    mistake: >-
+      Een gat in de bodem laat de vulling tijdens het bakken weglopen; snijd
+      alleen bovenaan.
+  - do: >-
+      Snijd de groene paprika's in kleine blokjes voor de vulling.
+    uses: [groene paprika]
+    time: 6 minuten
+    sense: De blokjes zijn stevig en knapperig en ruiken grasachtig.
+    done_when: De groene paprika is in blokjes van een halve centimeter.
+  - do: >-
+      Meng de rijst met de ui, de knoflook, de peterselie, de koriander, de
+      tomatenblokjes, de groene paprika, de specerijen, het zout en drie
+      eetlepels olijfolie.
+    uses: [rijst, uien, knoflook, verse peterselie, verse koriander, tomaten, gemalen komijn, zoete paprikapoeder, kaneel, zwarte peper, zout, olijfolie]
+    time: 10 minuten
+    sense: >-
+      De massa is donkergroen van de peterselie, vochtig van de tomaat en nog
+      los van korrel.
+    done_when: De rijst is overal groen en glanzend van de olie.
+  - do: >-
+      Vul de paprika's voor driekwart en zet de kapjes erop.
+    time: 8 minuten
+    sense: >-
+      De vulling ligt los in de paprika en er blijft een vinger ruimte onder de
+      rand.
+    done_when: Vier paprika's zijn gevuld en gesloten.
+    mistake: >-
+      Te vol vullen duwt het kapje eraf wanneer de rijst zwelt.
+  - do: >-
+      Maak de saus door de geraspte tomaat, de tomatenpuree, de knoflook, het
+      zout, het water en vier eetlepels olijfolie in de ovenschaal te mengen.
+    uses: [tomaten, tomatenpuree, knoflook, zout, water, olijfolie]
+    time: 5 minuten
+    sense: De saus is dun, helderrood en heeft een laag van een centimeter.
+    done_when: De saus ligt gelijkmatig over de bodem van de schaal.
+  - do: >-
+      Zet de paprika's rechtop in de saus en dek de schaal af met folie.
+    time: 4 minuten
+    sense: De saus komt tot drie centimeter langs de paprika's omhoog.
+    done_when: De paprika's staan stabiel en de schaal is dicht.
+  - do: >-
+      Zet de schaal in een oven van 190 °C en laat de rijst garen.
+    time: 45 minuten
+    heat: oven 190 °C
+    sense: >-
+      De folie bolt op van de stoom; de paprikawanden worden donkerder rood en
+      zakken iets in.
+    done_when: Een korrel rijst uit het midden is zacht tot in de kern.
+  - do: >-
+      Haal de folie eraf en laat de paprika's verder bakken tot zij blazen
+      krijgen.
+    time: 20-25 minuten
+    heat: oven 190 °C
+    sense: >-
+      De huid blaast op en krijgt bruine blaren; de saus kookt in en wordt
+      dieprood en dik.
+    done_when: De huid is op meerdere plekken geblakerd en de saus is dik.
+    mistake: >-
+      De folie te vroeg verwijderen droogt de rijst uit voordat die gaar is.
+  - do: >-
+      Dek de schaal losjes af met de folie en laat haar buiten de oven rusten.
+    time: 10 minuten
+    sense: >-
+      De paprika's zakken verder in en de wand laat zich met een vork
+      doorsteken.
+    done_when: De paprika's zijn handwarm aan de buitenkant en nog heet binnen.
+  - do: >-
+      Druppel het citroensap over de saus, strooi de peterselie erover en dien
+      op.
+    uses: [citroensap, verse peterselie]
+    time: 3 minuten
+    sense: Het zuur tilt de zoete gebakken paprika op.
+    done_when: De schaal staat op tafel met de saus erbij geschept.
+chefs_secrets:
+  - >-
+    Tachtig gram peterselie lijkt veel en is het niet. Zij slinkt tot een
+    fractie en vormt de smaak van de vulling.
+  - >-
+    Eerst onder folie, dan open. Zonder die twee fasen is de rijst gaar en de
+    paprika bleek, of omgekeerd.
+  - >-
+    Gebruik rondkorrelige rijst; langkorrel blijft los en bindt de vulling niet.
+  - >-
+    Zet de paprika's tegen elkaar aan zodat zij elkaar rechtop houden; omvallen
+    laat de vulling in de saus lopen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gehakt door de rijst, de versie die in veel huizen op feestdagen op
+      tafel komt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met tomaten in plaats van paprika's; die hebben tien minuten minder nodig
+      en geven meer vocht.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Rechtopstaand in een brede pan met deksel op laag vuur, een uur, zonder
+      oven; dan ontbreken de geblakerde plekken.
+serving: >-
+  Eén paprika per persoon met de saus eromheen geschept en khobz ernaast. Ook
+  lauw goed, en koud nog beter de volgende dag.
+storage:
+  fridge: Drie dagen bij 4 °C met de saus eromheen.
+  freezer: Twee maanden bij -18 °C; de wand wordt na ontdooien slap.
+  reheat: Afgedekt in een oven van 160 °C tot 75 °C in de kern.
+  safety: >-
+    Gekookte rijst koelt binnen twee uur tot onder 4 °C vanwege Bacillus
+    cereus; warm restanten maar één keer op.
+allergens: []
+cross_refs: [R128, R043, R124]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Gevulde paprika komt in Marokko voor, maar is in sommige streken
+      duidelijk beïnvloed door de Turkse en Levantijnse keuken. Laat een
+      Marokkaanse kok nagaan hoe gangbaar felfla m3ammra is en of de vleesloze
+      versie als eigen gerecht geldt.
+sources: [model-knowledge]
+images:
+  hero: {id: R129-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,165 @@
+id: R030
+slug: bissara
+chapter: soepen
+title_nl: Bissara — romige puree van gespleten tuinbonen
+name_darija: bissara
+name_ar: بيصارة
+region: Chefchaouen en het Rif
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 60, rest: 480, rest_label: weken}
+intro: >-
+  Bissara is winterontbijt en marktlunch tegelijk: gespleten tuinbonen die zo
+  lang koken dat ze tot een dikke, gladde puree uiteenvallen, afgemaakt met een
+  plas olijfolie, komijn en paprikapoeder. In Chefchaouen en het noorden staan er
+  hele kraampjes voor, met één schaal per klant en brood erbij. Het is goedkoop,
+  plantaardig en buitengewoon vullend. De dikte is een kwestie van smaak: van
+  schenkbare soep tot een puree die op de lepel blijft staan.
+equipment:
+  - item: pan met dikke bodem
+  - item: staafmixer
+    alt: een pureestamper of een zeef; traditioneel wordt er geen mixer gebruikt
+  - item: diepe schalen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "400"
+        unit: g
+        item: gespleten tuinbonen
+        note: een nacht geweekt
+        where: Bij Marokkaanse winkels als foul mejroud of bissara; ook bij Turkse winkels.
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "1,5"
+        unit: l
+        item: water
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "4"
+        unit: el
+        item: olijfolie
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: olijfolie
+        note: om erover te schenken
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        note: naar smaak
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Laat de tuinbonen een nacht in ruim koud water weken en giet ze daarna af.
+    uses: [gespleten tuinbonen]
+    time: 8 uur
+    heat: kamertemperatuur
+    sense: De bonen verdubbelen bijna in volume en worden lichter van kleur.
+    done_when: Een boon breekt makkelijk tussen de vingers.
+    mistake: Ongeweekte bonen hebben twee keer zo lang nodig en blijven ongelijk gaar.
+  - do: >-
+      Doe de bonen met de hele knoflooktenen, het water en het zout in de pan en
+      breng alles aan de kook.
+    uses: [knoflook, water, zout]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt dik wit schuim op dat u met een lepel afschept.
+    done_when: Het schuim is weg en de pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag en laat de bonen koken tot ze volledig uiteenvallen.
+      Roer af en toe langs de bodem.
+    time: 45-55 minuten
+    heat: laag vuur
+    sense: >-
+      De bonen verliezen hun vorm, het water wordt dik en geelgroen, en de massa
+      begint te ploffen.
+    done_when: >-
+      Er zijn geen hele bonen meer te zien en de massa is dik als pap.
+    mistake: >-
+      Te weinig water en te hoog vuur laten de bodem aanbranden; dan smaakt de
+      hele pan verbrand.
+  - do: >-
+      Roer de komijn en de olijfolie erdoor en maak de massa met de staafmixer
+      volkomen glad.
+    uses: [gemalen komijn, olijfolie]
+    time: 4 minuten
+    sense: >-
+      De puree wordt egaal lichtgeel, glanzend en zo glad als dikke yoghurt.
+    done_when: Er zijn geen velletjes of klontjes meer te voelen op de tong.
+  - do: >-
+      Breng de puree op dikte met heet water: dunner voor een soep, dikker voor
+      een puree. Controleer het zout.
+    time: 3 minuten
+    heat: laag vuur
+    sense: De puree loopt van de lepel in een brede, trage band.
+    done_when: De dikte is zoals u hem wilt en de puree is op smaak.
+  - do: >-
+      Schep de bissara in diepe schalen en maak met de achterkant van de lepel
+      een kuiltje in het midden.
+    time: 2 minuten
+    sense: Het kuiltje blijft staan zonder dicht te lopen.
+    done_when: Elke schaal heeft een kuiltje in het midden.
+  - do: >-
+      Schenk olijfolie in het kuiltje en strooi komijn, paprikapoeder en chili
+      erover. Geef citroen ernaast.
+    uses: [olijfolie, gemalen komijn, zoete paprikapoeder, gemalen chili, citroenen]
+    time: 2 minuten
+    sense: De olie blijft als een glanzende plas liggen met de specerijen erop.
+    done_when: De schalen staan heet op tafel met olie en specerijen erop.
+chefs_secrets:
+  - >-
+    Kook de knoflook hele tenen mee in plaats van gehakt. Hij wordt zoet en zacht
+    en gaat straks mee door de mixer.
+  - >-
+    De olijfolie is geen garnering maar een ingrediënt. Wees er royaal mee; zonder
+    olie is bissara vlak en droog.
+  - >-
+    De puree dikt bij afkoelen flink na. Maak hem iets dunner dan u wilt serveren
+    en houd heet water bij de hand.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken wordt bissara van gedroogde erwten in plaats van
+      tuinbonen gemaakt, met een mildere smaak.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf volledig plantaardig en wordt in Marokko zo
+      gegeten; er is niets te vervangen.
+  - kind: budget
+    traditional: true
+    text: >-
+      Dit is een van de goedkoopste warme maaltijden die er zijn: een kilo
+      gedroogde bonen is genoeg voor tien porties.
+serving: >-
+  Dampend heet met veel olijfolie, komijn en brood om in te dopen. In het
+  noorden ontbijt, elders een lunch of lichte avondmaaltijd.
+storage:
+  fridge: Vier dagen bij 4 °C; de puree wordt stijf als pudding.
+  freezer: Drie maanden bij -18 °C in porties.
+  reheat: >-
+    Met een flinke scheut water op laag vuur tot 75 °C, al roerend.
+allergens: []
+cross_refs: [R013, R034, R048]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R030-hero, status: outstanding}
+  steps: []

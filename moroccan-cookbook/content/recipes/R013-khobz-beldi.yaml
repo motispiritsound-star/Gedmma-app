@@ -1,0 +1,166 @@
+id: R013
+slug: khobz-beldi
+chapter: brood
+title_nl: Khobz beldi — het dagelijkse ronde brood
+name_darija: khobz beldi
+name_ar: خبز بلدي
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 25, rest: 90, rest_label: rijzen}
+intro: >-
+  Khobz is in Marokko geen bijgerecht maar bestek. Het ronde, platte brood wordt
+  in punten gescheurd en gebruikt om uit de tagine te scheppen, en er staat bij
+  elke maaltijd een stapel van op tafel. Het deeg is eenvoudig: bloem, griesmeel,
+  gist, water en zout. Het geheim zit in de verhouding griesmeel, die het brood
+  zijn stevige kruim geeft, en in het platslaan tot een schijf van ongeveer twee
+  centimeter. In veel wijken gaat het deeg nog naar de gemeenschapsoven.
+equipment:
+  - item: grote kom
+  - item: bakplaat of pizzasteen
+    alt: een zware koekenpan voor de pan-variant
+  - item: oven
+    safety: Zet de oven ruim voor op 230 °C; een koude oven geeft een plat, hard brood.
+  - item: vork
+ingredients:
+  - group: deeg
+    items:
+      - qty: "350"
+        unit: g
+        item: tarwebloem
+      - qty: "150"
+        unit: g
+        item: fijne griesmeel (smida)
+        note: plus extra om te bestuiven
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "320"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Meng de bloem, de griesmeel, het zout en de suiker in de kom. Roer de gist
+      door het lauwe water en laat het vijf minuten staan.
+    uses: [tarwebloem, fijne griesmeel (smida), zout, kristalsuiker, gedroogde gist, water]
+    time: 6 minuten
+    sense: Op het water komt een schuimlaagje dat naar gist ruikt.
+    done_when: Het water schuimt; de gist leeft.
+    mistake: >-
+      Zout direct op de gist strooien remt de werking. Houd ze in de kom
+      gescheiden tot u gaat mengen.
+  - do: >-
+      Giet het gistwater en de olijfolie bij het meel en breng alles samen tot een
+      ruw deeg.
+    uses: [olijfolie]
+    time: 4 minuten
+    sense: Het deeg is eerst rafelig en plakkerig en komt dan los van de kom.
+    done_when: Er is geen droog meel meer op de bodem van de kom.
+  - do: >-
+      Kneed het deeg op de werkbank met de hiel van uw hand: duwen, opvouwen, een
+      kwartslag draaien.
+    time: 10-12 minuten
+    sense: >-
+      Het deeg gaat van plakkerig naar glad en veerkrachtig en laat de bank
+      schoon achter.
+    done_when: >-
+      Een uitgerekt stukje deeg laat licht door zonder meteen te scheuren.
+    mistake: Te kort kneden geeft een kruimelig brood dat bij het scheuren uit elkaar valt.
+  - do: >-
+      Verdeel het deeg in twee gelijke stukken, bol ze op en laat ze vijf minuten
+      rusten onder een doek.
+    time: 5 minuten
+    sense: De bollen zijn eerst gespannen en worden daarna zachter en handzamer.
+    done_when: Een bol veert maar langzaam terug als u erin drukt.
+  - do: >-
+      Druk elke bol met de handpalm plat tot een ronde schijf van ongeveer
+      achttien centimeter en twee centimeter dik. Bestuif een bakplaat met
+      griesmeel en leg de schijven erop.
+    time: 6 minuten
+    sense: Het deeg geeft gelijkmatig mee en veert iets terug aan de randen.
+    done_when: Beide schijven zijn rond en overal even dik.
+    mistake: >-
+      Te dun uitgedrukt wordt het brood een cracker; te dik en het midden blijft
+      klef.
+  - do: >-
+      Dek de schijven af met een doek en laat ze op een warme plek rijzen.
+    time: 60-75 minuten
+    heat: 25-30 °C
+    sense: De schijven worden zichtbaar hoger en voelen licht en luchtig aan.
+    done_when: >-
+      Een kuiltje van uw vinger loopt langzaam half terug, niet volledig.
+  - do: >-
+      Prik elk brood vijf of zes keer met een vork door tot op de plaat en bak de
+      broden in de voorverwarmde oven.
+    time: 20-25 minuten
+    heat: 230 °C
+    sense: >-
+      De broden lopen op, de bovenkant wordt goudbruin en de keuken ruikt naar
+      gebakken brood.
+    done_when: >-
+      Het brood klinkt hol als u op de onderkant klopt en is goudbruin.
+    mistake: >-
+      Niet prikken geeft een grote luchtbel onder de korst en een hol brood.
+  - do: >-
+      Laat de broden op een rooster afkoelen zodat de onderkant niet klef wordt.
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: Het brood kraakt zacht terwijl het afkoelt.
+    done_when: Het brood is handwarm en de korst is stevig.
+chefs_secrets:
+  - >-
+    De verhouding bloem tot griesmeel bepaalt het karakter. Meer griesmeel geeft
+    een stevigere, zandiger kruim die beter saus opneemt.
+  - >-
+    Bestuif de plaat met griesmeel, niet met bloem. Griesmeel verbrandt minder
+    snel en geeft de onderkant het typische korreltje.
+  - >-
+    Bak in de onderste helft van de oven. Khobz moet van onderen hard worden en
+    van boven licht blijven, niet omgekeerd.
+  - >-
+    Maak het deeg iets natter dan u gewend bent. Een nat deeg geeft een brood dat
+    de volgende dag nog eetbaar is.
+variations:
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      Zonder oven bakt u khobz in een droge koekenpan op laag vuur, ongeveer tien
+      minuten per kant onder een deksel.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een eetlepel anijszaad of nigellazaad door het deeg krijgt u een versie
+      die in het noorden vaak bij thee wordt gegeten.
+  - kind: budget
+    traditional: false
+    text: >-
+      Alleen met tarwebloem gaat het ook, maar reken op een zachter brood dat
+      minder goed saus opneemt.
+serving: >-
+  In punten gescheurd bij elke maaltijd, als bestek voor tagine, als drager voor
+  olijfolie en jben, of de volgende dag geroosterd bij de thee.
+storage:
+  fridge: Niet aanraden; brood wordt in de koelkast sneller oud en droog.
+  freezer: Drie maanden bij -18 °C, in punten gesneden en in een zak.
+  reheat: >-
+    Besprenkel met een paar druppels water en vijf minuten in een oven van 180 °C.
+allergens: [gluten]
+cross_refs: [R017, R016, R053]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R013-hero, status: outstanding}
+  steps:
+    - {id: R013-step-platdrukken, status: outstanding, caption: Het deeg dat met de handpalm tot een ronde schijf wordt gedrukt}
+    - {id: R013-step-prikken, status: outstanding, caption: Het brood dat voor het bakken met een vork wordt doorgeprikt}

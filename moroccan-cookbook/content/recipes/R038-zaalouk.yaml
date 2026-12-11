@@ -1,0 +1,174 @@
+id: R038
+slug: zaalouk
+chapter: salades
+title_nl: Zaalouk — gestoofde aubergine met tomaat
+name_darija: zaalouk
+name_ar: زعلوك
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 40, rest: 30, rest_label: afkoelen}
+intro: >-
+  Zaalouk is geen salade in de Nederlandse zin maar een koud of lauw
+  bijgerecht: aubergine en tomaat die zo lang samen stoven dat ze één dikke,
+  donkere massa worden, met knoflook, komijn, paprikapoeder en veel olijfolie.
+  Het staat op tafel bij het begin van de maaltijd, met brood om in te dopen, en
+  het hoort bij vrijwel elk Marokkaans feest. Zaalouk wordt beter als hij een
+  nacht heeft gestaan.
+equipment:
+  - item: brede pan met deksel
+  - item: pureestamper
+    alt: een vork of de achterkant van een houten spatel
+  - item: ovenrooster of gasvlam
+    alt: alleen voor de geroosterde variant
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: aubergine
+        note: ongeveer twee stuks
+      - qty: "600"
+        unit: g
+        item: tomaten
+        note: rijp, geraspt
+        substitute: een blik tomaten uit blik van 400 g buiten het seizoen
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+        note: naar smaak
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Snijd de aubergine in blokken van drie centimeter. Schil hem gedeeltelijk,
+      in banen, zodat er wat schil in blijft voor de kleur.
+    uses: [aubergine]
+    time: 8 minuten
+    sense: Het vruchtvlees is wit en veerkrachtig; het kleurt snel bruin aan de lucht.
+    done_when: De blokken liggen klaar en zijn ongeveer gelijk van formaat.
+  - do: >-
+      Doe de aubergine met de tomaat, de hele knoflooktenen, de olijfolie en het
+      zout in de pan en zet het deksel erop.
+    uses: [tomaten, knoflook, olijfolie, zout]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De pan vult zich met stoom en het mengsel zakt in.
+    done_when: De aubergine is van alle kanten vochtig en de pan pruttelt.
+  - do: >-
+      Laat alles gesloten stoven tot de aubergine volledig zacht is. Roer af en
+      toe.
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: >-
+      De blokken verliezen hun vorm, worden doorschijnend en de tomaat valt
+      uiteen tot saus.
+    done_when: Een stuk aubergine laat zich met de lepel zonder weerstand pletten.
+    mistake: >-
+      Te weinig tijd geeft blokken die hun vorm houden; zaalouk hoort één massa
+      te worden.
+  - do: >-
+      Haal het deksel eraf, plet het geheel met de stamper en voeg de komijn, het
+      paprikapoeder en de chili toe.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 4 minuten
+    heat: middellaag vuur
+    sense: De massa wordt donker, egaal en glanzend, en de specerijen slaan uit.
+    done_when: Er zijn geen hele stukken meer en de kleur is overal gelijk.
+  - do: >-
+      Laat het vocht nu verdampen. Blijf roeren zodat niets aanbrandt.
+    time: 10-12 minuten
+    heat: middellaag vuur
+    sense: >-
+      Er loopt geen vocht meer terug in een spoor door de massa en de olie komt
+      aan de randen vrij.
+    done_when: >-
+      Een spoor door de pan blijft open staan en de massa is dik.
+    mistake: >-
+      Een waterige zaalouk is de meest gemaakte fout. Hij moet droog genoeg zijn
+      om op brood te blijven liggen.
+  - do: >-
+      Roer de koriander en de peterselie erdoor en haal de pan van het vuur.
+    uses: [verse koriander, verse peterselie]
+    time: 2 minuten
+    sense: De kruiden kleuren donkerder en de pan ruikt fel en fris.
+    done_when: De kruiden zijn gelijkmatig verdeeld.
+  - do: >-
+      Laat de zaalouk tot lauw of koud afkoelen, maak hem af met olijfolie en
+      citroensap en controleer het zout.
+    uses: [olijfolie, citroensap]
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: Koud wordt de zaalouk steviger en de smaak ronder en zouter.
+    done_when: De zaalouk is lauw of koud en op smaak.
+chefs_secrets:
+  - >-
+    Kook de knoflook als hele tenen mee en plet ze daarna. Hij wordt zoet en
+    verdwijnt in de massa; gehakte knoflook blijft scherp.
+  - >-
+    Zaalouk is de volgende dag beter. Maak hem een dag vooruit en haal hem een
+    half uur voor het eten uit de koelkast.
+  - >-
+    De olijfolie is een ingrediënt, geen garnering. Zes eetlopen klinkt veel maar
+    is wat de massa bij elkaar houdt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Rooster de aubergine eerst heel boven de vlam of in de oven, pel hem en
+      stoof het vruchtvlees mee. Dat geeft een rokerige zaalouk.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig en wordt in Marokko zo gegeten.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met een geroosterde rode paprika erdoor schuift zaalouk richting taktouka;
+      beide zijn goed, maar het is dan een ander gerecht.
+serving: >-
+  Lauw of koud als voorgerecht met brood, of als bijgerecht bij gegrild vlees en
+  vis. Onderdeel van vrijwel elke Marokkaanse mezze.
+storage:
+  fridge: Vijf dagen in een gesloten bak bij 4 °C, met een laagje olie erop.
+  freezer: Drie maanden bij -18 °C; de structuur blijft goed.
+  reheat: Niet nodig; zaalouk wordt koud of lauw gegeten.
+allergens: []
+cross_refs: [R040, R049, R013]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R038-hero, status: outstanding}
+  steps: []

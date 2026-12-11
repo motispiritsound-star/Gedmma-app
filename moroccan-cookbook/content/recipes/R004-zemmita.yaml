@@ -1,0 +1,142 @@
+id: R004
+slug: zemmita
+chapter: ontbijt
+title_nl: Zemmita — geroosterd gerstemeel met specerijen
+name_darija: zemmita
+name_ar: زميطة
+region: Marrakech en de Haouz
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 25, rest: 20, rest_label: afkoelen}
+intro: >-
+  Zemmita is geroosterde gerst, gemalen met sesam en anijs, en het is een van de
+  oudste dingen die in een Marokkaanse keuken gemaakt worden. Het poeder wordt
+  droog gegeten met een lepel, aangelengd met olijfolie tot een pasta, of
+  geklopt door warme melk. Het is draagbaar, houdbaar en voedzaam, en werd
+  daarom meegenomen op reis en naar het veld. In veel huizen staat er altijd een
+  pot van, en wordt er een handvol van gegeten als iemand snel iets nodig heeft.
+equipment:
+  - item: zware koekenpan of plaat
+  - item: koffiemolen of krachtige blender
+    alt: een handmolen of vijzel, zoals het vroeger ging
+  - item: fijne zeef
+  - item: schone pot met deksel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "300"
+        unit: g
+        item: gepelde gerst
+        where: Bij Marokkaanse en Turkse winkels, soms als gerstegort.
+      - qty: "3"
+        unit: el
+        item: sesamzaad
+      - qty: "1"
+        unit: tl
+        item: anijszaad
+      - qty: "1"
+        unit: tl
+        item: venkelzaad
+      - qty: "60"
+        unit: g
+        item: kristalsuiker
+        note: of honing bij het serveren
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: tl
+        item: kaneel
+  - group: topping
+    items:
+      - qty: "100"
+        unit: ml
+        item: olijfolie
+        note: of warme melk
+steps:
+  - do: >-
+      Rooster de gerst in de droge pan en blijf schudden zodat de korrels
+      gelijkmatig kleuren.
+    uses: [gepelde gerst]
+    time: 15-18 minuten
+    heat: middellaag vuur
+    sense: >-
+      De korrels springen af en toe, worden goudbruin en de keuken ruikt naar
+      brood en noten.
+    done_when: Een doorgebroken korrel is tot in het midden lichtbruin en droog.
+    mistake: >-
+      Te donker roosteren geeft een bittere zemmita die niet te herstellen is.
+      Haal de pan van het vuur zodra u twijfelt.
+  - do: >-
+      Schep de gerst op een bord en rooster in dezelfde pan het sesamzaad, het
+      anijszaad en het venkelzaad kort achter elkaar.
+    uses: [sesamzaad, anijszaad, venkelzaad]
+    time: 3-4 minuten
+    heat: laag vuur
+    sense: Het sesamzaad knettert en kleurt licht; de zaden geven een zoete geur af.
+    done_when: Het sesamzaad is strogeel en springt niet meer op.
+  - do: Laat alles samen volledig afkoelen voordat u gaat malen.
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: De korrels voelen droog en hard aan.
+    done_when: Niets is nog warm; warm graan maalt plakkerig in plaats van poederig.
+  - do: >-
+      Maal de gerst met de zaden in porties fijn, en zeef het poeder boven een
+      schaal.
+    time: 8 minuten
+    sense: Het poeder is bleekbeige en voelt aan als fijn meel met een licht korreltje.
+    done_when: Er blijft minder dan een eetlepel grof gruis in de zeef achter.
+  - do: >-
+      Roer de suiker, de kaneel en het zout door het poeder en bewaar het in een
+      gesloten pot.
+    uses: [kristalsuiker, kaneel, zout]
+    time: 2 minuten
+    sense: De kleur wordt iets donkerder en u ruikt de kaneel door het geroosterde graan.
+    done_when: Het mengsel is overal dezelfde kleur, zonder witte suikerstrepen.
+  - do: >-
+      Schep per persoon vier eetlopen zemmita in een schaaltje en roer er
+      olijfolie door tot een dikke, smeerbare pasta. Of klop het poeder door
+      warme melk tot een drinkbare pap.
+    uses: [olijfolie]
+    time: 3 minuten
+    sense: Met olie wordt het mengsel donker en glanzend en gaat het samenhangen.
+    done_when: >-
+      De pasta valt in één stuk van de lepel, of de melk is egaal beige zonder
+      klontjes.
+chefs_secrets:
+  - >-
+    Rooster de gerst in twee porties. Een volle pan maalt de warmte niet
+    gelijkmatig en u krijgt zowel bleke als verbrande korrels.
+  - >-
+    Houd de suiker apart als u de pot lang wilt bewaren; zoet poeder trekt
+    sneller vocht aan dan puur gerstemeel.
+  - >-
+    Een eetlepel zemmita door een glas lben is in de zomer het snelste ontbijt
+    dat er bestaat.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het zuiden wordt in plaats van olijfolie arganolie gebruikt, wat de
+      zemmita notiger maakt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met geroosterd volkorenmeel in plaats van gerst gaat het ook, maar de
+      typische gerstesmaak verdwijnt.
+serving: >-
+  In een schaaltje bij het ontbijt, met dadels ernaast en munthee of warme melk.
+  Ook gebruikelijk als tussendoortje laat op de middag.
+storage:
+  fridge: Niet nodig; kou laat het poeder vocht aantrekken.
+  freezer: Zes maanden in een luchtdichte zak, wel eerst volledig afkoelen.
+  reheat: Niet van toepassing; leng het poeder vers aan per portie.
+  safety: Gebruik een droge lepel. Vocht in de pot geeft binnen dagen schimmel.
+allergens: [gluten, sesam, melk]
+cross_refs: [R008, R010]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R004-hero, status: outstanding}
+  steps: []

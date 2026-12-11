@@ -1,0 +1,199 @@
+id: R193
+slug: meskouta
+chapter: desserts
+title_nl: Meskouta — Marokkaanse yoghurtcake met sinaasappel
+name_darija: meskouta
+name_ar: مسكوتة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 40, rest: 30, rest_label: laten afkoelen in de vorm}
+intro: >-
+  Meskouta is de cake die in Marokkaanse huizen met de maatbeker van een
+  yoghurtbeker wordt gemaakt: één beker yoghurt, en daarna wordt diezelfde
+  beker gebruikt om de olie, de suiker en de bloem af te meten. Daardoor hoeft
+  er geen weegschaal aan te pas te komen. Met sinaasappelrasp en sap erbij
+  wordt zij luchtig en vochtig tegelijk. Het is het eerste baksel dat veel
+  Marokkaanse kinderen zelf leren maken.
+equipment:
+  - item: tulbandvorm van 22 cm
+    alt: een cakevorm of een ronde springvorm
+  - item: mengschaal
+  - item: garde
+    alt: een mixer met gardes
+ingredients:
+  - group: deeg
+    items:
+      - qty: "150"
+        unit: g
+        item: volle yoghurt
+        note: één beker, als maat
+      - qty: "4"
+        unit: stuk
+        item: eieren
+      - qty: "200"
+        unit: g
+        item: kristalsuiker
+      - qty: "120"
+        unit: ml
+        item: zonnebloemolie
+        substitute: milde olijfolie; dan smaakt de cake duidelijk fruitiger
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+      - qty: "2"
+        unit: tl
+        item: bakpoeder
+      - qty: "1"
+        unit: snuf
+        item: zout
+      - qty: "2"
+        unit: stuk
+        item: sinaasappels
+        note: rasp en sap van beide
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+        optional: true
+      - qty: "2"
+        unit: el
+        item: geblancheerde amandelen
+        note: in blaadjes
+        optional: true
+steps:
+  - do: >-
+      Vet de vorm in en verwarm de oven voor op 175 °C.
+    time: 5 minuten
+    heat: oven 175 °C
+    sense: De vorm glanst overal, ook in de ribbels van de tulband.
+    done_when: De vorm is ingevet en de oven is warm.
+  - do: >-
+      Klop de eieren met de suiker en het zout tot een bleek, luchtig schuim.
+    uses: [eieren, kristalsuiker, zout]
+    time: 7 minuten
+    sense: >-
+      Het schuim wordt bijna wit en verdubbelt in volume; een lint van de garde
+      blijft even op het oppervlak liggen.
+    done_when: Het schuim is bleek en laat een lint achter.
+    mistake: >-
+      Te kort kloppen geeft een dichte, zware cake; dit schuim is de enige
+      luchtbron naast het bakpoeder.
+  - do: >-
+      Klop de olie, de yoghurt, het sinaasappelsap, de rasp en het
+      oranjebloesemwater erdoor.
+    uses: [zonnebloemolie, volle yoghurt, sinaasappels, oranjebloesemwater]
+    time: 5 minuten
+    sense: >-
+      Het beslag wordt lichtgeel en dunner en ruikt sterk naar sinaasappel.
+    done_when: Het beslag is egaal en lichtgeel.
+  - do: >-
+      Zeef de bloem met het bakpoeder erboven en spatel alles in drie keer
+      door.
+    uses: [tarwebloem, bakpoeder]
+    time: 6 minuten
+    sense: >-
+      Het beslag wordt dikker maar blijft luchtig; het valt in brede slierten
+      van de spatel.
+    done_when: Er is geen droge bloem meer te zien.
+    mistake: >-
+      Doorroeren na het toevoegen van de bloem slaat de lucht eruit en de cake
+      zakt in.
+  - do: >-
+      Giet het beslag in de vorm en strooi zo nodig de amandelblaadjes erop.
+    uses: [geblancheerde amandelen]
+    time: 3 minuten
+    sense: Het beslag loopt vlak uit en vult de vorm tot driekwart.
+    done_when: Het beslag ligt vlak in de vorm.
+  - do: >-
+      Bak de cake veertig minuten op 175 °C tot een prikker er schoon uit komt.
+    time: 38-42 minuten
+    heat: oven 175 °C
+    sense: >-
+      De cake rijst hoog, kleurt goudbruin en komt aan de rand los van de vorm;
+      de keuken ruikt naar sinaasappel.
+    done_when: Een prikker in het midden komt schoon terug.
+    safety: >-
+      Open de oven de eerste vijfentwintig minuten niet; koude lucht laat de
+      cake inzakken.
+  - do: >-
+      Laat de cake een half uur in de vorm afkoelen en stort hem daarna.
+    time: 30 minuten
+    sense: >-
+      De cake is lauw, zit los van de wand en laat zich in één stuk storten.
+    done_when: De cake laat los en is in één stuk gestort.
+    mistake: >-
+      Heet storten laat de cake breken; hij heeft tijd nodig om te zetten.
+  - do: >-
+      Bestuif de cake zo nodig met poedersuiker.
+    uses: [poedersuiker]
+    time: 2 minuten
+    sense: De poedersuiker ligt als een dun wit laagje op de ribbels.
+    done_when: De cake is bestoven.
+chefs_secrets:
+  - >-
+    Meet met de yoghurtbeker: één beker yoghurt, één beker olie, anderhalve
+    beker suiker, twee bekers bloem. Zo wordt meskouta in Marokko gemaakt.
+  - >-
+    Klop de eieren met de suiker tot bijna wit. Dat is het verschil tussen een
+    luchtige en een dichte cake.
+  - >-
+    Spatel de bloem erdoor en roer niet. Na de bloem is elke extra slag verlies
+    aan volume.
+  - >-
+    Rasp de sinaasappel voordat u hem perst; op een geperste vrucht lukt het
+    niet meer.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met citroen in plaats van sinaasappel, wat een scherpere, frissere cake
+      geeft.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met twee eetlepels cacao door de helft van het beslag, als marmercake;
+      zoals in veel huizen voor kinderen wordt gemaakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gemalen amandel in plaats van vijftig gram bloem; dan is de cake
+      vochtiger en zwaarder.
+serving: >-
+  Lauw of koud bij de thee, in dikke punten. Zij blijft dagen goed en is de
+  cake die bij onverwacht bezoek op tafel komt.
+storage:
+  fridge: >-
+    Niet nodig; onder een doek of in een doos bij kamertemperatuur vier dagen.
+  freezer: >-
+    Twee maanden bij -18 °C, in punten gesneden en in folie; laat ze afgedekt
+    ontdooien.
+  reheat: >-
+    Tien seconden in de microgolfoven maakt een punt weer zacht en warm.
+  safety: >-
+    Het beslag bevat rauw ei en wordt doorgebakken; bak tot een prikker schoon
+    terugkomt en eet van het rauwe beslag niet.
+allergens: [gluten, ei, melk, noten]
+cross_refs: [R183, R192, R001]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De gewichten in dit recept zijn de omrekening van het Marokkaanse
+      bekermaat naar grammen, uitgaande van een beker van honderdvijftig gram
+      yoghurt. Een testkeuken moet bevestigen dat de verhoudingen na omrekening
+      kloppen.
+sources: [model-knowledge]
+images:
+  hero: {id: R193-hero, status: outstanding}
+  steps:
+    - {id: R193-step-schuim, status: outstanding, caption: "Het bijna witte eierschuim dat een lint van de garde vasthoudt"}
+    - {id: R193-step-storten, status: outstanding, caption: "De lauwe cake in één stuk uit de tulbandvorm gestort"}

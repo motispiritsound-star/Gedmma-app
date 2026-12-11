@@ -1,0 +1,189 @@
+id: R064
+slug: kiptajine-met-honing-en-amandelen
+chapter: tajine-kip
+title_nl: Kiptajine met honing en amandelen
+name_darija: tajine djaj bel 3assal wa louz
+name_ar: طاجين دجاج بالعسل واللوز
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 20, cook: 80, rest: 0}
+intro: >-
+  Dit is de zoetste kiptajine in dit boek en bedoeld als feestgerecht. Honing,
+  kaneel en veel ui koken tot een donkere, stroperige saus waarin de kip bijna
+  gelakt lijkt; geroosterde amandelen geven de knapperigheid die het geheel
+  nodig heeft. De honing gaat er pas in het laatste kwartier bij, want honing
+  die een uur meekookt wordt bitter. Zure of scherpe bijgerechten zijn hier geen
+  luxe maar noodzaak.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: koekenpan voor de amandelen
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "4"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: siroop
+    items:
+      - qty: "4"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "120"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de helft van
+      de kaneel, de zwarte peper en het zout, en wrijf dit door de kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, kaneel, zwarte peper, zout, hele kip]
+    time: 5 minuten
+    sense: De stukken kleuren diep geelbruin en ruiken sterk naar kaneel.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie en schroei de kipstukken licht aan met het vel naar
+      beneden.
+    uses: [olijfolie]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de specerijen beginnen te geuren.
+    done_when: Het vel is lichtgoud.
+  - do: >-
+      Voeg de geraspte ui, de knoflook en het kaneelstokje toe en laat de ui
+      slinken met het deksel erop.
+    uses: [uien, knoflook, kaneelstokje]
+    time: 15 minuten
+    heat: laag vuur
+    sense: >-
+      De ui geeft veel vocht af en zakt tot een derde in; de pan wordt donkerder
+      en ruikt zoet.
+    done_when: De ui staat in zijn eigen vocht en is volledig uiteengevallen.
+  - do: >-
+      Giet het water erbij en laat de kip gaar stoven met het deksel erop.
+    uses: [water]
+    time: 40-45 minuten
+    heat: laag vuur
+    sense: De saus wordt dik en donkergeel; het vlees trekt van het bot terug.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Haal het deksel eraf, roer de honing en de rest van de kaneel erdoor en
+      laat de saus inkoken.
+    uses: [honing]
+    time: 15-18 minuten
+    heat: laag vuur
+    sense: >-
+      De saus wordt donkerbruin, stroperig en glanzend, en begint aan de bodem te
+      kleven.
+    done_when: >-
+      De saus valt in dikke slierten van de lepel en lakt de kip.
+    mistake: >-
+      Honing vanaf het begin meekoken geeft een bittere saus die aan de bodem
+      aanbrandt.
+  - do: >-
+      Roer het oranjebloesemwater erdoor, van het vuur af.
+    uses: [oranjebloesemwater]
+    time: 1 minuut
+    sense: De bloesemgeur komt los boven de donkere, zoete saus.
+    done_when: De saus ruikt naar bloesem en kaneel.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goudbruin en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin en ruiken notig.
+  - do: >-
+      Schik de kip op een schaal, schenk de saus eroverheen en strooi de
+      amandelen, het sesamzaad en de peterselie erover.
+    uses: [verse peterselie]
+    time: 3 minuten
+    sense: De saus glanst donker en de amandelen blijven er bovenop liggen.
+    done_when: De schaal staat heet op tafel.
+chefs_secrets:
+  - >-
+    Vier uien en vier eetlopen honing klinkt als te veel zoet. Het is precies de
+    balans die dit gerecht feestelijk maakt, maar serveer er iets zuurs bij.
+  - >-
+    Honing in het laatste kwartier, altijd. Dat is de ene regel waar dit recept
+    op staat of valt.
+  - >-
+    Gebruik een milde honing. Boekweit- of kastanjehoning overheerst de saffraan
+    volledig.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde pruimen of dadels erbij wordt de tajine donkerder en nog
+      zoeter; dat gebeurt vooral bij feestmaaltijden.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsvlees in plaats van kip wordt dit de klassieke mrouzia-achtige
+      zoete tajine; reken op twee uur stoven.
+serving: >-
+  Op een schaal met brood, als feestgerecht. Zet er iets zuurs naast, zoals
+  zitoun mcharmel of chlada l'khizzou.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [noten, sesam]
+cross_refs: [R057, R058, R095]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R064-hero, status: outstanding}
+  steps: []

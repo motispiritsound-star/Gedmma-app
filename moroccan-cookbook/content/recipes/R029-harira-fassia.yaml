@@ -1,0 +1,223 @@
+id: R029
+slug: harira-fassia
+chapter: soepen
+title_nl: Harira fassia — Fez-soep met veel kruiden
+name_darija: harira fassia
+name_ar: حريرة فاسية
+region: Fez
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 90, rest: 0}
+intro: >-
+  Fez staat bekend om een rijkere harira dan de dagelijkse: meer vlees, meer
+  verse kruiden, en een afwerking met gebroken vermicelli in plaats van rijst.
+  Wat deze versie vooral onderscheidt is de hoeveelheid koriander en peterselie
+  die er in gaat, een bos van elk, en de smen die op het eind wordt doorgeroerd.
+  De soep wordt dik en bijna fluweelachtig door de tadouira, een papje van bloem
+  en water dat langzaam wordt ingeroerd.
+equipment:
+  - item: grote soeppan met dikke bodem
+  - item: zeef of vergiet
+  - item: garde
+    alt: een pollepel en een rustige hand
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "300"
+        unit: g
+        item: lamsnek
+        note: in blokjes, met bot
+        substitute: rundvlees in blokjes, dat iets langer moet stoven
+      - qty: "150"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "100"
+        unit: g
+        item: bruine linzen
+      - qty: "3"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: l
+        item: water
+      - qty: "60"
+        unit: g
+        item: vermicelli (sh'ria)
+        note: gebroken
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "1"
+        unit: bos
+        item: verse peterselie
+      - qty: "2"
+        unit: stuk
+        item: bleekselderij
+        note: de bladeren erbij
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "3"
+        unit: el
+        item: olijfolie
+  - group: bouillon
+    items:
+      - qty: "4"
+        unit: el
+        item: tarwebloem
+      - qty: "250"
+        unit: ml
+        item: water
+        note: koud, voor de tadouira
+      - qty: "1"
+        unit: el
+        item: smen
+        note: optioneel maar kenmerkend
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Verhit de olijfolie in de pan en bak het vlees met de ui aan alle kanten
+      aan.
+    uses: [olijfolie, lamsnek, uien]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt bruin en laat bruine aanbaksels op de bodem achter.
+    done_when: Het vlees is overal gekleurd en de ui is glazig.
+    mistake: >-
+      Vlees dat niet is aangebraden geeft een bleke soep met veel minder diepte.
+  - do: >-
+      Roer de gember, de zwarte peper, de kurkuma, de kaneel en de saffraan erdoor
+      en laat ze kort meebakken.
+    uses: [gemalen gember, zwarte peper, kurkuma, kaneel, saffraandraadjes]
+    time: 1 minuut
+    heat: middelhoog vuur
+    sense: De specerijen slaan geurig uit en de olie kleurt diep oranje.
+    done_when: U ruikt de specerijen boven de pan zonder dat ze aanbranden.
+  - do: >-
+      Voeg de geraspte tomaten, de tomatenpuree, de geweekte kikkererwten, het
+      zout en het water toe en breng alles aan de kook.
+    uses: [tomaten, tomatenpuree, gedroogde kikkererwten, zout, water]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt schuim op dat u afschept; de soep wordt oranjerood.
+    done_when: De soep kookt en het schuim is verwijderd.
+  - do: >-
+      Draai het vuur laag, leg het deksel schuin op de pan en laat de soep
+      zachtjes trekken tot vlees en kikkererwten zacht zijn.
+    time: 55-65 minuten
+    heat: laag vuur
+    sense: >-
+      Het vlees laat van het bot los en de kikkererwten laten zich met de tong
+      pletten.
+    done_when: Een kikkererwt is zacht tot in de kern en het vlees valt uiteen.
+  - do: >-
+      Voeg de linzen en het fijngehakte kruidenmengsel van koriander, peterselie
+      en bleekselderij toe en laat alles doorkoken.
+    uses: [bruine linzen, verse koriander, verse peterselie, bleekselderij]
+    time: 20 minuten
+    heat: laag vuur
+    sense: De soep wordt donkergroen van tint en ruikt fel naar verse kruiden.
+    done_when: De linzen zijn zacht maar nog heel.
+    mistake: >-
+      Kruiden vanaf het begin meekoken laat hun aroma volledig verdampen.
+  - do: >-
+      Klop de bloem met het koude water tot een glad papje en giet het in een
+      dunne straal in de kokende soep terwijl u met de garde roert.
+    uses: [tarwebloem, water]
+    time: 8 minuten
+    heat: laag vuur
+    sense: >-
+      De soep wordt zichtbaar dikker en krijgt een fluweelachtige glans; de kleur
+      wordt lichter.
+    done_when: >-
+      De soep dekt de achterkant van een lepel en loopt er traag van af.
+    mistake: >-
+      Het papje te snel of in klontjes toevoegen geeft meelbellen die niet meer
+      weggaan.
+  - do: >-
+      Roer de gebroken vermicelli en de smen erdoor en laat de soep nog kort
+      koken.
+    uses: [vermicelli (sh'ria), smen]
+    time: 6 minuten
+    heat: laag vuur
+    sense: De vermicelli zwelt op en de smen geeft een rijke, licht zoute geur af.
+    done_when: De vermicelli is zacht en de soep is op smaak.
+  - do: >-
+      Dien de soep op in diepe schalen met citroenparten ernaast.
+    uses: [citroenen]
+    time: 2 minuten
+    sense: De soep damp af en ruikt naar kruiden, kaneel en citrus.
+    done_when: De schalen staan heet op tafel.
+chefs_secrets:
+  - >-
+    Hak de kruiden fijn maar niet tot moes. Te fijn gehakte koriander wordt
+    bitter en vertroebelt de soep.
+  - >-
+    De tadouira moet ijskoud zijn als hij de kokende soep raakt. Lauw papje
+    klontert direct.
+  - >-
+    Smen is zout en krachtig. Eén eetlepel is genoeg om de hele pan een andere
+    diepte te geven; meer maakt de soep scherp.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rijst in plaats van vermicelli krijgt u de versie die buiten Fez
+      gebruikelijker is.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Laat het vlees weg, gebruik groentebouillon en verdubbel de linzen. De soep
+      blijft stevig maar is dan geen harira fassia.
+serving: >-
+  In diepe schalen, met citroen, dadels en chebakia ernaast. In de ramadan is dit
+  het eerste warme gerecht na het vasten.
+storage:
+  fridge: Drie dagen bij 4 °C; de soep dikt sterk na.
+  freezer: >-
+    Twee maanden bij -18 °C, maar bij voorkeur zonder de vermicelli; die wordt
+    papperig.
+  reheat: Met een scheut water op laag vuur tot 75 °C, al roerend.
+  safety: >-
+    Koel de soep binnen twee uur af tot koelkasttemperatuur en verwarm haar
+    slechts één keer opnieuw.
+allergens: [gluten, selderij, melk]
+cross_refs: [R028, R169, R034]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R029-hero, status: outstanding}
+  steps:
+    - {id: R029-step-tadouira, status: outstanding, caption: De tadouira die in een dunne straal wordt ingeroerd}

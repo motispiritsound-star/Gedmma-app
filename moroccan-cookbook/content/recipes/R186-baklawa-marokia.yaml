@@ -1,0 +1,242 @@
+id: R186
+slug: baklawa-marokia
+chapter: gebak
+title_nl: Baklawa op Marokkaanse wijze
+name_darija: baklawa
+name_ar: بقلاوة
+region: Tetouan / Tanger, Andalusisch
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 45, cook: 45, rest: 240, rest_label: siroop laten intrekken}
+intro: >-
+  In het noorden van Marokko, waar de keuken van Tetouan en Tanger dichter bij
+  die van Andalusië staat, wordt baklawa gemaakt met amandel en walnoot en met
+  honing in de siroop. Anders dan de meeste zoete warqa-gerechten in dit boek
+  wordt zij niet gerold maar in lagen in een vorm gebouwd en vóór het bakken
+  gesneden. Dat snijden is wezenlijk: siroop dringt alleen in de sneden en
+  anders blijft het midden droog.
+equipment:
+  - item: vorm van 25 bij 30 cm
+    alt: een ronde springvorm van 28 cm
+  - item: bakkwast
+  - item: scherp mes
+  - item: steelpan voor de siroop
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: filodeeg
+        substitute: warqa-vellen, twee per laag; dan is het gebak fijner en bladeriger
+      - qty: "200"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten en geklaard
+  - group: vulling
+    items:
+      - qty: "250"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "150"
+        unit: g
+        item: walnoten
+      - qty: "100"
+        unit: g
+        item: kristalsuiker
+      - qty: "2"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: tl
+        item: citroenen
+        note: alleen de geraspte schil
+  - group: siroop
+    items:
+      - qty: "250"
+        unit: g
+        item: kristalsuiker
+      - qty: "200"
+        unit: ml
+        item: water
+      - qty: "200"
+        unit: g
+        item: honing
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+steps:
+  - do: >-
+      Rooster de amandelen en de walnoten droog in een pan tot zij ruiken en
+      licht kleuren.
+    uses: [geblancheerde amandelen, walnoten]
+    time: 8 minuten
+    heat: middelhoog
+    sense: >-
+      De noten kleuren licht en gaan ruiken; gebroken is de kern van de amandel
+      beige.
+    done_when: De kern van een gebroken amandel is beige.
+    mistake: >-
+      Walnoot verbrandt eerder dan amandel; rooster hem apart of korter.
+  - do: >-
+      Hak de noten grof en meng ze met de suiker, de kaneel, de citroenrasp en
+      het oranjebloesemwater.
+    uses: [kristalsuiker, kaneel, citroenen, oranjebloesemwater]
+    time: 10 minuten
+    sense: >-
+      De vulling is grof en droog met stukjes ter grootte van een rijstkorrel;
+      zij valt los uit de hand.
+    done_when: De noten zijn grof gehakt en de vulling is los.
+  - do: >-
+      Bestrijk de vorm met boter en leg acht vellen filo op elkaar, elk vel met
+      boter bestreken.
+    uses: [filodeeg, ongezouten boter]
+    time: 10 minuten
+    sense: >-
+      De vellen liggen vlak en glanzen van boter; de stapel is dun en strak
+      zonder luchtbellen.
+    done_when: Er liggen acht beboterde vellen in de vorm.
+    mistake: >-
+      Onbedekt filo droogt in enkele minuten uit; houd de stapel onder een doek.
+  - do: >-
+      Verdeel de helft van de notenvulling gelijkmatig over de vellen.
+    time: 4 minuten
+    sense: De laag vulling is overal even dik en laat geen deeg onbedekt.
+    done_when: De helft van de vulling ligt gelijkmatig verdeeld.
+  - do: >-
+      Leg zes beboterde vellen erop, verdeel de rest van de vulling en sluit af
+      met acht beboterde vellen.
+    time: 12 minuten
+    sense: >-
+      Het pakket is strak en vlak; de bovenste vellen glanzen volledig van
+      boter.
+    done_when: De vorm is gevuld en de bovenlaag is overal beboterd.
+  - do: >-
+      Snijd het pakket met een scherp mes in ruiten, tot op de bodem van de
+      vorm.
+    time: 10 minuten
+    sense: >-
+      Het mes gaat door alle lagen tot op de bodem; in de sneden zijn de lagen
+      en de vulling te zien.
+    done_when: Alle sneden lopen tot op de bodem van de vorm.
+    mistake: >-
+      Sneden die niet tot op de bodem gaan, laten het midden droog omdat de
+      siroop er niet in kan.
+  - do: >-
+      Giet de laatste boter over de sneden en bak de baklawa in een oven van
+      170 °C.
+    uses: [ongezouten boter]
+    time: 45 minuten
+    heat: oven 170 °C
+    sense: >-
+      De bovenlaag kleurt van bleek naar diep goudbruin en de boter borrelt in
+      de sneden; het ruikt naar geroosterde noten.
+    done_when: De bovenkant is diep goudbruin en de sneden staan open.
+  - do: >-
+      Kook ondertussen de suiker met het water en het citroensap tot een siroop.
+    uses: [kristalsuiker, water, citroensap]
+    time: 12 minuten
+    heat: hoog
+    sense: >-
+      De siroop wordt helder en loopt dik van de lepel zonder van kleur te
+      veranderen.
+    done_when: De siroop loopt dik van de lepel.
+  - do: >-
+      Haal de pan van het vuur en roer de honing en het oranjebloesemwater
+      erdoor.
+    uses: [honing, oranjebloesemwater]
+    time: 4 minuten
+    sense: De siroop wordt donkerder en ruikt naar honing en oranjebloesem.
+    done_when: De honing is volledig opgenomen.
+    mistake: >-
+      Honing meekoken maakt hem bitter; hij gaat er pas van het vuur in.
+  - do: >-
+      Giet de warme siroop gelijkmatig over de hete baklawa, vooral in de
+      sneden.
+    time: 6 minuten
+    sense: >-
+      Het deeg sist hoorbaar en de siroop zakt zichtbaar in de sneden weg, tot
+      de bovenkant droog is.
+    done_when: De siroop is overal weggezakt en de bovenkant glanst.
+  - do: >-
+      Laat de baklawa vier uur in de vorm staan voordat u de ruiten eruit haalt.
+    time: 240 minuten
+    sense: >-
+      De siroop is volledig ingetrokken; de ruiten zijn stevig en laten zich in
+      één stuk optillen.
+    done_when: De ruiten zijn stevig en laten zich heel optillen.
+    mistake: >-
+      Te vroeg uitnemen laat de lagen van elkaar schuiven en de ruit valt
+      uiteen.
+chefs_secrets:
+  - >-
+    Snijd voor het bakken, tot op de bodem. Dat is het verschil tussen baklawa
+    die door en door zoet is en baklawa met een droog midden.
+  - >-
+    Hete baklawa, warme siroop. Beide koud en de siroop blijft erop liggen;
+    beide heet en het deeg wordt slap.
+  - >-
+    Honing pas van het vuur door de siroop. Meegekookte honing wordt bitter en
+    verandert de kleur van de siroop.
+  - >-
+    Klaar de boter door het schuim eraf te scheppen. Melkresten verbranden in
+    vijfenveertig minuten oven en geven een branderige smaak.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Alleen met amandel, zonder walnoot, zoals in Tetouan vaak wordt gemaakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met warqa in plaats van filo, twee vellen per laag; fijner, bladeriger en
+      bewerkelijker.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met alleen suikersiroop zonder honing; goedkoper en minder aromatisch.
+serving: >-
+  Koud, in ruiten op een platte schaal bij muntthee. Twee per persoon; baklawa
+  is zwaar van boter en siroop.
+storage:
+  fridge: >-
+    Niet in de koelkast; de siroop wordt dan korrelig en het deeg zacht.
+    Afgedekt bij kamertemperatuur acht dagen.
+  freezer: >-
+    Gebakken en zonder siroop twee maanden bij -18 °C; verwarm en overgiet na
+    het ontdooien.
+  reheat: >-
+    Tien minuten op 150 °C maakt zacht geworden baklawa weer knapperig.
+  safety: >-
+    Het gebak bevat geen ei; bak het volledig door en bewaar het droog bij
+    kamertemperatuur.
+allergens: [gluten, noten, melk]
+cross_refs: [R176, R179, R182]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Baklawa wordt in de hele oostelijke en zuidelijke Middellandse Zee
+      gemaakt. Dit boek beschrijft de versie zoals die in het noorden van
+      Marokko met amandel, walnoot en honing wordt gemaakt en doet geen uitspraak
+      over de oorsprong van het gebak.
+    - >-
+      De toeschrijving aan de Andalusische keuken van Tetouan en Tanger is hier
+      niet uit een historische bron vastgesteld. Laat een culinair historicus de
+      lijn nakijken.
+sources: [model-knowledge]
+images:
+  hero: {id: R186-hero, status: outstanding}
+  steps:
+    - {id: R186-step-lagen, status: outstanding, caption: "De notenvulling gelijkmatig over de beboterde vellen verdeeld"}
+    - {id: R186-step-snijden, status: outstanding, caption: "Het pakket voor het bakken in ruiten gesneden tot op de bodem"}
+    - {id: R186-step-siroop, status: outstanding, caption: "De warme siroop die in de sneden van de hete baklawa wegzakt"}

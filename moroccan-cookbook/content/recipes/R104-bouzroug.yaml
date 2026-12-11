@@ -1,0 +1,213 @@
+id: R104
+slug: bouzroug
+chapter: vis
+title_nl: Bouzroug — mosselen in pittige tomatensaus
+name_darija: bouzroug
+name_ar: null
+region: Essaouira
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 25, rest: 0}
+intro: >-
+  Langs de rotskust bij Essaouira worden mosselen op de rotsen geraapt en
+  dezelfde dag gegeten, meestal in een pittige saus van tomaat, knoflook en
+  komijn die dik genoeg is om met brood uit de schelp te scheppen. Het is
+  havenkost: goedkoop, snel en met veel brood. Mosselen hebben maar vier
+  minuten nodig om open te gaan, dus ook hier geldt dat de saus eerst klaar
+  moet zijn.
+equipment:
+  - item: ruime pan met deksel
+  - item: stevig mes of een stug borsteltje
+    safety: >-
+      Schelpranden zijn scherp. Werk met een doek in de hand bij het
+      verwijderen van de baarddraden.
+  - item: vergiet
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "2"
+        unit: kg
+        item: mosselen
+        note: in de schelp
+        substitute: >-
+          1 kg mosselvlees uit de pot; dat gaat er pas de laatste twee minuten in
+      - qty: "5"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "7"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: stuk
+        item: groene paprika
+        note: in kleine blokjes
+      - qty: "100"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Spoel de mosselen onder koud stromend water en schraap de baarddraden en
+      aangroei van de schelpen.
+    uses: [mosselen]
+    time: 20 minuten
+    sense: De schelpen zijn zwartglanzend en schoon; het water loopt helder weg.
+    done_when: Alle mosselen zijn schoon en de draden zijn eraf.
+  - do: >-
+      Tik elke geopende mossel aan en gooi weg wat niet binnen een halve minuut
+      sluit, en ook elke gebarsten schelp.
+    time: 8 minuten
+    sense: Een gezonde mossel sluit zich zichtbaar als u hem aantikt.
+    done_when: Alle resterende mosselen zijn gesloten en heel.
+    mistake: >-
+      Een mossel die open blijft, leeft niet meer en hoort niet in de pan.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook en de paprika zacht
+      worden.
+    uses: [olijfolie, uien, knoflook, groene paprika]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook verliest zijn scherpte.
+    done_when: De ui is doorschijnend en de paprika is zacht.
+  - do: >-
+      Strooi de komijn, beide soorten paprika, de peper en het zout erover en
+      schep alles twee minuten door.
+    uses: [gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat de saus inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood, dik en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij en breng de saus aan de kook.
+    uses: [water]
+    time: 3 minuten
+    heat: hoog vuur
+    sense: De saus kookt hevig en is dik genoeg om een lepel te bedekken.
+    done_when: De saus kookt door.
+  - do: >-
+      Doe de mosselen erbij, leg het deksel erop en schud de pan een paar keer
+      om tot alle schelpen open zijn.
+    time: 4-6 minuten
+    heat: hoog vuur
+    sense: >-
+      U hoort de schelpen klikken terwijl ze opengaan; het vlees krimpt en
+      wordt oranjegeel.
+    done_when: Vrijwel alle schelpen staan open.
+    mistake: >-
+      Doorkoken nadat de schelpen open zijn maakt het vlees binnen een minuut
+      rubberachtig.
+  - do: >-
+      Gooi de mosselen weg die gesloten zijn gebleven, roer het citroensap en de
+      koriander erdoor en dien meteen op.
+    uses: [citroensap, verse koriander]
+    time: 4 minuten
+    sense: De saus is dieprood en zit tussen de open schelpen.
+    done_when: De pan staat heet op tafel met veel brood ernaast.
+chefs_secrets:
+  - >-
+    Maak de saus af voordat de mosselen erin gaan. Zij geven zelf vocht af en
+    een nog dunne saus wordt daardoor waterig.
+  - >-
+    Schud de pan, roer niet. Roeren breekt schelpen en dan zit er gruis in de
+    saus.
+  - >-
+    Open voor het koken is dood, gesloten na het koken is dood. Beide gooit u
+    weg, zonder uitzondering.
+  - >-
+    Houd de saus pittig. De scherpe paprika is hier geen variatie maar het
+    kenmerk van het gerecht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een handvol garnalen erbij in de laatste drie minuten, zoals in de
+      havenkraampjes gebeurt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met mosselvlees uit de pot buiten het seizoen; voeg het pas de laatste
+      twee minuten toe en reken op minder smaak.
+  - kind: budget
+    traditional: true
+    text: >-
+      Dit is al een van de goedkoopste gerechten uit het boek; met meer brood
+      en een halve kilo minder mosselen eet u er zes mensen van.
+serving: >-
+  Direct uit de pan op tafel met veel khobz, als voorgerecht of als snelle
+  maaltijd. Iedereen vist zijn eigen mosselen eruit.
+storage:
+  fridge: >-
+    Bereide zeevruchten één dag bij 4 °C, maar bouzroug is koud geen genoegen;
+    maak er niet meer dan u opeet.
+  freezer: Niet aan te raden.
+  reheat: >-
+    Alleen de saus opwarmen en het mosselvlees er op het laatst doorheen
+    scheppen, tot 75 °C in de kern.
+  safety: >-
+    Koop mosselen bij een verkoper met verkoop- en herkomstgegevens, houd ze
+    koud en afgedekt met een vochtige doek, nooit in water, en bereid ze dezelfde
+    dag. Mosselen uit zelf geraapte vangst kunnen biotoxinen bevatten; raap
+    alleen waar de plaatselijke autoriteiten dat toestaan.
+allergens: [weekdieren]
+cross_refs: [R103, R098, R106]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Bouzroug is de gangbare Darija-aanduiding voor mosselen, maar wij hebben
+      geen bron voor een vaste Arabische schrijfwijze en geen bron die deze
+      bereiding specifiek aan Essaouira toeschrijft. De Arabische naam is daarom
+      weggelaten. Laat een Marokkaanse kok of een regionale bron de naam en de
+      streek nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R104-hero, status: outstanding}
+  steps: []

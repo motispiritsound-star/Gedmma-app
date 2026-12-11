@@ -1,0 +1,186 @@
+id: R143
+slug: assir-lavocat
+chapter: streetfood
+title_nl: Assir l'avocat — avocadodrank met amandel en dadel
+name_darija: assir l'avocat
+name_ar: عصير الأفوكا
+region: heel Marokko, stedelijk
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 0, rest: 120, rest_label: melk en glazen koelen}
+intro: >-
+  In elke Marokkaanse stad staan sapbars met een rij avocado's op de toonbank
+  en een blender die de hele dag draait. Assir l'avocat is dikker dan een sap
+  en dunner dan een milkshake: avocado met koude melk, iets zoetigheid en een
+  laag amandel en dadel op de bodem van het glas. Het wordt met een lange
+  lepel en een rietje tegelijk gedronken, en in de zomer in plaats van een
+  maaltijd.
+equipment:
+  - item: blender
+    alt: een staafmixer en een hoge kan
+  - item: hoge glazen
+    alt: bekers van minstens 300 ml
+  - item: lange lepels
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "3"
+        unit: stuk
+        item: avocado
+        note: rijp, maar niet bruin
+        where: >-
+          Een rijpe avocado geeft bij de steelaanzet licht mee; bruine plekken
+          maken de drank grijs.
+      - qty: "600"
+        unit: ml
+        item: volle melk
+        note: ijskoud
+        substitute: amandeldrank; de drank wordt dan dunner en minder romig
+      - qty: "3"
+        unit: el
+        item: kristalsuiker
+        substitute: 2 el honing; roer die eerst door een beetje melk
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "8"
+        unit: stuk
+        item: ijsblokjes
+  - group: topping
+    items:
+      - qty: "60"
+        unit: g
+        item: dadels
+        note: ontpit, fijngesneden
+      - qty: "40"
+        unit: g
+        item: amandelen
+        note: geblancheerd, grof gehakt
+      - qty: "2"
+        unit: el
+        item: volle melk
+        note: om de dadels te weken
+      - qty: "0,5"
+        unit: tl
+        item: kaneel
+        note: gemalen
+steps:
+  - do: >-
+      Zet de melk en de glazen twee uur in de koelkast.
+    uses: [volle melk]
+    time: 120 minuten
+    sense: >-
+      De glazen zijn koud aan de buitenkant en beslaan zodra u ze eruit haalt.
+    done_when: De melk is ijskoud en de glazen zijn koud.
+    mistake: >-
+      Lauwe melk geeft een slappe drank die binnen tien minuten schift van
+      kleur.
+  - do: >-
+      Week de gesneden dadels in twee eetlepels melk.
+    uses: [dadels]
+    time: 10 minuten
+    sense: De dadels worden zacht en de melk kleurt bruin en stroperig.
+    done_when: De dadels zijn zacht en plakken aan elkaar.
+  - do: >-
+      Hak de amandelen grof en meng ze met de kaneel.
+    uses: [amandelen, kaneel]
+    time: 5 minuten
+    sense: De stukjes zijn ongelijk van grootte en ruiken naar marsepein.
+    done_when: De amandelen zijn grof gehakt en met kaneel vermengd.
+  - do: >-
+      Verdeel de dadels met hun melk over de bodem van de vier glazen.
+    time: 3 minuten
+    sense: Er ligt een donkere laag van ongeveer een centimeter op de bodem.
+    done_when: Elk glas heeft een gelijke laag dadels op de bodem.
+  - do: >-
+      Halveer de avocado's, verwijder de pit en schep het vlees in de blender.
+    uses: [avocado]
+    time: 6 minuten
+    sense: >-
+      Het vlees is lichtgroen bij de schil en geelgroen in het midden, zonder
+      bruine vezels.
+    done_when: Al het vlees zit in de blender en er zijn geen bruine delen bij.
+  - do: >-
+      Doe de koude melk, de suiker, het oranjebloesemwater en de ijsblokjes
+      erbij.
+    uses: [kristalsuiker, oranjebloesemwater, ijsblokjes]
+    time: 3 minuten
+    sense: De blender is tot tweederde gevuld en de melk staat boven de avocado.
+    done_when: Alles zit in de blender.
+  - do: >-
+      Draai alles een halve minuut op de hoogste stand tot een gladde drank.
+    time: 2 minuten
+    sense: >-
+      De drank wordt lichtgroen en romig en loopt in een dikke, trage straal
+      van de lepel.
+    done_when: Er zijn geen stukjes avocado of ijs meer te zien.
+    mistake: >-
+      Langer draaien warmt de drank op en maakt hem schuimig in plaats van
+      romig.
+  - do: >-
+      Giet de drank voorzichtig over de dadellaag in de glazen.
+    time: 3 minuten
+    sense: >-
+      De dadels blijven op de bodem liggen en de groene laag komt er scherp
+      boven te staan.
+    done_when: De glazen zijn tot een vinger onder de rand gevuld.
+  - do: >-
+      Strooi de amandelen met kaneel erover en dien direct op met een lepel en
+      een rietje.
+    time: 2 minuten
+    sense: De amandelen blijven op het dikke oppervlak liggen en zakken niet weg.
+    done_when: De glazen staan koud en belegd op tafel.
+chefs_secrets:
+  - >-
+    Alles moet koud zijn: de melk, de glazen en het ijs. Dit is het enige recept
+    in dit boek waarin temperatuur de hele smaak bepaalt.
+  - >-
+    Een halve minuut blenden, niet langer. De wrijving warmt de drank op en
+    avocado wordt bitter van warmte.
+  - >-
+    De dadellaag gaat eerst in het glas, niet in de blender; dat verschil in
+    structuur is het hele idee.
+  - >-
+    Drink binnen een kwartier. Avocado verkleurt aan de lucht en de drank wordt
+    dan grijsgroen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de sapbars vaak met een laag gemengd vers fruit en noten, als een
+      hogere beker met lagen.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met honing in plaats van suiker, of met gecondenseerde melk voor een
+      dikkere en zoetere drank.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met twee avocado's en honderd milliliter meer melk; iets dunner, maar met
+      dezelfde laag dadel en amandel.
+serving: >-
+  In een hoog glas met een lepel en een rietje, als tussendoortje in de hitte of
+  bij het verbreken van de vasten.
+storage:
+  fridge: >-
+    Niet geschikt om te bewaren; de drank verkleurt binnen een uur en verliest
+    zijn structuur.
+  freezer: Niet geschikt om in te vriezen.
+  reheat: Niet van toepassing; dit is een koude drank.
+  safety: >-
+    Melk blijft onder 4 °C tot het moment van blenden; laat de drank niet langer
+    dan een uur buiten de koelkast staan.
+allergens: [melk, noten]
+cross_refs: [R141, R198, R199]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R143-hero, status: outstanding}
+  steps: []

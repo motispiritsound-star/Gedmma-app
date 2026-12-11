@@ -1,0 +1,182 @@
+id: R189
+slug: qahwa-bel-bhar
+chapter: desserts
+title_nl: Qahwa bel bhar — koffie met specerijen
+name_darija: qahwa bel bhar
+name_ar: قهوة بالبهار
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 10, rest: 0}
+intro: >-
+  Bhar betekent specerij, en Marokkaanse koffie is koffie waar het specerijenrek
+  aan te pas komt: peper, kaneel, gember, nootmuskaat, soms kruidnagel en
+  sesamzaad, gemalen door de koffie voordat die wordt gezet. In Marrakech en
+  Essaouira staan op de markt kruidenmolens die de mengeling op maat malen. De
+  koffie wordt sterk gezet en in kleine kopjes gedronken, met veel suiker en
+  zonder melk.
+equipment:
+  - item: steelpan
+    alt: een cezve of Italiaanse espressopot
+  - item: fijne zeef
+    alt: een koffiefilter
+  - item: vijzel of hakmolen
+ingredients:
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,25"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,25"
+        unit: tl
+        item: gemalen nootmuskaat
+      - qty: "2"
+        unit: stuk
+        item: kruidnagel
+      - qty: "1"
+        unit: tl
+        item: sesamzaad
+        note: geroosterd
+        optional: true
+  - group: hoofdbestanddelen
+    items:
+      - qty: "6"
+        unit: el
+        item: koffie (gemalen)
+        note: fijn gemalen, donker geroosterd
+        where: >-
+          Marokkaanse kruideniers verkopen kant-en-klare qahwa bel bhar,
+          gemalen met de specerijen erdoor.
+      - qty: "600"
+        unit: ml
+        item: water
+      - qty: "60"
+        unit: g
+        item: kristalsuiker
+        note: naar smaak
+steps:
+  - do: >-
+      Stamp de kruidnagel en het sesamzaad fijn in de vijzel.
+    uses: [kruidnagel, sesamzaad]
+    time: 4 minuten
+    sense: >-
+      Het mengsel is poederig en ruikt scherp en zoet tegelijk; er zitten geen
+      hele nagels meer in.
+    done_when: Er zijn geen hele kruidnagels meer over.
+  - do: >-
+      Meng de kaneel, de gember, de peper en de nootmuskaat door het gestampte
+      mengsel.
+    uses: [kaneel, gemalen gember, zwarte peper, gemalen nootmuskaat]
+    time: 3 minuten
+    sense: Het poeder is roodbruin en ruikt warm en peperig.
+    done_when: Het kruidenmengsel is egaal van kleur.
+  - do: >-
+      Roer het kruidenmengsel door de gemalen koffie.
+    uses: [koffie (gemalen)]
+    time: 2 minuten
+    sense: >-
+      De koffie wordt lichter van kleur door de specerijen en ruikt naar kaneel
+      en peper naast de koffie.
+    done_when: De specerijen zijn overal door de koffie verdeeld.
+  - do: >-
+      Breng het water met de suiker aan de kook in de steelpan.
+    uses: [water, kristalsuiker]
+    time: 4 minuten
+    heat: hoog
+    sense: Het water kookt door en de suiker is volledig opgelost.
+    done_when: Het water kookt en de suiker is opgelost.
+  - do: >-
+      Haal de pan van het vuur, roer de koffie erdoor en zet hem terug op zacht
+      vuur.
+    time: 2 minuten
+    heat: zacht
+    sense: >-
+      Er komt direct een bruine schuimlaag op; die mag opkomen maar niet over de
+      rand gaan.
+    done_when: Er staat een bruine schuimlaag op de koffie.
+    safety: >-
+      Blijf bij de pan; koffieschuim komt in seconden over de rand en kan
+      brandwonden geven.
+  - do: >-
+      Laat de koffie drie minuten net onder het kookpunt staan en haal hem dan
+      van het vuur.
+    time: 4 minuten
+    heat: zacht
+    sense: >-
+      De koffie is diep donkerbruin en de schuimlaag trekt zich aan de rand
+      samen; het gemalen deel begint te zinken.
+    done_when: De koffie is donkerbruin en het gemaal zakt naar de bodem.
+    mistake: >-
+      Doorkoken maakt de koffie bitter en de specerijen scherp in plaats van
+      warm.
+  - do: >-
+      Laat de pan twee minuten staan en giet de koffie door de zeef in de
+      kopjes.
+    time: 3 minuten
+    sense: >-
+      De koffie loopt helder door de zeef en het gemaal blijft op de bodem van
+      de pan achter.
+    done_when: De kopjes zijn gevuld en er zit geen gemaal in.
+chefs_secrets:
+  - >-
+    Meng de specerijen door het gemaal en niet door het water. Zo staan zij even
+    lang in contact met de koffie en niet langer.
+  - >-
+    Houd de koffie net onder het kookpunt. Koken haalt bitterheid uit de koffie
+    en scherpte uit de peper.
+  - >-
+    Twee minuten laten staan voor het gieten laat het gemaal zinken; dan is een
+    zeef bijna genoeg.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde gemberwortel en kruidnagel in de dubbele hoeveelheid, zoals
+      in het zuiden sterker wordt gekruid.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met nous nous, half koffie en half warme melk, zoals in Marokkaanse cafés
+      wordt besteld.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Het kruidenmengsel door gemalen koffie in een espressoapparaat; sneller,
+      maar de specerijen komen minder vrij.
+serving: >-
+  Heet in kleine kopjes, bij het ontbijt of na een maaltijd, met gebak of
+  dadels ernaast.
+storage:
+  fridge: Niet aanbevolen; gezette koffie wordt koud bitter en vlak.
+  freezer: >-
+    Het droge kruidenmengsel drie maanden in een gesloten pot op een donkere
+    plaats, niet in de vriezer.
+  reheat: >-
+    Verwarm zonder te koken; opnieuw koken maakt de koffie scherp en bitter.
+  safety: >-
+    Koffie met specerijen blijft koffie; houd rekening met cafeïne voor
+    kinderen, zwangeren en wie slecht slaapt.
+allergens: [sesam]
+cross_refs: [R187, R195, R001]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De samenstelling van het specerijenmengsel verschilt per stad en per
+      kruidenwinkel; sommige voegen anijs, kardemom of zelfs ras el hanout toe.
+      Dit boek geeft een gangbare basis en legt geen vaste mengeling vast.
+sources: [model-knowledge]
+images:
+  hero: {id: R189-hero, status: outstanding}
+  steps:
+    - {id: R189-step-mengsel, status: outstanding, caption: "Het kruidenmengsel door de gemalen koffie geroerd"}

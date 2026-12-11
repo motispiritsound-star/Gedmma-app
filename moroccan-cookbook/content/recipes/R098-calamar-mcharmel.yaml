@@ -1,0 +1,220 @@
+id: R098
+slug: calamar-mcharmel
+chapter: vis
+title_nl: Calamar mcharmel — pijlinktvis in rode saus
+name_darija: calamar mcharmel
+name_ar: null
+region: Dakhla en Agadir
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 45, rest: 0}
+intro: >-
+  Pijlinktvis heeft twee bereidingen die werken en één die altijd mislukt:
+  heel kort op hoog vuur, of lang en zacht in saus, maar nooit de tien minuten
+  daartussen. In het zuiden, waar de vloot op inktvis vist, kiest men meestal
+  voor de tweede weg: ringen die drie kwartier in een mcharmel-saus van tomaat,
+  paprika en komijn liggen tot ze weer zacht zijn. De saus wordt daar dik en
+  donker van, want de inktvis geeft eerst al zijn vocht af.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: scherp mes
+    safety: >-
+      Inktvis is glibberig. Werk op een vochtige doek en snijd weg van uw
+      vingers.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: pijlinktvis
+        note: schoongemaakt, in ringen
+        substitute: octopus, die een uur langer nodig heeft
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: stuk
+        item: groene paprika
+        note: in blokjes
+      - qty: "250"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "12"
+        unit: stuk
+        item: groene olijven
+        note: ontpit
+steps:
+  - do: >-
+      Spoel de inktvis af, snijd de lichamen in ringen van anderhalve centimeter
+      en halveer de tentakels.
+    uses: [pijlinktvis]
+    time: 15 minuten
+    sense: De ringen zijn wit en stevig en voelen glad maar niet slijmerig aan.
+    done_when: Alles is in gelijke ringen en stukken gesneden.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de paprika, de komijn, de scherpe
+      paprika, de peper en het zout.
+    uses: [saffraandraadjes, zoete paprikapoeder, gemalen komijn, paprikapoeder (scherp), zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is dieprood en ruikt sterk naar komijn.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook en de paprika zacht
+      worden.
+    uses: [olijfolie, uien, knoflook, groene paprika]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de paprika verliest zijn rauwe geur.
+    done_when: De ui is doorschijnend en de paprika is zacht.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het twee minuten door tot de pan
+      dieprood is.
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+    mistake: >-
+      Paprika verbrandt binnen een minuut op hoog vuur en wordt dan bitter.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Doe de inktvisringen erbij, roer ze door de saus en laat ze op hoog vuur
+      hun vocht afgeven.
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De pan loopt binnen enkele minuten vol dun, grijsachtig vocht en de ringen
+      krimpen en worden stevig.
+    done_when: De ringen zijn samengetrokken en er staat veel vocht in de pan.
+    mistake: >-
+      Nu stoppen geeft rubber. De inktvis moet door die stevige fase heen
+      stoven.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat alles zachtjes stoven.
+    uses: [water]
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De ringen worden langzaam weer zacht en de saus wordt dik en bijna
+      bruinrood.
+    done_when: >-
+      Een ring laat zich tussen uw vingers doorbuigen zonder terug te veren.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot zij om de ringen staat.
+    time: 10-12 minuten
+    heat: middellaag vuur
+    sense: De saus is dik, glanzend en loopt niet meer uit elkaar.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Leg de olijven erbij, roer het citroensap en de koriander erdoor en dien op.
+    uses: [groene olijven, citroensap, verse koriander]
+    time: 5 minuten
+    heat: laag vuur
+    sense: Het zuur komt fris boven de zware rode saus uit.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Kort of lang, nooit ertussenin. Twee minuten op hoog vuur of drie kwartier
+    in saus; alles daartussen geeft rubber.
+  - >-
+    Laat de inktvis eerst zijn vocht afgeven voordat u water toevoegt. Anders
+    wordt de saus dun en moet zij veel langer inkoken.
+  - >-
+    Bevroren inktvis is hier geen compromis. Bevriezen breekt het bindweefsel
+    af en maakt het vlees juist zachter.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met octopus in plaats van pijlinktvis, zoals in Dakhla veel gebeurt; reken
+      op een uur extra stoven.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met garnalen in plaats van inktvis; die gaan dan pas de laatste vijf
+      minuten in de saus.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan: vijftien minuten onder druk na het toevoegen van het
+      water, daarna onbedekt inkoken.
+serving: >-
+  In diepe borden met khobz om de saus op te nemen, of met gestoomde couscous.
+  Een komkommersalade ernaast houdt het fris.
+storage:
+  fridge: >-
+    Bereide vis en zeevruchten één dag bij 4 °C. Dat is korter dan bij
+    vleesgerechten.
+  freezer: Niet aan te raden; de inktvis wordt na ontdooien draderig.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: >-
+    Koop inktvis die naar zee ruikt en niet naar ammoniak. Koel restanten binnen
+    twee uur en warm ze maar één keer op.
+allergens: [weekdieren]
+cross_refs: [R103, R106, R197]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Voor dit gerecht is het Franse leenwoord calamar in Marokko gangbaar; een
+      vaste Darija-naam en een eenduidige Arabische schrijfwijze hebben wij niet
+      kunnen vaststellen, en de Arabische naam is daarom weggelaten. Laat een
+      Marokkaanse kok of een regionale bron de gangbare benaming aanvullen.
+sources: [model-knowledge]
+images:
+  hero: {id: R098-hero, status: outstanding}
+  steps: []

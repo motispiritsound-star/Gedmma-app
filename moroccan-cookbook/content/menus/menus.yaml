@@ -1,0 +1,280 @@
+id: menus
+title_nl: Menu's voor elke gelegenheid
+standfirst: >-
+  Elf tafels, van een doordeweekse avond tot een bruiloft. Bij elk menu staat
+  wat u wanneer maakt, want in een Marokkaanse keuken begint het werk een dag
+  eerder.
+intro: >-
+  Marokkaans eten wordt gedeeld. Er staat zelden één gerecht op tafel en bijna
+  altijd brood, en veel van wat er staat kan koud of lauw. Dat maakt het
+  plannen eenvoudiger dan het lijkt: het meeste kan vooruit. Deze elf menu's
+  zijn op vier personen gezet, behalve waar een feest om meer vraagt; de
+  aantallen staan er dan bij.
+menus:
+- key: vrijdag
+  title_nl: De vrijdagcouscous
+  occasion: Vrijdagmiddag, na het gebed
+  serves: 6 tot 8
+  note: >-
+    In Marokko is couscous van vrijdag. Eén grote schaal in het midden, brood
+    erbij, en lben of karnemelk om te drinken. Het hoofdgerecht doet al het
+    werk, dus houd de rest licht.
+  courses:
+  - label: Vooraf
+    items: [R044, R042]
+  - label: Hoofd
+    items: [R108]
+  - label: Erbij
+    items: [R013, R008]
+  - label: Na
+    items: [R187, R172]
+  plan:
+  - when: De avond ervoor
+    do: Week de kikkererwten. Zet brooddeeg aan voor de ochtend.
+  - when: Drie uur van tevoren
+    do: Bouillon opzetten, groenten per soort toevoegen op volgorde van gaartijd.
+  - when: Anderhalf uur van tevoren
+    do: Eerste stoombeurt couscous. Salades maken en koud wegzetten.
+  - when: Op tafel
+    do: Derde stoombeurt, berg opmaken, vlees in de kuil, bouillon apart.
+- key: iftar
+  title_nl: Iftar — het verbreken van de vasten
+  occasion: Ramadan, bij zonsondergang
+  serves: 6
+  note: >-
+    De tafel staat klaar voordat de adhan klinkt. Eerst dadels en melk, dan
+    soep, en pas daarna het hartige. Alles wat gefrituurd is, is 's middags
+    gemaakt en wordt lauw gegeten.
+  courses:
+  - label: Eerst
+    items: [R163, R164]
+  - label: Soep
+    items: [R028]
+  - label: Hartig
+    items: [R160, R161, R162]
+  - label: Zoet
+    items: [R169, R170]
+  plan:
+  - when: Twee dagen ervoor
+    do: Chebakia maken; die wordt in honing alleen maar beter.
+  - when: De ochtend
+    do: Harira opzetten en laten trekken. Briouats vouwen en koel wegzetten.
+  - when: Een uur voor zonsondergang
+    do: Briouats frituren, eieren koken, dadels vullen, tafel dekken.
+  - when: Bij de adhan
+    do: Soep opwarmen tot 75 °C, dadels en melk op tafel.
+- key: eid-fitr
+  title_nl: Eid al-Fitr — de zoete tafel
+  occasion: Het suikerfeest, de ochtend na de laatste vastendag
+  serves: 10 tot 12
+  note: >-
+    Geen maaltijd maar een tafel: koekjes, thee en bezoek dat de hele dag
+    doorloopt. Alles is dagen vooruit gemaakt, want op de dag zelf is er geen
+    tijd.
+  courses:
+  - label: Op de schaal
+    items: [R171, R172, R173, R174, R175]
+  - label: Met honing
+    items: [R176, R179, R186]
+  - label: Te drinken
+    items: [R187, R189]
+  plan:
+  - when: Vijf dagen ervoor
+    do: Fekkas bakken; die houdt weken en wordt het eerst opgegeten.
+  - when: Drie dagen ervoor
+    do: Ghriba in drie soorten, in gesloten trommels.
+  - when: Twee dagen ervoor
+    do: Kaab el ghazal; die wil een dag rust voordat hij op de schaal gaat.
+  - when: De avond ervoor
+    do: Briouats en mhancha. Theeservies en glazen klaarzetten.
+- key: eid-adha
+  title_nl: Eid al-Adha — na het offer
+  occasion: Het offerfeest, de eerste en tweede dag
+  serves: 8
+  note: >-
+    De eerste dag wordt gegeten wat snel moet: lever en orgaanvlees. Het
+    langzame werk komt daarna, als het vlees heeft gehangen. Dit menu loopt
+    over twee dagen.
+  courses:
+  - label: Eerste dag
+    items: [R079, R080, R162]
+  - label: Tweede dag
+    items: [R075, R091]
+  - label: Erbij
+    items: [R013, R047]
+  - label: Na
+    items: [R187, R194]
+  plan:
+  - when: Eerste dag, middag
+    do: Boulfaf direct op de kolen; lever wacht niet.
+  - when: Eerste dag, avond
+    do: Tqalia opzetten en laag laten sudderen.
+  - when: Tweede dag, ochtend
+    do: Mrouzia opzetten; drie uur op laag vuur, en de honing pas aan het eind.
+- key: bruiloft
+  title_nl: Een feestmaal
+  occasion: Bruiloft, verloving, een groot familiefeest
+  serves: 10 tot 12
+  note: >-
+    De klassieke volgorde van een Marokkaans feest: pastilla, dan gevogelte,
+    dan vlees, dan couscous die niemand meer op krijgt, en dan fruit en thee.
+    Niet alles hoeft; de volgorde wel.
+  courses:
+  - label: Opening
+    items: [R147]
+  - label: Gevogelte
+    items: [R148]
+  - label: Vlees
+    items: [R077]
+  - label: Graan
+    items: [R109]
+  - label: Afsluiting
+    items: [R194, R187, R171]
+  plan:
+  - when: Twee dagen ervoor
+    do: Warqa maken of kopen. Amandelen blancheren en roosteren.
+  - when: De dag ervoor
+    do: Pastilla opbouwen tot aan het bakken en koel wegzetten. Mechoui marineren.
+  - when: De ochtend
+    do: Mechoui in de oven, kedra opzetten, tfaya maken.
+  - when: Een uur van tevoren
+    do: Pastilla bakken, couscous stomen, fruit snijden.
+- key: zomer-kust
+  title_nl: Zomertafel aan zee
+  occasion: Warme dag, buiten eten
+  serves: 6
+  note: >-
+    Aan de kust tussen Essaouira en Safi wordt vis gegrild waar hij is gekocht.
+    Dit menu kan bijna geheel op de barbecue en wat niet past, is koud.
+  courses:
+  - label: Koud vooraf
+    items: [R040, R045, R052]
+  - label: Van de kolen
+    items: [R095, R094]
+  - label: Erbij
+    items: [R016, R196]
+  - label: Na
+    items: [R046, R187]
+  plan:
+  - when: De ochtend
+    do: Chermoula maken. Sardines schoonmaken en marineren, koel bewaren.
+  - when: Twee uur van tevoren
+    do: Salades maken en koud wegzetten. Batbout bakken.
+  - when: Op het laatst
+    do: Kolen aansteken, vis grillen; vier minuten per kant is genoeg.
+- key: winteravond
+  title_nl: Winteravond
+  occasion: Koude avond, een volle tafel
+  serves: 4
+  note: >-
+    Soep die een maaltijd is, een stoof die uren op het vuur heeft gestaan, en
+    thee met chiba in plaats van munt. Weinig werk, veel tijd.
+  courses:
+  - label: Soep
+    items: [R030]
+  - label: Hoofd
+    items: [R071]
+  - label: Erbij
+    items: [R013]
+  - label: Na
+    items: [R191, R188]
+  plan:
+  - when: De avond ervoor
+    do: Tuinbonen weken voor de bissara.
+  - when: Drie uur van tevoren
+    do: Lamstajine opzetten op laag vuur; pruimen pas in het laatste half uur.
+  - when: Een uur van tevoren
+    do: Bissara koken en pureren. Rijstpudding maken en laten afkoelen.
+- key: vegetarisch
+  title_nl: Vegetarische tafel
+  occasion: Een maaltijd zonder vlees, zonder dat iets ontbreekt
+  serves: 6
+  note: >-
+    De Marokkaanse keuken is van nature rijk aan groentegerechten; dit is geen
+    aangepaste maaltijd maar een gewone. Controleer wel de bouillon: een
+    vleesbouillon sluipt er makkelijk in.
+  courses:
+  - label: Salades
+    items: [R038, R042, R048]
+  - label: Hoofd
+    items: [R120]
+  - label: Erbij
+    items: [R013, R134]
+  - label: Na
+    items: [R194, R187]
+  plan:
+  - when: De dag ervoor
+    do: Witte bonen weken. Zaalouk maken; die wordt koud beter.
+  - when: Twee uur van tevoren
+    do: Groentetajine opzetten op volgorde van gaartijd.
+  - when: Op het laatst
+    do: Tuinbonen en wortelsalade; brood warm uit de pan.
+- key: ontbijt-gasten
+  title_nl: Marokkaans ontbijt voor gasten
+  occasion: Weekendochtend, laat en lang
+  serves: 6
+  note: >-
+    Een Marokkaans ontbijt is een tafel vol kleine dingen: warm brood, honing,
+    olijfolie, kaas, eieren en veel thee. Het meeste deeg kan de avond ervoor.
+  courses:
+  - label: Uit de pan
+    items: [R019, R001, R025]
+  - label: Erbij
+    items: [R002, R009, R007]
+  - label: Hartig
+    items: [R011, R003]
+  - label: Te drinken
+    items: [R187, R189]
+  plan:
+  - when: De avond ervoor
+    do: Msemendeeg maken en in geoliede ballen koel wegzetten. Jben uitlekken.
+  - when: Een uur van tevoren
+    do: Baghrirbeslag maken en laten rijzen. Sfenjdeeg aanzetten.
+  - when: Aan tafel
+    do: Bakken terwijl de gasten zitten; msemen en baghrir willen warm gegeten.
+- key: theetafel
+  title_nl: De theetafel
+  occasion: Bezoek in de middag
+  serves: 6
+  note: >-
+    Thee is in Marokko geen drank maar een handeling. Drie rondes, van sterk
+    naar zoet, en iets erbij dat dagen houdt.
+  courses:
+  - label: Thee
+    items: [R187, R188]
+  - label: Bij de thee
+    items: [R172, R183, R182]
+  - label: Als er meer is
+    items: [R193, R175]
+  plan:
+  - when: De week ervoor
+    do: Fekkas en ka'k bakken; beide houden weken in een trommel.
+  - when: De dag ervoor
+    do: Meskouta bakken; die is op dag twee beter dan op dag één.
+  - when: Bij bezoek
+    do: Thee zetten waar iedereen bij is, en van hoogte inschenken.
+- key: doordeweeks
+  title_nl: Doordeweeks, binnen een uur
+  occasion: Een gewone avond
+  serves: 4
+  note: >-
+    Niet elk Marokkaans gerecht duurt drie uur. Dit zijn de gerechten die in
+    een werkweek passen, met één pan en zonder planning.
+  courses:
+  - label: Kies een hoofdgerecht
+    items: [R074, R100, R130]
+  - label: Erbij
+    items: [R044, R016]
+  - label: Na
+    items: [R194]
+  plan:
+  - when: Onderweg naar huis
+    do: Brood kopen of batboutdeeg uit de vriezer halen.
+  - when: Eerste tien minuten
+    do: Dersa stampen en aanbakken; daarna de pan laten werken.
+  - when: Laatste tien minuten
+    do: Salade snijden, brood bakken, fruit snijden.
+closing: >-
+  Reken bij elk menu op meer brood dan u denkt en op minder vlees dan u
+  gewend bent. In Marokko staat het vlees in het midden en komt iedereen eraf
+  met een paar happen; de rest van de tafel doet het werk.

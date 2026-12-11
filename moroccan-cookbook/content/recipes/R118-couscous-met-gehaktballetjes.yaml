@@ -1,0 +1,283 @@
+id: R118
+slug: couscous-met-gehaktballetjes
+chapter: couscous
+title_nl: Couscous met gehaktballetjes
+name_darija: couscous bel kefta
+name_ar: كسكس بالكفتة
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 70, rest: 20, rest_label: balletjes koelen}
+intro: >-
+  Gehaktballetjes in plaats van stukken vlees maken van couscous een gerecht
+  dat kinderen zelf kunnen opscheppen en dat in ruim een uur klaar is in plaats
+  van in twee en een half. De balletjes garen in een rode tomatensaus die apart
+  van de stoombouillon wordt gemaakt, en worden pas op het laatst op de berg
+  couscous geschept. Zo blijft de bouillon onder de zeef helder genoeg om als
+  drinkvocht door te geven.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: brede pan voor de saus
+  - item: grote platte schaal
+  - item: mengkom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "1,4"
+        unit: l
+        item: water
+      - qty: "2"
+        unit: stuk
+        item: wortelen
+        note: in lange stukken
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "60"
+        unit: g
+        item: boter
+      - qty: "2"
+        unit: tl
+        item: zout
+        note: voor de stoombouillon
+  - group: vulling
+    items:
+      - qty: "600"
+        unit: g
+        item: rundergehakt
+        substitute: lamsgehakt, dat vetter en krachtiger van smaak is
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: geraspt en uitgelekt
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "5"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "250"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Kneed het gehakt met de geraspte ui, de kruiden, de komijn, de paprika, de
+      peper en het zout tot de massa aan uw hand blijft kleven.
+    uses: [rundergehakt, uien, verse peterselie, verse koriander, gemalen komijn, zoete paprikapoeder, zwarte peper, zout]
+    time: 10 minuten
+    sense: >-
+      De massa wordt plakkerig en samenhangend en laat zich tot een bal rollen
+      die niet uitzakt.
+    done_when: Het gehakt plakt aan uw handpalm als u haar omdraait.
+    mistake: >-
+      Te kort kneden geeft balletjes die in de saus uiteenvallen.
+  - do: >-
+      Draai balletjes van tweeënhalve centimeter en laat ze in de koelkast
+      opstijven.
+    time: 20 minuten
+    sense: De balletjes voelen stevig aan en vervormen niet onder hun gewicht.
+    done_when: De balletjes houden hun vorm als u ze optilt.
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Breng het water met het zout, de wortelen en de kikkererwten aan de kook
+      onderin de couscoussier.
+    uses: [water, zout, wortelen, kikkererwten uit pot]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: De bouillon kookt en ruikt naar wortel.
+    done_when: De bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stoom de couscous een eerste keer.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Verhit intussen de olijfolie in de tweede pan en laat de ui met de knoflook
+      zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook verliest zijn scherpte.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Wrijf de saffraan fijn, strooi haar met de paprika, de komijn en het zout
+      in de pan, roer de geraspte tomaat en de tomatenpuree erdoor en laat de
+      saus inkoken.
+    uses: [saffraandraadjes, zoete paprikapoeder, gemalen komijn, zout, tomaten, tomatenpuree]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Giet het water bij de saus, leg de balletjes erin en laat ze afgedekt op
+      laag vuur garen zonder te roeren.
+    uses: [water]
+    time: 20-22 minuten
+    heat: laag vuur
+    sense: >-
+      De balletjes stijgen iets op en worden stevig; de saus kleurt donkerder
+      van het vleesvocht.
+    done_when: >-
+      Een balletje is in het midden doorgegaard en 71 °C in de kern.
+    mistake: >-
+      Roeren breekt de balletjes; schud desnoods alleen de pan.
+  - do: >-
+      Stoom de couscous een tweede en derde keer, de laatste keer losgewreven met
+      honderd milliliter stoombouillon.
+    time: 35 minuten
+    heat: middelhoog vuur
+    sense: De korrels zijn volledig gezwollen en zacht.
+    done_when: Een korrel is zacht tot in de kern, zonder harde kern.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door.
+    uses: [boter]
+    time: 6 minuten
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een berg met een kuil, leg de wortelen en
+      kikkererwten eromheen, schep de balletjes met hun saus in de kuil en
+      strooi de koriander erover.
+    uses: [verse koriander]
+    time: 8 minuten
+    sense: De rode saus staat in de kuil tegen de gele berg couscous.
+    done_when: De schaal is opgemaakt met de balletjes in het midden.
+chefs_secrets:
+  - >-
+    Kneed het gehakt tot het aan uw hand plakt. Dat is het enige dat de
+    balletjes in de saus heel houdt.
+  - >-
+    Houd saus en stoombouillon gescheiden. De bouillon onder de zeef blijft dan
+    helder genoeg om te drinken.
+  - >-
+    Knijp de geraspte ui uit. Uiensap maakt de massa te los om te rollen.
+  - >-
+    Dit is de couscous om met kinderen te maken; balletjes rollen is het enige
+    werk dat zij zelf kunnen doen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een gepocheerd ei per persoon in de saus gedraaid, zoals bij de
+      keftatajine.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsgehakt in plaats van rundergehakt; vetter, krachtiger en iets
+      sneller gaar.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met vierhonderd gram gehakt en honderd gram geweekt brood door de massa;
+      dat strekt de portie en houdt de balletjes luchtig.
+serving: >-
+  Uit één grote schaal, gedeeld, met de stoombouillon apart in een kan. Een
+  doordeweeks gerecht; eenvoudige salade ernaast is genoeg.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C; balletjes met saus twee dagen, apart
+    bewaard.
+  freezer: >-
+    Balletjes met saus drie maanden bij -18 °C; gestoomde couscous wordt na
+    ontdooien korrelig.
+  reheat: >-
+    Couscous tien minuten boven stoom, balletjes afgedekt op laag vuur tot 75 °C
+    in de kern.
+  safety: >-
+    Gehakt hoort door en door gaar te zijn, dus 71 °C in de kern. Spreid gekookte
+    couscous uit om snel af te koelen en warm haar maar één keer op.
+allergens: [gluten, melk]
+cross_refs: [R074, R108, R110]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Couscous met gehaktballetjes wordt in heel Marokko gemaakt, maar wij
+      hebben geen bron die een regionale standaardversie aanwijst, en de
+      scheiding tussen tomatensaus en stoombouillon is onze keuze uit
+      praktische overwegingen. Laat een Marokkaanse kok bevestigen of de saus
+      traditioneel apart of in de stoombouillon wordt bereid.
+sources: [model-knowledge]
+images:
+  hero: {id: R118-hero, status: outstanding}
+  steps: []

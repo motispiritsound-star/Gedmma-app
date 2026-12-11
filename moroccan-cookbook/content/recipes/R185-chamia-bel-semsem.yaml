@@ -1,0 +1,220 @@
+id: R185
+slug: chamia-bel-semsem
+chapter: gebak
+title_nl: Chamia — sesamblokjes uit de pan
+name_darija: chamia
+name_ar: null
+region: Fez / Marrakech
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 20, rest: 180, rest_label: in de vorm laten opstijven}
+intro: >-
+  Dit is een sesamzoet dat niet wordt gebakken maar in een vorm wordt geperst en
+  na een paar uur in blokjes wordt gesneden: geroosterde sesam en griesmeel,
+  gebonden met sesampasta, honing en boter. Het eet als een stevige halva en
+  smaakt vooral naar sesam, niet naar suiker. De naam chamia wordt in de
+  Maghreb voor meer dan één zoet gebruikt, dus dit boek beschrijft wat het
+  maakt en doet geen uitspraak over welke chamia de echte is.
+equipment:
+  - item: brede koekenpan
+  - item: vierkante vorm van 20 cm
+    alt: een ovenschaal met bakpapier
+  - item: hakmolen of vijzel
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "250"
+        unit: g
+        item: sesamzaad
+      - qty: "150"
+        unit: g
+        item: fijne griesmeel (smida)
+      - qty: "120"
+        unit: g
+        item: sesampasta
+        where: >-
+          Marokkaanse en Turkse winkels verkopen ongezoete sesampasta; roer hem
+          door voor gebruik.
+      - qty: "150"
+        unit: g
+        item: honing
+      - qty: "80"
+        unit: g
+        item: ongezouten boter
+        substitute: smen, in de helft van de hoeveelheid; dan is de smaak scherper
+      - qty: "80"
+        unit: g
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd, voor de bovenkant
+steps:
+  - do: >-
+      Rooster de sesam in porties droog in een brede pan tot hij springt en
+      strogeel wordt.
+    uses: [sesamzaad]
+    time: 10 minuten
+    heat: middelhoog
+    sense: >-
+      De zaadjes springen hoorbaar en worden strogeel; de keuken ruikt
+      doordringend naar geroosterde sesam.
+    done_when: De zaadjes zijn strogeel, niet bruin.
+    mistake: >-
+      Sesam verbrandt in seconden en wordt dan bitter; rooster in porties en
+      blijf roeren.
+  - do: >-
+      Rooster het griesmeel in dezelfde pan tot het licht beige is.
+    uses: [fijne griesmeel (smida)]
+    time: 8 minuten
+    heat: middelzacht
+    sense: >-
+      Het griesmeel kleurt van wit naar licht beige en gaat ruiken naar brood.
+    done_when: Het griesmeel is licht beige en ruikt nootachtig.
+  - do: >-
+      Maal tweehonderd gram van de geroosterde sesam grof in de molen en houd de
+      rest heel.
+    time: 6 minuten
+    sense: >-
+      Het gemalen deel is vochtig en vettig en plakt samen in de molen; de rest
+      blijft los.
+    done_when: Er is een grof gemalen deel en een deel hele zaadjes.
+  - do: >-
+      Smelt de boter met de honing en het oranjebloesemwater tot één vloeistof.
+    uses: [ongezouten boter, honing, oranjebloesemwater]
+    time: 5 minuten
+    heat: zacht
+    sense: >-
+      Het mengsel is helder en dun en loopt gelijkmatig van de lepel; het mag
+      niet koken.
+    done_when: Boter en honing zijn volledig gemengd en dun.
+  - do: >-
+      Roer de sesampasta, de poedersuiker, de kaneel en het zout erdoor.
+    uses: [sesampasta, poedersuiker, kaneel, zout]
+    time: 5 minuten
+    heat: zacht
+    sense: >-
+      Het mengsel wordt donkerbeige, dikker en glanzend en laat de bodem van de
+      pan los.
+    done_when: Het mengsel is egaal en glanst.
+  - do: >-
+      Meng het geroosterde griesmeel, de gemalen en de hele sesam erdoor tot een
+      zware massa.
+    time: 8 minuten
+    heat: zacht
+    sense: >-
+      De massa wordt stug en zwaar aan de spatel en trekt zich van de pandwand
+      terug.
+    done_when: De massa is samenhangend en laat de pan los.
+    mistake: >-
+      Te lang op het vuur maakt de massa droog en korrelig; haal haar eraf zodra
+      zij samenhangt.
+  - do: >-
+      Schep de massa in de vorm en druk haar met de bolle kant van een lepel
+      strak aan.
+    time: 8 minuten
+    sense: >-
+      Het oppervlak wordt vlak en glanzend en er blijven geen holtes in de hoeken
+      achter.
+    done_when: De massa ligt vlak en overal even dik in de vorm.
+  - do: >-
+      Bestrooi de bovenkant met de geroosterde sesam en druk die licht aan.
+    uses: [sesamzaad]
+    time: 3 minuten
+    sense: De zaadjes blijven in de nog warme massa liggen en vallen er niet af.
+    done_when: De hele bovenkant is bedekt met sesam.
+  - do: >-
+      Laat de vorm drie uur op kamertemperatuur opstijven.
+    time: 180 minuten
+    sense: >-
+      De massa wordt stevig en koel; een duimdruk laat geen afdruk meer achter.
+    done_when: De massa is stevig en laat geen afdruk achter.
+    mistake: >-
+      In de koelkast zetten maakt chamia hard en brokkelig in plaats van stevig
+      en smeuïg.
+  - do: >-
+      Snijd de plak in blokjes van drie centimeter met een scherp mes.
+    time: 8 minuten
+    sense: >-
+      Het mes gaat er glad door en de blokjes blijven heel met een vlakke
+      snijkant.
+    done_when: Alle blokjes zijn gesneden en blijven heel.
+chefs_secrets:
+  - >-
+    Maal het grootste deel van de sesam maar houd een deel heel. Het gemalen
+    deel bindt, de hele zaadjes geven de bite.
+  - >-
+    Rooster het griesmeel apart. Rauw griesmeel smaakt in een ongebakken zoet
+    direct naar meel.
+  - >-
+    Niet in de koelkast laten opstijven. Chamia moet stevig en smeuïg worden,
+    niet hard en brokkelig.
+  - >-
+    Druk de massa strak aan. Holtes in de hoeken laten de blokjes bij het
+    snijden verkruimelen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gemalen amandel in plaats van een deel van het griesmeel, wat het
+      zoet rijker en duurder maakt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gedroogde kokos door de massa, wat in veel huizen voorkomt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder boter, met dezelfde hoeveelheid extra sesampasta; dan is het zoet
+      plantaardig.
+serving: >-
+  Koud in blokjes bij de thee, drie of vier per persoon. Zij zijn zwaar en
+  vullend; één blokje is vaak al genoeg.
+storage:
+  fridge: >-
+    Niet nodig; in een gesloten doos bij kamertemperatuur tien dagen, koel en
+    droog weggezet.
+  freezer: Twee maanden bij -18 °C; laat de blokjes gesloten ontdooien.
+  reheat: Niet van toepassing; chamia wordt koud gegeten.
+  safety: >-
+    De massa bevat geen ei en wordt niet gebakken; werk met schone handen en
+    gereedschap en bewaar de blokjes gesloten.
+allergens: [gluten, sesam, melk]
+cross_refs: [R170, R183, R178]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De naam chamia wordt in de Maghreb voor verschillende zoetigheden
+      gebruikt, van sesamhalva tot griesmeelgebak. Dit recept beschrijft een
+      geperst sesamzoet en legt geen definitie vast; een Marokkaanse kok moet
+      bevestigen welk zoet in Marokko onder deze naam gangbaar is.
+    - >-
+      De toeschrijving aan Fez en Marrakech is in dit boek als onzeker
+      aangemerkt; wij hebben geen bron die een stad als herkomst vastlegt.
+    - >-
+      De Arabische spelling is niet opgenomen omdat die van de betekenis van de
+      naam afhangt. Laat een Marokkaanse lezer haar aanvullen.
+sources: [model-knowledge]
+images:
+  hero: {id: R185-hero, status: outstanding}
+  steps:
+    - {id: R185-step-roosteren, status: outstanding, caption: "De sesam strogeel geroosterd in de brede pan"}
+    - {id: R185-step-persen, status: outstanding, caption: "De massa strak aangedrukt in de vierkante vorm"}
+    - {id: R185-step-snijden, status: outstanding, caption: "De opgesteven plak in blokjes van drie centimeter gesneden"}

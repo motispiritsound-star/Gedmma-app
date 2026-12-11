@@ -1,0 +1,196 @@
+id: R183
+slug: kaak-bel-nafaa
+chapter: gebak
+title_nl: Ka'k met anijs en sesam
+name_darija: ka3k
+name_ar: كعك
+region: heel Marokko
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 25, rest: 30, rest_label: deeg laten rusten}
+intro: >-
+  Ka'k zijn ringen van stevig, licht zoet deeg met anijs en sesam, ergens
+  tussen koekje en beschuit in. Nafaa is het Darija-woord voor anijszaad en dat
+  is de smaak die telt. Zij worden gebakken tot zij droog zijn, niet tot zij
+  kleuren, en blijven daardoor weken goed in een trommel. In veel huizen gaan
+  zij mee op reis of in de schooltas; thuis worden zij in de thee gedoopt tot
+  zij zacht zijn.
+equipment:
+  - item: bakplaat met bakpapier
+  - item: bakkwast
+  - item: mengschaal
+ingredients:
+  - group: deeg
+    items:
+      - qty: "500"
+        unit: g
+        item: tarwebloem
+      - qty: "120"
+        unit: g
+        item: kristalsuiker
+      - qty: "100"
+        unit: ml
+        item: zonnebloemolie
+      - qty: "2"
+        unit: stuk
+        item: eieren
+      - qty: "1"
+        unit: el
+        item: anijszaad
+        note: licht gestampt, nafaa
+      - qty: "1"
+        unit: tl
+        item: gemalen anijs
+      - qty: "2"
+        unit: tl
+        item: bakpoeder
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "100"
+        unit: ml
+        item: volle melk
+        note: lauw, per scheut toevoegen
+  - group: topping
+    items:
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: losgeklopt, om te bestrijken
+      - qty: "4"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Meng de bloem met de suiker, het bakpoeder, het zout, het anijszaad en de
+      gemalen anijs.
+    uses: [tarwebloem, kristalsuiker, bakpoeder, zout, anijszaad, gemalen anijs]
+    time: 5 minuten
+    sense: Het mengsel is droog en ruikt al duidelijk naar anijs.
+    done_when: Alles is gelijkmatig verdeeld.
+  - do: >-
+      Klop de eieren los met de olie en het oranjebloesemwater en roer ze door
+      de bloem.
+    uses: [eieren, zonnebloemolie, oranjebloesemwater]
+    time: 6 minuten
+    sense: Het mengsel wordt kruimelig en begint samen te komen.
+    done_when: Er is geen droge bloem meer in de schaal.
+  - do: >-
+      Voeg de lauwe melk per scheut toe en kneed tot een stevig, glad deeg.
+    uses: [volle melk]
+    time: 10 minuten
+    sense: >-
+      Het deeg wordt glad en vast en veert licht terug; het plakt niet aan de
+      schaal.
+    done_when: Het deeg is glad en laat de schaal los.
+    mistake: >-
+      Een slap deeg verliest de ringvorm in de oven en zakt uit tot platte
+      koeken.
+  - do: >-
+      Dek het deeg af en laat het een half uur rusten.
+    time: 30 minuten
+    sense: Het deeg is zachter en laat zich gemakkelijker rollen.
+    done_when: Het deeg is zacht en veerkrachtig.
+  - do: >-
+      Rol slierten van een duim dik en snijd ze in stukken van vijftien
+      centimeter.
+    time: 10 minuten
+    sense: De slierten zijn overal even dik en blijven heel bij het rollen.
+    done_when: Alle stukken zijn gesneden en gelijk van lengte.
+  - do: >-
+      Sluit elk stuk tot een ring en druk de uiteinden met wat water op
+      elkaar.
+    time: 10 minuten
+    sense: >-
+      De ringen zijn rond en gesloten; de naad is nauwelijks nog te zien.
+    done_when: Alle ringen zijn gesloten en liggen vlak.
+    mistake: >-
+      Een slecht gesloten naad springt in de oven open en de ring breekt.
+  - do: >-
+      Bestrijk de ringen met het losgeklopte ei en bestrooi ze met de sesam.
+    uses: [eieren, sesamzaad]
+    time: 6 minuten
+    sense: De ringen glanzen nat en de sesam blijft overal liggen.
+    done_when: Alle ringen zijn bestreken en bestrooid.
+  - do: >-
+      Bak de ka'k in een oven van 180 °C tot zij goudbruin en droog zijn.
+    time: 22-25 minuten
+    heat: oven 180 °C
+    sense: >-
+      De ringen rijzen licht, kleuren goudbruin en klinken hol bij een tik op de
+      onderkant.
+    done_when: De ringen zijn goudbruin en klinken hol.
+  - do: >-
+      Laat de ringen op een rooster volledig afkoelen voordat u ze wegzet.
+    time: 30 minuten
+    sense: >-
+      Koud zijn zij hard en droog en breken zij met een knak in plaats van te
+      buigen.
+    done_when: De ringen zijn koud en hard.
+    mistake: >-
+      Warm wegzetten laat condens in de trommel lopen en maakt alles taai.
+chefs_secrets:
+  - >-
+    Stamp het anijszaad licht voordat het in het deeg gaat. Heel zaad geeft
+    alleen smaak waar u erop bijt, gestampt zaad geeft het hele koekje smaak.
+  - >-
+    Houd het deeg stevig. Dit is geen zacht koekjesdeeg maar een deeg dat zijn
+    ring moet vasthouden.
+  - >-
+    Bak tot droog, niet tot net gaar. De houdbaarheid van weken komt van het
+    laatste vocht dat eruit gaat.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met sesampasta door het deeg in plaats van een deel van de olie, wat de
+      ring voller en noteriger maakt.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Als kleine ringetjes van vijf centimeter voor kinderen, tien minuten
+      korter gebakken.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met honing in plaats van suiker, in dezelfde hoeveelheid; dan kleurt de
+      ring sneller en moet de oven vijf graden lager.
+serving: >-
+  Bij het ontbijt of bij de thee, waarin zij worden gedoopt tot zij zacht zijn.
+  Zet ze in een trommel op tafel.
+storage:
+  fridge: >-
+    Niet nodig; in een luchtdichte trommel bij kamertemperatuur drie weken.
+  freezer: >-
+    Twee maanden bij -18 °C; laat ze open afgedekt ontdooien en bak ze vijf
+    minuten na.
+  reheat: >-
+    Vijf minuten op 150 °C maakt zacht geworden ringen weer knapperig.
+  safety: >-
+    Het deeg bevat rauw ei en melk en wordt doorgebakken; bak de ringen tot zij
+    hol klinken en bewaar ze droog.
+allergens: [gluten, ei, melk, sesam]
+cross_refs: [R175, R182, R001]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Ka'k bestaat in Marokko in zoete en hartige vormen en in verschillende
+      diktes. Dit boek beschrijft de zoete ring met anijs en sesam; of dit de
+      meest gangbare vorm is, moet een Marokkaanse kok bevestigen.
+    - >-
+      Dat nafaa in het Darija anijszaad betekent, is de gangbare uitleg in
+      Marokkaanse keukens. Een taalkundige bron is hier niet geraadpleegd.
+sources: [model-knowledge]
+images:
+  hero: {id: R183-hero, status: outstanding}
+  steps:
+    - {id: R183-step-ringen, status: outstanding, caption: "De slierten deeg gesloten tot ringen met de naad aangedrukt"}
+    - {id: R183-step-sesam, status: outstanding, caption: "De ringen met ei bestreken en met sesam bestrooid voor het bakken"}

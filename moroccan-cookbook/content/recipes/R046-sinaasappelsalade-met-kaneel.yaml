@@ -1,0 +1,150 @@
+id: R046
+slug: sinaasappelsalade-met-kaneel
+chapter: salades
+title_nl: Sinaasappelsalade met kaneel
+name_darija: chlada limoun bel qarfa
+name_ar: شلادة الليمون بالقرفة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 0, rest: 30, rest_label: koelen}
+intro: >-
+  Dit is wat er in Marokko aan het eind van een zware maaltijd op tafel komt:
+  sinaasappel in schijven, met kaneel, een beetje poedersuiker en soms
+  oranjebloesemwater. Het is geen dessert in de Europese zin en geen salade in de
+  Europese zin, maar precies wat een maaltijd met couscous of tagine nodig heeft.
+  Marokkaanse sinaasappels zijn een exportproduct van wereldklasse, en in het
+  seizoen is dit gerecht op zijn best.
+equipment:
+  - item: scherp mes
+  - item: platte schaal
+  - item: fijne zeef
+    alt: een theezeefje om de poedersuiker te strooien
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "6"
+        unit: stuk
+        item: sinaasappels
+        note: dunschillig en sappig
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+        note: naar smaak
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+        note: optioneel
+  - group: garnering
+    items:
+      - qty: "40"
+        unit: g
+        item: amandelen
+        note: geroosterd, in schilfers
+      - qty: "6"
+        unit: stuk
+        item: verse munt
+        note: blaadjes
+      - qty: "1"
+        unit: el
+        item: gedroogde rozenknoppen
+        note: optioneel, alleen eetbare kwaliteit
+steps:
+  - do: >-
+      Snijd de boven- en onderkant van de sinaasappels af en schil ze met het mes
+      zodat ook het witte vel weggaat.
+    uses: [sinaasappels]
+    time: 8 minuten
+    sense: Het vruchtvlees komt glanzend en vochtig vrij onder het witte vel.
+    done_when: Er zit geen wit vel meer aan de vrucht.
+    mistake: >-
+      Wit vel laten zitten maakt de salade bitter; het is de moeite om het
+      helemaal weg te snijden.
+  - do: >-
+      Snijd de sinaasappels in schijven van een halve centimeter en vang het sap
+      op.
+    time: 6 minuten
+    sense: De schijven zijn stevig en het sap loopt op de plank.
+    done_when: Alle schijven liggen klaar en het sap is opgevangen.
+  - do: >-
+      Schik de schijven dakpansgewijs op een platte schaal en schenk het
+      opgevangen sap erover.
+    time: 4 minuten
+    sense: De schijven liggen in een laag met sap eronder.
+    done_when: De schaal is gevuld en het sap staat op de bodem.
+  - do: >-
+      Besprenkel de schijven met het oranjebloesemwater.
+    uses: [oranjebloesemwater]
+    time: 1 minuut
+    sense: De bloesemgeur komt direct los boven de schaal.
+    done_when: De schijven zijn licht besprenkeld, niet doordrenkt.
+  - do: >-
+      Zet de schaal een half uur koud zodat het sap en de bloesem intrekken.
+    time: 30 minuten
+    heat: koelkast, 4 °C
+    sense: Het sap wordt koud en de schijven worden steviger.
+    done_when: De salade is goed koud.
+  - do: >-
+      Zeef de poedersuiker en de kaneel over de schijven, vlak voor het
+      opdienen.
+    uses: [poedersuiker, kaneel]
+    time: 2 minuten
+    sense: >-
+      De kaneel ligt als een bruin waas over het oranje; de poedersuiker lost aan
+      de randen op.
+    done_when: De schaal is gelijkmatig bestrooid.
+    mistake: >-
+      Te vroeg bestrooien laat de kaneel in het sap zakken en dan ziet u er niets
+      meer van.
+  - do: >-
+      Strooi de amandelen, de muntblaadjes en eventueel de rozenknoppen erover en
+      dien de schaal op.
+    uses: [amandelen, verse munt, gedroogde rozenknoppen]
+    time: 2 minuten
+    sense: De amandelen kraken tegen de zachte schijven.
+    done_when: De schaal staat koud en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Bestrooi met kaneel op het laatste moment. De kaneel hoort als een laagje
+    bovenop te liggen, niet door het sap te zijn opgenomen.
+  - >-
+    Houd de poedersuiker laag of laat haar weg bij echt zoete sinaasappels. Het
+    gerecht moet fris blijven.
+  - >-
+    Gebruik alleen gedroogde rozenknoppen van eetbare kwaliteit uit een
+    kruidenwinkel; decoratieve rozen uit een bloemenwinkel zijn niet geschikt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met dadels en walnoten erbij wordt het een rijker gerecht dat in de winter
+      en in de ramadan vaak op tafel komt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met bloedsinaasappels wordt de schaal donkerrood en het zuur wat
+      uitgesprokener.
+serving: >-
+  Koud, aan het eind van de maaltijd, na couscous of een zware tagine. Ook als
+  licht dessert bij munthee.
+storage:
+  fridge: >-
+    Eén dag bij 4 °C, zonder kaneel en suiker; die gaan er pas op bij het
+    opdienen.
+  freezer: Niet geschikt.
+  reheat: Niet van toepassing.
+allergens: [noten]
+cross_refs: [R045, R184, R108]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R046-hero, status: outstanding}
+  steps: []

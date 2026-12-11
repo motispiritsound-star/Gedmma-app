@@ -1,0 +1,238 @@
+id: R161
+slug: maakouda-bel-hout
+chapter: ramadan
+title_nl: Maakouda bel hout — aardappelkoekjes met vis
+name_darija: maakouda bel hout
+name_ar: null
+region: de kust
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 40, rest: 30, rest_label: massa laten opstijven in de koelkast}
+intro: >-
+  Aan de kust wordt de gewone aardappelmaakouda uitgebreid met vis, en vaak met
+  vis die de dag ervoor over was. Het resultaat is steviger dan een
+  aardappelkoekje en lichter dan een viskoek: de aardappel bindt, de chermoula
+  geeft de smaak en de vis blijft in schilfers zichtbaar. In de ramadan staan
+  ze naast de harira, waar ze de plaats innemen van vlees.
+equipment:
+  - item: ruime pan met zware bodem
+    alt: een frituurpan met thermostaat
+    safety: >-
+      Vis en aardappel laten vocht los in hete olie; dep de massa droog en leg
+      de koekjes met een schuimspaan in de pan.
+  - item: aardappelpers
+    alt: een vork en wat meer geduld
+  - item: schuimspaan
+  - item: keukenthermometer
+    alt: een stukje brood dat in dertig seconden goudbruin moet worden
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: aardappelen
+        note: kruimig, in de schil gekookt
+      - qty: "400"
+        unit: g
+        item: verse witte vis
+        note: zonder graat
+        substitute: gekookte vis van de dag ervoor; dan vervalt stap 2
+      - qty: "1"
+        unit: stuk
+        item: eieren
+      - qty: "3"
+        unit: el
+        item: tarwebloem
+        note: om te binden
+      - qty: "800"
+        unit: ml
+        item: frituurolie
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Meng alle onderdelen van de marinade tot een groene chermoula.
+    uses: [verse koriander, verse peterselie, knoflook, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), citroensap, olijfolie, zout, zwarte peper]
+    time: 10 minuten
+    sense: >-
+      De pasta is diepgroen en dik genoeg om op een lepel te blijven liggen.
+    done_when: De pasta is overal gelijkmatig groen.
+  - do: >-
+      Stoom of pocheer de vis met een derde van de chermoula tot hij in
+      schilfers loslaat.
+    uses: [verse witte vis]
+    time: 10 minuten
+    heat: laag vuur
+    sense: >-
+      Het vlees wordt ondoorzichtig wit en laat met een vork in grove schilfers
+      los.
+    done_when: >-
+      De vis is ondoorzichtig en 63 °C in de kern.
+  - do: >-
+      Laat de vis uitlekken, verwijder eventuele graten en trek hem in grove
+      schilfers.
+    time: 8 minuten
+    sense: >-
+      Het vocht loopt in de zeef weg; de schilfers blijven stevig en vallen
+      niet tot pulp uiteen.
+    done_when: De vis ligt in grove schilfers en er zitten geen graten in.
+    mistake: >-
+      Nat uitgelekte vis maakt de massa slap; laat haar echt afdruipen.
+  - do: >-
+      Pers de in de schil gekookte en gepelde aardappelen fijn en laat de puree
+      uitdampen.
+    uses: [aardappelen]
+    time: 10 minuten
+    sense: >-
+      De puree is licht en droog en plakt niet aan de wand van de schaal.
+    done_when: De puree is handwarm en kruimelig.
+  - do: >-
+      Meng de puree met de rest van de chermoula, het ei en de bloem en schep
+      de visschilfers er voorzichtig door.
+    uses: [eieren, tarwebloem]
+    time: 8 minuten
+    sense: >-
+      De massa is groen gespikkeld, stevig en laat de schilfers nog zichtbaar;
+      zij plakt niet aan uw handen.
+    done_when: De massa houdt zich samen en de vis is er los door verdeeld.
+    mistake: >-
+      Doorkneden maakt er een gladde viskoek van; de schilfers horen zichtbaar
+      te blijven.
+  - do: >-
+      Vorm platte schijven van zeven centimeter en laat ze dertig minuten in de
+      koelkast opstijven.
+    time: 35 minuten
+    sense: >-
+      De schijven worden koud en stevig en laten zich van het bord tillen
+      zonder te buigen.
+    done_when: De schijven zijn koud en houden hun vorm.
+  - do: >-
+      Verhit de olie tot 175 °C.
+    uses: [frituurolie]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Een stukje brood wordt in dertig seconden goudbruin en de olie beweegt
+      zonder te roken.
+    done_when: De olie staat op 175 °C.
+  - do: >-
+      Bak vier schijven per keer aan beide kanten goudbruin.
+    time: 14 minuten
+    heat: 175 °C
+    sense: >-
+      De olie borrelt stevig rond de rand en de onderkant kleurt goudbruin en
+      laat van de bodem los.
+    done_when: Beide kanten zijn goudbruin en de schijf is stevig.
+  - do: >-
+      Laat ze op keukenpapier uitlekken, bestrooi ze met komijn en zout en dien
+      ze direct op met de citroenparten.
+    uses: [gemalen komijn, zout, citroenen]
+    time: 6 minuten
+    sense: Het papier zuigt olie op en de komijn blijft op de korst kleven.
+    done_when: De schijven staan heet op tafel met citroen ernaast.
+chefs_secrets:
+  - >-
+    Een half uur koud laten opstijven. Dat is wat deze koekjes met vis erin
+    heel houdt in de olie.
+  - >-
+    Laat de visschilfers grof. Fijn geprakte vis maakt de massa papperig en
+    smaakt naar niets.
+  - >-
+    Houd een derde van de chermoula apart voor de vis en gebruik de rest in de
+    puree; zo zit de smaak op twee plaatsen.
+  - >-
+    Dit is het recept voor overgebleven vis van de dag ervoor; dan slaat u de
+    eerste kookstap over.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met sardinefilet in plaats van witte vis, zoals in Safi en Essaouira;
+      die is vetter en krachtiger van smaak.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met tonijn uit blik, goed uitgelekt; dan vervallen de eerste twee
+      stappen.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een airfryer op 200 °C, veertien minuten, met olie bestreken; de korst
+      wordt dunner en droger.
+serving: >-
+  Warm naast de harira, met citroen en harissa. Ook koud in een broodje met
+  tomaat en olijven.
+storage:
+  fridge: >-
+    De ongebakken schijven één dag bij 4 °C; gebakken koekjes één dag, want zij
+    bevatten vis.
+  freezer: >-
+    De gevormde, ongebakken schijven twee maanden bij -18 °C; bak ze bevroren
+    in olie van 170 °C.
+  reheat: In een oven van 200 °C tot 75 °C in de kern.
+  safety: >-
+    Gekookte vis houdt één dag in de koelkast; vorm de koekjes met koude vis en
+    koel ze binnen twee uur.
+allergens: [vis, gluten, ei]
+cross_refs: [R135, R099, R093]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Maakouda met vis is aannemelijk aan de kust en wordt in huishoudens met
+      restjes gemaakt, maar wij hebben geen bron gevonden die haar als
+      vastgelegd gerecht met een eigen naam beschrijft; de Arabische naam is
+      daarom weggelaten. Laat een kok uit een havenstad dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R161-hero, status: outstanding}
+  steps: []

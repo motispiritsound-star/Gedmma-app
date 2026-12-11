@@ -1,0 +1,161 @@
+id: R008
+slug: lben-en-raib
+chapter: ontbijt
+title_nl: Lben en raib — zelfgemaakte karnemelk en Marokkaanse yoghurt
+name_darija: lben wa raib
+name_ar: لبن ورايب
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 10, rest: 600, rest_label: fermenteren}
+intro: >-
+  Lben en raib horen bij elkaar als twee stappen van hetzelfde proces. Raib is
+  gefermenteerde melk die dik en zacht zuur is geworden; lben is wat overblijft
+  als die melk gekarnd wordt en de boter eruit is. In Marokko staat lben op
+  tafel bij couscous op vrijdag en wordt het de hele zomer koud gedronken. Raib
+  wordt bij het ontbijt gegeten, met honing of dadels. Beide worden thuis
+  gemaakt met niet meer dan melk en een beetje van de vorige portie.
+equipment:
+  - item: pan
+  - item: glazen of aardewerken kom met deksel
+    alt: een weckpot
+  - item: schone theedoek
+  - item: garde of blender
+    alt: een gesloten pot waarin u kunt schudden, zoals bij het karnen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: l
+        item: volle melk
+      - qty: "4"
+        unit: el
+        item: volle yoghurt
+        note: als startercultuur
+        where: Gebruik yoghurt met levende culturen; gepasteuriseerde yoghurt werkt niet.
+      - qty: "250"
+        unit: ml
+        item: water
+        note: koud, alleen voor lben
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        note: alleen voor lben
+  - group: topping
+    items:
+      - qty: "3"
+        unit: el
+        item: honing
+      - qty: "4"
+        unit: stuk
+        item: dadels
+      - qty: "6"
+        unit: stuk
+        item: verse munt
+        note: blaadjes, voor de lben
+        substitute: een takje gedroogde munt
+steps:
+  - do: >-
+      Verwarm de melk tot net onder het kookpunt en laat haar daarna afkoelen tot
+      handwarm.
+    uses: [volle melk]
+    time: 10 minuten koken, 25 minuten afkoelen
+    heat: middelhoog, daarna kamertemperatuur
+    sense: Er trekt damp van het oppervlak; bij 45 °C voelt een druppel op de pols neutraal.
+    done_when: De melk is tussen 40 en 45 °C; warmer doodt de culturen.
+    mistake: >-
+      Te warme melk maakt de fermentatie onmogelijk en u houdt zoete melk over
+      die na een dag bederft.
+  - do: >-
+      Klop de yoghurt met een paar eetlopen van de warme melk glad en roer dit
+      mengsel door de rest van de melk.
+    uses: [volle yoghurt]
+    time: 3 minuten
+    sense: De melk blijft vloeibaar maar wordt iets minder helder.
+    done_when: Er drijven geen yoghurtklonten meer in de pan.
+  - do: >-
+      Giet alles in de kom, dek af met een theedoek en zet de kom op een warme
+      plek zonder tocht. Beweeg de kom niet.
+    time: 8-10 uur
+    heat: 25-30 °C
+    sense: >-
+      De melk wordt dik en samenhangend en er staat een dun laagje heldere wei
+      aan de rand.
+    done_when: >-
+      Scheef gehouden schuift de massa in één geheel en loopt niet meer als melk.
+    mistake: >-
+      Bewegen tijdens het fermenteren breekt de structuur en geeft een korrelige,
+      waterige raib.
+  - do: >-
+      Zet de raib minstens drie uur in de koelkast. Dit is het punt waarop u
+      raib kunt opdienen.
+    time: 3 uur
+    heat: koelkast, 4 °C
+    sense: De raib wordt steviger en de zure geur wordt milder en frisser.
+    done_when: De raib is koud en houdt een lepelvorm vast.
+  - do: >-
+      Voor lben: schep een liter raib in een kom, voeg het koude water en het
+      zout toe en klop alles krachtig tot de massa schuimt en dunner wordt.
+    uses: [water, zout]
+    time: 4 minuten
+    sense: >-
+      De massa wordt lichter van kleur, er komt schuim op en op het oppervlak
+      verzamelen zich kleine botervlokjes.
+    done_when: >-
+      De lben is dun genoeg om te drinken en u ziet aan de rand gele vlokjes
+      boter.
+  - do: >-
+      Zeef de lben zodat de botervlokjes achterblijven en zet hem koud. Bewaar de
+      vlokjes; dat is verse boter.
+    time: 3 minuten
+    sense: Wat in de zeef blijft is zacht en geel, wat erdoor loopt is wit en dun.
+    done_when: De lben is glad en schenkbaar, zonder vlokjes.
+  - do: >-
+      Dien de raib op met honing en dadels, en de lben koud in glazen met een
+      blaadje munt.
+    uses: [honing, dadels, verse munt]
+    time: 3 minuten
+    sense: De honing zakt langzaam in de raib; de lben beslaat het glas.
+    done_when: Alles staat koud op tafel.
+chefs_secrets:
+  - >-
+    Houd altijd vier eetlopen van uw eigen raib achter als starter voor de
+    volgende keer. Na een paar rondes wordt de smaak voller.
+  - >-
+    Een aardewerken kom werkt beter dan glas omdat hij de warmte langer
+    vasthoudt. Een koelbox met een fles warm water erin doet hetzelfde.
+  - >-
+    Hoe langer u laat staan, hoe zuurder het wordt. Acht uur geeft mild, twaalf
+    uur geeft de scherpe lben die bij couscous hoort.
+  - >-
+    Klop de lben koud, niet op kamertemperatuur. Koud laat de boter als vlokjes
+    los in plaats van als smeer.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Op het platteland wordt lben in een geitenhuid of aardewerken kruik gekarnd,
+      wat een iets rokerige toon geeft.
+  - kind: budget
+    traditional: false
+    text: >-
+      Met halfvolle melk werkt het ook; u krijgt dan minder boter en een dunnere
+      raib.
+serving: >-
+  Raib in schaaltjes bij het ontbijt met honing en dadels. Lben ijskoud in
+  glazen bij couscous, bij gegrild vlees of op een hete middag alleen.
+storage:
+  fridge: Raib vier dagen, lben drie dagen, beide afgedekt bij 4 °C.
+  freezer: Niet geschikt; de eiwitten schiften en komen niet terug.
+  reheat: Niet opwarmen; warmte doodt de culturen en laat alles schiften.
+  safety: >-
+    Werk met schone, hete uitgekookte kommen en lepels. Ruikt de raib gistig,
+    bitter of naar schimmel, of zit er kleur op, gooi hem dan weg.
+allergens: [melk]
+cross_refs: [R007, R108, R004]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R008-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,296 @@
+id: R108
+slug: couscous-met-zeven-groenten
+chapter: couscous
+title_nl: Couscous met zeven groenten
+name_darija: couscous bel sebaa khodra
+name_ar: كسكس بسبع خضاري
+region: heel Marokko, vrijdag
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times:
+  prep: 40
+  cook: 120
+  rest: 0
+intro: >-
+  Op vrijdag, na het gebed, staat in heel Marokko couscous op tafel. Zeven
+  groenten omdat zeven een gelukgetal is, maar welke zeven hangt af van het
+  seizoen en van de markt. Couscous is geen ingrediënt maar een handeling: de
+  korrel wordt drie keer boven de bouillon gestoomd en er tussendoor telkens met
+  de hand losgewreven. Wie het uit een pan met kokend water haalt, krijgt pap.
+  Wie het stoomt, krijgt korrels die los van elkaar blijven en toch de hele
+  bouillon hebben opgenomen.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een hoge pan met een vergiet of stoommandje dat er strak in past; dicht de
+      naad af met een natte reep stof
+    safety: >-
+      Er mag geen stoom langs de naad ontsnappen en de bodem van de zeef mag het
+      kokende vocht nooit raken.
+  - item: grote platte schaal
+    alt: een braadslede
+  - item: houten lepel met lange steel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "600"
+        unit: g
+        item: lamsvlees in blokjes
+        note: van de schouder
+        substitute: kippenbouten, of laat het vlees weg
+      - qty: "300"
+        unit: g
+        item: uien
+        note: in dikke halve ringen
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: l
+        item: water
+      - qty: "150"
+        unit: g
+        item: kikkererwten uit pot
+        note: afgespoeld
+      - qty: "60"
+        unit: g
+        item: boter
+        substitute: smen, een eetlepel is genoeg
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,2"
+        unit: g
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "30"
+        unit: g
+        item: verse koriander
+        note: hele bos, samengebonden
+      - qty: "30"
+        unit: g
+        item: verse peterselie
+        note: hele bos, samengebonden
+  - group: garnering
+    items:
+      - qty: "300"
+        unit: g
+        item: wortelen
+        note: in de lengte gevierendeeld
+      - qty: "300"
+        unit: g
+        item: witte rapen
+        note: in parten
+      - qty: "400"
+        unit: g
+        item: pompoen
+        note: in grote blokken
+      - qty: "300"
+        unit: g
+        item: courgette
+        note: in dikke stukken
+      - qty: "250"
+        unit: g
+        item: witte kool
+        note: in dikke parten
+      - qty: "250"
+        unit: g
+        item: tomaten
+        note: gehalveerd
+      - qty: "2"
+        unit: stuk
+        item: verse rode peper
+        note: heel, niet ingesneden
+steps:
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel met 150 ml lauw gezouten
+      water en wrijf de korrels tussen uw handpalmen los.
+    uses: [middelgrove couscous, water, zout]
+    time: 5 minuten
+    sense: >-
+      De korrels zwellen zichtbaar op en gaan van hard en scherp naar zacht en
+      afzonderlijk.
+    done_when: Er zitten geen klompjes meer tussen uw vingers.
+    mistake: >-
+      De couscous laten weken in veel water. Hij hoort vochtig te zijn, niet nat.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier en bak het vlees met de uien
+      aan. Voeg de gember, kurkuma, zwarte peper, saffraan en het zout toe.
+    uses: [olijfolie, lamsvlees, uien, gemalen gember, kurkuma, zwarte peper, saffraandraadjes, zout]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt rondom en de pan ruikt scherp van de gember.
+    done_when: De uien zijn glazig en het vlees laat los van de bodem.
+  - do: >-
+      Giet het water erbij, leg de samengebonden bossen koriander en peterselie
+      erin en breng alles aan de kook.
+    uses: [water, verse koriander, verse peterselie]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: De bouillon kleurt geel van de saffraan en kurkuma.
+    done_when: De bouillon kookt krachtig en er stijgt veel stoom op.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stort de couscous erin zonder aan te
+      drukken. Stoom met het deksel eraf.
+    uses: [middelgrove couscous]
+    time: 20 minuten vanaf het moment dat de stoom er doorheen komt
+    heat: hoog vuur
+    sense: >-
+      Eerst gebeurt er niets; dan slaat de stoom opeens door de hele berg heen
+      en voelt het oppervlak warm en vochtig.
+    done_when: De stoom komt gelijkmatig over het hele oppervlak naar boven.
+    mistake: >-
+      Aandrukken sluit de korrel af. De stoom moet er vrij doorheen kunnen.
+  - do: >-
+      Stort de couscous terug in de platte schaal, besprenkel met 200 ml koud
+      gezouten water en wrijf hem opnieuw los.
+    uses: [middelgrove couscous, water, zout]
+    time: 8 minuten
+    sense: >-
+      De korrels sissen even door het koude water, worden daarna dikker en
+      vallen weer uit elkaar.
+    done_when: De hele massa is weer los en voelt gelijkmatig vochtig.
+  - do: >-
+      Voeg intussen de wortelen en de rapen aan de bouillon toe en laat ze
+      meekoken.
+    uses: [wortelen, witte rapen]
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: De bouillon wordt zoeter; de wortel kleurt dieper oranje.
+    done_when: Een mespunt gaat met lichte weerstand in de wortel.
+  - do: >-
+      Zet de zeef er weer op en stoom de couscous een tweede keer.
+    uses: [middelgrove couscous]
+    time: 20 minuten
+    heat: hoog vuur
+    sense: De korrels worden zichtbaar voller en glanzen licht.
+    done_when: Een korrel is zacht van buiten maar heeft nog een kern.
+  - do: >-
+      Voeg de kool, de tomaten, de pompoen, de courgette, de kikkererwten en de
+      hele rode pepers toe aan de bouillon.
+    uses: [witte kool, tomaten, pompoen, courgette, kikkererwten, verse rode peper]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De bouillon wordt troebel en zoet; de pompoen kleurt de rand oranje.
+    done_when: Elke groente is zacht maar valt nog niet uiteen.
+    mistake: >-
+      Alle groenten tegelijk in het begin toevoegen. Dan is de courgette moes
+      voordat de raap gaar is.
+  - do: >-
+      Stort de couscous een laatste keer in de schaal, besprenkel met 100 ml
+      warme bouillon, wrijf los en stoom hem voor de derde keer.
+    uses: [middelgrove couscous, water]
+    time: 15 minuten
+    heat: hoog vuur
+    sense: De korrels ruiken nu naar de bouillon en zijn diep geel.
+    done_when: Een korrel is helemaal zacht, zonder harde kern.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en
+      werk die er met een lepel doorheen.
+    uses: [boter]
+    time: 3 minuten
+    sense: De boter smelt onmiddellijk en de korrels gaan glanzen en loslaten.
+    done_when: De couscous is overal glanzend en valt als zand uit de lepel.
+  - do: >-
+      Controleer of het vlees gaar is, schik de couscous als een berg met een
+      kuil in het midden, leg daar het vlees in en de groenten eromheen.
+    uses: [lamsvlees]
+    time: 5 minuten
+    sense: >-
+      Het lamsvlees laat zich met een lepel delen. De kerntemperatuur is
+      minimaal 63 °C.
+    done_when: De berg staat stevig en de groenten liggen per soort gegroepeerd.
+  - do: >-
+      Schep een paar lepels bouillon over de couscous en zet de rest apart in
+      een kan op tafel.
+    time: 2 minuten
+    sense: De couscous zuigt de bouillon meteen op en wordt donkerder.
+    done_when: De bovenkant is vochtig maar er staat geen plas op de schaal.
+chefs_secrets:
+  - >-
+    Drie keer stomen is geen overdrijving. Elke beurt zwelt de korrel verder en
+    neemt hij meer bouillon op; na één beurt blijft hij hard van binnen.
+  - >-
+    Wrijf de couscous tussen uw handpalmen, niet met een lepel. U voelt de
+    klompjes die u anders over het hoofd ziet.
+  - >-
+    Hele rode pepers meekoken geeft geur en nauwelijks scherpte, zolang u ze
+    niet insnijdt. Wie het pittig wil, maakt er harissa bij aan tafel.
+  - >-
+    Zet de bouillon apart op tafel. Iedereen bepaalt zelf hoe nat zijn couscous
+    is; dat hoort bij het gerecht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met tfaya, gekaramelliseerde uien met rozijnen en kaneel, is dit de
+      feestelijke Fassi-versie. Zie recept 109.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de Hoge Atlas wordt gerstecouscous gebruikt, die grover en voedzamer is.
+      Zie recept 113.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees is dit een gewone weekmaaltijd. Voeg een extra lepel smen toe
+      en kook de bouillon vijftien minuten korter.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Zonder couscoussier kunt u een vergiet in een soeppan hangen; dicht de
+      naad af met een natgemaakte theedoek.
+serving: >-
+  Couscous staat op één grote schaal in het midden en iedereen eet van het stuk
+  dat voor hem ligt, van buiten naar binnen. Traditioneel met de rechterhand,
+  waarbij de korrel tot een balletje wordt gerold. Ernaast staan de kan bouillon
+  en een schaaltje harissa. Brood hoort er niet bij; de couscous is het zetmeel.
+storage:
+  fridge: >-
+    Couscous en bouillon apart, één dag bij 4 °C of lager. Gekookte granen koelen
+    snel af in een platte schaal.
+  freezer: >-
+    Drie maanden bij -18 °C, apart verpakt. De courgette wordt na ontdooien slap.
+  reheat: >-
+    Couscous tien minuten opnieuw stomen, de bouillon apart tot 75 °C. Eenmalig
+    opwarmen.
+  safety: >-
+    Laat gekookte couscous niet urenlang op kamertemperatuur staan; koel hem
+    binnen twee uur.
+allergens: [gluten, melk]
+cross_refs: [R109, R113, R200]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero:
+    id: R108-hero
+    status: outstanding
+  steps:
+    - id: R108-step-wrijven
+      status: outstanding
+      caption: De korrels tussen de handpalmen loswrijven tussen twee stoombeurten
+    - id: R108-step-stomen
+      status: outstanding
+      caption: De couscous los opgestort in de zeef, naad afgedicht
+    - id: R108-step-schikken
+      status: outstanding
+      caption: De berg met een kuil, vlees in het midden, groenten per soort

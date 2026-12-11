@@ -1,0 +1,24 @@
+id: colophon
+title_nl: Colofon
+standfirst: Hoe dit boek is gemaakt.
+rows:
+- {label: Titel, value: "The Moroccan Kitchen — 200 authentieke recepten uit het hart van Marokko"}
+- {label: Taal, value: "Nederlands; de bronbestanden zijn voorbereid op Engels, Frans, Duits en Arabisch"}
+- {label: Omvang, value: "200 recepten in 15 hoofdstukken"}
+- {label: Formaat, value: "200 × 260 mm, spiegelende marges, 164 × 222 mm tekstspiegel"}
+- {label: Basislijnraster, value: "4,9 mm"}
+- {label: Broodletter, value: "EB Garamond 9,5/13,2 pt"}
+- {label: Koppen, value: "Cormorant Garamond"}
+- {label: Kleine kapitalen en tabellen, value: "Inter"}
+- {label: Arabisch, value: "Amiri, inclusief het Arabische supplement voor Darija"}
+- {label: Lettertypelicenties, value: "SIL Open Font License 1.1, integraal opgenomen"}
+- {label: Kleuren, value: "smaragd #0F4D3A, terracotta #B5542F, saffraan #D99A2B, ivoor #F7F1E3, zand #E3D5BC, walnoot #3B2A1E"}
+- {label: Bronbestanden, value: "YAML, één bestand per recept; alles daarbuiten is gegenereerd"}
+- {label: Opmaak, value: "eigen paginator in de browser; geen opmaakprogramma"}
+- {label: Controles, value: "27 automatische controles vóór elke build"}
+- {label: Fotografie, value: "geen. Alle beeldruimte is gereserveerd en elk beeld heeft een opdracht in de productiemap"}
+- {label: Keukentests, value: "geen. Geen enkel recept in dit boek is gekookt"}
+note: >-
+  De uitgever, het ISBN, de drukker en de datum van uitgave ontbreken met
+  opzet: dit boek is nog niet uitgegeven. Een uitgave vraagt eerst om de
+  punten die in "Verantwoording en dank" en in de openstaande vragen staan.

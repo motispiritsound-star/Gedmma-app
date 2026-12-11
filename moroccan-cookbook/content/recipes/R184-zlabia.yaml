@@ -1,0 +1,253 @@
+id: R184
+slug: zlabia
+chapter: gebak
+title_nl: Zlabia — gefrituurde spiralen in siroop
+name_darija: zlabia
+name_ar: زلابية
+region: heel Marokko, Ramadan
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 25, cook: 35, rest: 480, rest_label: beslag laten fermenteren}
+intro: >-
+  Zlabia is het gebak dat in de Ramadanmaand op elke markt in grote pannen
+  wordt gedraaid: een gefermenteerd beslag dat in spiralen in hete olie wordt
+  geknepen en meteen daarna in koude siroop gaat. Daar zit de hele techniek
+  in. Het beslag moet uren staan tot het zuur ruikt en belletjes geeft, de olie
+  moet precies heet genoeg zijn om de sliert te laten drijven, en het gebak
+  moet heet in koude siroop om knapperig te blijven.
+equipment:
+  - item: spuitzak met rond mondstuk van 6 mm
+    alt: een plastic fles met een gaatje in de dop
+  - item: wijde koekenpan of frituurpan
+    safety: >-
+      Vul de pan maximaal tot de helft en knijp het beslag laag boven de olie
+      uit; heet vet spat bij iedere druppel.
+  - item: steelpan voor de siroop
+  - item: schuimspaan
+ingredients:
+  - group: deeg
+    items:
+      - qty: "300"
+        unit: g
+        item: tarwebloem
+      - qty: "80"
+        unit: g
+        item: maizena
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: in warm water geweekt
+        optional: true
+      - qty: "450"
+        unit: ml
+        item: water
+        note: lauw, per scheut toevoegen
+  - group: siroop
+    items:
+      - qty: "500"
+        unit: g
+        item: kristalsuiker
+      - qty: "300"
+        unit: ml
+        item: water
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "3"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "150"
+        unit: g
+        item: honing
+      - qty: "900"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+        optional: true
+steps:
+  - do: >-
+      Los de gist met de theelepel suiker op in honderd milliliter van het lauwe
+      water.
+    uses: [gedroogde gist, kristalsuiker, water]
+    time: 10 minuten
+    heat: lauw, 35 °C
+    sense: Het mengsel schuimt op en vormt een beige kraag aan de rand.
+    done_when: Er staat een laag schuim op het water.
+    mistake: >-
+      Water boven veertig graden doodt de gist en het beslag gaat dan niet
+      fermenteren.
+  - do: >-
+      Klop de bloem met de maizena, het zout en de saffraan en het gistwater tot
+      een glad, dun beslag.
+    uses: [tarwebloem, maizena, zout, saffraandraadjes]
+    time: 10 minuten
+    sense: >-
+      Het beslag is glad en loopt in een dikke straal van de klopper, als dik
+      pannenkoekbeslag.
+    done_when: Er zitten geen klontjes meer in het beslag.
+  - do: >-
+      Klop het resterende water er beetje bij beetje door tot het beslag in een
+      lint van de klopper loopt.
+    time: 8 minuten
+    sense: >-
+      Het beslag loopt in een onafgebroken lint dat op het oppervlak even blijft
+      liggen.
+    done_when: Het beslag loopt in een lint en niet in klodders.
+  - do: >-
+      Dek het beslag af en laat het acht uur op kamertemperatuur fermenteren.
+    time: 480 minuten
+    sense: >-
+      Het beslag is vol belletjes, ruikt zuur als zuurdeeg en is in volume
+      toegenomen.
+    done_when: Het beslag is bellig en ruikt duidelijk zuur.
+    mistake: >-
+      Te kort fermenteren geeft taai, zwaar gebak; de zuurgraad maakt de
+      spiralen luchtig.
+  - do: >-
+      Kook de suiker met het water en het citroensap tot een siroop en laat die
+      volledig koud worden.
+    uses: [kristalsuiker, water, citroensap]
+    time: 15 minuten
+    heat: hoog, daarna koud
+    sense: >-
+      De siroop is helder, loopt dik van de lepel en trekt bij afkoelen samen
+      zonder te kristalliseren.
+    done_when: De siroop is helder en loopt dik van de lepel.
+  - do: >-
+      Roer de honing en het oranjebloesemwater door de koude siroop.
+    uses: [honing, oranjebloesemwater]
+    time: 4 minuten
+    sense: De siroop wordt donkerder en ruikt naar honing en oranjebloesem.
+    done_when: De honing is volledig opgenomen.
+  - do: >-
+      Verhit de olie tot 170 °C en roer het beslag voorzichtig door zonder de
+      belletjes eruit te slaan.
+    uses: [frituurolie]
+    time: 8 minuten
+    heat: olie 170 °C
+    sense: >-
+      Een druppel beslag komt binnen enkele seconden bovendrijven en gaat direct
+      borrelen.
+    done_when: Een proefdruppel drijft meteen boven en borrelt.
+  - do: >-
+      Knijp het beslag in spiralen van tien centimeter laag boven de olie uit.
+    time: 15 minuten
+    heat: olie 170 °C
+    sense: >-
+      De sliert blijft heel, drijft en zet uit; de spiraal houdt zijn vorm in
+      plaats van uiteen te vloeien.
+    done_when: De spiralen liggen heel en gesloten in de olie.
+    safety: >-
+      Houd de spuitzak dicht bij het oliepeil en beweeg hem rustig; van hoogte
+      geknepen beslag doet de olie spatten.
+  - do: >-
+      Frituur de spiralen tot zij goudbruin en knapperig zijn, halverwege
+      gekeerd.
+    time: 12 minuten
+    heat: olie 170 °C
+    sense: >-
+      Zij worden goudbruin en hard aan de buitenkant; het borrelen neemt af als
+      het vocht eruit is.
+    done_when: De spiralen zijn goudbruin en het borrelen is bijna gestopt.
+  - do: >-
+      Leg de hete spiralen direct twee minuten in de koude siroop.
+    time: 10 minuten
+    sense: >-
+      Zij sissen hoorbaar en zuigen de siroop op; de buitenkant blijft hard
+      onder een glanzende laag.
+    done_when: De spiralen zijn glanzend en zwaar van siroop.
+    mistake: >-
+      Hete siroop maakt het gebak slap; de siroop moet koud zijn en het gebak
+      heet.
+  - do: >-
+      Laat ze uitlekken op een rooster en bestrooi ze zo nodig met sesam.
+    uses: [sesamzaad]
+    time: 15 minuten
+    sense: >-
+      De siroop druipt eraf en laat een dunne, glanzende laag achter; zij
+      kraken bij de eerste hap.
+    done_when: De spiralen zijn uitgelekt en niet meer druipend.
+chefs_secrets:
+  - >-
+    Acht uur fermenteren is geen luxe. De zuurgraad en de belletjes maken het
+    verschil tussen luchtige zlabia en taai gefrituurd beslag.
+  - >-
+    Heet gebak in koude siroop. Omgekeerd, of beide warm, en de spiraal wordt
+    binnen een minuut slap.
+  - >-
+    Twee minuten in de siroop, niet langer. Zlabia zuigt snel en wordt anders
+    te zoet en zwaar.
+  - >-
+    Een plastic fles met een gaatje in de dop werkt beter dan een spuitzak; u
+    kunt hem dicht boven de olie houden en in één beweging draaien.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met saffraan in het beslag, dat de spiralen de diepgele kleur geeft die
+      op markten gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met alleen honing in plaats van suikersiroop; aromatischer en duurder, en
+      het gebak blijft minder lang knapperig.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met twee eetlepels yoghurt door het beslag en de helft van de
+      fermentatietijd; sneller, maar minder luchtig.
+serving: >-
+  Bij het verbreken van de vasten, naast harira en dadels. Warm uit de siroop
+  zijn zij op hun best; twee per persoon.
+storage:
+  fridge: >-
+    Niet in de koelkast; de siroop wordt dan korrelig. Afgedekt bij
+    kamertemperatuur twee dagen.
+  freezer: Niet aanbevolen; het gebak wordt na ontdooien slap en nat.
+  reheat: >-
+    Vijf minuten op 160 °C maakt zacht geworden zlabia weer iets knapperig.
+  safety: >-
+    Het beslag is gefermenteerd en wordt in de olie doorgebakken; frituur op
+    170 °C tot het borrelen stopt en gebruik het beslag binnen twaalf uur.
+allergens: [gluten, sesam]
+cross_refs: [R169, R180, R157]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De fermentatietijd van acht uur op kamertemperatuur is beredeneerd uit het
+      gedrag van een dun gistbeslag en niet gemeten. Een testkeuken moet
+      vaststellen hoe lang het beslag bij welke kamertemperatuur moet staan.
+    - >-
+      Zlabia wordt in Marokko, Algerije, Tunesië en ver daarbuiten gemaakt en de
+      vormen verschillen sterk. Dit boek doet geen uitspraak over de oorsprong
+      en beschrijft de spiraal zoals die op Marokkaanse markten wordt verkocht.
+    - >-
+      Marktzlabia is vaak diepgeel of oranje van kleurstof. Dit boek gebruikt
+      saffraan en noemt geen kleurstof; een Marokkaanse kok moet bevestigen of
+      saffraan de traditionele bron van die kleur is.
+sources: [model-knowledge]
+images:
+  hero: {id: R184-hero, status: outstanding}
+  steps:
+    - {id: R184-step-beslag, status: outstanding, caption: "Het gefermenteerde beslag vol belletjes na acht uur"}
+    - {id: R184-step-knijpen, status: outstanding, caption: "De spiraal laag boven de olie uit de fles geknepen"}
+    - {id: R184-step-siroop, status: outstanding, caption: "De hete spiralen in de koude siroop gelegd"}

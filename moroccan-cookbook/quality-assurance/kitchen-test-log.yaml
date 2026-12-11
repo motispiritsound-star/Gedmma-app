@@ -1,0 +1,30 @@
+# The kitchen-test log. It is empty, and that is the honest state of this book.
+#
+# No recipe in this manuscript has been cooked. Every recipe carries
+# verification.kitchen_tested: false, and validator check C02-testing fails the
+# build if any recipe sets it true without an entry below. That rule exists so
+# that the claim can only ever be made by someone who did the cooking and wrote
+# it down here.
+#
+# HOW TO ADD A TEST. One entry per cook per recipe. Fill in every field; a test
+# with no date or no tester is not a test. Then set
+# verification.kitchen_tested: true in the recipe file and run `make validate`.
+#
+#  - recipe: R053
+#    tested_on: 2026-03-14          # ISO date, the day it was cooked
+#    tester: "name, and their role" # who cooked it
+#    kitchen: "domestic gas hob, 2.8 kW"   # the equipment that was actually used
+#    servings_made: 4
+#    followed_as_written: true      # false if the cook departed from the text
+#    changes_made: ""               # what was changed, and why
+#    outcome: ""                    # what came out, in the cook's own words
+#    timings_held: true             # did the printed times match
+#    notes: ""                      # anything a second cook should know
+#    photographs: false             # were reference photographs taken
+#
+# A publisher should treat a recipe with no entry here as untested copy. The
+# brief for this book asked for the distinction to be visible, and it is: see
+# 'Hoe dit boek te gebruiken' in the front matter, which tells the reader the
+# same thing in the same words.
+schema: 1
+tests: []

@@ -1,0 +1,142 @@
+id: R003
+slug: beid-bel-khlii
+chapter: ontbijt
+title_nl: Beid bel khlii — eieren in geconserveerd vlees
+name_darija: beid bel khlii
+name_ar: بيض بالخليع
+region: Fez
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 12, rest: 0}
+intro: >-
+  Khlii is vlees dat in zijn eigen vet en talg bewaard wordt, een methode uit de
+  tijd zonder koeling die nog steeds in veel huizen wordt gebruikt. Een klein
+  beetje geeft een enorme smaak af: zout, kruidig, bijna rokerig. Dit gerecht
+  bestaat uit niet meer dan khlii die in zijn vet warm wordt, met eieren
+  eroverheen. Het komt op tafel in de tagine waarin het gemaakt is, met brood
+  in plaats van bestek. In Fez geldt het als een stevig weekendontbijt.
+equipment:
+  - item: kleine aardewerken tagine of gietijzeren pan
+    alt: een koekenpan met deksel
+    safety: Zet een aardewerken tagine nooit op hoog vuur zonder vlamverdeler.
+  - item: deksel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "150"
+        unit: g
+        item: khlii
+        note: met zijn vet
+        where: Marokkaanse slagers verkopen khlii in potten; het vet zit erbij.
+        substitute: in nood gedroogd rundvlees met twee eetlopen olijfolie, maar de smaak is anders
+      - qty: "6"
+        unit: stuk
+        item: eieren
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,25"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: snuf
+        item: zout
+steps:
+  - do: >-
+      Haal de khlii uit de pot en trek de stukken met twee vorken in grove
+      draden uiteen. Houd een eetlepel van het vet uit de pot apart.
+    uses: [khlii]
+    time: 4 minuten
+    sense: Het vlees valt in vezels uiteen en het koude vet is wit en stevig.
+    done_when: Er liggen losse draden vlees op de plank, geen compacte brokken.
+  - do: >-
+      Schep de khlii met een eetlepel van zijn eigen vet in de koude tagine en
+      zet die op laag vuur.
+    uses: [khlii]
+    time: 4-5 minuten
+    heat: laag vuur
+    sense: Het vet smelt tot heldere olie en het vlees begint te geuren.
+    done_when: Het vet is volledig vloeibaar en de draadjes vlees liggen los.
+    mistake: Op hoog vuur beginnen laat het vet spetteren en het vlees hard worden.
+  - do: Strooi de komijn, paprikapoeder en zwarte peper erover en roer kort door.
+    uses: [gemalen komijn, zoete paprikapoeder, zwarte peper]
+    time: 30 seconden
+    heat: laag vuur
+    sense: De specerijen worden donkerder en de geur slaat vol uit.
+    done_when: U ruikt de komijn duidelijk boven de pan.
+  - do: >-
+      Verdeel het vlees gelijkmatig over de bodem en breek de eieren er
+      voorzichtig boven, zonder de dooiers te breken.
+    uses: [eieren]
+    time: 1 minuut
+    heat: laag vuur
+    sense: Het eiwit zet aan de randen meteen wit uit.
+    done_when: Alle eieren liggen naast elkaar, de dooiers heel.
+  - do: >-
+      Strooi een snuf zout alleen over het eiwit, leg het deksel erop en laat de
+      eieren garen.
+    uses: [zout]
+    time: 5-7 minuten
+    heat: laag vuur
+    sense: >-
+      Het eiwit wordt ondoorzichtig wit en de dooier krijgt een dun, mat laagje
+      terwijl hij eronder nog vloeibaar is.
+    done_when: >-
+      Het eiwit is overal gestold, ook rond de dooier; de dooier beweegt nog als
+      u de pan schudt.
+    mistake: >-
+      Zout op de dooier geeft lichte vlekken. Te lang garen maakt de dooier
+      kruimelig en het gerecht droog.
+  - do: >-
+      Haal de pan van het vuur, strooi de peterselie erover en zet de tagine
+      meteen op tafel.
+    uses: [verse peterselie]
+    time: 1 minuut
+    sense: De peterselie slinkt licht in de hitte en ruikt fris tegen het vette vlees.
+    done_when: Het gerecht staat op tafel terwijl het nog nasist.
+chefs_secrets:
+  - >-
+    Khlii is al flink zout. Zout bij het eiwit en verder niets; op tafel staat
+    komijn en zout voor wie wil.
+  - >-
+    Bewaar het vet dat in de pot achterblijft. Een lepel in de couscous of over
+    gestoofde linzen geeft dieptesmaak die u met niets anders krijgt.
+  - >-
+    Snijd de khlii niet fijn. Grove draadjes geven het gerecht de bite die het
+    moet hebben.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige huizen gaat er vlak voor de eieren een gesnipperde tomaat bij,
+      wat het geheel iets malser maakt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder khlii is dit gerecht met in olijfolie gebakken reepjes lamsvlees en
+      een snuf extra komijn een redelijke benadering.
+serving: >-
+  Rechtstreeks uit de pan, met warm khobz om mee te scheppen. Munthee erbij.
+  Eén tagine voor twee personen, dus maak er twee voor vier.
+storage:
+  fridge: Twee dagen gedekt; eieren verliezen wel hun structuur.
+  freezer: Niet geschikt.
+  reheat: Kort onder een deksel op laag vuur, niet in de magnetron.
+  safety: >-
+    De eieren moeten volledig gestolde eiwitten hebben. Serveer dit gerecht niet
+    met vloeibaar eiwit aan zwangeren, jonge kinderen of ouderen.
+allergens: [ei]
+cross_refs: [R013, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R003-hero, status: outstanding}
+  steps: []

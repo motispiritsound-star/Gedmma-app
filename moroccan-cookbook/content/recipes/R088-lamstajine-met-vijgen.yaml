@@ -1,0 +1,213 @@
+id: R088
+slug: lamstajine-met-vijgen
+chapter: tajine-vlees
+title_nl: Lamstajine met vijgen en walnoten
+name_darija: tajine lham bel karmous
+name_ar: طاجين لحم بالكرموس
+region: Taounate en de Rif
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 25, cook: 135, rest: 30, rest_label: vijgen wellen in thee}
+intro: >-
+  In de heuvels van het noorden staan vijgenbomen tussen de olijven, en wat
+  niet vers gegeten wordt gaat te drogen op rieten matten. Gedroogde vijgen
+  hebben een diepere, bijna karamelachtige zoetheid dan verse, en met walnoten
+  erbij krijgt deze tajine een smaak die eerder aan het Rif-gebergte doet denken
+  dan aan de keizerlijke steden. De vijgen wellen eerst in warme thee; dat maakt
+  ze zacht zonder dat ze in de saus uiteenvallen.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: kom voor het wellen
+  - item: koekenpan voor de walnoten
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: lamsnek, iets vetter en even geschikt
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: garnering
+    items:
+      - qty: "250"
+        unit: g
+        item: gedroogde vijgen
+      - qty: "300"
+        unit: ml
+        item: groene thee (gunpowder)
+        note: warm gezet, zonder munt
+      - qty: "100"
+        unit: g
+        item: walnoten
+        note: grof gebroken
+      - qty: "1"
+        unit: el
+        item: honing
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Zet de thee, giet hem warm over de vijgen in een kom en laat ze wellen.
+    uses: [gedroogde vijgen, groene thee (gunpowder)]
+    time: 30 minuten
+    sense: De vijgen zwellen op, worden week en de thee kleurt donker en zoet.
+    done_when: De vijgen zijn zacht en bijna dubbel in omvang.
+    mistake: >-
+      Kokend water maakt de vijgen aan de buitenkant pap en binnenin hard.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kaneel, de peper en
+      het zout.
+    uses: [saffraandraadjes, gemalen gember, kaneel, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is goudbruin en ruikt sterk naar kaneel.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf het mengsel door het vlees.
+    uses: [lamsschouder]
+    time: 5 minuten
+    sense: De stukken zijn overal goudbruin gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie met de smen, laat de ui zacht worden en leg het vlees
+      met het kaneelstokje erbij.
+    uses: [olijfolie, smen, uien, kaneelstokje]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: De ui is glazig en het vlees verliest zijn rode kleur.
+    done_when: De ui is doorschijnend en het vlees is rondom verkleurd.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 95-105 minuten
+    heat: laag vuur
+    sense: De saus wordt donkergoud en het vlees trekt samen van het bot.
+    done_when: Het vlees laat bij een vork van het bot los.
+  - do: >-
+      Laat de vijgen uitlekken, vang de thee op en roer de honing door die thee.
+    uses: [honing]
+    time: 4 minuten
+    sense: De thee is donkerbruin en ruikt zoet naar vijg.
+    done_when: De honing is opgelost in de opgevangen thee.
+  - do: >-
+      Giet honderdvijftig milliliter van die zoete thee bij het vlees en laat de
+      saus ermee inkoken.
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donkerder en zoeter van geur en begint stroperig te worden.
+    done_when: De saus loopt dik van een lepel.
+  - do: >-
+      Leg de vijgen in de pan, schep saus eroverheen en laat ze net doorwarmen.
+    time: 10-12 minuten
+    heat: laag vuur
+    sense: De vijgen glanzen donker en houden hun vorm.
+    done_when: De vijgen zijn heet en zacht maar nog heel.
+    mistake: >-
+      Vijgen die langer meekoken vallen open en maken de saus korrelig van zaadjes.
+  - do: >-
+      Rooster de walnoten en het sesamzaad kort in een droge pan.
+    uses: [walnoten, sesamzaad]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: >-
+      De walnoten gaan sterk ruiken en worden iets donkerder; het sesamzaad
+      knettert.
+    done_when: De walnoten ruiken geroosterd en zijn nog niet zwart.
+    mistake: >-
+      Walnoten verbranden sneller dan amandelen en worden dan onherstelbaar
+      bitter.
+  - do: >-
+      Schik het vlees met de vijgen in de schaal en strooi de walnoten en het
+      sesamzaad erover.
+    time: 4 minuten
+    sense: De donkere vijgen liggen glanzend naast het vlees met lichte noten erop.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Wel de vijgen in thee, niet in water. De thee brengt een lichte bitterheid
+    mee die het zoete in balans houdt.
+  - >-
+    Gebruik het welvocht als saus. Daarin zit de helft van de smaak die de
+    vijgen hebben afgegeven.
+  - >-
+    Walnoten in plaats van amandelen is hier geen variatie maar het kenmerk; in
+    het noorden staan walnoten en vijgen naast elkaar op de markt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met verse vijgen in het late najaar; die hoeven maar vijf minuten mee en
+      worden niet gewelt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met geblancheerde amandelen in plaats van walnoten; zoeter en milder van
+      smaak.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek en honderdvijftig gram vijgen; het gerecht blijft herkenbaar
+      met minder vrucht.
+serving: >-
+  Uit de tajine met khobz, als hoofdgerecht van een feestelijke maaltijd. Een
+  salade van bakoula of rauwe wortel geeft tegenwicht aan het zoete.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C; de vijgen worden week maar blijven goed.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten, sesam, melk, sulfiet]
+cross_refs: [R065, R081, R089]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Vijgen met vlees komen in het noorden voor, maar wij hebben geen
+      eenduidige bron die deze bereiding specifiek aan Taounate of aan de Rif
+      toeschrijft, noch voor de combinatie met walnoten als vast kenmerk. Laat
+      een Marokkaanse kok of een regionale bron de streek en de naam
+      bevestigen, of noem het gerecht algemeen noordelijk.
+sources: [model-knowledge]
+images:
+  hero: {id: R088-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,263 @@
+id: R145
+slug: briouat-bel-kefta
+chapter: streetfood
+title_nl: Briouat bel kefta — hartige driehoekjes met gehakt
+name_darija: briouat bel kefta
+name_ar: بريوات بالكفتة
+region: heel Marokko
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 55, cook: 25, rest: 30, rest_label: vulling laten afkoelen}
+intro: >-
+  Briouat zijn de driehoekjes en sigaartjes van warqa die bij elke feestelijke
+  tafel horen en die op straat uit de frituurpan worden verkocht. De hartige
+  versie met gehakt is de bekendste: gekruid gehakt met ui, peterselie en ei,
+  in dunne vellen gevouwen volgens een vouw die het pakketje zonder lijm dicht
+  houdt. Het vouwen is het moeilijke deel, en het wordt pas na tien pakketjes
+  vanzelfsprekend.
+equipment:
+  - item: ruime pan met zware bodem
+    alt: een frituurpan met thermostaat
+    safety: >-
+      Vul de pan nooit verder dan een derde met olie en laat de pakketjes met
+      een schuimspaan in de olie zakken, nooit met uw handen.
+  - item: schuimspaan
+  - item: vochtige theedoek
+    alt: huishoudfolie over de vellen warqa
+  - item: keukenthermometer
+    alt: een stukje brood dat in dertig seconden goudbruin moet worden
+ingredients:
+  - group: vulling
+    items:
+      - qty: "400"
+        unit: g
+        item: rundergehakt
+        substitute: lamsgehakt; bak dat een minuut langer en giet het vet af
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "5"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "60"
+        unit: g
+        item: geblancheerde amandelen
+        note: fijngehakt
+  - group: deeg
+    items:
+      - qty: "12"
+        unit: stuk
+        item: warqa-vellen
+        note: of filodeeg in repen
+        where: >-
+          Verse warqa is te koop bij Marokkaanse winkels; filodeeg is dikker en
+          moet dubbel worden gebruikt.
+      - qty: "2"
+        unit: el
+        item: tarwebloem
+        note: voor het plakpapje
+      - qty: "3"
+        unit: el
+        item: water
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: ml
+        item: frituurolie
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: citroen
+        note: in parten
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Bak de ui in de olijfolie tot hij zacht is.
+    uses: [uien, olijfolie]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en zoet van geur en blijft bleek.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Voeg het gehakt met de specerijen en het zout toe en bak het rul.
+    uses: [rundergehakt, gemalen komijn, zoete paprikapoeder, gemalen kaneel, zwarte peper, zout]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het gehakt gaat van roze naar grijsbruin, valt in korrels uiteen en het
+      vet kleurt rood van de specerijen.
+    done_when: >-
+      Het gehakt is door en door grijsbruin en de kern is 71 °C.
+  - do: >-
+      Roer de peterselie en de koriander erdoor en laat het vocht volledig
+      verdampen.
+    uses: [verse peterselie, verse koriander]
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De kruiden slinken en kleuren donker; de bodem van de pan blijft droog
+      als u met de spatel een pad trekt.
+    done_when: Er staat geen vrij vocht meer in de pan.
+  - do: >-
+      Haal de pan van het vuur en roer de fijngehakte amandelen door de
+      vulling.
+    uses: [geblancheerde amandelen]
+    time: 4 minuten
+    sense: >-
+      De amandelen nemen het laatste vet op en de vulling plakt aan elkaar in
+      plaats van korrelig uiteen te vallen.
+    done_when: De vulling houdt zich samen als u haar tot een balletje drukt.
+    mistake: >-
+      Grof gehakte amandelen binden niet; zij moeten bijna tot gruis zijn
+      gehakt.
+  - do: >-
+      Laat de vulling dertig minuten afkoelen tot kamertemperatuur.
+    time: 30 minuten
+    sense: De vulling is lauw en laat zich tot een balletje drukken.
+    done_when: De vulling is niet warmer dan uw hand.
+  - do: >-
+      Maak een papje van de bloem en het water.
+    uses: [tarwebloem, water]
+    time: 3 minuten
+    sense: Het papje is glad en net zo dik als dunne yoghurt.
+    done_when: Er zitten geen klontjes in het papje.
+  - do: >-
+      Snijd de warqa-vellen in repen van acht centimeter breed en houd ze onder
+      de vochtige theedoek.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    sense: >-
+      De vellen zijn flexibel en doorschijnend; zonder doek worden zij binnen
+      drie minuten bros en breken zij.
+    done_when: Alle repen liggen onder de doek.
+    mistake: >-
+      Onbedekte warqa droogt uit en scheurt tijdens het vouwen; haal één reep
+      per keer tevoorschijn.
+  - do: >-
+      Leg een eetlepel vulling onderaan een reep en vouw die driehoekig op: de
+      vulling schuin omslaan en dan telkens over de rand mee.
+    time: 20 minuten
+    sense: >-
+      Het pakketje blijft bij elke slag strak en driehoekig; de vulling zit
+      ingesloten zonder uit te komen.
+    done_when: Er liggen twaalf gelijke driehoekjes op een plaat.
+  - do: >-
+      Strijk de laatste punt met het papje in en druk hem vast.
+    time: 5 minuten
+    sense: De punt plakt onmiddellijk en laat niet meer los.
+    done_when: Alle driehoekjes zijn dichtgeplakt.
+  - do: >-
+      Verhit de olie tot 170 °C.
+    uses: [frituurolie]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Een stukje brood wordt in dertig seconden goudbruin en de olie beweegt
+      zonder te roken.
+    done_when: De olie staat op 170 °C.
+  - do: >-
+      Frituur de driehoekjes in porties van vier aan beide kanten goudbruin.
+    time: 12 minuten
+    heat: 170 °C
+    sense: >-
+      De vellen blazen op, worden glazig en kleuren in ongeveer anderhalve
+      minuut per kant goudbruin; het borrelen neemt af.
+    done_when: Beide kanten zijn goudbruin en het pakketje is hard.
+    mistake: >-
+      Te hete olie kleurt de vellen voordat de vulling warm is; houd 170 °C aan.
+  - do: >-
+      Laat ze op keukenpapier uitlekken, bestrooi ze met peterselie en dien ze
+      warm op met de citroenparten.
+    uses: [verse peterselie, citroen]
+    time: 5 minuten
+    sense: Het papier zuigt olie op en de vellen blijven knisperen.
+    done_when: De driehoekjes staan warm op tafel.
+chefs_secrets:
+  - >-
+    Fijngehakte amandelen binden de vulling zonder ei. Dat houdt het pakketje
+    bij het vouwen heel en maakt de bodem niet nat.
+  - >-
+    Werk met één reep per keer en houd de rest onder een vochtige doek; warqa
+    droogt sneller uit dan u vouwt.
+  - >-
+    Bloempapje in plaats van ei om te sluiten; ei brandt in de olie en geeft
+    donkere strepen.
+  - >-
+    Vouw strak. Een los pakketje loopt leeg in de pan en laat de olie binnen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kaas bij het gehakt in de noordelijke steden, of met rijstvermicelli
+      door de vulling.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met filodeeg dubbel gelegd in plaats van warqa; de korst wordt dan
+      grover en droger.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een airfryer op 190 °C, twaalf minuten, met olie bestreken; de vellen
+      blijven bleker en minder bladerig.
+serving: >-
+  Warm, met citroen en harissa. Op straat uit papier, aan tafel als eerste
+  gang naast de salades.
+storage:
+  fridge: >-
+    De ongebakken driehoekjes één dag bij 4 °C; gebakken verliezen zij hun
+    korst binnen twee uur.
+  freezer: >-
+    De ongebakken driehoekjes twee maanden bij -18 °C; frituur ze bevroren in
+    olie van 165 °C.
+  reheat: >-
+    In een oven van 200 °C tot 75 °C in de kern; de korst komt grotendeels
+    terug.
+  safety: >-
+    Het gehakt moet 71 °C bereiken voordat het in het deeg gaat en de vulling
+    binnen twee uur tot onder 4 °C afkoelen als zij niet dezelfde dag wordt
+    gebruikt.
+allergens: [gluten, noten]
+cross_refs: [R024, R160, R140]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R145-hero, status: outstanding}
+  steps:
+    - {id: R145-step-vouwen-1, status: outstanding, caption: De eetlepel vulling onderaan de reep warqa}
+    - {id: R145-step-vouwen-2, status: outstanding, caption: De eerste schuine slag die de driehoek vormt}
+    - {id: R145-step-vouwen-3, status: outstanding, caption: Het dichtgeplakte driehoekje voor het frituren}

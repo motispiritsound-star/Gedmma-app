@@ -1,0 +1,235 @@
+id: R136
+slug: babbouche
+chapter: streetfood
+title_nl: Babbouche — slakkensoep van de markt
+name_darija: babbouche / ghoulal
+name_ar: بابوش
+region: Marrakech
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 60, rest: 0}
+intro: >-
+  Op de avondmarkt van Marrakech staan karren met één groot dampend vat
+  babbouche, waar klanten een kopje bouillon met een handvol slakken krijgen en
+  een tandenstoker om ze uit hun huis te halen. De bouillon is de helft van het
+  gerecht: een scherp, bitter aftreksel van wel vijftien kruiden en specerijen
+  dat ook los wordt gedronken. Over de vraag of landslakken halal zijn, denken
+  de rechtsscholen verschillend; wij doen daarover geen uitspraak.
+equipment:
+  - item: grote pan
+    alt: een soeppan van minstens vier liter
+  - item: zeef
+  - item: tandenstokers
+    alt: kleine vorkjes
+    safety: >-
+      Slakken moeten levend in de pan en vóór het koken grondig worden
+      gewassen; gooi elke slak weg die niet reageert als u hem aanraakt.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: slakken
+        note: levend, in de schelp
+        where: >-
+          Te koop bij Marokkaanse en Zuid-Europese winkels; vraag naar
+          eetbare wijngaardslakken en gebruik nooit slakken uit de tuin.
+      - qty: "3"
+        unit: el
+        item: zout
+        note: om te wassen
+      - qty: "2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: el
+        item: gedroogde munt
+      - qty: "1"
+        unit: el
+        item: anijszaad
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "2"
+        unit: stuk
+        item: kaneelstokjes
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "1"
+        unit: el
+        item: gedroogde tijm
+      - qty: "1"
+        unit: stuk
+        item: citroen
+        note: in vier parten
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+steps:
+  - do: >-
+      Was de slakken in meerdere keren koud water met het zout en schep de
+      drijvende exemplaren eruit.
+    uses: [slakken, zout]
+    time: 25 minuten
+    sense: >-
+      Het water wordt troebel en schuimig; levende slakken trekken zich terug
+      als u de schelp aantikt.
+    done_when: Het laatste waswater blijft helder en alle slakken reageren.
+    mistake: >-
+      Een dode slak bederft de hele pan; controleer elk exemplaar afzonderlijk.
+  - do: >-
+      Zet de slakken op met twee liter koud water, zonder deksel en zonder
+      vuur.
+    uses: [water]
+    time: 10 minuten
+    sense: >-
+      Na enkele minuten komen de slakken uit hun schelp naar buiten in het
+      koude water.
+    done_when: De meeste slakken zijn uit hun schelp gekomen.
+  - do: >-
+      Zet de pan op middelhoog vuur en breng het water langzaam aan de kook.
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Er komt grijs schuim boven en de slakken trekken zich niet meer terug;
+      het water begint te dampen.
+    done_when: De pan kookt en de slakken blijven uit hun schelp.
+  - do: >-
+      Schep het schuim er zorgvuldig af tot het water schoon is.
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: Het schuim is grijs en dik en wordt bij elke schep lichter.
+    done_when: Er komt geen grijs schuim meer boven.
+  - do: >-
+      Doe het hele kruidenmengsel met de knoflook en de citroenparten in de pan.
+    uses: [gedroogde munt, anijszaad, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), gemalen gember, kaneelstokjes, zwarte peper, zout, knoflook, gedroogde tijm, citroen]
+    time: 4 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De bouillon kleurt direct roodbruin en de geur van anijs en munt slaat
+      uit de pan.
+    done_when: Alle kruiden zijn in de pan en het vocht is roodbruin.
+  - do: >-
+      Draai het vuur laag en laat alles rustig trekken.
+    time: 40-45 minuten
+    heat: laag vuur
+    sense: >-
+      De bouillon wordt donkerder en bitter van de munt en de tijm; het
+      oppervlak beweegt nauwelijks.
+    done_when: Een slak laat zich zonder weerstand uit de schelp trekken.
+  - do: >-
+      Vis een slak eruit, haal hem met een tandenstoker uit zijn schelp en
+      beoordeel de bouillon op zout en bitterheid.
+    time: 4 minuten
+    heat: laag vuur
+    sense: >-
+      Het slakkenvlees is grijsbruin en stevig, niet rubberachtig; de bouillon
+      smaakt scherp en kruidig.
+    done_when: De bouillon smaakt vol en de slakken laten gemakkelijk los.
+    mistake: >-
+      Doorkoken maakt de slakken rubberachtig; zij zijn na veertig minuten
+      klaar.
+  - do: >-
+      Schep de slakken met een schuimspaan in kleine kommen en giet er hete
+      bouillon over.
+    time: 5 minuten
+    sense: >-
+      De slakken glanzen van de bouillon en de damp ruikt sterk naar anijs en
+      munt.
+    done_when: Elke kom bevat slakken en bouillon tot over de rand van de slakken.
+  - do: >-
+      Strooi komijn en paprikapoeder over elke kom en dien direct op met een
+      tandenstoker.
+    uses: [gemalen komijn, zoete paprikapoeder]
+    time: 2 minuten
+    sense: De specerijen blijven op het hete oppervlak van de bouillon drijven.
+    done_when: De kommen staan dampend op tafel met tandenstokers erbij.
+chefs_secrets:
+  - >-
+    Begin in koud water zonder vuur. De slakken komen dan uit hun schelp en
+    blijven buiten als het water heet wordt.
+  - >-
+    De bouillon is geen bijzaak. Veel klanten kopen alleen een kopje bouillon,
+    tegen een verkoudheid of gewoon om de smaak.
+  - >-
+    Gedroogde munt en tijm, geen verse. Zij geven de bittere ondertoon waar
+    babbouche aan te herkennen is.
+  - >-
+    Schuim afscheppen tot het water schoon is, voordat de kruiden erin gaan;
+    anders blijft de bouillon vies van kleur.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech met meer anijs en munt, in andere steden met meer komijn en
+      peper.
+  - kind: budget
+    traditional: true
+    text: >-
+      De bouillon alleen, met een enkele slak per kom, zoals de karren hem aan
+      het einde van de avond verkopen.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan is het niet aan te raden; de slakken worden
+      rubberachtig voordat de bouillon smaak heeft.
+serving: >-
+  In kleine kommen met veel bouillon en een tandenstoker, als tussendoortje of
+  vooraf. Brood is niet gebruikelijk; de bouillon wordt uit de kom gedronken.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, slakken in hun bouillon; eet ze bij voorkeur de dag
+    van bereiding.
+  freezer: Niet geschikt om in te vriezen; de structuur gaat verloren.
+  reheat: Opnieuw aan de kook brengen en twee minuten doorkoken.
+  safety: >-
+    Slakken moeten levend worden bereid en volledig doorkoken; koel restanten
+    binnen twee uur tot 4 °C en warm ze maar één keer op.
+allergens: [weekdieren]
+cross_refs: [R137, R138, R142]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Over de vraag of landslakken halal zijn, denken de islamitische
+      rechtsscholen verschillend. Dit boek doet daarover geen uitspraak en
+      verwijst de lezer naar zijn eigen gezaghebbende bron. Omdat de opdracht
+      vraagt dat alle recepten halal zijn, moet de uitgever hierover een
+      beslissing nemen; dit staat ook in quality-assurance/human-review.yaml.
+    - >-
+      De samenstelling van het kruidenmengsel verschilt per kar en per stad en
+      wordt door de verkopers vaak niet prijsgegeven. Deze versie is een
+      aannemelijke, geen vastgestelde samenstelling. Laat een kok uit Marrakech
+      de verhoudingen nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R136-hero, status: outstanding}
+  steps: []

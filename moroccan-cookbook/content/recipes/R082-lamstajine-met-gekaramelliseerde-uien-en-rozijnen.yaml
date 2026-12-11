@@ -1,0 +1,230 @@
+id: R082
+slug: lamstajine-met-gekaramelliseerde-uien-en-rozijnen
+chapter: tajine-vlees
+title_nl: Lamstajine met gekaramelliseerde uien en rozijnen
+name_darija: tajine lham bel bsla m3assla
+name_ar: طاجين لحم بالبصلة المعسلة
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 150, rest: 0}
+intro: >-
+  Bsla m3assla betekent gehoneerde ui. Anderhalve kilo ui kookt hier tot een
+  donkere, dikke jam met kaneel, saffraan en rozijnen, en die massa wordt over
+  het gestoofde vlees geschept. Hetzelfde beslag heet tfaya wanneer het bij
+  couscous wordt opgediend; op vlees krijgt het een eigen naam. Het is een
+  gerecht van geduld meer dan van techniek: de uien moeten vijftig minuten
+  slinken voordat de honing erin gaat, en wie die tijd inkort krijgt zoete ui
+  in plaats van jam.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: tweede brede pan voor de uien
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: lamsschouder
+        note: in stukken met bot
+        substitute: rundvlees in blokjes, dat een half uur langer nodig heeft
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: voor de saus, gesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "40"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "500"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: saus
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: uien
+        note: in dunne halve ringen
+      - qty: "60"
+        unit: g
+        item: ongezouten boter
+      - qty: "180"
+        unit: g
+        item: rozijnen
+      - qty: "60"
+        unit: g
+        item: honing
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "100"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+steps:
+  - do: >-
+      Wrijf de saffraan voor het kruidenmengsel fijn en meng haar met de gember,
+      de kaneel, de peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, kaneel, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is goudbruin en ruikt warm.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf het mengsel door het vlees en laat het staan terwijl u de uien snijdt.
+    uses: [lamsschouder]
+    time: 5 minuten
+    sense: De stukken zijn overal goudbruin gekleurd.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Verhit de olijfolie met de smen in de tajine, laat de gesnipperde ui zacht
+      worden en leg het vlees met het kaneelstokje erbij.
+    uses: [olijfolie, smen, uien, kaneelstokje]
+    time: 14 minuten
+    heat: middellaag vuur
+    sense: De ui is glazig en het vlees verliest zijn rode kleur.
+    done_when: De ui is doorschijnend en het vlees is rondom verkleurd.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 100-110 minuten
+    heat: laag vuur
+    sense: De saus wordt donkergoud; het vlees trekt samen en laat het bot bloot.
+    done_when: Het vlees laat bij een vork van het bot los.
+  - do: >-
+      Doe de halve ringen ui met de boter en een snuf zout in de tweede pan en
+      laat ze met het deksel erop slinken.
+    uses: [uien, ongezouten boter, zout]
+    time: 25 minuten
+    heat: laag vuur
+    sense: >-
+      De ui zakt tot een derde in en er komt veel vocht vrij; de kleur is nog
+      bleek.
+    done_when: De ui is volledig geslonken en zwemt in zijn eigen vocht.
+  - do: >-
+      Haal het deksel eraf en laat het vocht verdampen tot de ui begint te
+      kleuren.
+    time: 25-30 minuten
+    heat: middellaag vuur
+    sense: >-
+      De massa wordt goudbruin, dikker en zoeter van geur; er blijft een spoor
+      staan als u erdoor schraapt.
+    done_when: Er staat geen vrij vocht meer tussen de ui.
+    mistake: >-
+      Vuur dat te hoog staat bruint de buitenkant en laat de ui binnenin
+      waterig.
+  - do: >-
+      Wrijf de tweede snuf saffraan fijn en roer die met de rozijnen, de honing
+      en de kaneel door de uien.
+    uses: [saffraandraadjes, rozijnen, honing, kaneel]
+    time: 3 minuten
+    sense: De massa kleurt dieper bruin en ruikt onmiddellijk naar honing en kaneel.
+    done_when: Alles is erdoor geroerd.
+  - do: >-
+      Laat de uienjam op laag vuur verder koken tot zij donker en stroperig is.
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: >-
+      De jam is donker kastanjebruin, glanst en valt in dikke klonten van een
+      lepel.
+    done_when: De jam houdt zijn vorm als u er een spoor in trekt.
+    mistake: >-
+      Honing die van het begin af meekookt wordt bitter; hij hoort er pas na
+      vijftig minuten in.
+  - do: >-
+      Rooster de amandelen en het sesamzaad goudbruin in een droge pan.
+    uses: [geblancheerde amandelen, sesamzaad]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en het sesamzaad knettert.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Laat de saus bij het vlees met het deksel eraf inkoken en schep de uienjam
+      daarna over het vlees.
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De saus onder de jam is dik en donker en loopt niet weg.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Strooi de amandelen en het sesamzaad over de jam en zet de tajine op tafel.
+    time: 3 minuten
+    sense: De donkere jam ligt bedekt met goudbruine amandelen.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Anderhalve kilo ui klinkt veel en wordt een kleine schaal jam. Halveer die
+    hoeveelheid niet; dan houdt u niets over.
+  - >-
+    De honing gaat er pas in als het vocht verdampt is. Dat is het verschil
+    tussen uienjam en zoete gestoofde ui.
+  - >-
+    Snijd de ui in halve ringen van gelijke dikte, niet in blokjes. Ringen
+    smelten tot draden, blokjes tot moes.
+  - >-
+    Hetzelfde beslag op gestoomde couscous met kip heet tfaya. Maak een dubbele
+    portie en zet de helft weg.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rundvlees in plaats van lamsvlees, in het noorden gebruikelijk; reken
+      op een half uur extra stoven.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      De uienjam alleen, op gestoomde couscous met kikkererwten; dan is het geen
+      vleesgerecht meer.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek; uien, rozijnen en amandelen zijn hier de hoofdzaak en het
+      vlees mag goedkoop zijn.
+serving: >-
+  Uit de tajine met de jam als een dek over het vlees, met khobz. Een zure
+  salade van ingemaakte citroen of olijven ernaast snijdt door het zoete heen.
+storage:
+  fridge: Vier dagen bij 4 °C; de uienjam wordt beter van een nacht staan.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [noten, sesam, melk, sulfiet]
+cross_refs: [R057, R071, R161]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R082-hero, status: outstanding}
+  steps: []

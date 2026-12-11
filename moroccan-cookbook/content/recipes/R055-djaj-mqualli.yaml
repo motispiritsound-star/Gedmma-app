@@ -1,0 +1,186 @@
+id: R055
+slug: djaj-mqualli
+chapter: tajine-kip
+title_nl: Djaj m'qualli — kip in de klassieke saffraanbasis
+name_darija: djaj m'qualli
+name_ar: دجاج مقلي
+region: Fez
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 70, rest: 0}
+intro: >-
+  M'qualli is geen gerecht maar een basis: een gele saus van saffraan, gember,
+  ui en olijfolie, waarin kip, vis of groenten gaar kunnen worden. Wie deze
+  basis beheerst, kan de helft van de tajines in dit boek maken. De tegenhanger
+  is mchermel, de rode basis met paprikapoeder en komijn. M'qualli is lichter,
+  geler en bloemiger. We geven hier de kale vorm, zodat u kunt zien wat de saus
+  zelf doet voordat er olijven of citroen bij komen.
+equipment:
+  - item: tagine of brede pan met deksel
+    alt: een braadpan met een goed sluitend deksel
+    safety: Zet een aardewerken tagine op een vlamverdeler en nooit op hoog vuur.
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "300"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,75"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Wrijf de saffraan fijn tussen de vingers en meng haar met de gember, de
+      kurkuma, de zwarte peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het mengsel is diep geeloranje en ruikt warm en bloemig.
+    done_when: De saffraandraadjes zijn tot poeder gewreven.
+  - do: >-
+      Wrijf het kruidenmengsel door de kipstukken en laat ze tien minuten staan.
+    uses: [hele kip]
+    time: 10 minuten
+    heat: kamertemperatuur
+    sense: De stukken kleuren geel en het vel neemt het mengsel op.
+    done_when: Alle stukken zijn gelijkmatig geel.
+  - do: >-
+      Verhit de olijfolie in de tagine en leg de kipstukken erin met het vel naar
+      beneden.
+    uses: [olijfolie]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: Het vel sist zacht en kleurt lichtgoud zonder te bruinen.
+    done_when: Het vel is lichtgoud; m'qualli hoort niet donker aangebraden.
+    mistake: >-
+      Hard aanbraden maakt de saus bruin in plaats van geel en dat is het
+      kenmerk van deze basis kwijt.
+  - do: >-
+      Voeg de geraspte ui, de knoflook en het kaneelstokje toe en laat alles een
+      paar minuten samen bakken.
+    uses: [uien, knoflook, kaneelstokje]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: De ui verliest zijn water en de pan wordt dikker en geler.
+    done_when: De ui is geslonken en glanst van de olie.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en draai het vuur daarna laag.
+    uses: [water]
+    time: 5 minuten
+    heat: middelhoog, daarna laag vuur
+    sense: De saus komt tot aan de helft van de kipstukken en is diep geel.
+    done_when: De pan pruttelt zachtjes met het deksel erop.
+  - do: >-
+      Laat de kip gaar stoven met het deksel erop en keer de stukken halverwege.
+    time: 45-50 minuten
+    heat: laag vuur
+    sense: >-
+      De ui valt volledig uiteen en bindt de saus; het vlees trekt van het bot
+      terug.
+    done_when: >-
+      Het vlees laat los van het bot en meet 75 °C bij het dijbeen.
+  - do: >-
+      Haal het deksel eraf en laat de saus inkoken tot ze dik en glanzend is.
+    time: 10-12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt een dikke, gele laag waarin de olie weer apart te zien is.
+    done_when: >-
+      De saus loopt traag van de lepel en bedekt de kip.
+  - do: >-
+      Roer de koriander, de peterselie en het citroensap erdoor, laat alles twee
+      minuten staan en dien op.
+    uses: [verse koriander, verse peterselie, citroensap]
+    time: 3 minuten
+    heat: laag vuur
+    sense: De kruiden slinken in de saus en het citroensap tilt de hele pan op.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Rasp de ui in plaats van hem te snijden. Geraspte ui lost volledig op en
+    bindt de saus; gesneden ui blijft als stukken liggen.
+  - >-
+    Er gaat geen tomaat en geen paprikapoeder in m'qualli. Dat is wat het van
+    mchermel onderscheidt; voeg ze niet toe.
+  - >-
+    Kook de saus altijd in met het deksel eraf. Een tajine met dunne saus is een
+    tajine die niet klaar is.
+  - >-
+    Houd een halve snuf saffraan achter en roer die er in de laatste minuut
+    door. Dat geeft een frisse saffraangeur boven de gestoofde.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met olijven en ingemaakte citroen erbij wordt dit de bekendste
+      kiptajine, die elders in dit boek apart staat.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Dezelfde basis werkt met vis, met lamsvlees of met alleen groenten; de
+      kooktijd verandert, de saus niet.
+  - kind: budget
+    traditional: false
+    text: >-
+      Met kippenbouten in plaats van een hele kip blijft het resultaat vrijwel
+      gelijk voor minder geld.
+serving: >-
+  In de tagine op tafel, met brood om de saus op te nemen. Geen rijst of
+  aardappelen; brood is hier het bestek.
+storage:
+  fridge: Drie dagen bij 4 °C.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Afgedekt op laag vuur of in de oven tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: []
+cross_refs: [R053, R054, R112]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R055-hero, status: outstanding}
+  steps: []

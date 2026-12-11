@@ -1,0 +1,245 @@
+id: R114
+slug: baddaz
+chapter: couscous
+title_nl: Baddaz — maïscouscous
+name_darija: baddaz
+name_ar: بداز
+region: Doukkala en Chaouia
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 90, rest: 0}
+intro: >-
+  Baddaz wordt niet van tarwe gemaakt maar van grof maïsmeel, en dat levert een
+  diepgele couscous op die zwaarder en zoeter is dan welke tarwevariant ook. In
+  de graanstreken ten zuiden van Casablanca is het eeuwenlang armenkost geweest
+  en nu een gerecht waar mensen bewust voor kiezen. Maïs bindt niet zoals
+  tarwe, dus de korrel wil klonteren; het werk zit volledig in het losmaken
+  tussen de stoomrondes.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: fijne zeef
+    alt: uw handen, als u geduld hebt
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "450"
+        unit: g
+        item: maismeel
+        note: grof, niet fijn
+        substitute: >-
+          een mengsel van maismeel en fijne griesmeel, half-half, dat minder
+          klontert
+      - qty: "400"
+        unit: g
+        item: lamsnek
+        note: in stukken met bot
+        substitute: laat het vlees weg; baddaz wordt vaak zonder gegeten
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,6"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "60"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange stukken
+      - qty: "300"
+        unit: g
+        item: pompoen
+        note: in grove blokken
+      - qty: "2"
+        unit: stuk
+        item: courgette
+        note: in lange stukken
+      - qty: "500"
+        unit: ml
+        item: lben
+        note: koud, apart erbij
+steps:
+  - do: >-
+      Doe het maïsmeel in de platte schaal, besprenkel het met tweehonderd
+      milliliter lauw gezouten water en wrijf het met gestrekte vingers los.
+    uses: [maismeel]
+    time: 15 minuten
+    sense: >-
+      Het meel neemt het water onwillig op en vormt kleine klonten die u met uw
+      vingertoppen uit elkaar moet wrijven.
+    done_when: Alle klonten zijn verdwenen en het meel is gelijkmatig vochtig.
+    mistake: >-
+      Water in één keer erover gieten geeft klonten die u er niet meer uit
+      krijgt; besprenkel in drie keer.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier en bak het vlees met de ui aan;
+      voeg de fijngewreven saffraan, de gember, de kurkuma, de peper en het zout
+      toe.
+    uses: [olijfolie, lamsnek, uien, saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 14 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt bruin en de pan wordt geel van de specerijen.
+    done_when: Het vlees is rondom gekleurd en de specerijen zijn opgenomen.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en schep het schuim eraf.
+    uses: [water]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert.
+    done_when: Het schuim is weg en de bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stoom het maïsmeel een eerste keer.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De korrels worden dieper geel en gaan sterk naar maïs ruiken; de massa
+      klontert aan de onderkant.
+    done_when: De stoom komt overal door de laag heen.
+  - do: >-
+      Stort de massa in de schaal, laat haar twee minuten afkoelen en wrijf haar
+      met vlakke handen volledig los; druk eventueel door een fijne zeef.
+    time: 15 minuten
+    sense: >-
+      De klonten breken onder uw handen; het resultaat is los, korrelig en
+      diepgeel.
+    done_when: Er zit geen klont groter dan een rijstkorrel meer in.
+    mistake: >-
+      Klonten die u nu laat zitten worden in de volgende stoomronde steenhard.
+  - do: >-
+      Besprenkel de massa met tweehonderdvijftig milliliter koud gezouten water,
+      wrijf haar los en voeg de wortelen aan de bouillon toe.
+    uses: [wortelen]
+    time: 10 minuten
+    sense: Het meel is gelijkmatig vochtig en de korrels blijven los.
+    done_when: Alle vocht is opgenomen en de massa is los.
+  - do: >-
+      Stoom de baddaz een tweede keer.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De korrels worden zachter en de geur wordt zoeter.
+    done_when: De korrel is bijna zacht, met nog een lichte beet.
+  - do: >-
+      Voeg de pompoen, de courgette en de kikkererwten aan de bouillon toe en
+      stoom de baddaz een derde keer, losgewreven met honderd milliliter warme
+      bouillon.
+    uses: [pompoen, courgette, kikkererwten uit pot]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De pompoen kleurt dieporanje; de baddaz is volledig gezwollen en valt los
+      uiteen.
+    done_when: Een korrel is zacht tot in de kern en niet meer korrelig op de tong.
+  - do: >-
+      Stort de baddaz in de schaal, verdeel de smen in vlokken erover en werk die
+      er met een lepel door.
+    uses: [smen]
+    time: 6 minuten
+    sense: De smen smelt direct in de hete korrels en geeft een zure, volle geur af.
+    done_when: De smen is volledig opgenomen.
+  - do: >-
+      Schik de baddaz als een berg met een kuil, leg het vlees en de groenten
+      erin en zet de bouillon en de koude lben op tafel.
+    uses: [lben]
+    time: 8 minuten
+    sense: De diepgele berg contrasteert met de oranje pompoen.
+    done_when: De schaal staat op tafel met bouillon en lben ernaast.
+chefs_secrets:
+  - >-
+    Alles zit in het losmaken. Maïs bindt niet zoals tarwe en klontert in elke
+    stoomronde opnieuw; wrijf na elke ronde volledig los.
+  - >-
+    Gebruik grof maïsmeel, niet fijn. Fijn meel wordt een papje waar geen korrel
+    meer in te vinden is.
+  - >-
+    Een eerste poging lukt vaak half. Wie bang is voor klonten, begint met een
+    mengsel van half maïsmeel en half griesmeel.
+  - >-
+    Koude lben hoort erbij. De volle, zoete maïs vraagt dat zuur als
+    tegenwicht.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees, met alleen groenten en kikkererwten; zo is baddaz eeuwenlang
+      gegeten.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met half maïsmeel en half fijne griesmeel; dat klontert aanzienlijk minder
+      en blijft herkenbaar geel.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Zoet opgediend met smen en honing in plaats van met bouillon en groenten,
+      als avondmaal of ontbijt.
+serving: >-
+  Uit één grote schaal, gedeeld, met bouillon in een kan en koude lben in
+  bekers. Alledaagse kost uit de graanstreken.
+storage:
+  fridge: >-
+    Gekookte baddaz één dag bij 4 °C, apart van vlees en bouillon bewaard; zij
+    droogt sneller uit dan tarwecouscous.
+  freezer: >-
+    Vlees en bouillon drie maanden bij -18 °C; gestoomde baddaz wordt na
+    ontdooien korrelig.
+  reheat: Baddaz vijftien minuten boven stoom, vlees en bouillon tot 75 °C in de kern.
+  safety: >-
+    Baddaz van maïsmeel bevat zelf geen gluten, maar maïsmeel wordt vaak in
+    dezelfde molen verwerkt als tarwe; wie glutenvrij moet eten, heeft meel met
+    een glutenvrije verklaring nodig. Spreid gekookte baddaz uit om snel af te
+    koelen en warm haar maar één keer op.
+allergens: [melk]
+cross_refs: [R113, R108, R010]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Baddaz van maïsmeel is in de graanstreken ten zuiden van Casablanca
+      bekend, maar wij hebben geen eenduidige bron voor de vraag of de naam
+      elders hetzelfde gerecht aanduidt en of de zoete variant met smen en
+      honing dezelfde naam draagt. Laat een kok uit Doukkala of Chaouia dit
+      nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R114-hero, status: outstanding}
+  steps: []

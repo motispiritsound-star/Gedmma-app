@@ -1,0 +1,22 @@
+{#- Woordenlijst. Grouped by first letter, two entries across, because the
+    paginator cannot measure a CSS multicol container (see styles/book.css). -#}
+{%- import "_matter.html.j2" as m with context -%}
+{{ m.open(d.id, d.title_nl, numbering) }}
+{{ m.head(d.title_nl, d.standfirst) }}
+{%- if d.intro %}
+<div class="blk" data-kind="intro"><p class="idx__intro">{{ d.intro|para }}</p></div>
+{%- endif %}
+{%- for g in groups %}
+<div class="blk" data-kind="gl-{{ g.letter }}{{ g.part }}">
+<h2 class="idx__h">{{ g.letter }}{% if g.part %} <i>(vervolg)</i>{% endif %}</h2>
+<div class="gl">
+{%- for e in g.entries %}
+<div class="gl__e"><span class="gl__t">{{ e.term }}</span>
+{%- if e.arabic %} <span class="gl__a" lang="ar" dir="rtl">{{ e.arabic }}</span>{% endif %}
+<span class="gl__d">— {{ e.nl|refs }}</span></div>
+{%- endfor %}
+</div>
+</div>
+{%- endfor %}
+{{ m.closing(d.closing) }}
+</section>

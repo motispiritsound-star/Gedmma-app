@@ -1,0 +1,218 @@
+id: R103
+slug: qamroun-mcharmel
+chapter: vis
+title_nl: Qamroun mcharmel — garnalen in chermoula
+name_darija: qamroun mcharmel
+name_ar: قمرون مشرمل
+region: Agadir
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 18, rest: 30, rest_label: garnalen marineren}
+intro: >-
+  Dit is het snelste gerecht van het hele visdeel en tegelijk het gerecht waar
+  het meeste in misgaat, want garnalen zijn in drie minuten gaar en in vier
+  minuten taai. De saus wordt daarom eerst volledig afgemaakt en de garnalen
+  gaan er pas in als zij klaar is. In Agadir komt dit als voorgerecht op tafel
+  in kleine aardewerken schaaltjes, met brood en niets anders, zodat iedereen
+  de saus eruit kan vegen.
+equipment:
+  - item: brede koekenpan
+    alt: vier kleine aardewerken schaaltjes, zoals in de restaurants van Agadir
+  - item: vijzel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: garnalen
+        note: gepeld, met staart
+        substitute: >-
+          ongepelde garnalen, die meer smaak geven maar meer werk aan tafel
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "100"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "0,5"
+        unit: bos
+        item: verse koriander
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: stuk
+        item: verse rode peper
+        note: in ringen, optioneel
+        optional: true
+steps:
+  - do: >-
+      Wrijf de koriander en de knoflook met het zout fijn en roer de komijn,
+      beide soorten paprika en het citroensap erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), citroensap]
+    time: 8 minuten
+    sense: De chermoula is diepgroen met rode spikkels en ruikt scherp.
+    done_when: Er zijn geen hele blaadjes meer te zien.
+  - do: >-
+      Schep de helft van de chermoula door de garnalen en laat ze in de koelkast
+      staan.
+    uses: [garnalen]
+    time: 30 minuten
+    sense: De garnalen zijn groen bedekt en voelen stevig aan.
+    done_when: De garnalen hebben een half uur gekoeld gemarineerd.
+    mistake: >-
+      Langer dan een uur in citroen maakt garnalen van buiten mat en korrelig.
+  - do: >-
+      Verhit vier eetlepels olijfolie en laat de ui zacht worden.
+    uses: [olijfolie, uien]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en blijft bleek.
+    done_when: De ui is doorschijnend.
+  - do: >-
+      Roer de rest van de chermoula erdoor en laat haar een minuut meebakken.
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De pan ruikt onmiddellijk veel sterker en het vet kleurt rood.
+    done_when: De chermoula is in het vet opgenomen.
+  - do: >-
+      Voeg de geraspte tomaat en de tomatenpuree toe en laat de saus inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij en laat de saus nog kort koken tot zij dik en
+      glanzend is.
+    uses: [water]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De saus loopt dik van een lepel en laat een spoor achter op de bodem.
+    done_when: De saus is dik genoeg om aan een garnaal te blijven kleven.
+    mistake: >-
+      Een dunne saus moet later inkoken met de garnalen erin, en dan zijn die
+      taai voordat de saus klaar is.
+  - do: >-
+      Leg de garnalen in de hete saus en laat ze op middelhoog vuur garen, één
+      keer omgeschept.
+    time: 3-4 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De garnalen kleuren van grijs naar oranjeroze en krullen tot een losse C;
+      het vlees wordt ondoorzichtig.
+    done_when: >-
+      De garnalen zijn roze en ondoorzichtig en gekruld tot een C, niet tot een O.
+    mistake: >-
+      Een garnaal die tot een strakke O is gekruld, is te lang gegaard en wordt
+      taai.
+  - do: >-
+      Haal de pan van het vuur, roer het citroensap en de koriander erdoor en
+      leg de ringen rode peper erover.
+    uses: [citroensap, verse koriander, verse rode peper]
+    time: 3 minuten
+    sense: Het zuur komt fris boven de zware rode saus uit.
+    done_when: De pan staat heet en gegarneerd op tafel.
+  - do: >-
+      Verdeel alles over kleine schaaltjes en dien ze meteen op met brood.
+    time: 3 minuten
+    sense: De saus pruttelt nog na in de schaaltjes.
+    done_when: De schaaltjes staan heet op tafel.
+chefs_secrets:
+  - >-
+    Maak de saus volledig af voordat de garnalen erin gaan. Dat is de enige
+    manier om ze zacht te houden.
+  - >-
+    Let op de vorm: een C betekent gaar, een O betekent te gaar. Dat is
+    betrouwbaarder dan de klok.
+  - >-
+    Houd de staart aan de garnaal. Hij geeft smaak aan de saus en is bovendien
+    het handvat waarmee u hem uit het schaaltje pakt.
+  - >-
+    Bevroren garnalen eerst volledig ontdooien en droogdeppen. Anders verdunnen
+    zij de saus die u net hebt ingekookt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met ongepelde garnalen, zoals in de havenrestaurants; de saus wordt
+      krachtiger en het eten rommeliger.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met mosselen in plaats van garnalen; die gaan dicht in de pan en openen
+      zich in vier minuten.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In kleine aardewerken schaaltjes op het vuur, elk apart; zo komt het in
+      Agadir op tafel.
+serving: >-
+  Als voorgerecht in kleine schaaltjes met khobz, of als hoofdgerecht met rijst.
+  Direct na het garen; qamroun wacht niet.
+storage:
+  fridge: >-
+    Bereide zeevruchten één dag bij 4 °C; opgewarmde garnalen worden onvermijdelijk
+    taaier.
+  freezer: Niet aan te raden; eerder bevroren garnalen mag u niet opnieuw invriezen.
+  reheat: >-
+    Alleen de saus opwarmen en de garnalen er op het laatst doorheen scheppen,
+    tot 75 °C in de kern.
+  safety: >-
+    Marineer in de koelkast. Als u bevroren garnalen gebruikt, ontdooi ze in de
+    koelkast en nooit op het aanrecht.
+allergens: [schaaldieren]
+cross_refs: [R098, R104, R197]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Garnalen in chermoula zijn langs de hele zuidelijke kust gewoon; dat
+      Agadir hiervoor als bakermat geldt, is aannemelijk maar door ons niet met
+      een eenduidige bron vastgesteld. Laat een Marokkaanse kok of een regionale
+      bron de toeschrijving bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R103-hero, status: outstanding}
+  steps: []

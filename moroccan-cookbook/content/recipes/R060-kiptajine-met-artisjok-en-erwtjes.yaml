@@ -1,0 +1,198 @@
+id: R060
+slug: kiptajine-met-artisjok-en-erwtjes
+chapter: tajine-kip
+title_nl: Kiptajine met artisjok en erwtjes
+name_darija: tajine djaj bel kharchouf wa jelbana
+name_ar: طاجين دجاج بالخرشوف والجلبانة
+region: Rabat, lentegerecht
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 70, rest: 0}
+intro: >-
+  Dit is een lentetajine: artisjokharten en verse erwtjes in een lichte
+  saffraansaus met ingemaakte citroen. De kleuren blijven groen en geel, de
+  smaak blijft fris, en er gaat geen zoetheid in. Artisjokken schoonmaken is het
+  werk van dit recept; wie dat niet wil, gebruikt diepvriesharten, die in
+  Marokkaanse winkels goed verkrijgbaar zijn. De erwtjes gaan er als laatste in
+  en mogen hun kleur niet verliezen.
+equipment:
+  - item: tagine of brede pan met deksel
+  - item: kom met water en citroen
+    alt: alleen nodig bij verse artisjokken
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,4"
+        unit: kg
+        item: hele kip
+        note: in acht stukken
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: geraspt
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "350"
+        unit: ml
+        item: water
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in parten
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+  - group: hoofdbestanddelen
+    items:
+      - qty: "8"
+        unit: stuk
+        item: artisjokharten
+        note: vers of uit de diepvries
+        substitute: artisjokharten uit pot, goed afgespoeld; voeg ze in de laatste tien minuten toe
+      - qty: "300"
+        unit: g
+        item: verse erwtjes
+        substitute: diepvrieserwtjes, rechtstreeks uit de zak
+      - qty: "2"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de saffraan fijn, meng haar met de gember, de kurkuma, de zwarte
+      peper, het zout en de helft van de kruiden, en wrijf dit door de
+      kipstukken.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout, verse koriander, verse peterselie, hele kip]
+    time: 6 minuten
+    sense: De marinade is groen en geel en kleeft aan de stukken.
+    done_when: Alle stukken zijn bedekt.
+  - do: >-
+      Maak verse artisjokken schoon: verwijder de bladeren en het hooi, snijd de
+      harten in vieren en leg ze in water met citroensap.
+    uses: [artisjokharten, citroensap]
+    time: 20 minuten
+    sense: >-
+      Het hart is bleekgroen en stevig; aan de lucht kleurt het binnen een minuut
+      bruin.
+    done_when: Alle harten liggen onder water met citroen.
+    mistake: >-
+      Artisjok die niet in zuur water ligt wordt bruin en geeft een grauwe
+      tajine.
+  - do: >-
+      Verhit de olijfolie in de tagine en schroei de kipstukken licht aan. Voeg de
+      geraspte ui en de knoflook toe.
+    uses: [olijfolie, uien, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het vel wordt lichtgoud en de ui zakt in.
+    done_when: De ui is geslonken en de pan ruikt naar saffraan.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en laat de kip stoven met het
+      deksel erop.
+    uses: [water]
+    time: 35 minuten
+    heat: laag vuur
+    sense: De saus wordt geel en dikker; het vlees begint van het bot te komen.
+    done_when: Het vlees is bijna gaar maar nog niet los van het bot.
+  - do: >-
+      Leg de artisjokharten en de parten ingemaakte citroen erbij en laat alles
+      verder stoven.
+    uses: [ingemaakte citroen]
+    time: 18-20 minuten
+    heat: laag vuur
+    sense: >-
+      De artisjokken worden zacht en nemen de saffraansaus op; de citroen geeft
+      een zoute, scherpe geur af.
+    done_when: >-
+      Een artisjokhart laat zich doorprikken en de kip meet 75 °C.
+  - do: >-
+      Voeg de erwtjes toe en laat ze kort meekoken met het deksel eraf.
+    uses: [verse erwtjes]
+    time: 6-8 minuten
+    heat: middellaag vuur
+    sense: De erwtjes worden felgroen en komen bovendrijven.
+    done_when: De erwtjes zijn zacht maar nog felgroen.
+    mistake: >-
+      Erwtjes te lang meekoken maakt ze grauw en meelachtig; ze gaan er als
+      laatste in.
+  - do: >-
+      Laat de saus kort inkoken en roer de rest van de kruiden erdoor.
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De saus is geel met groene stukken en ruikt fris naar koriander.
+    done_when: De saus dekt de bodem met een dikke laag.
+  - do: >-
+      Strooi de verse koriander erover en zet de tajine op tafel.
+    time: 2 minuten
+    sense: >-
+      De kleuren staan fel, met geel, groen en het bleekgeel van de citroen.
+    done_when: De tagine staat heet op tafel.
+chefs_secrets:
+  - >-
+    Diepvriesartisjokharten zijn hier geen compromis. Ze zijn geoogst op het
+    juiste moment en schelen een half uur schoonmaken.
+  - >-
+    De erwtjes zijn de laatste stap, altijd. Hun kleur is de helft van wat dit
+    gerecht aantrekkelijk maakt.
+  - >-
+    Zout voorzichtig. De ingemaakte citroen brengt veel zout mee; corrigeer pas
+    aan het eind.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met tuinbonen in plaats van erwtjes krijgt u een versie die in dezelfde
+      maanden en dezelfde streek gemaakt wordt.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder kip, met alleen artisjok, erwtjes en de saffraanbasis, is dit een
+      goede lentegroentetajine.
+serving: >-
+  In de tagine met brood. Dit is een lichte tajine; een stevige salade zoals
+  chlada batata past er goed naast.
+storage:
+  fridge: Twee dagen bij 4 °C; de erwtjes verliezen hun kleur.
+  freezer: Niet aanraden; artisjok en erwtjes worden slap.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: []
+cross_refs: [R053, R061, R048]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R060-hero, status: outstanding}
+  steps: []

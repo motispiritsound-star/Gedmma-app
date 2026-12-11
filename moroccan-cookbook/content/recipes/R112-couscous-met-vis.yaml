@@ -1,0 +1,267 @@
+id: R112
+slug: couscous-met-vis
+chapter: couscous
+title_nl: Couscous met vis
+name_darija: couscous bel hout
+name_ar: كسكس بالحوت
+region: Essaouira en Safi
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 40, cook: 85, rest: 60, rest_label: vis marineren in chermoula}
+intro: >-
+  Couscous met vis dwingt tot een andere werkwijze dan alle andere couscous in
+  dit hoofdstuk, want vis kan niet twee uur in de bouillon hangen. De bouillon
+  wordt daarom met groenten en chermoula op smaak gebracht en de vis gaat er
+  pas de laatste twintig minuten in, boven op de groenten en niet eronder. Aan
+  de kust bij Essaouira en Safi is dit het vrijdagse alternatief voor de
+  vleescouscous, met de vangst van die ochtend.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: vijzel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: middelgrove couscous
+      - qty: "900"
+        unit: g
+        item: zeewolf
+        note: in dikke moten
+        substitute: kabeljauw of zeeduivel; stevige vis valt minder uiteen
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,6"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "50"
+        unit: g
+        item: boter
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange stukken
+      - qty: "2"
+        unit: stuk
+        item: courgette
+        note: in lange stukken
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: in parten
+      - qty: "300"
+        unit: g
+        item: pompoen
+        note: in grove blokken
+      - qty: "1"
+        unit: stuk
+        item: verse rode peper
+        note: heel, optioneel
+        optional: true
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Wrijf de koriander en de knoflook met het zout fijn en roer de komijn, de
+      paprika, de fijngewreven saffraan, het citroensap en drie eetlepels olie
+      erdoor.
+    uses: [verse koriander, knoflook, zout, gemalen komijn, zoete paprikapoeder, saffraandraadjes, citroensap, olijfolie]
+    time: 10 minuten
+    sense: De chermoula is diepgroen met rode spikkels en ruikt scherp.
+    done_when: De marinade is glad en gelijkmatig van kleur.
+  - do: >-
+      Bestrijk de moten vis met de helft van de chermoula en laat ze afgedekt in
+      de koelkast staan.
+    uses: [zeewolf]
+    time: 60 minuten
+    sense: De vis is overal groen bedekt en het vlees voelt iets vaster aan.
+    done_when: De vis heeft een uur gekoeld gemarineerd.
+  - do: >-
+      Doe de couscous in de platte schaal, besprenkel hem met honderdvijftig
+      milliliter lauw gezouten water en wrijf de korrels los.
+    uses: [middelgrove couscous]
+    time: 10 minuten
+    sense: De korrels zijn vochtig, los en kleven niet aan elkaar.
+    done_when: Er zitten geen klontjes meer in de schaal.
+  - do: >-
+      Verhit vijf eetlepels olijfolie onderin de couscoussier, laat de ui zacht
+      worden, roer de rest van de chermoula erdoor en giet het water erbij.
+    uses: [olijfolie, uien, water]
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: De bouillon is oranjerood en ruikt sterk naar komijn en knoflook.
+    done_when: De bouillon kookt gelijkmatig.
+    mistake: >-
+      Vis in deze bouillon zetten valt uiteen in de twee uur die de couscous
+      nodig heeft; hij komt pas aan het eind.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stort de couscous erin zonder aan te
+      drukken. Stoom met het deksel erop.
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De stoom komt na enkele minuten gelijkmatig door de hele berg heen.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Stort de couscous terug in de schaal, besprenkel hem met tweehonderd
+      milliliter koud gezouten water en wrijf hem opnieuw los.
+    time: 10 minuten
+    sense: De korrels zijn gezwollen en voelen aan als vochtig zand.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Voeg de wortelen aan de bouillon toe en stoom de couscous een tweede keer.
+    uses: [wortelen]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: De korrels worden duidelijk groter en de bouillon wordt dieper rood.
+    done_when: De wortel is halfgaar en de couscous is heet.
+  - do: >-
+      Voeg de pompoen, de courgette, de tomaten, de kikkererwten en de hele rode
+      peper toe en stoom de couscous een derde keer, losgewreven met honderd
+      milliliter bouillon.
+    uses: [pompoen, courgette, tomaten, kikkererwten uit pot, verse rode peper]
+    time: 20 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De pompoen kleurt dieporanje, de tomaten zakken in en de bouillon wordt
+      dikker.
+    done_when: Een mespunt gaat zonder weerstand door wortel en pompoen.
+  - do: >-
+      Leg de gemarineerde moten vis bovenop de groenten in de bouillon, zonder
+      ze eronder te duwen, en laat ze afgedekt garen.
+    time: 16-20 minuten
+    heat: laag vuur
+    sense: >-
+      De vis wordt van doorschijnend ondoorzichtig wit en laat aan de randen
+      los.
+    done_when: >-
+      De vis laat in schilfers los en is 63 °C in de kern.
+    mistake: >-
+      Roeren of omscheppen laat de moten uiteenvallen in de bouillon.
+  - do: >-
+      Stort de couscous in de schaal, verdeel de boter in vlokken erover en werk
+      die er met een lepel door.
+    uses: [boter]
+    time: 6 minuten
+    sense: De korrels glanzen los en vallen uit elkaar als u ze optilt.
+    done_when: De boter is volledig opgenomen.
+  - do: >-
+      Schik de couscous als een berg met een kuil, leg de groenten erin, de vis
+      erbovenop en strooi de koriander erover.
+    uses: [verse koriander]
+    time: 8 minuten
+    sense: De witte moten liggen boven op de oranje groenten.
+    done_when: De schaal is opgemaakt met de vis bovenop.
+  - do: >-
+      Schep een paar lepels bouillon over de couscous en zet de rest in een kan
+      op tafel.
+    time: 3 minuten
+    sense: De bouillon is dieprood en zakt zichtbaar in de berg weg.
+    done_when: De schaal staat op tafel met de bouillon ernaast.
+chefs_secrets:
+  - >-
+    De vis komt bovenop en pas aan het eind. Dat is de enige structurele
+    aanpassing ten opzichte van een vleescouscous, en de belangrijkste.
+  - >-
+    Gebruik stevige vis met een dikke moot. Dunne filets vallen in de stoom
+    uiteen, hoe voorzichtig u ook werkt.
+  - >-
+    De chermoula gaat zowel in de vis als in de bouillon. Zo krijgen de
+    groenten dezelfde smaak als het visdeel.
+  - >-
+    Gooi de rest van de bouillon niet weg. Die is de volgende dag de basis van
+    een vissoep.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met garnalen en mosselen erbij in de laatste vijf minuten, zoals in
+      sommige havenrestaurants.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met sardines in plaats van moten; die hoeven maar tien minuten en gaan
+      ook bovenop.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de goedkoopste stevige witte vis van de dag; de bouillon en de
+      groenten dragen het gerecht.
+serving: >-
+  Uit één grote schaal, gedeeld, met de bouillon apart in een kan. Aan de kust
+  het vrijdagse alternatief voor de vleescouscous.
+storage:
+  fridge: >-
+    Bereide vis één dag bij 4 °C, apart van de couscous bewaard. Gekookte
+    couscous eveneens één dag.
+  freezer: Niet aan te raden; zowel de vis als de gestoomde couscous wordt korrelig.
+  reheat: >-
+    Couscous tien minuten boven stoom, vis en bouillon afgedekt tot 75 °C in de
+    kern.
+  safety: >-
+    Marineer de vis in de koelkast. Spreid gekookte couscous uit om snel af te
+    koelen, bewaar hem niet langer dan een dag en warm hem maar één keer op.
+allergens: [gluten, vis, melk]
+cross_refs: [R108, R093, R097]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Couscous met vis wordt aan de Atlantische kust bereid, maar wij hebben
+      geen eenduidige bron voor de vraag of de vis traditioneel mee stoomt
+      boven de bouillon of erin wordt gegaard, en of er een vaste regionale
+      versie bestaat. Laat een kok uit Essaouira of Safi de werkwijze
+      bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R112-hero, status: outstanding}
+  steps: []

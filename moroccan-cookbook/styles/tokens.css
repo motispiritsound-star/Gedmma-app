@@ -1,0 +1,17 @@
+/* Design tokens. Single source for both the print and the EPUB stylesheet. */
+:root{
+  --emerald:#0F4D3A; --emerald-deep:#0A3327; --emerald-tint:#E7EFEA;
+  --terracotta:#B5542F; --terracotta-tint:#F6E7DF;
+  --saffron:#D99A2B; --saffron-tint:#F7EBD2;
+  --ivory:#F7F1E3; --sand:#E3D5BC; --sand-soft:#EFE6D4;
+  --walnut:#3B2A1E; --ink:#2A1F17; --ink-soft:#6B5947; --rule:#CBBB9C;
+
+  --display:"Cormorant Garamond",Georgia,serif;
+  --text:"EB Garamond",Georgia,serif;
+  --ui:"Inter","Helvetica Neue",Arial,sans-serif;
+  --arabic:"Amiri","Noto Naskh Arabic",serif;
+
+  --trim-w:200mm; --trim-h:260mm;
+  --m-head:18mm; --m-foot:20mm; --m-inner:20mm; --m-outer:16mm;
+  --baseline:13.2pt;
+}

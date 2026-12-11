@@ -1,0 +1,216 @@
+id: R162
+slug: beid-mcharmel
+chapter: ramadan
+title_nl: Beid mcharmel — eieren in komijnsaus
+name_darija: beid bel kamoun
+name_ar: بيض بالكمون
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 35, rest: 0}
+intro: >-
+  Op de ramadantafel staat bijna altijd een schaal met gekookte eieren, komijn
+  en zout, en wie er meer van wil maakt ze mcharmel: gehalveerd en kort
+  gestoofd in een rode saus van tomaat, knoflook, komijn en paprika. De saus
+  trekt in het eiwit en de dooier blijft droog en kruimelig in het midden.
+  Het is het eenvoudigste warme gerecht van de hele ramadan en het verdwijnt
+  altijd als eerste.
+equipment:
+  - item: steelpan
+  - item: koekenpan met deksel
+    alt: een lage braadpan
+  - item: schuimspaan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "8"
+        unit: stuk
+        item: eieren
+      - qty: "1"
+        unit: l
+        item: water
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: voor het kookwater
+  - group: saus
+    items:
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geperst
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "2,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: paprikapoeder (scherp)
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "100"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "10"
+        unit: stuk
+        item: groene olijven
+steps:
+  - do: >-
+      Leg de eieren in de steelpan, giet er koud water en het zout bij en breng
+      alles aan de kook.
+    uses: [eieren, water, zout]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De eieren liggen net onder water; zodra het kookt bewegen zij licht in de
+      pan.
+    done_when: Het water kookt.
+    mistake: >-
+      Eieren in kokend water laten barsten; begin koud en breng ze samen aan de
+      kook.
+  - do: >-
+      Kook de eieren negen minuten en laat ze daarna in koud water afkoelen.
+    time: 14 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Na negen minuten is het eiwit vast en de dooier nog net niet grijs; in
+      koud water trekt de schaal los.
+    done_when: De eieren zijn koud en de schaal laat los.
+  - do: >-
+      Pel de eieren en halveer ze in de lengte.
+    time: 8 minuten
+    sense: >-
+      Het eiwit is glad en wit en de dooier is helder geel tot in de kern,
+      zonder grijze rand.
+    done_when: Zestien gelijke halven liggen op een bord.
+  - do: >-
+      Verhit de olijfolie in de koekenpan en laat de knoflook op laag vuur
+      zacht worden.
+    uses: [olijfolie, knoflook]
+    time: 3 minuten
+    heat: laag vuur
+    sense: >-
+      De knoflook schuimt licht op en ruikt zoet; hij blijft bleek.
+    done_when: De knoflook is zacht en nergens gekleurd.
+    mistake: >-
+      Bruine knoflook maakt de hele saus bitter; dit is de enige stap waar het
+      mis kan gaan.
+  - do: >-
+      Strooi de komijn, de paprikapoeders en het zout erover en schep ze een
+      halve minuut door.
+    uses: [gemalen komijn, zoete paprikapoeder, paprikapoeder (scherp), zout]
+    time: 2 minuten
+    heat: laag vuur
+    sense: De olie kleurt dieprood en de komijn overheerst de geur van de pan.
+    done_when: De specerijen zijn in de olie opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat de saus
+      inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donkerrood en dik en het rode vet scheidt zich aan de rand
+      af.
+    done_when: Een spatel laat een pad achter dat langzaam dichtloopt.
+  - do: >-
+      Giet het water erbij en leg de eierhelften met de snijkant naar boven in
+      de saus.
+    uses: [water]
+    time: 4 minuten
+    heat: laag vuur
+    sense: >-
+      De saus komt tot halverwege de helften en borrelt rustig rond de randen.
+    done_when: Alle helften liggen in één laag in de saus.
+  - do: >-
+      Dek de pan af en laat de eieren vijf minuten in de saus trekken.
+    time: 6 minuten
+    heat: laag vuur
+    sense: >-
+      Het eiwit kleurt aan de onderkant rood en neemt de saus op; de dooier
+      blijft droog en geel.
+    done_when: Het eiwit is rood gekleurd en de saus is dik.
+  - do: >-
+      Roer het citroensap door de saus, strooi de koriander en de komijn erover
+      en leg de olijven erbij.
+    uses: [citroensap, verse koriander, gemalen komijn, groene olijven]
+    time: 3 minuten
+    sense: Het zuur maakt de zware komijnsaus helder van smaak.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Negen minuten koken en direct in koud water. Een grijze rand om de dooier
+    betekent dat u te lang hebt gewacht.
+  - >-
+    Snijkant naar boven in de saus. Zo kleurt het eiwit en blijft de dooier
+    droog, en dat verschil is het gerecht.
+  - >-
+    Twee en een halve theelepel komijn is geen vergissing; dit gerecht heet
+    naar de komijn en niet naar het ei.
+  - >-
+    Leg de eieren pas in de saus wanneer die dik is. In dunne saus worden zij
+    waterig en rolt de saus eraf.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een punt harissa in de saus in het noorden, of met ingemaakte citroen
+      in plaats van citroensap.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Zonder saus: eieren gekookt en in de schaal opgediend met komijn en zout
+      ernaast, zoals het op elke ramadantafel staat.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Met aardappelparten erbij in de saus, wat er een vullend hoofdgerecht van
+      maakt en twintig minuten langer duurt.
+serving: >-
+  Warm of lauw op een platte schaal naast de harira, met khobz om de saus op te
+  nemen. Twee halven per persoon.
+storage:
+  fridge: Twee dagen bij 4 °C; de eieren nemen in die tijd meer saus op.
+  freezer: Niet geschikt; gekookt eiwit wordt na ontdooien rubberachtig.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: >-
+    Voor zwangeren, kinderen en ouderen moet het ei volledig gestold zijn
+    (71 °C); koel restanten binnen twee uur tot onder 4 °C.
+allergens: [ei]
+cross_refs: [R127, R160, R048]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R162-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,179 @@
+id: R165
+slug: assir-llouz
+chapter: ramadan
+title_nl: Assir l'louz — amandelmelk
+name_darija: assir l'louz
+name_ar: عصير اللوز
+region: Fez / Marrakech
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 0, rest: 735, rest_label: "amandelen weken, de nacht ervoor"}
+intro: >-
+  Amandelmelk is in Marokko geen vervanging voor koemelk maar een drank op
+  zichzelf, en zij hoort bij de rijkere tafels van Fez en Marrakech. Geweekte
+  amandelen worden met water en wat suiker glad geblend, gezeefd en met
+  oranjebloesemwater op smaak gebracht. Het verschil tussen een dunne en een
+  volle amandelmelk zit in de weektijd: een nacht is niet te lang en zes uur is
+  te kort.
+equipment:
+  - item: blender
+    alt: een staafmixer en een hoge kan
+  - item: fijne zeef met een schone theedoek
+    alt: een nootmelkzak
+  - item: kan van minstens een liter
+  - item: hoge glazen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "250"
+        unit: g
+        item: geblancheerde amandelen
+        note: een nacht geweekt
+        where: >-
+          Gebruik geblancheerde amandelen zonder vel; met vel wordt de melk
+          grauw en bitter.
+      - qty: "1"
+        unit: l
+        item: water
+        note: koud, voor het blenden
+      - qty: "80"
+        unit: g
+        item: kristalsuiker
+        substitute: 3 el honing; roer die pas na het zeven erdoor
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: garnering
+    items:
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+        optional: true
+      - qty: "8"
+        unit: stuk
+        item: ijsblokjes
+steps:
+  - do: >-
+      Laat de amandelen een nacht in ruim koud water weken.
+    uses: [geblancheerde amandelen]
+    time: 12 uur
+    sense: >-
+      De amandelen zwellen op, worden lichter van kleur en voelen zacht en
+      rubberachtig aan.
+    done_when: Een amandel laat zich met een nagel doorklieven.
+    mistake: >-
+      Zes uur weken geeft een dunne melk met veel bezinksel; een nacht is het
+      minimum.
+  - do: >-
+      Giet ze af en spoel ze schoon.
+    time: 3 minuten
+    sense: Het weekwater is troebel en wit; het spoelwater loopt helder weg.
+    done_when: Het spoelwater is helder.
+  - do: >-
+      Doe de amandelen met de helft van het water in de blender.
+    uses: [water]
+    time: 3 minuten
+    sense: >-
+      De amandelen staan net onder water; er is ruimte over in de kan.
+    done_when: Alles zit in de blender.
+  - do: >-
+      Draai twee minuten op de hoogste stand tot een witte, dikke massa.
+    time: 3 minuten
+    sense: >-
+      De massa wordt melkwit en dik en voelt tussen de vingers nog licht
+      korrelig aan.
+    done_when: Er zijn geen hele amandelen meer te zien.
+  - do: >-
+      Giet de rest van het water erbij en draai nog een minuut.
+    time: 2 minuten
+    sense: De massa wordt dunner en helderder wit en schuimt licht op.
+    done_when: De vloeistof is egaal en schenkbaar.
+  - do: >-
+      Giet alles door de zeef met de theedoek en wring de doek uit tot er geen
+      vocht meer uit komt.
+    time: 8 minuten
+    sense: >-
+      In de doek blijft een droge, witte koek achter; de melk die eruit komt is
+      egaal en ondoorzichtig.
+    done_when: De amandelkoek in de doek is droog en de melk is gezeefd.
+    mistake: >-
+      Niet uitwringen laat een derde van de melk in de doek achter.
+  - do: >-
+      Roer de suiker, het oranjebloesemwater en het zout door de melk tot de
+      suiker is opgelost.
+    uses: [kristalsuiker, oranjebloesemwater, zout]
+    time: 4 minuten
+    sense: >-
+      De melk wordt glad en de korrels zijn na een minuut roeren niet meer te
+      voelen op de tong.
+    done_when: De suiker is volledig opgelost.
+  - do: >-
+      Zet de kan twee uur in de koelkast of schenk de melk over de ijsblokjes.
+    uses: [ijsblokjes]
+    time: 5 minuten
+    sense: >-
+      De melk wordt koud en dikker; aan de bodem van de kan vormt zich een
+      lichte laag die u opschudt.
+    done_when: De melk is koud en egaal na opschudden.
+  - do: >-
+      Schenk haar in de glazen en strooi eventueel kaneel erover.
+    uses: [gemalen kaneel]
+    time: 3 minuten
+    sense: De kaneel blijft op het witte oppervlak liggen.
+    done_when: De glazen staan koud op tafel.
+chefs_secrets:
+  - >-
+    Een nacht weken, niet korter. Dat is het enige dat bepaalt of de melk vol
+    of waterig wordt.
+  - >-
+    Wring de doek echt uit. Er zit een derde van de opbrengst in de
+    amandelkoek.
+  - >-
+    Gebruik de achtergebleven amandelkoek in gebak of in een pap; weggooien is
+    zonde van tweehonderdvijftig gram amandelen.
+  - >-
+    Schud de kan voor het schenken. Amandelmelk zakt altijd uit, en dat is geen
+    gebrek.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met melk in plaats van water voor een veel vollere drank, zoals op
+      feestelijke tafels in Fez.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater, in de helft van de
+      hoeveelheid want het is sterker.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met honderdvijftig gram amandelen op een liter water; dunner, maar met
+      dezelfde smaak.
+serving: >-
+  Ijskoud in hoge glazen, bij het verbreken van de vasten of bij gebak aan het
+  einde van de maaltijd.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C in een gesloten kan; schud haar voor elk gebruik op.
+  freezer: Niet aan te raden; de melk scheidt zich na ontdooien blijvend.
+  reheat: Niet van toepassing; deze drank wordt koud gedronken.
+  safety: >-
+    Zelfgemaakte amandelmelk bevat geen conserveermiddel; houd haar onder 4 °C
+    en gebruik haar binnen twee dagen.
+allergens: [noten]
+cross_refs: [R164, R163, R116]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: false
+  open_questions: []
+sources: [model-knowledge]
+images:
+  hero: {id: R165-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,263 @@
+id: R156
+slug: skhina
+chapter: feest
+title_nl: Skhina — Marokkaans-Joodse sabbatstoof
+name_darija: skhina / dafina
+name_ar: سخينة
+region: Fez / Essaouira / Marrakech
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 45, cook: 720, rest: 0}
+intro: >-
+  Skhina komt uit de Joodse gemeenschappen van Marokko, die eeuwenlang in de
+  mellah van steden als Fez, Essaouira en Marrakech leefden. Op de sabbat wordt
+  niet gekookt, dus gaat de pot vrijdagmiddag op het vuur en staat hij tot de
+  volgende middag op de laagst mogelijke stand: vlees, kikkererwten, tarwe,
+  aardappelen en eieren in de schaal, die bruin worden van de lange hitte. Wat
+  eruit komt is diep van smaak en zacht tot in de kern.
+equipment:
+  - item: grote pan met zware bodem en deksel
+    alt: een gietijzeren pan in een oven van 110 °C
+  - item: vlamverdeler
+    safety: >-
+      Een pan die twaalf uur op het vuur staat, moet blijven pruttelen; onder
+      57 °C komt hij in de gevarenzone van 5 tot 60 °C.
+  - item: keukenthermometer
+  - item: vaatdoek of katoenen touw
+    alt: een stuk perkamentpapier om de tarwe in te binden
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: rundvlees in blokjes
+        note: doorregen, in grote stukken
+        substitute: runderschenkel met bot; die geeft een vollere saus
+      - qty: "250"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "150"
+        unit: g
+        item: tarwekorrels
+        note: een nacht geweekt
+      - qty: "600"
+        unit: g
+        item: aardappelen
+        note: heel, middelgroot
+      - qty: "4"
+        unit: stuk
+        item: eieren
+        note: heel, in de schaal, gewassen
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in dikke ringen
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: ongepeld, heel
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "6"
+        unit: stuk
+        item: dadels
+        note: ontpit, heel
+      - qty: "1,8"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: kurkuma
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "3"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+steps:
+  - do: >-
+      Giet de kikkererwten en de tarwe af en bind de tarwe losjes in de
+      vaatdoek, zodat zij bij elkaar blijft.
+    uses: [gedroogde kikkererwten, tarwekorrels]
+    time: 10 minuten
+    sense: >-
+      Het bundeltje is ruim gevuld en laat ruimte over; de tarwe zet nog
+      aanzienlijk uit.
+    done_when: De tarwe zit in een losse bundel en de kikkererwten liggen apart.
+    mistake: >-
+      Strak binden laat de tarwe geen ruimte om te zwellen en de doek barst.
+  - do: >-
+      Verhit de olijfolie in de pan en braad de stukken vlees rondom bruin.
+    uses: [olijfolie, rundvlees in blokjes]
+    time: 12 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vlees sist, laat los van de bodem en krijgt een donkerbruine korst;
+      op de bodem vormt zich bruin aanbaksel.
+    done_when: Alle stukken zijn rondom bruin.
+  - do: >-
+      Haal het vlees eruit, leg de uienringen op de bodem en strooi het
+      kruidenmengsel erover.
+    uses: [uien, kurkuma, zoete paprikapoeder, gemalen komijn, gemalen gember, zwarte peper, zout]
+    time: 6 minuten
+    heat: middellaag vuur
+    sense: >-
+      De ui neemt het aanbaksel op en het vet kleurt diepgeel van de kurkuma.
+    done_when: De bodem van de pan is schoon en de ui is geel.
+  - do: >-
+      Leg het vlees terug en schik de kikkererwten, de tarwebundel, de
+      aardappelen, de knoflook en de dadels eromheen.
+    uses: [aardappelen, knoflook, dadels]
+    time: 10 minuten
+    sense: >-
+      De pan is tot driekwart gevuld en alles ligt stevig tegen elkaar zonder
+      te bewegen.
+    done_when: Alles ligt in één laag gepakt in de pan.
+  - do: >-
+      Leg de eieren in de schaal bovenop en giet het water erbij tot alles net
+      onder staat.
+    uses: [eieren, water]
+    time: 5 minuten
+    sense: De eieren liggen half in het vocht en de pan is tot de rand gevuld.
+    done_when: Alles staat onder water met twee centimeter ruimte tot de rand.
+  - do: >-
+      Breng de pan aan de kook en laat haar tien minuten doorkoken.
+    time: 20 minuten
+    heat: hoog vuur
+    sense: >-
+      Er komt grijs schuim boven dat u eraf schept; het vocht kleurt diepgeel
+      en ruikt naar komijn.
+    done_when: De pan kookt stevig en het schuim is weg.
+  - do: >-
+      Zet de pan op de vlamverdeler, draai het vuur zo laag mogelijk en dek
+      haar af.
+    time: 15 minuten
+    heat: laag vuur
+    sense: >-
+      Er stijgt elke paar seconden één bel op; het deksel is warm maar er
+      ontsnapt nauwelijks damp.
+    done_when: Het oppervlak beweegt zichtbaar maar kookt niet.
+    mistake: >-
+      Te laag zakt de pan onder 57 °C, te hoog kookt het vocht weg; controleer
+      na een half uur met een thermometer.
+  - do: >-
+      Laat de pot tien tot twaalf uur staan zonder deksel of inhoud te
+      verstoren.
+    time: 660 minuten
+    heat: laag vuur
+    sense: >-
+      De keuken ruikt zwaar en zoet; het vocht wordt donkerbruin en dik en de
+      eieren worden door de schaal heen bruin.
+    done_when: >-
+      Het vlees valt met een lepel uiteen en de thermometer leest boven 57 °C.
+  - do: >-
+      Haal de eieren, de tarwebundel en de aardappelen eruit en pel de eieren.
+    time: 12 minuten
+    sense: >-
+      De eieren zijn beige tot bruin en vast; de tarwe is volledig opgezwollen
+      en plakt aan elkaar.
+    done_when: Alles ligt apart op een schaal en de eieren zijn gepeld.
+  - do: >-
+      Schik vlees, kikkererwten, tarwe, aardappelen en eieren op een platte
+      schaal en schenk het kookvocht erover.
+    time: 10 minuten
+    sense: >-
+      Het vocht is donkerbruin en stroperig en loopt langzaam over de
+      onderdelen.
+    done_when: De schaal is opgebouwd met het vocht erover.
+  - do: >-
+      Strooi de peterselie en de komijn erover en dien warm op.
+    uses: [verse peterselie, gemalen komijn]
+    time: 3 minuten
+    sense: Het groen tekent scherp af tegen het donkerbruine vocht.
+    done_when: De schaal staat warm op tafel.
+chefs_secrets:
+  - >-
+    Controleer de temperatuur na een half uur en nog eens voor u gaat slapen.
+    De pot moet boven 57 °C blijven en toch niet koken.
+  - >-
+    Bind de tarwe in een doek. Los gestrooid verspreidt zij zich tussen alles
+    en bindt zij het vocht tot pap.
+  - >-
+    De eieren horen in de schaal mee te koken. Zij worden bruin en vast en
+    krijgen de smaak van het hele gerecht.
+  - >-
+    Niet roeren, niet kijken. Elk keer dat het deksel eraf gaat, verliest de
+    pot warmte die er twintig minuten over doet om terug te komen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een gevulde maag of een rol van gehakt en rijst erbij in de pot, zoals
+      in sommige families gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gerst in plaats van tarwekorrels, of met rijst in een apart zakje.
+  - kind: apparatuur
+    traditional: true
+    text: >-
+      In een oven van 110 °C in plaats van op het vuur; dat houdt de
+      temperatuur stabieler en is de gangbare oplossing in moderne keukens.
+serving: >-
+  Warm, als middagmaaltijd, met khobz. Alle onderdelen op één schaal, zodat
+  iedereen zelf vlees, ei, tarwe en aardappel neemt.
+storage:
+  fridge: Drie dagen bij 4 °C; het vocht wordt stijf en smelt bij opwarmen.
+  freezer: >-
+    Twee maanden bij -18 °C; de aardappelen worden na ontdooien korrelig.
+  reheat: Afgedekt op laag vuur met wat water tot 75 °C in de kern.
+  safety: >-
+    Houd de pan tijdens de lange gaartijd boven 57 °C en koel restanten binnen
+    twee uur tot onder 4 °C; warm ze maar één keer op.
+allergens: [gluten, ei]
+cross_refs: [R137, R126, R085]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Skhina bestaat in veel varianten, per familie en per stad, en de naam
+      wisselt met dafina en adafina. Dit recept beschrijft een aannemelijke
+      basisversie en geen voorgeschreven vorm. Laat iemand uit de
+      Marokkaans-Joodse keuken de samenstelling en de naam nagaan.
+    - >-
+      Dit boek doet geen uitspraken over religieuze voorschriften. Wie het
+      gerecht volgens de regels van kasjroet wil bereiden, moet die regels bij
+      een eigen gezaghebbende bron nagaan; onze aanwijzingen zijn culinair en
+      niet religieus.
+    - >-
+      Een pot die twaalf uur op laag vuur staat, vraagt een
+      temperatuurcontrole die wij niet in een keuken hebben uitgevoerd. Laat
+      een voedselveiligheidsdeskundige deze aanwijzing nalezen voordat het
+      recept wordt gepubliceerd.
+sources: [model-knowledge]
+images:
+  hero: {id: R156-hero, status: outstanding}
+  steps:
+    - {id: R156-step-opbouw, status: outstanding, caption: "De pan gepakt met vlees, tarwebundel, aardappelen en eieren"}

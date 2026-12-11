@@ -1,0 +1,42 @@
+{#- Half title, title page and the page about this edition. The first two are
+    fixed sections -- exactly one sheet each, no folio -- and they still consume
+    a roman numeral, so the printed front matter counts as a bound book does. -#}
+{%- import "_matter.html.j2" as m with context -%}
+<section class="fixed" data-sheet-class="sheet--half" data-anchor="halftitle" data-numbering="roman" data-folio="none">
+<div class="ht">
+<div class="ht__t">{{ book.title }}</div>
+<div class="ht__r"></div>
+<div class="ht__s">{{ book.tagline }}</div>
+</div>
+</section>
+
+<section class="fixed" data-sheet-class="sheet--title" data-anchor="titlepage" data-numbering="roman" data-folio="none">
+<div class="tp">
+<img class="tp__rosette" src="../../assets/illustrations/rosette-saffron.svg" alt="">
+<h1 class="tp__t">{{ book.title }}</h1>
+<div class="tp__rule"></div>
+<p class="tp__s">{{ book.subtitle }}</p>
+<div class="tp__tag">{{ book.tagline }}</div>
+</div>
+</section>
+
+{%- if not preview %}
+{{ m.open('copyright', cr.title_nl, 'roman', 'sheet--cr') }}
+{{ m.head(cr.title_nl, none) }}
+<div class="blk" data-kind="cr-rows">
+<div class="cr__rows">
+{%- for r in cr.rows %}
+<div class="cr__row"><div class="cr__k">{{ r.label }}</div><div class="cr__v">{{ r.value|para }}</div></div>
+{%- endfor %}
+</div>
+</div>
+{%- for n in cr.notices %}
+<div class="blk" data-kind="cr-{{ loop.index }}">
+<div class="cr__n"><b>{{ n.label }}</b><p>{{ n.text|para }}</p></div>
+</div>
+{%- endfor %}
+<div class="blk" data-kind="cr-closing">
+<div class="callout callout--warn"><div class="label">Stand van zaken</div>{{ cr.closing|para }}</div>
+</div>
+</section>
+{%- endif %}

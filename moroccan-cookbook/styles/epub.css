@@ -1,0 +1,91 @@
+/* Reflowable stylesheet for the EPUB. Not the print stylesheet with the page
+   furniture removed: a different book. No fixed sheets, no folios, no running
+   heads, no millimetres -- everything is in em, so a reader's own type size
+   wins. The palette and the four families are the same, so the two editions
+   look like one book. */
+@charset "utf-8";
+
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400;
+  src:url("../fonts/cormorant-garamond-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;
+  src:url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400;
+  src:url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;
+  src:url("../fonts/eb-garamond-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:600;
+  src:url("../fonts/eb-garamond-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;
+  src:url("../fonts/inter-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;
+  src:url("../fonts/inter-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Amiri";font-style:normal;font-weight:400;
+  src:url("../fonts/amiri-arabic-400-normal.woff2") format("woff2")}
+
+html{font-size:100%}
+body{font-family:"EB Garamond",Georgia,serif;color:#2A1F17;background:#F7F1E3;
+  line-height:1.5;margin:0;padding:0 1em;
+  -webkit-hyphens:auto;hyphens:auto;text-align:justify}
+h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;
+  line-height:1.15;text-align:left;-webkit-hyphens:none;hyphens:none;margin:0 0 .4em}
+h1{font-size:1.9em;color:#3B2A1E;margin-top:.6em}
+h2{font-size:1.25em;color:#0F4D3A;margin-top:1.4em}
+h3{font-family:"Inter",sans-serif;font-size:.78em;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:#B5542F;margin-top:1.3em}
+p{margin:0 0 .65em}
+a{color:#0F4D3A}
+em{font-style:italic}
+.stand{font-style:italic;color:#6B5947;font-size:1.05em;text-align:left;
+  border-bottom:1px solid #D99A2B;padding-bottom:.7em;margin-bottom:1em}
+.eyebrow{font-family:"Inter",sans-serif;font-size:.72em;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;color:#B5542F;text-align:left;
+  margin-bottom:.2em}
+.ar{font-family:"Amiri",serif;direction:rtl;unicode-bidi:isolate;font-size:1.25em;
+  line-height:1.6;color:#6B5947;text-align:right}
+.meta{font-family:"Inter",sans-serif;font-size:.8em;color:#6B5947;text-align:left;
+  border-top:1px solid #CBBB9C;border-bottom:1px solid #CBBB9C;padding:.6em 0;
+  margin:.8em 0 1em}
+.meta span{display:inline-block;margin-right:1.2em;white-space:nowrap}
+.meta b{color:#3B2A1E;font-weight:600}
+.intro{font-size:1.02em}
+ul,ol{margin:0 0 .8em 1.2em;padding:0}
+li{margin-bottom:.3em;text-align:left}
+.ing{list-style:none;margin-left:0}
+.ing li{padding-left:1.2em;text-indent:-1.2em}
+.ing .q{font-family:"Inter",sans-serif;font-size:.84em;font-weight:600;color:#3B2A1E;
+  white-space:nowrap}
+.ing .note{color:#6B5947;font-style:italic;font-size:.9em}
+.gname{font-family:"Inter",sans-serif;font-size:.72em;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;color:#0F4D3A;margin:.8em 0 .3em}
+.steps{list-style:none;margin-left:0;counter-reset:s}
+.steps li{counter-increment:s;margin-bottom:.9em;padding-left:2em;position:relative;
+  text-align:justify}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;
+  font-family:"Inter",sans-serif;font-size:.8em;font-weight:600;color:#B5542F}
+.sense{color:#6B5947;font-style:italic}
+.sense b{font-style:normal;color:#3B2A1E}
+.pitfall{font-size:.9em;color:#B5542F;display:block;margin-top:.2em}
+.box{background:#F7EBD2;border-left:3px solid #D99A2B;padding:.7em .9em;margin:1em 0;
+  font-size:.95em}
+.box--warn{background:#F6E7DF;border-left-color:#B5542F}
+.ph{background:#E3D5BC;border:1px solid #CBBB9C;padding:1.4em .9em;margin:1em 0;
+  text-align:center;font-family:"Inter",sans-serif;font-size:.74em;letter-spacing:.1em;
+  text-transform:uppercase;color:#8a7558;line-height:1.7}
+.nutri{font-family:"Inter",sans-serif;font-size:.78em;color:#6B5947;text-align:left;
+  border-top:1px solid #D99A2B;padding-top:.6em;margin-top:1.2em}
+.nutri b{color:#3B2A1E}
+.list{list-style:none;margin-left:0}
+.list li{margin-bottom:.35em;text-align:left}
+.list .d{color:#6B5947;font-style:italic;font-size:.9em}
+.cover{margin:0;padding:0;text-align:center}
+.cover img{max-width:100%;max-height:100%}
+.tp{text-align:center;margin-top:18%}
+.tp h1{font-size:2.6em;text-align:center;color:#0F4D3A}
+.tp .sub{font-style:italic;font-size:1.15em;color:#6B5947;text-align:center}
+.tp .tag{font-family:"Inter",sans-serif;font-size:.78em;font-weight:600;
+  letter-spacing:.28em;text-transform:uppercase;color:#B5542F;margin-top:1.2em;
+  text-align:center}
+.rows dt{font-family:"Inter",sans-serif;font-size:.72em;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;color:#B5542F;margin-top:.7em}
+.rows dd{margin:0 0 .3em;text-align:left}
+.gl li b{color:#3B2A1E}

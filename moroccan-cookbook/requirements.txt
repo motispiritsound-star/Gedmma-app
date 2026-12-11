@@ -1,0 +1,11 @@
+# Python dependencies for the build. Pinned to minor versions: the output is a
+# book, and a template engine that changes whitespace handling between releases
+# would silently change the typesetting.
+PyYAML>=6.0,<7
+Jinja2>=3.1,<4
+
+# Optional, used only by C25 (Arabic glyph coverage). The validator reports the
+# check as skipped when it is absent, rather than failing, so the build still
+# runs without it. Needs the [woff] extra: the vendored fonts are woff2, which
+# fontTools can only open with brotli.
+fonttools[woff]>=4.50,<5

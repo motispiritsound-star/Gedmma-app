@@ -1,0 +1,222 @@
+id: R125
+slug: linzentajine-met-snijbiet
+chapter: vegetarisch
+title_nl: Linzentajine met snijbiet
+name_darija: tajine 3ades bel selk
+name_ar: null
+region: de Rif
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 55, rest: 0}
+intro: >-
+  Linzen en snijbiet zijn beide goedkoop, beide voedzaam en groeien beide op
+  plekken waar weinig anders wil. In de noordelijke bergstreken is de
+  combinatie daarom alledaags: de linzen binden zichzelf tot een dikke massa en
+  de snijbiet brengt een licht bittere, aardse toets die het geheel optilt. De
+  stelen gaan er eerder in dan de bladen, want zij hebben drie keer zo lang
+  nodig.
+equipment:
+  - item: brede pan met deksel
+  - item: zeef
+  - item: scherp mes
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "350"
+        unit: g
+        item: bruine linzen
+      - qty: "600"
+        unit: g
+        item: snijbiet (selk)
+        note: bladen en stelen gescheiden
+        substitute: spinazie; voeg die dan pas de laatste vijf minuten toe
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "6"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "3"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "1,2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Spoel de linzen in een zeef onder koud water en verwijder steentjes en
+      verschrompelde exemplaren.
+    uses: [bruine linzen]
+    time: 5 minuten
+    sense: Het water loopt eerst troebel en daarna helder weg.
+    done_when: Het spoelwater is helder.
+  - do: >-
+      Was de snijbiet grondig, snijd de stelen in stukken van twee centimeter en
+      de bladen in grove repen.
+    uses: [snijbiet (selk)]
+    time: 12 minuten
+    sense: >-
+      In het waswater zakt zand naar de bodem; de stelen zijn stevig en
+      vezelig, de bladen slap.
+    done_when: Stelen en bladen liggen in twee aparte schalen.
+    mistake: >-
+      Snijbiet zit vol zand; één keer wassen is zelden genoeg.
+  - do: >-
+      Verhit zes eetlepels olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook verliest zijn scherpte.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Doe de linzen en de stelen snijbiet erbij met het water en breng alles aan
+      de kook.
+    uses: [water]
+    time: 6 minuten
+    heat: hoog vuur
+    sense: Het vocht kleurt roodbruin en de stelen zakken naar de bodem.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de linzen garen.
+    time: 28-32 minuten
+    heat: laag vuur
+    sense: >-
+      De linzen zwellen op, verliezen hun scherpe randen en de vloeistof wordt
+      troebel en dik.
+    done_when: Een linze valt tussen uw vingers uiteen.
+  - do: >-
+      Schep de bladen snijbiet erdoor en laat ze slinken.
+    time: 8-10 minuten
+    heat: laag vuur
+    sense: >-
+      De bladen zakken binnen een minuut tot een fractie van hun volume en
+      kleuren donkergroen.
+    done_when: De bladen zijn volledig geslonken en zacht.
+  - do: >-
+      Haal het deksel eraf en laat de massa inkoken tot zij dik is maar niet
+      droog.
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: Een lepel laat een pad achter dat langzaam dichtloopt.
+    done_when: De massa is dik en er staat geen vrij vocht meer.
+    mistake: >-
+      Linzen zakken naar de bodem en branden aan; roer in deze fase regelmatig.
+  - do: >-
+      Roer de koriander en het citroensap erdoor en dien op met een scheut
+      olijfolie over elk bord.
+    uses: [verse koriander, citroensap, olijfolie]
+    time: 4 minuten
+    sense: De olie glanst op het donkergroene oppervlak.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Stelen eerst, bladen later. De stelen hebben een half uur nodig, de bladen
+    acht minuten; samen toevoegen verpest beide.
+  - >-
+    Was de snijbiet twee keer en in ruim water. Zand tussen de stelen is het
+    enige dat dit gerecht echt kan bederven.
+  - >-
+    De linzen binden zichzelf. Voeg niets toe; wat te dun is kookt u tien
+    minuten langer met het deksel eraf.
+  - >-
+    Een flinke scheut rauwe olijfolie over het bord is hier geen garnering maar
+    onderdeel van het gerecht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met malva of spinazie in plaats van snijbiet, afhankelijk van wat er
+      groeit; de methode blijft dezelfde.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rode linzen in plaats van bruine; die vallen volledig uiteen en maken
+      er een dikke soep van.
+  - kind: budget
+    traditional: true
+    text: >-
+      Dit is een van de goedkoopste warme maaltijden uit dit boek; met honderd
+      gram extra linzen eet u er zes mensen van.
+serving: >-
+  In diepe borden met khobz en een scheut olijfolie, als complete maaltijd.
+  Ingemaakte olijven ernaast is genoeg.
+storage:
+  fridge: Drie dagen bij 4 °C; de massa dikt op en moet met water verdund worden.
+  freezer: Drie maanden bij -18 °C.
+  reheat: >-
+    Op laag vuur met een scheut water tot 75 °C in de kern, met regelmatig
+    roeren want de linzen zakken en branden aan.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R034, R085, R041]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Linzen met snijbiet worden in meerdere streken gegeten; de toeschrijving
+      aan de Rif is door ons niet met een eenduidige bron vastgesteld en er is
+      geen vaste naam gevonden, zodat de Arabische naam is weggelaten. Laat een
+      kok uit het noorden de streek en de benaming nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R125-hero, status: outstanding}
+  steps: []

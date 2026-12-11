@@ -1,0 +1,152 @@
+id: R005
+slug: herbel
+chapter: ontbijt
+title_nl: Herbel — tarwepap met melk en kaneel
+name_darija: herbel
+name_ar: هربل
+region: heel Marokko, wintergerecht
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 10, cook: 100, rest: 480, rest_label: weken}
+intro: >-
+  Herbel is winterontbijt: hele tarwekorrels die zo lang koken dat ze
+  openbarsten, afgemaakt met melk, boter en kaneel. Het vraagt tijd en bijna
+  geen aandacht, en daarom staat de pan er vaak al voordat het huis wakker is.
+  De korrels blijven heel en geven een stevige beet die een pap van meel nooit
+  heeft. In koude maanden en in de bergstreken wordt herbel ook aan kinderen
+  gegeven voordat ze naar school gaan, omdat het lang vol houdt.
+equipment:
+  - item: ruime pan met dikke bodem
+  - item: deksel
+  - item: houten spatel
+    alt: een gewone pollepel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "200"
+        unit: g
+        item: tarwekorrels
+        note: hele korrels, geen bulgur
+        where: Bij Marokkaanse winkels als hele tarwe of bij natuurwinkels als tarwekorrels.
+      - qty: "1,2"
+        unit: l
+        item: water
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "750"
+        unit: ml
+        item: volle melk
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+      - qty: "80"
+        unit: g
+        item: kristalsuiker
+      - qty: "40"
+        unit: g
+        item: boter
+  - group: topping
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: el
+        item: honing
+        note: naar smaak
+steps:
+  - do: >-
+      Was de tarwekorrels onder koud water tot het water helder blijft en laat ze
+      een nacht in ruim koud water weken.
+    uses: [tarwekorrels]
+    time: 8 uur
+    heat: kamertemperatuur
+    sense: De korrels zwellen op en worden lichter van kleur.
+    done_when: Een korrel laat zich met de nagel indrukken zonder te breken.
+    mistake: Zonder weken verdubbelt de kooktijd en blijven de korrels hard in het midden.
+  - do: >-
+      Giet de korrels af, doe ze met het water en het zout in de pan en breng
+      alles aan de kook.
+    uses: [water, zout]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: Er komt schuim op het water dat u met een lepel kunt afscheppen.
+    done_when: Het water kookt gelijkmatig door.
+  - do: >-
+      Draai het vuur laag, leg het deksel schuin op de pan en laat de tarwe
+      zachtjes koken. Roer af en toe en vul aan met heet water als het te droog
+      wordt.
+    time: 60-75 minuten
+    heat: laag vuur
+    sense: >-
+      Het water wordt troebel en dik van het zetmeel, en de korrels gaan aan één
+      kant openstaan.
+    done_when: >-
+      De meeste korrels zijn gebarsten en zijn zacht tot in de kern, maar vallen
+      niet uiteen.
+    mistake: >-
+      Te hoog vuur laat de bodem aanbranden voordat de korrels gaar zijn; de hele
+      pan smaakt dan bitter.
+  - do: >-
+      Giet de melk erbij, voeg het kaneelstokje toe en laat alles op zacht vuur
+      verder koken.
+    uses: [volle melk, kaneelstokje]
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: De pap wordt romig en dikker, en ruikt zoet naar kaneel en gekookte melk.
+    done_when: >-
+      De pap glijdt langzaam van de lepel en trekt even een spoor dat zich weer
+      sluit.
+  - do: >-
+      Roer de suiker en de boter erdoor en laat ze smelten. Vis het kaneelstokje
+      eruit.
+    uses: [kristalsuiker, boter]
+    time: 3 minuten
+    heat: laag vuur
+    sense: De pap gaat glanzen en wordt iets vloeibaarder.
+    done_when: Er staan geen suikerkorrels meer op de bodem als u erin roert.
+  - do: >-
+      Schep de herbel in diepe schalen, strooi kaneel erover en geef honing apart
+      erbij.
+    uses: [kaneel, honing]
+    time: 2 minuten
+    sense: De kaneel blijft als een donkere ring op het romige oppervlak liggen.
+    done_when: De schalen zijn gevuld en de pap is nog dampend heet.
+chefs_secrets:
+  - >-
+    Voeg de melk pas toe als de korrels gaar zijn. Melk vanaf het begin remt het
+    zacht worden en schroeit sneller aan.
+  - >-
+    Wie het dikker wil, prakt een paar scheppen tarwe tegen de panwand voordat de
+    melk erbij gaat.
+  - >-
+    Een snuf zout bij het water is geen detail. Zonder zout smaakt de pap vlak,
+    hoeveel kaneel u er ook over strooit.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In de bergen wordt herbel vaak met gerst in plaats van tarwe gemaakt en
+      zonder suiker gegeten, met olijfolie erover.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een snelkookpan zijn de geweekte korrels in 25 minuten gaar; voeg de
+      melk daarna in de open pan toe.
+serving: >-
+  Dampend heet in diepe schalen, met extra kaneel, honing en voor wie wil een
+  klontje boter dat in het midden wegsmelt. Dadels ernaast.
+storage:
+  fridge: Drie dagen in een gesloten bak; de pap wordt stijf en dat is normaal.
+  freezer: Twee maanden bij -18 °C in porties.
+  reheat: >-
+    Opwarmen met een flinke scheut melk erbij, op laag vuur en roerend, tot 75 °C.
+allergens: [gluten, melk]
+cross_refs: [R010, R012]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R005-hero, status: outstanding}
+  steps: []

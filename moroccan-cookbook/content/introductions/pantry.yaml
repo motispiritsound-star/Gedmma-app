@@ -1,0 +1,226 @@
+id: pantry
+title_nl: De Marokkaanse voorraadkast
+standfirst: >-
+  Negentien dingen. Met deze negentien staat vrijwel elk recept in dit boek
+  binnen handbereik; zonder een handvol ervan smaakt geen enkele tajine
+  Marokkaans.
+intro: >-
+  Marokkaanse keukens werken niet met veel ingrediënten maar met weinig
+  ingrediënten die goed zijn. Specerijen worden per ons gekocht bij een attar
+  die ze maalt terwijl u wacht, niet per potje dat een jaar in een kast staat.
+  Dat verschil is in een tajine te proeven. Koop daarom klein en koop vaak, en
+  laat een pot die naar niets meer ruikt gaan: een vlakke specerij maakt een
+  vlak gerecht, en geen hoeveelheid herstelt dat.
+items:
+- name_nl: Ras el hanout
+  darija: ras el hanout
+  arabic: رأس الحانوت
+  what: >-
+    Het mengsel van de kruidenhandelaar, twaalf tot dertig specerijen, bij elke
+    attar anders. Geen vast recept, wel een herkenbare toon: warm, bloemig,
+    peperig.
+  buying: >-
+    Koop klein, bij een winkel die zelf maalt. Een mengsel dat naar niets ruikt
+    is te oud, hoe duur het ook was.
+  storing: Donker en droog, drie maanden op volle kracht.
+  in_this_book: Basisrecept R195; draagt onder meer R039, R055 en R147.
+- name_nl: Komijn
+  darija: kamoun
+  arabic: كمون
+  what: >-
+    De specerij die Marokkaanse hartige gerechten hun grond geeft. Heel zaad is
+    aromatischer dan poeder en houdt het langer.
+  buying: >-
+    Koop heel zaad en maal per keer. Poeder dat lichtbruin in plaats van
+    donkerbruin oogt, is uitgedroogd.
+  storing: Heel zaad een jaar, gemalen twee maanden.
+  in_this_book: In vrijwel elk hartig recept; onmisbaar in R196 en R200.
+- name_nl: Koriander, vers en gedroogd
+  darija: kasbour
+  arabic: قصبور
+  what: >-
+    Vers blad met fijne steeltjes gaat door chermoula, soep en salade; het
+    gemalen zaad is een andere specerij met een citrusachtige, warme smaak.
+  buying: >-
+    Koop verse koriander met wortel als het kan; die houdt dagen langer. Zaad
+    heel kopen en zelf malen.
+  storing: >-
+    Vers met de stelen in water in de koelkast, vijf dagen. Zaad droog en
+    donker, een jaar.
+  in_this_book: Vers in R196 en in elke harira; zaad in R195.
+- name_nl: Kaneel
+  darija: qerfa
+  arabic: قرفة
+  what: >-
+    Zoete specerij die in Marokko net zo vaak in hartige gerechten gaat als in
+    gebak. Stokjes voor stoven en melk, poeder voor deeg en strooien.
+  buying: >-
+    Cassia is wat in Marokko gangbaar is: donker, dik van bast, krachtig.
+    Ceylon is lichter en fijner van smaak.
+  storing: Stokjes twee jaar, poeder zes maanden.
+  in_this_book: R191, R193 en elke pastilla; stokjes in R108 en R156.
+- name_nl: Gember
+  darija: skinjbir
+  arabic: سكنجبير
+  what: >-
+    Gedroogde, gemalen gember, niet de verse wortel. Scherp en warm; de tegenhanger
+    van kaneel in de zoete tajines.
+  buying: Koop poeder bij een winkel met verloop; gember vervlakt sneller dan kaneel.
+  storing: Donker en droog, drie maanden.
+  in_this_book: R039, R055 en de kedra-basis van R148.
+- name_nl: Kurkuma
+  darija: kharkoum
+  arabic: خرقوم
+  what: >-
+    Geeft kleur en een aardse bitterheid. In Marokko vaak de goedkope vervanger
+    van saffraan, en dat is iets anders dan een gelijkwaardige.
+  buying: Fel oranjegeel poeder; dof en bruinig betekent oud.
+  storing: Donker en droog, zes maanden. Kleurt alles wat het aanraakt.
+  in_this_book: R195, R196 en vrijwel elke gele tajine.
+- name_nl: Zoet paprikapoeder
+  darija: felfla hlouwa
+  arabic: فلفلة حلوة
+  what: >-
+    Zoet, niet scherp. Geeft chermoula en veel salades hun rode kleur en een
+    milde vrucht.
+  buying: >-
+    Diep rood en soepel van geur. Grijzig poeder is te lang in het licht
+    bewaard.
+  storing: Donker en koel, zes maanden; licht breekt de kleur af.
+  in_this_book: R196, R200 en de zaalouk van R019.
+- name_nl: Saffraan
+  darija: zaafran hor
+  arabic: زعفران حر
+  what: >-
+    De duurste specerij ter wereld, en in Marokko echt gebruikt: Taliouine in
+    het zuiden is een saffraanstreek. Draadjes, nooit poeder.
+  buying: >-
+    Koop hele draadjes, diep rood met een enkele gele punt. Poeder is zelden
+    zuiver.
+  storing: >-
+    In een gesloten potje, donker, twee jaar. Week de draadjes in warm water
+    voor gebruik.
+  in_this_book: R039, R148 en R184. Een snuf is genoeg voor vier personen.
+- name_nl: Anijs en sesam
+  darija: nafaa, jeljlan
+  arabic: نافع، جلجلان
+  what: >-
+    Twee zaden die in brood en gebak bijna altijd samen opduiken. Anijs geeft
+    zoete zwaarte, geroosterde sesam noot en bite.
+  buying: Heel kopen. Sesam ongepeld is aromatischer dan gepeld.
+  storing: Droog en donker, een half jaar; sesam wordt ranzig, ruik voor gebruik.
+  in_this_book: R183, R175 en R169; sesam over bijna al het honinggebak.
+- name_nl: Harissa en scherpe peper
+  darija: felfla harra
+  arabic: فلفلة حارة
+  what: >-
+    Marokkaans eten is niet scherp; scherpte staat apart op tafel. Harissa is
+    eerder Tunesisch, maar staat in Marokko wel degelijk in de kast.
+  buying: >-
+    Een pot zonder azijnoverschot. Verse rode pepers zijn in veel recepten
+    beter.
+  storing: Pot na openen in de koelkast, met olie erop, een maand.
+  in_this_book: Apart bij R135 en R139; door het deeg van R200 als variatie.
+- name_nl: Smen
+  darija: smen
+  arabic: سمن
+  what: >-
+    Gezouten boter die weken tot jaren rijpt en daardoor scherp en kaasachtig
+    wordt. Een halve theelepel doet wat een eetlepel boter niet kan.
+  buying: >-
+    Marokkaanse winkels verkopen hem in potjes; de geur is doordringend en dat
+    hoort zo.
+  storing: Gesloten in de koelkast, zes maanden.
+  in_this_book: Zelf maken in R198; gebruikt in R108, R157 en R178.
+- name_nl: Arganolie
+  darija: zit argan
+  arabic: زيت أركان
+  what: >-
+    Geroosterde arganolie uit de Souss, noterig en diep. Alleen voor koud
+    gebruik: verhitten verspilt haar.
+  buying: >-
+    Koop bij een coöperatie als dat kan. Culinaire olie is geroosterd; de
+    cosmetische variant is dat niet en smaakt vlak.
+  storing: Donker, koel en gesloten, zes maanden.
+  in_this_book: R002 amlou en R003; nooit in een pan.
+- name_nl: Olijfolie
+  darija: zit zitoun
+  arabic: زيت الزيتون
+  what: >-
+    De werkolie van de Marokkaanse keuken. Marokkaanse olie is vaak krachtiger
+    en peperiger dan Italiaanse.
+  buying: >-
+    Een stevige, fruitige olie voor de pan en een betere voor koud gebruik;
+    twee flessen is geen luxe.
+  storing: Donker en koel, een jaar; nooit naast het fornuis.
+  in_this_book: Overal. In R196 en R200 is zij de smaak, niet het vet.
+- name_nl: Ingemaakte citroen
+  darija: hamd marqad
+  arabic: الحامض المرقد
+  what: >-
+    Citroenen die weken in zout en eigen sap hebben gestaan tot de schil zacht
+    is. De schil wordt gebruikt, het vruchtvlees gaat door de saus.
+  buying: >-
+    Een pot waarin de citroenen onder de pekel staan en de schil doorschijnend
+    is. Troebel of gistig ruikend: laten staan.
+  storing: Na openen in de koelkast, altijd onder de pekel, zes maanden.
+  in_this_book: Zelf maken in R197; onmisbaar in R039 en R092.
+- name_nl: Olijven
+  darija: zitoun
+  arabic: زيتون
+  what: >-
+    Groene picholine voor tajines, paars en zwart voor salades. Marokkaanse
+    olijven zijn zouter en steviger dan de Griekse die hier gangbaar zijn.
+  buying: >-
+    Uit de bak bij een Marokkaanse winkel, met pit; die hebben meer smaak dan
+    ontpitte uit een glas.
+  storing: In hun eigen vocht in de koelkast, een maand.
+  in_this_book: R039, R092 en de salades van hoofdstuk 4.
+- name_nl: Dadels
+  darija: tmer
+  arabic: تمر
+  what: >-
+    Zowel een vrucht als een ingrediënt. Medjoul voor eten uit de hand,
+    gewone gedroogde dadels voor pasta en vulling.
+  buying: >-
+    Soepel en glanzend, niet gesuikerd. Marokkaanse dadels komen uit de oases
+    van de Draa en de Tafilalt.
+  storing: Koel en gesloten, zes maanden; in de koelkast een jaar.
+  in_this_book: R163 en R178; en in de Ramadan op elke tafel.
+- name_nl: Amandelen
+  darija: louz
+  arabic: لوز
+  what: >-
+    De noot van de Marokkaanse keuken: in gebak, in tajines, geroosterd over
+    couscous, gemalen tot spijs.
+  buying: >-
+    Geblancheerd en heel koopt goedkoper en smaakt beter dan amandelpoeder uit
+    een pak.
+  storing: Koel, droog en gesloten, zes maanden; ruik voor gebruik op ranzigheid.
+  in_this_book: R171, R172, R176 en R179; geroosterd over R108.
+- name_nl: Griesmeel en couscous
+  darija: smida
+  arabic: سميدة
+  what: >-
+    Fijn griesmeel voor brood en gebak, grof voor makrout, en couscous als
+    gestoomde korrel. Drie dingen uit dezelfde tarwe.
+  buying: >-
+    Marokkaanse winkels verkopen alle maten los. Middelfijne couscous is de
+    standaard van dit boek.
+  storing: Droog en gesloten, zes maanden; griesmeel trekt vocht aan.
+  in_this_book: R108 tot R119 voor couscous; R178 en R185 voor griesmeel.
+- name_nl: Oranjebloesem- en rozenwater
+  darija: ma zhar, ma ward
+  arabic: ماء الزهر، ماء الورد
+  what: >-
+    Gedistilleerde bloemwaters die aan het eind van een bereiding gaan, nooit
+    aan het begin: hitte verjaagt het aroma.
+  buying: >-
+    Een fles met alleen water en bloesem op het etiket, zonder aroma. De
+    Marokkaanse flessen zijn sterker dan de Franse.
+  storing: Donker en gesloten, een jaar.
+  in_this_book: Bijna elk gebak; R191, R194 en R197.
+closing: >-
+  Wat hier niet staat, koopt u per gerecht: verse kruiden, groente, vlees en
+  vis. Wat hier wel staat, hoort in huis te zijn. Met negentien potten en
+  flessen is dit hele boek te koken.

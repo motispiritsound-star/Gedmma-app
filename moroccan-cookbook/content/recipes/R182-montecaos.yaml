@@ -1,0 +1,179 @@
+id: R182
+slug: montecaos
+chapter: gebak
+title_nl: Montecaos — kaneelkoekjes die smelten op de tong
+name_darija: montecaos
+name_ar: null
+region: Tanger / Tetouan, Andalusisch
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 20, rest: 70, rest_label: bloem en koekjes laten afkoelen}
+intro: >-
+  In het noorden van Marokko, in Tanger en Tetouan, staan koekjes op de
+  theetafel die hun Spaanse naam hebben gehouden: montecaos, van olie en bloem
+  en met een dikke laag kaneel erop. Zij hebben geen ei en geen boter en vallen
+  bij de eerste hap uiteen tot poeder. De bloem wordt eerst droog geroosterd,
+  wat het koekje zijn nootachtige smaak geeft en het rauwe bloemaroma
+  wegneemt. Dat roosteren is het enige wat aandacht vraagt.
+equipment:
+  - item: brede koekenpan
+  - item: bakplaat met bakpapier
+  - item: zeef
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: tarwebloem
+      - qty: "180"
+        unit: ml
+        item: zonnebloemolie
+        substitute: milde olijfolie; dan is de smaak duidelijk fruitiger
+      - qty: "130"
+        unit: g
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: gemalen anijs
+      - qty: "1"
+        unit: snuf
+        item: zout
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: topping
+    items:
+      - qty: "2"
+        unit: el
+        item: kaneel
+        note: om te bestrooien
+      - qty: "2"
+        unit: el
+        item: poedersuiker
+        note: om te bestrooien
+steps:
+  - do: >-
+      Rooster de bloem droog in een brede pan, onder voortdurend roeren.
+    uses: [tarwebloem]
+    time: 12 minuten
+    heat: middelzacht
+    sense: >-
+      De bloem wordt van wit naar licht beige en gaat ruiken naar brood; zij
+      voelt los en droog aan de spatel.
+    done_when: De bloem is licht beige en ruikt nootachtig.
+    mistake: >-
+      Bloem verbrandt in de hoeken van de pan; blijf roeren en houd het vuur
+      laag.
+  - do: >-
+      Laat de bloem volledig afkoelen en zeef haar daarna met de poedersuiker,
+      de kaneel, de anijs en het zout.
+    uses: [poedersuiker, kaneel, gemalen anijs, zout]
+    time: 25 minuten
+    sense: Het poeder is luchtig, lichtbeige en klontvrij.
+    done_when: Alles is gezeefd en de bloem is koud.
+  - do: >-
+      Giet de olie en het oranjebloesemwater erbij en breng het mengsel met een
+      vork samen.
+    uses: [zonnebloemolie, oranjebloesemwater]
+    time: 6 minuten
+    sense: >-
+      Het deeg is zanderig en valt uit uw hand; een handvol knijpt tot een bal
+      die bij een tik uiteenvalt.
+    done_when: Een geknepen bal houdt even stand en breekt dan.
+    mistake: >-
+      Kneden maakt dit koekje hard; breng het deeg alleen samen.
+  - do: >-
+      Laat het deeg een kwartier staan zodat de bloem de olie opneemt.
+    time: 15 minuten
+    sense: Het deeg oogt minder vettig en voelt droger aan.
+    done_when: Er staat geen olie meer op de bodem van de schaal.
+  - do: >-
+      Knijp ballen van dertig gram, druk ze licht plat en leg ze met ruimte op
+      de plaat.
+    time: 10 minuten
+    sense: >-
+      De schijfjes zijn ruw van oppervlak en scheuren al licht aan de rand.
+    done_when: Er liggen ongeveer vierentwintig schijfjes klaar.
+  - do: >-
+      Bak de koekjes in een oven van 170 °C tot zij lichtgoud zijn en de randen
+      net kleuren.
+    time: 18-20 minuten
+    heat: oven 170 °C
+    sense: >-
+      De koekjes blijven bleek met een goudkleurige rand en scheuren over de
+      bovenkant open.
+    done_when: De randen zijn goud en de bovenkant is gebarsten.
+  - do: >-
+      Bestrooi ze warm met de kaneel en de poedersuiker en laat ze op de plaat
+      afkoelen.
+    uses: [kaneel, poedersuiker]
+    time: 30 minuten
+    sense: >-
+      Het poeder blijft op het warme koekje liggen; koud valt het koekje bij
+      aanraking al bijna uiteen.
+    done_when: De koekjes zijn koud en rondom bestrooid.
+    mistake: >-
+      Warm optillen laat ze in uw hand uiteenvallen; laat ze op de plaat
+      afkoelen.
+chefs_secrets:
+  - >-
+    Rooster de bloem en laat haar koud worden voordat de olie erbij gaat. Warme
+    bloem neemt de olie te snel op en het koekje bakt vettig.
+  - >-
+    Breng het deeg samen met een vork, niet met uw handen. De warmte van uw
+    handen maakt het deeg vast.
+  - >-
+    Bestrooi de koekjes warm. Koud blijft de kaneel niet liggen en dat dikke
+    laagje is het kenmerk van montecaos.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met geroosterde sesam door het deeg, zoals in Tetouan voorkomt.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met gemalen amandel in plaats van een kwart van de bloem; voller van smaak
+      en iets minder kruimelig.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met gesmolten ongezouten boter in plaats van olie; dan lijken zij op
+      Spaanse polvorones.
+serving: >-
+  Koud bij thee of koffie, in papieren vormpjes zodat zij heel blijven. Zij zijn
+  droog en vragen om iets te drinken.
+storage:
+  fridge: Niet nodig; in een gesloten trommel twee weken.
+  freezer: Niet aanbevolen; de kruimel wordt na ontdooien zanderig en vochtig.
+  reheat: Niet van toepassing; deze koekjes worden koud gegeten.
+  safety: >-
+    Het deeg bevat geen ei en geen zuivel; het risico zit alleen in vochtig
+    bewaren, waardoor de koekjes beschimmelen.
+allergens: [gluten]
+cross_refs: [R173, R181, R183]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Montecaos is een Spaanse naam en het koekje staat in het noorden van
+      Marokko op de theetafel. Dat het via Andalusië of via het Spaanse
+      protectoraat is gekomen, kunnen wij niet uit een bron vaststellen; dit
+      boek doet daarover geen uitspraak.
+    - >-
+      Het koekje wordt in Marokko onder zijn Spaanse naam verkocht en heeft geen
+      vaste Arabische spelling. Laat een Marokkaanse lezer bevestigen of een
+      Arabische naam gangbaar is.
+sources: [model-knowledge]
+images:
+  hero: {id: R182-hero, status: outstanding}
+  steps:
+    - {id: R182-step-roosteren, status: outstanding, caption: "De bloem licht beige geroosterd in de brede pan"}
+    - {id: R182-step-kaneel, status: outstanding, caption: "De warme koekjes dik bestrooid met kaneel en poedersuiker"}

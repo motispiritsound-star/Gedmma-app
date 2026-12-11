@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "note": "Status is the whole point of this file. See docs/HONESTY_POLICY.md.",
+ "statuses": {
+  "designated_not_consulted": "Named in the project brief as a reference work. Not available in this environment. Not used. Listed to the reader as recommended further reading only.",
+  "consulted_web": "A specific page was fetched and read during production.",
+  "model_culinary_knowledge": "Written from the production model's trained knowledge of Moroccan cuisine. Not a citable document."
+ },
+ "entries": [
+  {
+   "id": "wolfert-food-of-morocco",
+   "type": "book",
+   "author": "Paula Wolfert",
+   "title": "The Food of Morocco",
+   "year": 2011,
+   "publisher": "Ecco",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note": "The most detailed English-language documentation of regional Moroccan technique. A publisher should have the manuscript read against it.",
+   "note_nl": "De uitvoerigste Engelstalige documentatie van regionale Marokkaanse techniek. Een uitgever zou dit manuscript ernaast moeten laten lezen."
+  },
+  {
+   "id": "wolfert-couscous",
+   "type": "book",
+   "author": "Paula Wolfert",
+   "title": "Couscous and Other Good Food from Morocco",
+   "year": 1973,
+   "publisher": "Harper & Row",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note_nl": "Een vroege Engelstalige standaard over couscous en de bereidingen eromheen."
+  },
+  {
+   "id": "hal-grand-livre",
+   "type": "book",
+   "author": "Fatéma Hal",
+   "title": "Le grand livre de la cuisine marocaine",
+   "publisher": "Hachette Pratique",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note": "Hal documents dishes and oral family tradition that are otherwise unrecorded.",
+   "note_nl": "Hal legt gerechten en overgeleverde familietradities vast die elders niet zijn opgeschreven. Voor wie Frans leest het aangewezen vervolg op dit boek."
+  },
+  {
+   "id": "benkabbou-casablanca",
+   "type": "book",
+   "author": "Nargisse Benkabbou",
+   "title": "Casablanca: My Moroccan Food",
+   "year": 2018,
+   "publisher": "Mitchell Beazley",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note_nl": "Marokkaanse keuken in een hedendaagse, Europese huishoudpraktijk."
+  },
+  {
+   "id": "roden-arabesque",
+   "type": "book",
+   "author": "Claudia Roden",
+   "title": "Arabesque: A Taste of Morocco, Turkey and Lebanon",
+   "year": 2006,
+   "publisher": "Knopf",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note_nl": "Plaatst de Marokkaanse keuken naast de Turkse en de Libanese, wat de gemeenschappelijke technieken zichtbaar maakt."
+  },
+  {
+   "id": "lahlou-mourad",
+   "type": "book",
+   "author": "Mourad Lahlou",
+   "title": "Mourad: New Moroccan",
+   "year": 2011,
+   "publisher": "Artisan",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note_nl": "Een eigenzinnige, moderne lezing van de Marokkaanse keuken; nuttig naast, niet in plaats van, de traditionele bereidingen in dit boek."
+  },
+  {
+   "id": "basan-tagines",
+   "type": "book",
+   "author": "Ghillie Basan",
+   "title": "Tagines and Couscous",
+   "year": 2010,
+   "publisher": "Ryland Peters & Small",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note_nl": "Toegankelijk werk over tajines en couscous."
+  },
+  {
+   "id": "koehler-north-african",
+   "type": "book",
+   "author": "Jeff Koehler",
+   "title": "The North African Cookbook",
+   "year": 2021,
+   "publisher": "Phaidon",
+   "status": "designated_not_consulted",
+   "reader_recommendation": true,
+   "note_nl": "Breed naslagwerk over de keuken van Noord-Afrika, waarin Marokko een van de landen is."
+  },
+  {
+   "id": "model-knowledge",
+   "type": "synthesis",
+   "title": "Production model's trained knowledge of Moroccan cuisine",
+   "status": "model_culinary_knowledge",
+   "note": "Primary basis for the recipes in this book. Broad and generally reliable on mainstream dishes; weak on dialect orthography, precise regional attribution, etymology and anything about named individuals. See research/SOURCES.md.",
+   "note_nl": "De voornaamste basis voor de recepten in dit boek: de getrainde kennis van het taalmodel waarmee het is geschreven. Breed en in het algemeen betrouwbaar voor gangbare gerechten; zwak in de spelling van het Darija, in precieze regionale toeschrijving, in etymologie en in alles wat over personen wordt beweerd. Waar een gegeven daarom onzeker is, staat dat bij het recept."
+  }
+ ],
+ "consulted_web": []
+}

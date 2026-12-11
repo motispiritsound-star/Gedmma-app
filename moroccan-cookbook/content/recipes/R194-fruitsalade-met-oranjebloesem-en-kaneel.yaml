@@ -1,0 +1,203 @@
+id: R194
+slug: fruitsalade-met-oranjebloesem-en-kaneel
+chapter: desserts
+title_nl: Fruitsalade met oranjebloesem en kaneel
+name_darija: chlada l'fawakih
+name_ar: null
+region: heel Marokko
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 0, rest: 30, rest_label: koud wegzetten}
+intro: >-
+  Na een zware maaltijd staat in Marokko zelden gebak op tafel maar fruit, en
+  als het fruit wordt aangekleed gebeurt dat met oranjebloesemwater, kaneel en
+  wat sinaasappelsap. Verder niets: geen slagroom, geen siroop, geen suikerlaag.
+  De sinaasappel is de basis, de rest hangt af van het seizoen. Het snijden
+  telt hier wel degelijk, want stukken van gelijke maat maken het verschil
+  tussen een schaal fruit en een nagerecht.
+equipment:
+  - item: scherp mes
+    safety: >-
+      Snijd op een vochtige doek onder de plank zodat die niet schuift, en houd
+      uw vingers gekromd achter het mes.
+  - item: glazen schaal
+  - item: citruspers
+    alt: een hand en een vork
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "3"
+        unit: stuk
+        item: sinaasappels
+        note: twee gesneden, één geperst
+      - qty: "2"
+        unit: stuk
+        item: appels
+        substitute: perziken of nectarines in de zomer
+      - qty: "2"
+        unit: stuk
+        item: bananen
+      - qty: "250"
+        unit: g
+        item: aardbeien
+        note: in het seizoen
+      - qty: "300"
+        unit: g
+        item: meloen
+        note: in blokjes
+      - qty: "1"
+        unit: stuk
+        item: granaatappel
+        note: alleen de kernen
+        optional: true
+  - group: saus
+    items:
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: el
+        item: honing
+        note: naar smaak
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "1"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: stuk
+        item: verse munt
+        note: alleen de blaadjes
+      - qty: "2"
+        unit: el
+        item: geblancheerde amandelen
+        note: grof gehakt
+        optional: true
+steps:
+  - do: >-
+      Pers één sinaasappel en roer het sap met de honing, het citroensap, de
+      kaneel en het oranjebloesemwater.
+    uses: [sinaasappels, honing, citroensap, kaneel, oranjebloesemwater]
+    time: 5 minuten
+    sense: >-
+      De saus is oranjebruin en dun en ruikt naar kaneel en oranjebloesem.
+    done_when: De honing is volledig opgelost in het sap.
+  - do: >-
+      Schil de twee andere sinaasappels, verwijder de witte velletjes en snijd
+      ze in halve schijven.
+    time: 6 minuten
+    sense: >-
+      De schijven zijn vrij van wit vel en laten het sap zien op het
+      snijvlak.
+    done_when: De schijven zijn schoon en van gelijke dikte.
+    mistake: >-
+      Wit vel laten zitten maakt de salade bitter en vezelig in de mond.
+  - do: >-
+      Snijd de appels met schil in blokjes van een centimeter en schep ze
+      direct door de saus.
+    uses: [appels]
+    time: 5 minuten
+    sense: >-
+      De blokjes zijn gelijk van maat en blijven licht van kleur doordat het
+      citroensap ze bedekt.
+    done_when: De appel is in de saus geschept en kleurt niet bruin.
+  - do: >-
+      Snijd de meloen in blokjes van dezelfde maat en halveer de aardbeien.
+    uses: [meloen, aardbeien]
+    time: 6 minuten
+    sense: >-
+      Alle stukken zijn ongeveer even groot, zodat zij in één lepel passen.
+    done_when: Al het fruit is op maat gesneden.
+  - do: >-
+      Snijd de banaan pas als laatste in schijven en schep alles voorzichtig
+      door elkaar.
+    uses: [bananen]
+    time: 4 minuten
+    sense: >-
+      Het fruit glanst van de saus en de stukken blijven heel; er staat een
+      laagje sap op de bodem.
+    done_when: Al het fruit is bedekt met saus en nog heel.
+    mistake: >-
+      Banaan te vroeg snijden laat haar bruin worden en papperig in de saus
+      liggen.
+  - do: >-
+      Zet de schaal een half uur gedekt in de koelkast.
+    time: 30 minuten
+    heat: koelkast
+    sense: >-
+      Het fruit is koud en er staat meer sap op de bodem; de kaneel is in het
+      sap opgenomen.
+    done_when: De salade is koud en het sap is toegenomen.
+  - do: >-
+      Strooi de granaatappelkernen, de munt en de amandel erover bij het
+      opdienen.
+    uses: [granaatappel, verse munt, geblancheerde amandelen]
+    time: 4 minuten
+    sense: >-
+      De rode kernen en het groene blad liggen bovenop en zakken niet weg.
+    done_when: De salade is opgemaakt en staat op tafel.
+chefs_secrets:
+  - >-
+    Snijd alles op dezelfde maat. Dat is het enige wat een schaal fruit in een
+    nagerecht verandert.
+  - >-
+    Appel direct in de saus met citroensap; dan kleurt hij niet bruin terwijl u
+    de rest snijdt.
+  - >-
+    Banaan als laatste, pas vlak voor het koelen. Zij valt binnen een half uur
+    uiteen.
+  - >-
+    Twee eetlepels oranjebloesemwater op deze hoeveelheid is genoeg; meer en de
+    salade smaakt naar parfum.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Alleen sinaasappel met kaneel en een scheut oranjebloesemwater, wat in
+      Marokko het gewone nagerecht is.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met dadels en gedroogde abrikozen in de winter, wanneer er geen zacht
+      fruit is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met een bol roomijs erbij; geen Marokkaanse gewoonte, maar het werkt bij
+      een feestelijke tafel.
+serving: >-
+  Koud in een glazen schaal of in aparte glaasjes, direct na de hoofdmaaltijd.
+  Schep van onderaf op zodat ieder sap meekrijgt.
+storage:
+  fridge: >-
+    Gedekt in de koelkast één dag; banaan en aardbei worden daarna papperig.
+  freezer: Niet aanbevolen; het fruit wordt na ontdooien slap en waterig.
+  reheat: Niet van toepassing; deze salade wordt koud gegeten.
+  safety: >-
+    Was al het fruit onder stromend water voor het snijden en houd de schaal
+    onder 5 °C; gesneden fruit is een groeimedium voor bacteriën.
+allergens: [noten]
+cross_refs: [R191, R187, R163]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Chlada l'fawakih is de gangbare Darija-aanduiding voor fruitsalade, maar
+      heeft geen vaste Arabische spelling in Marokkaans gebruik; daarom is die
+      hier niet opgenomen. Laat een Marokkaanse lezer haar aanvullen.
+    - >-
+      Of kaneel en oranjebloesemwater in heel Marokko bij fruit horen of vooral
+      bij sinaasappel, is niet vastgesteld. Een Marokkaanse kok moet dit
+      bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R194-hero, status: outstanding}
+  steps:
+    - {id: R194-step-snijden, status: outstanding, caption: "Alle stukken fruit op dezelfde maat gesneden naast de schaal"}

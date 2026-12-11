@@ -1,0 +1,168 @@
+id: R041
+slug: bakoula
+chapter: salades
+title_nl: Bakoula — malvasalade met ingemaakte citroen
+name_darija: bakoula / khoubiza
+name_ar: بقولة
+region: Casablanca en de Doukkala
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 45, rest: 20, rest_label: afkoelen}
+intro: >-
+  Bakoula wordt gemaakt van malva, een wild blad dat in het voorjaar op de
+  Marokkaanse velden groeit en op de markt in grote bundels wordt verkocht. Het
+  blad wordt gestoomd, uitgeknepen, fijngehakt en daarna met knoflook, komijn,
+  ingemaakte citroen en olijven gestoofd tot een dichte, donkergroene massa.
+  Buiten Marokko is malva moeilijk te vinden; spinazie met een deel snijbiet
+  komt er het dichtst bij, al is de smaak minder aards.
+equipment:
+  - item: grote pan met deksel of stoommandje
+  - item: vergiet
+  - item: scherp hakmes
+    alt: een keukenmachine, kort gepulseerd
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1"
+        unit: kg
+        item: malva (bakoula)
+        where: Bij Marokkaanse winkels in het voorjaar, vaak als khoubiza.
+        substitute: 700 g spinazie met 300 g snijbiet; de smaak is minder aards
+      - qty: "8"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in kleine blokjes
+      - qty: "100"
+        unit: g
+        item: rode olijven
+        note: ontpit, gehalveerd
+      - qty: "7"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "2"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Was de malva in drie of vier bakken water tot er geen zand meer op de bodem
+      achterblijft, en pluk de dikke stelen eruit.
+    uses: [malva (bakoula)]
+    time: 15 minuten
+    sense: Het eerste water is bruin van zand, het laatste blijft helder.
+    done_when: Het waswater is helder en de bladeren liggen zonder stelen klaar.
+    mistake: >-
+      Wild blad is zanderig. Eén keer wassen is nooit genoeg en zand in de
+      bakoula ruïneert het gerecht.
+  - do: >-
+      Stoom of kook de bladeren in een pan met een laagje water tot ze volledig
+      ingezakt zijn.
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      Het volume zakt tot een tiende in en de bladeren worden diep donkergroen.
+    done_when: Er zijn geen stevige bladeren meer; alles is slap.
+  - do: >-
+      Giet de bladeren af en knijp ze in porties met de handen volledig uit boven
+      het vergiet.
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Er loopt donkergroen vocht uit; de bal blad wordt compact en zwaar.
+    done_when: Er komt bij het knijpen bijna geen vocht meer uit.
+    mistake: >-
+      Niet goed uitknijpen geeft een waterige bakoula die in de pan niet meer
+      wil indikken.
+  - do: Hak de uitgeknepen bladeren fijn op een plank.
+    time: 8 minuten
+    sense: De massa wordt een dicht, donkergroen mengsel zonder lange draden.
+    done_when: Er zijn geen stukken blad groter dan een halve centimeter.
+  - do: >-
+      Verhit de olijfolie in de pan, bak de geplette knoflook kort en voeg de
+      komijn, het paprikapoeder en de chili toe.
+    uses: [olijfolie, knoflook, gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De knoflook ruikt zoet en de olie kleurt rood van het paprikapoeder.
+    done_when: De knoflook is zacht en nergens bruin.
+  - do: >-
+      Voeg het gehakte blad toe met het zout en stoof alles tot het vocht
+      verdampt is en de massa glanst.
+    uses: [zout]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De massa wordt donkerder, dikker en begint aan de pan te glijden in plaats
+      van te plakken.
+    done_when: Er staat geen vocht meer in de pan en de massa houdt samen.
+  - do: >-
+      Roer de ingemaakte citroen, de olijven en het citroensap erdoor en laat
+      alles nog kort meestoven.
+    uses: [ingemaakte citroen, rode olijven, citroensap]
+    time: 5 minuten
+    heat: laag vuur
+    sense: De citroen geeft een scherpe, zoute geur af die door de massa trekt.
+    done_when: De citroen en olijven zijn gelijkmatig verdeeld en warm.
+  - do: >-
+      Laat de bakoula tot lauw afkoelen en maak hem af met olijfolie.
+    uses: [olijfolie]
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Lauw wordt de zoute en zure toon duidelijker.
+    done_when: De bakoula is lauw en glanst.
+chefs_secrets:
+  - >-
+    Uitknijpen is de belangrijkste handeling in dit recept. Hoe droger het blad,
+    hoe beter de bakoula.
+  - >-
+    Zout voorzichtig. De ingemaakte citroen en de olijven brengen allebei veel
+    zout mee; zout pas aan het eind definitief.
+  - >-
+    Hak met de hand in plaats van met de machine als u kunt. Een machine maakt er
+    moes van en bakoula hoort structuur te houden.
+variations:
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met spinazie en snijbiet in plaats van malva werkt de techniek precies
+      hetzelfde; noem het dan geen bakoula maar een bladsalade.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken gaan er groene in plaats van rode olijven in, en wordt
+      er meer ingemaakte citroen gebruikt.
+serving: >-
+  Lauw of koud met brood als voorgerecht, of als bijgerecht bij vis. Vast
+  onderdeel van een mezze in Casablanca.
+storage:
+  fridge: Vier dagen in een gesloten bak bij 4 °C.
+  freezer: Drie maanden bij -18 °C.
+  reheat: Niet nodig; bakoula wordt lauw of koud gegeten.
+allergens: []
+cross_refs: [R038, R047, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R041-hero, status: outstanding}
+  steps: []

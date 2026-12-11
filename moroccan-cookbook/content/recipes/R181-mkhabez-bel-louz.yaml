@@ -1,0 +1,212 @@
+id: R181
+slug: mkhabez-bel-louz
+chapter: gebak
+title_nl: Mkhabez — amandelkoekjes met wit glazuur
+name_darija: mkhabez
+name_ar: null
+region: Fez
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 14, rest: 120, rest_label: glazuur laten uitharden}
+intro: >-
+  Mkhabez behoort tot het fijne werk van de Marokkaanse patisserie: kleine
+  amandelkoekjes, bleek gebakken en daarna in een spierwit suikerglazuur
+  gedoopt dat hard opdroogt en glanst als porselein. Zij staan op bruiloften en
+  bij verlovingen op etagères, soms met een stukje zilverblad of een
+  gekonfijte amandel erop. Het glazuur is de hele kunst: te dun en het trekt
+  door, te dik en het blijft als een schil op het koekje liggen.
+equipment:
+  - item: bakplaat met bakpapier
+  - item: mengschaal
+  - item: twee vorken om te dopen
+    alt: een kleine tang
+  - item: rooster boven een bord
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: amandelpoeder
+        substitute: geblancheerde amandelen, zelf gemalen en daarna gezeefd
+      - qty: "150"
+        unit: g
+        item: poedersuiker
+      - qty: "1"
+        unit: stuk
+        item: eieren
+      - qty: "40"
+        unit: g
+        item: ongezouten boter
+        note: gesmolten
+      - qty: "2"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "1"
+        unit: tl
+        item: citroenen
+        note: alleen de geraspte schil
+      - qty: "0,5"
+        unit: tl
+        item: bakpoeder
+      - qty: "1"
+        unit: snuf
+        item: zout
+  - group: topping
+    items:
+      - qty: "300"
+        unit: g
+        item: poedersuiker
+        note: gezeefd, voor het glazuur
+      - qty: "1"
+        unit: stuk
+        item: eiwit
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "20"
+        unit: stuk
+        item: geblancheerde amandelen
+        optional: true
+steps:
+  - do: >-
+      Meng het amandelpoeder met de poedersuiker, het bakpoeder, het zout en de
+      citroenrasp.
+    uses: [amandelpoeder, poedersuiker, bakpoeder, zout, citroenen]
+    time: 5 minuten
+    sense: Het poeder is egaal beige en ruikt naar amandel en citroen.
+    done_when: Er zijn geen witte strepen poedersuiker meer te zien.
+  - do: >-
+      Kneed het ei, de gesmolten boter en het oranjebloesemwater erdoor tot een
+      stevige spijs.
+    uses: [eieren, ongezouten boter, oranjebloesemwater]
+    time: 8 minuten
+    sense: >-
+      De spijs is samenhangend en licht vettig en laat zich rollen zonder te
+      breken.
+    done_when: De spijs plakt aan zichzelf en niet aan uw handen.
+    mistake: >-
+      Te vochtige spijs vloeit in de oven uit; voeg vocht per halve eetlepel
+      toe.
+  - do: >-
+      Rol ballen van vijfentwintig gram en druk ze tot schijfjes van een
+      centimeter dik.
+    time: 12 minuten
+    sense: >-
+      De schijfjes zijn glad en gelijk van maat; de rand is rond en niet
+      gescheurd.
+    done_when: Er liggen ongeveer dertig gelijke schijfjes klaar.
+  - do: >-
+      Bak de koekjes in een oven van 160 °C tot zij net van onderen kleuren en
+      boven bleek blijven.
+    time: 12-14 minuten
+    heat: oven 160 °C
+    sense: >-
+      De bovenkant blijft ivoorwit en de onderrand wordt net goud; het koekje
+      voelt nog zacht aan.
+    done_when: De onderkant kleurt en de bovenkant is nog bleek.
+    mistake: >-
+      Bruine koekjes zijn onder wit glazuur lelijk en bitter; bak bleek.
+  - do: >-
+      Laat de koekjes volledig afkoelen op een rooster.
+    time: 40 minuten
+    sense: Koud zijn de koekjes stevig en droog aan de buitenkant.
+    done_when: De koekjes zijn koud en voelen niet meer warm aan de onderkant.
+  - do: >-
+      Klop het eiwit los en roer de gezeefde poedersuiker, het citroensap en het
+      oranjebloesemwater erdoor tot een dik glazuur.
+    uses: [eiwit, poedersuiker, citroensap, oranjebloesemwater]
+    time: 8 minuten
+    sense: >-
+      Het glazuur is spierwit en valt in een dikke band van de lepel die
+      langzaam dichttrekt.
+    done_when: Een spoor door het glazuur sluit zich in vijf seconden.
+    mistake: >-
+      Een dun glazuur trekt in het koekje en droogt doorschijnend op in plaats
+      van wit.
+  - do: >-
+      Doop elk koekje met twee vorken in het glazuur en strijk de onderkant af.
+    time: 12 minuten
+    sense: >-
+      Het glazuur bedekt het koekje in een dunne witte laag waar de amandel niet
+      doorheen schijnt.
+    done_when: Elk koekje is rondom wit en de onderkant is afgestreken.
+  - do: >-
+      Zet er zo nodig een amandel op en laat de koekjes twee uur hard worden.
+    uses: [geblancheerde amandelen]
+    time: 120 minuten
+    sense: >-
+      Het glazuur verliest zijn glans van nat en wordt mat en hard; een nagel
+      laat geen spoor meer achter.
+    done_when: Het glazuur is hard en laat geen vingerafdruk achter.
+chefs_secrets:
+  - >-
+    Bak bleek op 160 °C. Alles wat onder wit glazuur bruin is, kleurt erdoor en
+    bederft het porseleineffect.
+  - >-
+    Het glazuur moet een spoor vasthouden dat in vijf seconden dichttrekt. Dat
+    is de enige maat die telt.
+  - >-
+    Doop koude koekjes. Op een lauw koekje smelt het glazuur en trekt het in.
+  - >-
+    Laat de koekjes twee uur open staan, niet in een doos. Glazuur hardt uit
+    door te drogen, niet door te koelen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een stukje eetbaar zilverblad op het glazuur, zoals op bruiloften in
+      Fez gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rozenwater in plaats van oranjebloesemwater in het glazuur.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder eiwit, met alleen poedersuiker en water; minder glanzend maar
+      geschikt voor wie rauw ei wil vermijden.
+serving: >-
+  Koud op een etagère of in papieren vormpjes bij de thee. Zij zijn klein en
+  zoet; twee per persoon is genoeg.
+storage:
+  fridge: >-
+    Niet in de koelkast; het glazuur wordt daar plakkerig. Droog en gesloten
+    bij kamertemperatuur tien dagen.
+  freezer: >-
+    Niet aanbevolen; het glazuur barst en wordt na ontdooien nat en
+    doorschijnend.
+  reheat: Niet van toepassing; deze koekjes worden koud gegeten.
+  safety: >-
+    Het glazuur bevat rauw eiwit en wordt niet verhit; maak het niet voor
+    kinderen, zwangeren, ouderen of zieken.
+allergens: [noten, ei, melk]
+cross_refs: [R172, R171, R182]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Arabische spelling van mkhabez is hier niet opgenomen omdat het woord
+      in het Darija verschillend wordt geschreven. Laat een Marokkaanse lezer de
+      schrijfwijze aanvullen.
+    - >-
+      De toeschrijving aan Fez is in dit boek als onzeker aangemerkt. Mkhabez
+      staat op feesttafels in het hele land en wij hebben geen bron die een stad
+      als herkomst vastlegt; laat een Marokkaanse kok dit bevestigen of
+      corrigeren.
+    - >-
+      Het glazuur bevat rauw eiwit. Een voedselveiligheidsdeskundige moet voor
+      publicatie bepalen of het boek hier gepasteuriseerd eiwit moet
+      voorschrijven in plaats van waarschuwen.
+sources: [model-knowledge]
+images:
+  hero: {id: R181-hero, status: outstanding}
+  steps:
+    - {id: R181-step-glazuur, status: outstanding, caption: "Het dikke witte glazuur dat een spoor vasthoudt"}
+    - {id: R181-step-dopen, status: outstanding, caption: "Het koude koekje met twee vorken in het glazuur gedoopt"}

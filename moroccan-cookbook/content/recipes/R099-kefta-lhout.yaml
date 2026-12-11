@@ -1,0 +1,252 @@
+id: R099
+slug: kefta-lhout
+chapter: vis
+title_nl: Kefta l'hout — visballetjes in tomatensaus
+name_darija: kefta l'hout
+name_ar: كفتة الحوت
+region: de Marokkaanse kust
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 40, cook: 40, rest: 30, rest_label: balletjes koelen}
+intro: >-
+  Visballetjes zijn aan de kust een manier om met een halve kilo vis vier
+  mensen te eten te geven, en tegelijk een gerecht waar kinderen graag aan
+  tafel voor komen omdat er geen graat in zit. Het bindmiddel is brood dat in
+  melk is geweekt, niet ei alleen, en dat maakt het verschil tussen een stevig
+  balletje en een luchtig balletje. Ze garen in de saus, niet ervoor; dat houdt
+  ze zacht en geeft de tomaat de smaak van de vis mee.
+equipment:
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: keukenmachine
+    alt: >-
+      twee messen en een stevige plank; hak de vis dan tot een grove pasta
+  - item: mengkom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: verse witte vis
+        note: zonder graat
+        substitute: kabeljauw, zeewolf of wijting; alle magere witte vis past
+      - qty: "60"
+        unit: g
+        item: oud brood
+        note: zonder korst
+      - qty: "100"
+        unit: ml
+        item: volle melk
+      - qty: "1"
+        unit: stuk
+        item: eieren
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: geraspt en uitgelekt
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "2"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "5"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "200"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Week het brood in de melk tot het volledig zacht is en knijp het daarna
+      goed uit.
+    uses: [oud brood, volle melk]
+    time: 8 minuten
+    sense: Het brood is doorweekt en valt tussen uw vingers uiteen.
+    done_when: Het brood is zacht en het overtollige vocht is eruit geknepen.
+  - do: >-
+      Hak de vis in de keukenmachine tot een grove pasta, in korte pulsen.
+    uses: [verse witte vis]
+    time: 5 minuten
+    sense: >-
+      De massa is grof en plakkerig, met nog kleine stukjes vis erin te zien.
+    done_when: De vis is gehakt maar nog niet glad.
+    mistake: >-
+      Te lang draaien geeft een gladde, gummiachtige massa.
+  - do: >-
+      Meng de vis met het brood, het ei, de geraspte ui, de kruiden, de knoflook,
+      de komijn, de paprika en het zout en kneed alles kort door.
+    uses: [eieren, uien, verse koriander, verse peterselie, knoflook, gemalen komijn, zoete paprikapoeder, zout]
+    time: 8 minuten
+    sense: >-
+      De massa is samenhangend, licht plakkerig en laat zich tot een bal rollen
+      die niet uitzakt.
+    done_when: Een proefballetje blijft heel in uw hand.
+  - do: >-
+      Draai balletjes van ongeveer drie centimeter, zet ze op een schaal en laat
+      ze in de koelkast opstijven.
+    time: 30 minuten
+    sense: De balletjes voelen stevig aan en vervormen niet onder hun eigen gewicht.
+    done_when: De balletjes houden hun vorm als u ze optilt.
+    mistake: >-
+      Zonder koelen vallen de balletjes in de saus uiteen.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de knoflook ruikt zoet.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Wrijf de saffraan fijn, strooi haar met de paprika, de komijn en het zout
+      in de pan en schep alles door.
+    uses: [saffraandraadjes, zoete paprikapoeder, gemalen komijn, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt dieprood en de specerijen gaan sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat de saus inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij en breng de saus aan een zachte kook.
+    uses: [water]
+    time: 4 minuten
+    heat: middellaag vuur
+    sense: De saus pruttelt zacht en is dik genoeg om een lepel te bedekken.
+    done_when: De saus kookt zacht en gelijkmatig.
+  - do: >-
+      Leg de balletjes voorzichtig in de saus, dek de pan af en laat ze garen
+      zonder te roeren.
+    time: 18-20 minuten
+    heat: laag vuur
+    sense: >-
+      De balletjes worden mat wit en stijgen iets op; de saus kleurt donkerder
+      van het visvocht.
+    done_when: >-
+      Een balletje is in het midden ondoorzichtig en 63 °C in de kern.
+    mistake: >-
+      Roeren breekt de balletjes; schud desnoods alleen de pan.
+  - do: >-
+      Laat de saus met het deksel eraf vijf minuten inkoken, roer het citroensap
+      erdoor en strooi de koriander erover.
+    uses: [citroensap, verse koriander]
+    time: 7 minuten
+    heat: middellaag vuur
+    sense: De saus is dik en rood en loopt niet meer uit elkaar.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Brood in melk, niet alleen ei. Ei alleen maakt de balletjes stevig; brood
+    maakt ze luchtig en houdt ze sappig.
+  - >-
+    Gaar de balletjes in de saus en bak ze niet voor. Dat houdt ze zacht en
+    geeft de saus de smaak van de vis.
+  - >-
+    Knijp de geraspte ui uit. Uiensap maakt de massa te los om te rollen.
+  - >-
+    Een halve kilo vis is genoeg voor vier mensen als er brood in de massa zit.
+    Dat is waarom dit gerecht aan de kust bestaat.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een gepocheerd ei per persoon in de saus gedraaid tegen het einde,
+      zoals bij de keftatajine met vlees.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met sardinefilet in plaats van witte vis; de balletjes worden donkerder en
+      veel krachtiger van smaak.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de goedkoopste witte vis van de dag en honderd gram brood in plaats
+      van zestig; dat strekt de portie verder.
+serving: >-
+  In diepe borden met khobz, of met gestoomde couscous of rijst. Kindvriendelijk,
+  want er zit geen graat in. Wordt uit één schaal gedeeld.
+storage:
+  fridge: Bereide vis één dag bij 4 °C.
+  freezer: >-
+    Rauw en ongekookt één maand bij -18 °C; gaar ze daarna vanuit bevroren
+    toestand tien minuten langer in de saus.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: >-
+    Gehakte vis bederft sneller dan hele vis. Houd de massa gekoeld, werk snel
+    en bereid haar dezelfde dag.
+allergens: [vis, gluten, melk, ei]
+cross_refs: [R073, R074, R093]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Visballetjes in tomatensaus worden langs de hele Marokkaanse kust
+      gemaakt; wij hebben geen bron die een bepaalde stad of streek als
+      oorsprong aanwijst, en de toeschrijving blijft daarom algemeen. Laat een
+      Marokkaanse kok bevestigen of er een regionale standaardversie bestaat.
+sources: [model-knowledge]
+images:
+  hero: {id: R099-hero, status: outstanding}
+  steps: []

@@ -1,0 +1,244 @@
+id: R070
+slug: rfissa
+chapter: tajine-kip
+title_nl: Rfissa — kip met msemen, linzen en fenegriek
+name_darija: rfissa
+name_ar: رفيسة
+region: Fez en Rabat
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 50, cook: 95, rest: 0}
+intro: >-
+  Rfissa wordt traditioneel gemaakt voor een vrouw die net bevallen is: de
+  fenegriek staat bekend als versterkend en de schaal is bedoeld om te delen.
+  Gescheurde msemen of trid vormt de bodem, daarop komt kip die in een
+  bouillon met ras el hanout, linzen en fenegriek is gestoofd, en de hele schaal
+  wordt overgoten met die bouillon. Het brood zuigt zich vol en dat is het punt.
+  Fenegriek is bitter; de hoeveelheid is bewust klein.
+equipment:
+  - item: ruime pan met deksel
+  - item: grote platte schaal
+    alt: een ronde houten schaal, zoals het traditioneel gaat
+  - item: zeef
+  - item: stoommandje
+    alt: niet nodig als u de msemen in de oven warmt
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: hele kip
+        note: in vier stukken
+      - qty: "5"
+        unit: stuk
+        item: uien
+        note: in dunne halve ringen
+      - qty: "5"
+        unit: teen
+        item: knoflook
+      - qty: "150"
+        unit: g
+        item: bruine linzen
+      - qty: "3"
+        unit: el
+        item: fenegriek (helba)
+        where: Bij Marokkaanse en Turkse winkels als helba of fenegriekzaad.
+      - qty: "60"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een halve theelepel extra zout
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "2"
+        unit: tl
+        item: ras el hanout
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+  - group: deeg
+    items:
+      - qty: "8"
+        unit: stuk
+        item: warqa-vellen
+        note: of msemen volgens R019
+        substitute: 6 msemen, of trid als u die kunt maken
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Week de fenegriek in warm water zodat de bitterheid eruit trekt. Giet het
+      water daarna weg.
+    uses: [fenegriek (helba)]
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Het water wordt geelbruin en ruikt sterk en bitter.
+    done_when: De zaden zijn opgezwollen en het weekwater is weggegooid.
+    mistake: >-
+      Fenegriek zonder weken en met het weekwater erbij maakt de hele schaal
+      bitter.
+  - do: >-
+      Kook de geweekte fenegriek in schoon water tot de zaden zacht zijn en giet
+      ze af.
+    uses: [water]
+    time: 25-30 minuten
+    heat: middellaag vuur
+    sense: De zaden worden zacht en geven een lichte slijmlaag af.
+    done_when: Een zaadje laat zich tussen de vingers pletten.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de ras el hanout, de gember, de
+      kurkuma, de zwarte peper en het zout.
+    uses: [saffraandraadjes, ras el hanout, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het mengsel is donker oranjebruin en ruikt complex en warm.
+    done_when: De saffraan is tot poeder gewreven.
+  - do: >-
+      Verhit de olijfolie met de smen, leg de kipstukken erin en voeg het
+      kruidenmengsel, de uienringen, de knoflook en de helft van de kruiden toe.
+    uses: [olijfolie, smen, hele kip, uien, knoflook, verse peterselie, verse koriander]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De ui zakt in tot een derde en de pan wordt donker oranjebruin en zeer
+      geurig.
+    done_when: De ui is geslonken en de kip is overal bedekt.
+  - do: >-
+      Giet het water erbij, breng alles aan de kook en schep het schuim eraf.
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: Er komt grijs schuim op dat u met een lepel verwijdert.
+    done_when: Het schuim is weg en de bouillon kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, voeg de linzen toe en laat alles samen stoven met het
+      deksel erop.
+    uses: [bruine linzen]
+    time: 40 minuten
+    heat: laag vuur
+    sense: >-
+      De bouillon wordt donker en dikker; de linzen worden zacht en de ui valt
+      volledig uiteen.
+    done_when: >-
+      De linzen zijn zacht en het vlees laat los van het bot; 75 °C bij het
+      dijbeen.
+  - do: >-
+      Voeg de gekookte fenegriek toe en laat alles nog kort samen trekken.
+    time: 10 minuten
+    heat: laag vuur
+    sense: >-
+      De bouillon wordt licht stroperig van de fenegriek en krijgt een warme,
+      licht bittere ondertoon.
+    done_when: De fenegriek is door de bouillon verdeeld en alles is heet.
+    mistake: >-
+      Meer dan drie eetlopen fenegriek maakt de schaal onaangenaam bitter; de
+      hoeveelheid is bewust klein.
+  - do: >-
+      Scheur de msemen of de warqa-vellen met de handen in grove stukken en
+      stoom of warm ze tot ze zacht en warm zijn.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    heat: stoom of oven op 150 °C
+    sense: De stukken worden soepel en warm en plakken licht aan elkaar.
+    done_when: Het brood is warm en buigzaam, nergens hard.
+  - do: >-
+      Leg het gescheurde brood als een bed op de platte schaal en schep een deel
+      van de bouillon erover zodat het zich volzuigt.
+    time: 4 minuten
+    sense: >-
+      Het brood zwelt op en wordt donker; het neemt de bouillon zichtbaar in
+      zich op.
+    done_when: Het brood is vochtig maar staat niet onder water.
+    mistake: >-
+      Alle bouillon in één keer erover geeft een papperig bed; houd de helft
+      apart voor tafel.
+  - do: >-
+      Schik de kipstukken op het brood en verdeel de linzen, de fenegriek en de
+      ui eroverheen.
+    time: 4 minuten
+    sense: De schaal is vol en de kleuren liggen in lagen.
+    done_when: Alles ligt op de schaal met de kip in het midden.
+  - do: >-
+      Strooi de peterselie erover en zet de schaal op tafel met de rest van de
+      bouillon in een kan ernaast.
+    time: 2 minuten
+    sense: De schaal damp af en ruikt naar ras el hanout en smen.
+    done_when: De schaal staat heet op tafel met bouillon ernaast.
+chefs_secrets:
+  - >-
+    Week de fenegriek en gooi het weekwater weg. Dat is het verschil tussen een
+    warme, licht bittere schaal en een oneetbaar bittere.
+  - >-
+    Houd de helft van de bouillon apart. Het brood drinkt meer dan u denkt en op
+    tafel wil iedereen nog een schep.
+  - >-
+    Scheur het brood met de handen, snijd het niet. Gescheurde randen nemen de
+    bouillon beter op dan gesneden randen.
+  - >-
+    Smen is hier geen vervangbaar detail. Zijn gerijpte, zoute toon is waar
+    rfissa naar hoort te ruiken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met trid, het nog dunnere en in reepjes gescheurde deeg, in plaats van
+      msemen is dit de versie die in Fez als de echte geldt.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kalkoen of duif in plaats van kip wordt de schaal feestelijker en de
+      kooktijd langer.
+  - kind: budget
+    traditional: false
+    text: >-
+      Met kippenbouten en wat extra linzen voedt deze schaal zes personen; het
+      brood doet het meeste werk.
+serving: >-
+  Op één grote platte schaal in het midden van de tafel, met de handen of met
+  brood gegeten. Bouillon in een kan ernaast.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C, kip en bouillon apart van het brood; gedrenkt brood
+    bewaart niet.
+  freezer: Twee maanden bij -18 °C, alleen de kip met bouillon en linzen.
+  reheat: >-
+    Warm de bouillon met kip tot 75 °C en scheur verse msemen; het bed wordt
+    altijd vers opgebouwd.
+  safety: Kip moet een kerntemperatuur van 75 °C bereiken.
+allergens: [gluten, melk]
+cross_refs: [R019, R069, R034]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R070-hero, status: outstanding}
+  steps:
+    - {id: R070-step-scheuren, status: outstanding, caption: De msemen die met de handen in grove stukken wordt gescheurd}
+    - {id: R070-step-bouillon, status: outstanding, caption: De bouillon die over het bed van brood wordt geschept}

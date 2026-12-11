@@ -1,0 +1,148 @@
+id: R018
+slug: harcha
+chapter: brood
+title_nl: Harcha — griesmeelbrood uit de koekenpan
+name_darija: harcha
+name_ar: حرشة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 20, rest: 15, rest_label: wellen}
+intro: >-
+  Harcha lijkt op een dikke, zandige koek en wordt gemaakt zonder gist en zonder
+  kneden. Griesmeel, boter, melk en een beetje zout gaan samen tot een
+  kruimelig deeg dat in de pan tot een goudbruine schijf bakt, met een korst die
+  aan fijn zand doet denken. Het is het brood van de snelle ochtend en van de
+  theetafel in de namiddag, warm opengesneden en gevuld met boter, honing of
+  kaas. Het geheim is het wellen: geef het griesmeel tijd.
+equipment:
+  - item: koekenpan met dikke bodem
+    alt: een gietijzeren plaat
+  - item: kom
+  - item: ring of deksel om rond te vormen
+    alt: met de hand vormen gaat ook
+ingredients:
+  - group: deeg
+    items:
+      - qty: "400"
+        unit: g
+        item: fijne griesmeel (smida)
+        note: plus extra om te bestuiven
+      - qty: "100"
+        unit: g
+        item: boter
+        note: zacht, op kamertemperatuur
+      - qty: "2"
+        unit: el
+        item: kristalsuiker
+      - qty: "1"
+        unit: tl
+        item: bakpoeder
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "200"
+        unit: ml
+        item: volle melk
+        note: lauw
+  - group: topping
+    items:
+      - qty: "3"
+        unit: el
+        item: honing
+      - qty: "30"
+        unit: g
+        item: boter
+        note: om te vullen
+steps:
+  - do: >-
+      Meng de griesmeel, de suiker, het bakpoeder en het zout in een kom en wrijf
+      de zachte boter er met de vingers door.
+    uses: [fijne griesmeel (smida), kristalsuiker, bakpoeder, zout, boter]
+    time: 6 minuten
+    sense: >-
+      Het mengsel wordt kruimelig als vochtig zand en de korrels raken allemaal
+      bevet.
+    done_when: Er zijn geen boterklontjes meer te zien en alles is egaal geel.
+    mistake: >-
+      Gesmolten boter in plaats van zachte boter geeft een vette, zware harcha.
+  - do: >-
+      Giet de lauwe melk er in delen bij en breng alles voorzichtig samen. Kneed
+      niet; druk het deeg alleen aan.
+    uses: [volle melk]
+    time: 4 minuten
+    sense: >-
+      Het deeg blijft korrelig maar houdt nu samen als u een handvol in de hand
+      knijpt.
+    done_when: Het deeg valt niet meer uiteen als u er een bal van vormt.
+    mistake: Kneden maakt harcha hard; het hoort kruimelig te blijven.
+  - do: >-
+      Laat het deeg rusten zodat de griesmeel de melk opneemt.
+    time: 15 minuten
+    heat: kamertemperatuur
+    sense: Het deeg wordt stijver en voelt minder nat aan.
+    done_when: Er staat geen vrije melk meer in de kom.
+  - do: >-
+      Bestuif het werkblad met griesmeel, druk het deeg uit tot een lap van
+      anderhalve centimeter dik en steek er ronde schijven uit.
+    time: 6 minuten
+    sense: Het deeg laat zich drukken maar brokkelt aan de randen; dat is normaal.
+    done_when: De schijven zijn gelijk dik met redelijk nette randen.
+  - do: >-
+      Verhit de droge pan en bak de schijven op laag vuur aan de eerste kant.
+    time: 7-8 minuten
+    heat: laag vuur
+    sense: >-
+      De onderkant kleurt langzaam goudbruin en er vormt zich een korst met een
+      zandige textuur.
+    done_when: De onderkant is gelijkmatig goudbruin en de schijf laat los.
+    mistake: >-
+      Hoog vuur geeft een donkere korst met een rauwe kern; harcha heeft tijd
+      nodig om door te garen.
+  - do: Keer de schijven en bak de tweede kant.
+    time: 7-8 minuten
+    heat: laag vuur
+    sense: De harcha komt licht op en voelt stevig aan.
+    done_when: Beide kanten zijn goudbruin en een doorgesneden harcha is droog in het midden.
+  - do: >-
+      Snijd de harcha warm open en vul hem met boter en honing, of geef die
+      apart.
+    uses: [honing, boter]
+    time: 3 minuten
+    sense: De boter smelt direct in de warme, poreuze kruim.
+    done_when: De harcha staat warm en gevuld op tafel.
+chefs_secrets:
+  - >-
+    Gebruik fijne griesmeel voor een zachte harcha en grove voor een zandiger
+    korst. Een mengsel van beide geeft het beste van twee.
+  - >-
+    Bak in een droge pan. Harcha heeft genoeg boter in zich; extra vet maakt hem
+    zwaar en vlekkig.
+  - >-
+    Een eetlepel honing door het deeg maakt de korst donkerder en de smaak
+    ronder, zonder dat het een zoet gebak wordt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Een hartige versie zonder suiker, met een handvol geraspte kaas door het
+      deeg, wordt in het noorden vaak gemaakt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met lben in plaats van melk wordt de harcha luchtiger en licht zuur.
+serving: >-
+  Warm bij het ontbijt of bij de thee, opengesneden met boter, honing, jben of
+  amlou. Koud is harcha droog, dus eet hem vers.
+storage:
+  fridge: Twee dagen in een gesloten bak.
+  freezer: Twee maanden bij -18 °C, gebakken en afgekoeld.
+  reheat: Kort in een droge pan tot de korst weer knapperig is.
+allergens: [gluten, melk]
+cross_refs: [R002, R007, R013]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R018-hero, status: outstanding}
+  steps: []

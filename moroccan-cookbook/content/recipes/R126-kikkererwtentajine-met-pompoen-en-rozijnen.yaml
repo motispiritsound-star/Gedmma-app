@@ -1,0 +1,220 @@
+id: R126
+slug: kikkererwtentajine-met-pompoen-en-rozijnen
+chapter: vegetarisch
+title_nl: Kikkererwtentajine met pompoen en rozijnen
+name_darija: tajine hommos bel qar3a
+name_ar: null
+region: heel Marokko
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 85, rest: 720, rest_label: "kikkererwten weken, de nacht ervoor"}
+intro: >-
+  Dit is een tajine die zijn zoetheid uit twee richtingen haalt: uit pompoen die
+  tijdens het stoven stroperig wordt, en uit rozijnen die opzwellen in het
+  kookvocht. De kikkererwten houden daar tegenwicht tegen, want zij blijven
+  stevig en nootachtig. Het is een gerecht zonder vlees dat toch vult, en
+  daarmee een van de schalen die in veel huizen op tafel komt wanneer vlees te
+  duur is of niemand erom vraagt.
+equipment:
+  - item: ruime schaal om te weken
+  - item: brede pan met deksel
+    alt: een tajine op een vlamverdeler
+  - item: schuimspaan
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "300"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+        substitute: 2 potten kikkererwten uit pot; dan vervalt stap 1 en stap 4
+      - qty: "700"
+        unit: g
+        item: pompoen
+        note: in blokken van 4 cm
+      - qty: "80"
+        unit: g
+        item: rozijnen
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: in halve ringen
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: honing
+      - qty: "800"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: tl
+        item: kaneel
+        note: gemalen
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: sesamzaad
+        note: geroosterd
+steps:
+  - do: >-
+      Laat de kikkererwten een nacht in ruim koud water weken; zij moeten drie
+      vingers onder water staan.
+    uses: [gedroogde kikkererwten]
+    time: 12 uur
+    sense: >-
+      De erwten verdubbelen in volume en hun huid trekt glad; het water wordt
+      licht troebel.
+    done_when: Een erwt laat zich met een nagel doorklieven.
+    mistake: >-
+      Te weinig water; de bovenste laag blijft dan hard en gaart nooit mee.
+  - do: >-
+      Giet de kikkererwten af en spoel ze schoon.
+    time: 3 minuten
+    sense: Het spoelwater schuimt eerst en loopt daarna helder weg.
+    done_when: Het spoelwater is helder.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: >-
+      De ringen zakken in, worden glazig en krijgen aan de randen een lichte
+      kleur.
+    done_when: De ui is doorschijnend en zoet van geur.
+  - do: >-
+      Strooi het kruidenmengsel erover, schep het door en doe de kikkererwten
+      met het water erbij.
+    uses: [kaneel, gemalen gember, kurkuma, saffraandraadjes, zwarte peper, zout, water]
+    time: 5 minuten
+    heat: hoog vuur
+    sense: Het vocht kleurt geel en de specerijen ruiken warm en zoet.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de kikkererwten garen; schep
+      het schuim dat bovenkomt eraf.
+    time: 50-60 minuten
+    heat: laag vuur
+    sense: >-
+      Er vormt zich grijs schuim aan de rand; de erwten zwellen op en het vocht
+      wordt lichtgeel en iets dikker.
+    done_when: Een kikkererwt is tot in de kern zacht maar valt niet uiteen.
+    mistake: >-
+      Zout schaadt kikkererwten niet, maar te hard koken breekt ze; houd het
+      vuur laag.
+  - do: >-
+      Leg de blokken pompoen op de kikkererwten en strooi de rozijnen eromheen.
+    uses: [pompoen, rozijnen]
+    time: 4 minuten
+    sense: De pompoen is feloranje en de rozijnen liggen nog hard en gerimpeld.
+    done_when: Alles ligt in één laag in de pan.
+  - do: >-
+      Dek de pan af en laat de pompoen garen zonder te roeren.
+    time: 20-25 minuten
+    heat: laag vuur
+    sense: >-
+      De pompoen wordt donkerder oranje en doorschijnend aan de randen; de
+      rozijnen zijn dik en glanzend.
+    done_when: Een mespunt gaat zonder weerstand door een blok pompoen.
+    mistake: >-
+      Roeren in deze fase maakt pompoenpuree van uw tajine; schud de pan hoogstens.
+  - do: >-
+      Roer de honing door het kookvocht aan de rand van de pan en laat het
+      geheel met het deksel eraf inkoken.
+    uses: [honing]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: >-
+      Het vocht wordt stroperig en goudgeel en laat een glans op de pompoen
+      achter.
+    done_when: Er staat een dikke saus op de bodem, geen water.
+  - do: >-
+      Strooi de koriander en het sesamzaad erover en dien op.
+    uses: [verse koriander, sesamzaad]
+    time: 3 minuten
+    sense: Het sesamzaad knispert over de zachte pompoen.
+    done_when: De schaal staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Gaar de kikkererwten volledig voordat de pompoen erbij komt. Zij hebben een
+    uur nodig, de pompoen twintig minuten.
+  - >-
+    De honing gaat er pas aan het eind in. Vroeg toegevoegd karamelliseert hij
+    op de bodem en wordt bitter.
+  - >-
+    Gebruik een vastkokende pompoen, bijvoorbeeld flespompoen; waterige soorten
+    vallen in deze stooftijd uiteen.
+  - >-
+    Het weekwater weggooien en opnieuw beginnen maakt de kikkererwten lichter
+    verteerbaar.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In het zuiden met een extra snuf kaneel en gedroogde abrikozen naast de
+      rozijnen, dichter bij een zoete tfaya.
+  - kind: budget
+    traditional: true
+    text: >-
+      Gedroogde kikkererwten kosten een fractie van kikkererwten uit pot; het
+      enige dat u extra nodig hebt is een nacht geduld.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      Kikkererwten in een snelkookpan in twintig minuten gaar; stoof daarna de
+      pompoen zoals beschreven in de open pan.
+serving: >-
+  In een platte schaal met khobz, of naast couscous als een van de schalen op
+  tafel. Een schaal karnemelk ernaast is een gebruikelijke begeleiding.
+storage:
+  fridge: Vier dagen bij 4 °C in een gesloten bak.
+  freezer: Twee maanden bij -18 °C; de pompoen wordt na ontdooien zachter.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern, met een scheut water.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [sesam, sulfiet]
+cross_refs: [R084, R120, R117]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Kikkererwten met pompoen is een gewone combinatie in Marokkaanse
+      vleesloze tajines, maar wij hebben geen bron gevonden die dit als een
+      vastgelegd gerecht met een eigen naam beschrijft; de Arabische naam is
+      daarom weggelaten en de streek is niet toegeschreven. Laat een
+      Marokkaanse kok de benaming nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R126-hero, status: outstanding}
+  steps: []

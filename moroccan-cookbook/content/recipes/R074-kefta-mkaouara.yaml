@@ -1,0 +1,226 @@
+id: R074
+slug: kefta-mkaouara
+chapter: tajine-vlees
+title_nl: Kefta mkaouara — gehaktballetjes in tomatensaus
+name_darija: kefta mkaouara
+name_ar: كفتة مقورة
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 45, rest: 0}
+intro: >-
+  Kleine gehaktballetjes in een dikke, pittige tomatensaus, met brood om de saus
+  op te nemen: dit is een van de meest gemaakte gerechten in Marokkaanse
+  huishoudens. Het gehakt wordt gekruid met komijn, paprikapoeder en veel verse
+  kruiden, en de balletjes garen in de saus zelf, zodat al hun smaak erin
+  achterblijft. Ze worden klein gedraaid, niet groter dan een walnoot, zodat ze
+  snel gaar zijn en veel saus vasthouden.
+equipment:
+  - item: brede pan met deksel of tagine
+  - item: kom
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "600"
+        unit: g
+        item: rundergehakt
+        substitute: lamsgehakt, of half en half, wat traditioneler is
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: zeer fijn gesnipperd
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1"
+        unit: tl
+        item: zout
+  - group: saus
+    items:
+      - qty: "800"
+        unit: g
+        item: tomaten
+        note: geraspt
+        substitute: twee blikken tomaten uit blik van 400 g
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+      - qty: "2"
+        unit: el
+        item: tomatenpuree
+      - qty: "5"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: stuk
+        item: eieren
+        note: optioneel, op het eind
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+steps:
+  - do: >-
+      Meng het gehakt met de fijngesnipperde ui, de peterselie, de koriander, de
+      komijn, het paprikapoeder, de chili, de zwarte peper en het zout. Kneed het
+      mengsel een paar minuten door.
+    uses: [rundergehakt, uien, verse peterselie, verse koriander, gemalen komijn, zoete paprikapoeder, gemalen chili, zwarte peper, zout]
+    time: 8 minuten
+    sense: >-
+      Het gehakt wordt plakkerig en samenhangend en laat de kom bijna schoon
+      achter.
+    done_when: Het mengsel houdt samen als u er een bal van rolt.
+    mistake: >-
+      Te kort kneden geeft balletjes die in de saus uiteenvallen.
+  - do: >-
+      Draai met vochtige handen balletjes van ongeveer drie centimeter en leg ze
+      op een bord.
+    time: 10 minuten
+    sense: De balletjes zijn glad en stevig en ongeveer zo groot als een walnoot.
+    done_when: Er liggen ongeveer dertig gelijke balletjes klaar.
+  - do: >-
+      Verhit de olijfolie in de pan en bak de gesnipperde ui met de knoflook
+      zacht.
+    uses: [olijfolie]
+    time: 7 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en ruikt zoet.
+    done_when: De ui is doorschijnend en nergens bruin.
+  - do: >-
+      Voeg de komijn, het paprikapoeder en de chili toe en laat ze kort
+      meebakken.
+    time: 1 minuut
+    heat: middellaag vuur
+    sense: De olie kleurt diep rood en de specerijen slaan uit.
+    done_when: U ruikt de specerijen duidelijk.
+  - do: >-
+      Roer de geraspte tomaten, de tomatenpuree, het zout en het water erdoor en
+      laat de saus inkoken tot de olie weer vrijkomt.
+    uses: [tomaten, tomatenpuree, water]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De saus wordt donkerrood en dik en aan de randen van de pan komt olie
+      vrij.
+    done_when: >-
+      Een spoor door de saus blijft open staan en er loopt geen water in.
+  - do: >-
+      Leg de balletjes voorzichtig in de saus, zodat ze er half in staan, en
+      schud de pan om ze te verdelen. Roer niet.
+    time: 3 minuten
+    heat: laag vuur
+    sense: De balletjes kleuren aan de onderkant en de saus borrelt eromheen.
+    done_when: Alle balletjes liggen half in de saus.
+  - do: >-
+      Leg het deksel erop en laat de balletjes garen. Schud de pan halverwege in
+      plaats van te roeren.
+    time: 18-20 minuten
+    heat: laag vuur
+    sense: >-
+      De balletjes worden steviger en kleuren egaal bruin; de saus wordt dikker
+      en donkerder.
+    done_when: >-
+      Een doorgesneden balletje is overal bruin; 71 °C in de kern.
+    mistake: >-
+      Roeren breekt de balletjes; schudden verdeelt ze zonder schade.
+  - do: >-
+      Breek desgewenst de eieren in de kuiltjes tussen de balletjes en laat ze
+      onder het deksel stollen.
+    uses: [eieren]
+    time: 7 minuten
+    heat: laag vuur
+    sense: Het eiwit wordt wit en vast en de dooier krijgt een mat laagje.
+    done_when: Het eiwit is overal gestold, ook rond de dooier.
+  - do: >-
+      Strooi de koriander erover en zet de pan op tafel met brood ernaast.
+    uses: [verse koriander]
+    time: 2 minuten
+    sense: De koriander kleurt donkerder in de hete saus.
+    done_when: De pan staat heet op tafel.
+chefs_secrets:
+  - >-
+    Kneed het gehakt tot het plakt. Dat is het enige wat de balletjes heel houdt
+    zonder ei of paneermeel.
+  - >-
+    Bak de balletjes niet eerst aan. Gaar ze in de saus; alle smaak die ze
+    afgeven blijft dan in het gerecht.
+  - >-
+    Draai de balletjes klein. Grote ballen hebben langer nodig en houden
+    verhoudingsgewijs minder saus vast.
+  - >-
+    Schudden in plaats van roeren is bij dit gerecht het verschil tussen nette
+    balletjes en gehakt in tomatensaus.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met half lams- en half rundergehakt krijgt u de versie die in de meeste
+      Marokkaanse huizen wordt gemaakt.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met kikkererwten in plaats van gehakt wordt het een vegetarisch gerecht in
+      dezelfde saus; de techniek blijft gelijk.
+  - kind: budget
+    traditional: true
+    text: >-
+      Zeshonderd gram gehakt voedt met brood zes personen; de saus doet het
+      meeste werk.
+serving: >-
+  In de pan op tafel met warm khobz of batbout om de saus op te nemen. Een
+  frisse tomatensalade ernaast.
+storage:
+  fridge: Drie dagen bij 4 °C; met ei één dag.
+  freezer: Drie maanden bij -18 °C, zonder de eieren.
+  reheat: >-
+    Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: >-
+    Gehakt moet een kerntemperatuur van 71 °C bereiken en het eiwit van de
+    eieren volledig gestold zijn.
+allergens: [ei]
+cross_refs: [R073, R011, R016]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R074-hero, status: outstanding}
+  steps: []

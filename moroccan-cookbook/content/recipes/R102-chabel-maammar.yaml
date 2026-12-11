@@ -1,0 +1,239 @@
+id: R102
+slug: chabel-maammar
+chapter: vis
+title_nl: Chabel m'ammar — elft gevuld met dadels
+name_darija: chabel m3ammar bel tmer
+name_ar: شابل معمر بالتمر
+region: Fez en Kenitra, winter
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 50, cook: 60, rest: 0}
+intro: >-
+  De chabel is een trekvis die in de winter de Sebou optrekt, en het is een van
+  de weinige Marokkaanse vissen met een eigen feestgerecht: gevuld met dadels,
+  rijst en amandelen, en langzaam in de oven gegaard. De combinatie van vette
+  vis met zoete vulling is ongebruikelijk en voor veel mensen verrassend
+  evenwichtig. De vis zit vol fijne graten; dat is zijn grootste nadeel en de
+  reden dat hij buiten het seizoen en buiten zijn streek weinig wordt gegeten.
+equipment:
+  - item: ovenschaal
+  - item: keukentouw
+    alt: cocktailprikkers om de buik te sluiten
+  - item: koekenpan
+  - item: oven
+    safety: >-
+      Vette vis kan in een hete oven spatten. Bedek de schaal de eerste
+      drie kwartier met folie en open de oven met uw gezicht weg.
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: elft
+        note: heel, schoongemaakt
+        substitute: >-
+          grote makreel of zeebrasem; de vulling en methode blijven gelijk
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "40"
+        unit: g
+        item: ongezouten boter
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: vulling
+    items:
+      - qty: "100"
+        unit: g
+        item: rijst
+      - qty: "200"
+        unit: g
+        item: dadelpasta
+        substitute: 220 g ontpitte dadels, fijngestampt met een eetlepel water
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+        note: grof gehakt
+      - qty: "1,5"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: gemalen nootmuskaat
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+      - qty: "0,5"
+        unit: tl
+        item: zout
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "2"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: el
+        item: sesamzaad
+      - qty: "1"
+        unit: el
+        item: honing
+steps:
+  - do: >-
+      Kook de rijst in ruim water tot hij net gaar is, giet hem af en laat hem
+      afkoelen.
+    uses: [rijst]
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: De korrels zijn zacht maar nog los en kleven niet aan elkaar.
+    done_when: De rijst is gaar en afgekoeld.
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de gember, de kaneel, de peper, het
+      zout en het citroensap tot een dunne pasta.
+    uses: [saffraandraadjes, gemalen gember, kaneel, zwarte peper, zout, citroensap]
+    time: 5 minuten
+    sense: De pasta is goudbruin en ruikt warm naar kaneel en gember.
+    done_when: De saffraan is verpulverd en de pasta is glad.
+  - do: >-
+      Kerf de vis aan beide zijden drie keer diagonaal in en wrijf hem binnen en
+      buiten met de pasta in.
+    uses: [elft]
+    time: 10 minuten
+    sense: De kerven staan open en de huid is goudbruin gekleurd.
+    done_when: De vis is binnen en buiten ingewreven, ook in de kerven.
+  - do: >-
+      Rooster de amandelen goudbruin in een droge koekenpan.
+    uses: [geblancheerde amandelen]
+    time: 5 minuten
+    heat: middellaag vuur
+    sense: De amandelen worden goud en gaan sterk ruiken.
+    done_when: De amandelen zijn goudbruin.
+  - do: >-
+      Kneed de dadelpasta met de rijst, de amandelen, de kaneel, de nootmuskaat,
+      het oranjebloesemwater en het zout tot een stevige vulling.
+    uses: [dadelpasta, kaneel, gemalen nootmuskaat, oranjebloesemwater, zout]
+    time: 10 minuten
+    sense: >-
+      De vulling is donkerbruin, kleverig en houdt haar vorm als u haar
+      samendrukt.
+    done_when: De vulling blijft als een bal in uw hand staan.
+    mistake: >-
+      Een te natte vulling loopt tijdens het garen uit de buik; voeg dan nog
+      wat rijst toe.
+  - do: >-
+      Vul de buikholte met de vulling, zonder haar aan te drukken, en sluit de
+      opening met keukentouw of prikkers.
+    time: 12 minuten
+    sense: De buik is vol maar niet bol gespannen en de opening is gesloten.
+    done_when: De vulling zit binnen en de buik is dicht.
+  - do: >-
+      Leg de vis in de ovenschaal, giet de olijfolie en het water erbij en
+      verdeel de boter in klontjes over de huid.
+    uses: [olijfolie, water, ongezouten boter]
+    time: 5 minuten
+    sense: Er staat een dun laagje vocht in de schaal; de vis ligt er niet in.
+    done_when: De vis ligt in de schaal met boter erop.
+  - do: >-
+      Dek de schaal af met folie en gaar de vis in de oven.
+    time: 40 minuten
+    heat: oven op 180 °C
+    sense: >-
+      Uit de schaal komt stoom en de huid wordt bleek en stevig; de kerven gaan
+      open.
+    done_when: Het vlees in de kerven is wit en ondoorzichtig geworden.
+  - do: >-
+      Haal de folie eraf, bestrijk de huid met de honing en laat de vis nog
+      verder garen tot hij goudbruin is.
+    uses: [honing]
+    time: 15-20 minuten
+    heat: oven op 200 °C
+    sense: >-
+      De huid wordt goudbruin en glanzend en begint aan de randen krokant te
+      worden.
+    done_when: >-
+      De huid is goudbruin en het vlees laat bij de rugvin los bij 63 °C.
+  - do: >-
+      Strooi het sesamzaad over de vis en laat hem vijf minuten staan voordat u
+      hem aansnijdt.
+    uses: [sesamzaad]
+    time: 6 minuten
+    sense: De vis is heet en de vulling is stevig genoeg om te snijden.
+    done_when: De vis staat heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Een stevige vulling is het hele verschil. Rijst bindt de dadelpasta; zonder
+    die rijst loopt de zoete massa in de schaal weg.
+  - >-
+    Kerf de vis in en wrijf ook in de kerven. Bij een dikke vis als de chabel
+    komt de marinade anders niet verder dan de huid.
+  - >-
+    Eerst onder folie, dan onbedekt. Veertig minuten stoom maakt het vlees gaar,
+    twintig minuten droge hitte maakt de huid.
+  - >-
+    Waarschuw uw gasten voor de graten. De chabel staat erom bekend en dat is
+    geen fout in de bereiding.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Zonder rijst, met alleen dadels en amandelen, zoals in sommige Fassi
+      families; de vulling blijft dan losser.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met grote makreel of zeebrasem buiten het chabelseizoen; dezelfde vulling
+      en methode, een kwartier korter.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met honderdvijftig gram dadelpasta en meer rijst; de vulling wordt minder
+      zoet en strekt verder.
+serving: >-
+  Heel op een lange schaal, aangesneden aan tafel, met khobz. Een scherpe salade
+  van ingemaakte citroen of rauwe wortel geeft tegenwicht aan het zoete.
+storage:
+  fridge: >-
+    Bereide vis één dag bij 4 °C, inclusief de vulling. Haal de vulling eruit
+    en bewaar haar apart als u de vis wilt bewaren.
+  freezer: Niet aan te raden; de vulling wordt waterig en de vis korrelig.
+  reheat: Afgedekt in een oven van 160 °C tot 75 °C in de kern.
+  safety: >-
+    Vul de vis pas vlak voor het garen, nooit uren vooraf. Een gevulde rauwe vis
+    koelt binnenin te langzaam af om veilig te bewaren.
+allergens: [vis, noten, sesam, melk]
+cross_refs: [R068, R105, R084]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Dat de chabel in de winter de Sebou optrekt en dat hij gevuld wordt
+      bereid, is goed bekend; de precieze samenstelling van de vulling verschilt
+      per familie en per streek, en of rijst daarin standaard is hebben wij niet
+      kunnen vaststellen. Laat een kok uit Fez of Kenitra de vulling en de naam
+      bevestigen.
+sources: [model-knowledge]
+images:
+  hero: {id: R102-hero, status: outstanding}
+  steps:
+    - {id: R102-step-vullen, status: outstanding, caption: De dadelvulling die in de buikholte gaat}

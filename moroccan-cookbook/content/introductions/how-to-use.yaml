@@ -1,0 +1,78 @@
+id: how-to-use
+title_nl: Hoe dit boek te gebruiken
+standfirst: >-
+  Vier soorten zekerheid, één soort recept, en een paar afspraken die in het
+  hele boek gelden.
+body:
+- >-
+  Elk recept in dit boek heeft dezelfde opbouw: een korte culturele inleiding,
+  de benodigdheden met alternatieven, de ingrediënten in groepen, de
+  bereiding in genummerde stappen, de geheimen van de kok, varianten, het
+  opdienen, het bewaren, de voedingswaarde en de allergenen. U kunt daardoor
+  elk recept op dezelfde manier lezen, en u kunt in de keuken rechtstreeks naar
+  het stuk springen dat u nodig heeft.
+- >-
+  **Porties en maten.** Alles is voor vier personen tenzij het recept iets
+  anders zegt. Alle maten zijn metrisch. Een eetlepel is 15 ml, een theelepel
+  5 ml, een snuf is wat tussen duim en wijsvinger past. Waar een ingrediënt per
+  stuk wordt geteld, staat in de voedingsberekening een gemiddeld gewicht; dat
+  gewicht vindt u in `research/unit-weights.json` als u het wilt nakijken.
+- >-
+  **Halal.** Alle tweehonderd recepten zijn halal. Waar een klassiek Marokkaans
+  gerecht een ingrediënt kent dat niet door elke lezer als halal wordt gezien,
+  staat dat in het recept zelf en verwijst het boek naar uw eigen autoriteit;
+  het velt zelf geen oordeel.
+- >-
+  **Herkomst.** Bij elk gerecht staat een streek. Staat er "wordt in heel
+  Marokko bereid", dan is dat geen vaagheid maar een bevinding: voor dat
+  gerecht is geen eenduidige regionale oorsprong vast te stellen. Waar de
+  toeschrijving onzeker is, zegt het recept dat met zoveel woorden.
+- >-
+  **Tijden.** Voorbereiden, bereiden en rusten staan apart. Rusttijd is geen
+  wachttijd die u kunt overslaan: bij deeg, bij griesmeel en bij conserven is
+  het de bereiding zelf.
+- >-
+  **Temperaturen.** Kerntemperaturen in dit boek komen uit gepubliceerde
+  voedselveiligheidsnormen en zijn niet door ons bedacht. Gevogelte 75 °C,
+  gehakt 71 °C, hele stukken rund en lam 63 °C, vis 63 °C, herverhitten 75 °C.
+  De gevarenzone loopt van 5 tot 60 °C; warm houden gebeurt boven 57 °C.
+- >-
+  **Voedingswaarde.** De cijfers onder elk recept zijn berekende schattingen
+  uit een algemene voedingsmiddelentabel, niet uit een laboratorium. Zij staan
+  er om te vergelijken, niet om op te rekenen. Wie een medisch dieet volgt,
+  moet zich er niet op baseren.
+tiers_title: De vier niveaus van zekerheid
+tiers_intro: >-
+  Elk recept draagt vier vinkjes. Zij staan niet in het boek om indruk te
+  maken maar om u te laten zien waar een bewering vandaan komt.
+tiers:
+- key: research_verified
+  label: Onderzocht
+  meaning: >-
+    De gegevens zijn nagelopen tegen de bronnen die in de bibliografie staan en
+    tegen wat over de Marokkaanse keuken algemeen bekend is. Dit vinkje zegt
+    niets over smaak of techniek, alleen over feiten.
+- key: editorially_reviewed
+  label: Redactioneel nagezien
+  meaning: >-
+    Een tweede lezer heeft tekst, maten en opbouw nagelopen. In deze uitgave
+    staat dit vinkje nog bij geen enkel recept op waar: er is nog geen
+    onafhankelijke redactie geweest.
+- key: kitchen_tested
+  label: In de keuken getest
+  meaning: >-
+    Het gerecht is daadwerkelijk gekookt, met gemeten tijden en hoeveelheden.
+    In deze uitgave staat dit vinkje bij geen enkel recept op waar. Geen enkel
+    recept in dit boek is gekookt. De maten en tijden zijn beredeneerd uit
+    techniek en ervaring, niet waargenomen.
+- key: requires_human_verification
+  label: Vraagt menselijke controle
+  meaning: >-
+    Er staat een open vraag bij dit recept die een Marokkaanse kok, een
+    taalkundige of een voedselveiligheidsdeskundige moet beantwoorden. Bij elk
+    recept met dit vinkje staat achterin precies welke vraag dat is.
+closing: >-
+  Dat derde vinkje is de belangrijkste zin in dit boek. Een kookboek hoort te
+  zeggen of het zijn eigen recepten heeft gekookt. Dit boek heeft dat niet
+  gedaan, zegt dat op elke bladzijde waar het telt, en laat de lezer zelf
+  beslissen wat dat voor hem betekent.

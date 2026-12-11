@@ -1,0 +1,202 @@
+id: R197
+slug: hamd-marqad
+chapter: basis
+title_nl: Hamd marqad — ingemaakte citroenen
+name_darija: hamd marqad
+name_ar: الحامض المرقد
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 0, rest: 43200, rest_label: dertig dagen pekelen}
+intro: >-
+  Zonder ingemaakte citroen is er geen Marokkaanse keuken. Citroenen worden
+  gekwart zonder door te snijden, met grof zout gevuld en in hun eigen sap
+  weggezet tot de schil zacht en doorschijnend wordt; dat duurt vier weken. Het
+  zout doet het werk, en daarom staat de hoeveelheid hier als minimum en niet
+  als richtlijn. Het gebruikte deel is de schil, niet het vruchtvlees. De
+  pekel zelf gaat ook in tajines.
+equipment:
+  - item: glazen pot met schroefdeksel van 1 liter
+    safety: >-
+      Was de pot en het deksel met heet water en zeep en laat ze volledig
+      drogen; vuil of vocht op het glas laat de pekel schimmelen.
+  - item: scherp mes
+  - item: citruspers
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "8"
+        unit: stuk
+        item: citroenen
+        note: dunschillig, onbehandeld
+        where: >-
+          Marokkaanse winkels verkopen kleine dunschillige citroenen; die
+          pekelen sneller dan grote dikschillige.
+      - qty: "120"
+        unit: g
+        item: grof zeezout
+        note: minimaal, niet minder
+      - qty: "200"
+        unit: ml
+        item: citroensap
+        note: van extra citroenen
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: stuk
+        item: kaneelstokje
+        optional: true
+      - qty: "4"
+        unit: stuk
+        item: kruidnagel
+        optional: true
+      - qty: "1"
+        unit: tl
+        item: komijnzaad
+        optional: true
+steps:
+  - do: >-
+      Was de citroenen, boen ze schoon en dep ze volledig droog.
+    uses: [citroenen]
+    time: 8 minuten
+    sense: >-
+      De schil is schoon en droog en voelt ruw aan in plaats van glad en
+      wasachtig.
+    done_when: De citroenen zijn schoon en kurkdroog.
+    mistake: >-
+      Natte citroenen brengen water in de pot, en water boven de pekel is de
+      plek waar schimmel begint.
+  - do: >-
+      Snijd elke citroen in vier, van de punt tot twee centimeter voor de
+      steelkant, zodat hij aan de onderkant heel blijft.
+    time: 10 minuten
+    sense: >-
+      De citroen valt open als een bloem maar blijft in één stuk aan de basis
+      vastzitten.
+    done_when: Elke citroen opent zich en blijft heel.
+  - do: >-
+      Vul elke citroen met een volle eetlepel grof zout en druk hem weer dicht.
+    uses: [grof zeezout]
+    time: 8 minuten
+    sense: >-
+      Het zout zit tussen alle kwarten en de citroen sluit zich weer om het
+      zout heen.
+    done_when: Alle citroenen zijn gevuld en gesloten.
+  - do: >-
+      Zet de citroenen strak op elkaar in de pot en strooi de rest van het zout
+      en de specerijen ertussen.
+    uses: [kaneelstokje, kruidnagel, komijnzaad]
+    time: 6 minuten
+    sense: >-
+      De pot is vol en de citroenen zitten zo strak dat zij elkaar platdrukken;
+      er loopt al sap uit.
+    done_when: De pot is vol en de citroenen zitten strak.
+    mistake: >-
+      Losse citroenen drijven boven de pekel en bederven; zij moeten geperst
+      zitten.
+  - do: >-
+      Giet het extra citroensap erbij tot alles volledig onder staat.
+    uses: [citroensap]
+    time: 4 minuten
+    sense: >-
+      Het sap komt boven de bovenste citroen en er stijgen enkele luchtbellen
+      op.
+    done_when: Alle citroenen staan volledig onder het sap.
+    safety: >-
+      Niets mag boven de pekel uitkomen; schil die droog staat is de plaats
+      waar schimmel ontstaat.
+  - do: >-
+      Sluit de pot en zet hem vier weken op kamertemperatuur, uit de zon.
+    time: 43200 minuten
+    sense: >-
+      Het sap wordt in de eerste week dikker en lichtgeel; de schil wordt
+      langzaam zachter en doorschijnend.
+    done_when: De schil is zacht en doorschijnend en laat zich buigen.
+  - do: >-
+      Keer de pot elke paar dagen om zodat het zout zich verdeelt.
+    time: 5 minuten
+    sense: >-
+      Het zout dat op de bodem lag, lost zichtbaar op en de pekel wordt
+      egaal.
+    done_when: Er ligt geen onopgelost zout meer op de bodem.
+  - do: >-
+      Controleer de pot na vier weken en haal een citroen eruit met een schone
+      vork.
+    time: 4 minuten
+    sense: >-
+      De schil geeft mee onder de vork, ruikt zuur en zout en nergens muf of
+      gistig.
+    done_when: De schil is zacht en ruikt zuiver zuur en zout.
+    safety: >-
+      Bij schimmel, een gistige of rottige geur of een gezwollen deksel gaat de
+      hele pot weg; probeer niets te redden.
+chefs_secrets:
+  - >-
+    Alles moet onder de pekel blijven. Dat is niet een advies maar de hele
+    techniek; een droge schil is een bedorven pot.
+  - >-
+    Dunschillige citroenen zijn na vier weken klaar, dikschillige hebben zes
+    weken nodig.
+  - >-
+    Gebruik altijd een schone, droge vork om een citroen te pakken. Vingers
+    brengen bacteriën in de pekel.
+  - >-
+    Gooi het vruchtvlees niet weg maar roer het door een tajine; het is zout en
+    zuur tegelijk.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met kaneel, kruidnagel en komijn tussen de citroenen, zoals in Marrakech
+      gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met limoenen in plaats van citroenen; feller van smaak en na drie weken
+      klaar.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een vacuümzak met zout, drie dagen in de koelkast; dat geeft een
+      snelle benadering, geen hamd marqad.
+serving: >-
+  De schil fijngehakt in tajines, salades en chermoula; een kwart citroen per
+  tajine voor vier personen is genoeg.
+storage:
+  fridge: >-
+    Na openen in de koelkast, altijd onder de pekel; zo zes maanden tot een
+    jaar.
+  freezer: >-
+    Niet nodig en niet gebruikelijk; de schil wordt na ontdooien slap en
+    vezelig.
+  reheat: >-
+    Niet van toepassing; ingemaakte citroen gaat ongekookt of mee in het
+    gerecht.
+  safety: >-
+    Het zout en het zuur maken dit een van de veiliger huisconserven, maar bij
+    schimmel, gist of een vreemde geur gaat de hele pot weg.
+allergens: []
+cross_refs: [R196, R039, R198]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De zouthoeveelheid staat in dit boek als minimum afgedrukt en niet als
+      richtlijn, omdat geen moderne voedselveiligheidsnorm huisconserven van
+      citroen dekt. Een voedselveiligheidsdeskundige moet voor publicatie
+      bevestigen dat honderdtwintig gram zout op acht citroenen een veilige
+      ondergrens is.
+    - >-
+      De rijptijd van vier weken geldt voor dunschillige citroenen bij ongeveer
+      twintig graden kamertemperatuur. Hoe die tijd met de temperatuur
+      verschuift, is hier niet gemeten.
+sources: [model-knowledge]
+images:
+  hero: {id: R197-hero, status: outstanding}
+  steps:
+    - {id: R197-step-vullen, status: outstanding, caption: "De gekwarte citroen opengevouwen en met grof zout gevuld"}
+    - {id: R197-step-pot, status: outstanding, caption: "De citroenen strak in de pot, volledig onder het sap"}

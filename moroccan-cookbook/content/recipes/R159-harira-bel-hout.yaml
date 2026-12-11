@@ -1,0 +1,255 @@
+id: R159
+slug: harira-bel-hout
+chapter: ramadan
+title_nl: Harira bel hout — harira met vis
+name_darija: harira bel hout
+name_ar: null
+region: Safi
+region_confidence: low
+difficulty: gemiddeld
+servings: 4
+times: {prep: 35, cook: 70, rest: 720, rest_label: "kikkererwten weken, de nacht ervoor"}
+intro: >-
+  In de havensteden is vis goedkoper dan lamsvlees, en daarom bestaat er een
+  harira waarin vis de plaats van het vlees inneemt. De opbouw blijft die van
+  harira: kikkererwten, linzen, tomaat en veel verse kruiden, gebonden met de
+  tadouira van bloem en water. Alleen gaat de vis er pas de laatste vijf
+  minuten in, want wat voor lamsvlees een uur is, is voor vis te veel.
+equipment:
+  - item: grote soeppan
+  - item: garde
+    alt: een vork en een kom voor de tadouira
+  - item: schuimspaan
+  - item: keukenthermometer
+    alt: de vis moet ondoorzichtig zijn en in schilfers loslaten
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: verse witte vis
+        note: zonder graat, in grote blokken
+        substitute: zeebrasem of kabeljauw; vermijd vette vis, die overheerst
+      - qty: "200"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "120"
+        unit: g
+        item: bruine linzen
+      - qty: "5"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: stuk
+        item: bleekselderij
+        note: met blad, fijngesneden
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "3"
+        unit: tl
+        item: zout
+      - qty: "5"
+        unit: teen
+        item: knoflook
+        note: geperst
+  - group: bouillon
+    items:
+      - qty: "3"
+        unit: el
+        item: tarwebloem
+      - qty: "200"
+        unit: ml
+        item: water
+  - group: garnering
+    items:
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Verhit de olijfolie en laat de ui met de bleekselderij en de knoflook
+      zacht worden.
+    uses: [olijfolie, uien, bleekselderij, knoflook]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de selderij verliest zijn knapperigheid.
+    done_when: De ui is doorschijnend en de selderij is slap.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt roodoranje en de komijn gaat sterk ruiken.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet de twee liter water erbij, doe de kikkererwten erin en breng alles
+      aan de kook; schep het schuim eraf.
+    uses: [water, gedroogde kikkererwten]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim boven en het vocht wordt roodbruin.
+    done_when: De pan kookt en het schuim is weg.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de kikkererwten koken.
+    time: 45-50 minuten
+    heat: laag vuur
+    sense: >-
+      De kikkererwten zwellen op en worden zacht; de soep wordt troebel en
+      begint te binden.
+    done_when: Een kikkererwt is zacht tot in de kern.
+  - do: >-
+      Doe de linzen erbij en laat ze meekoken tot zij uiteenvallen.
+    uses: [bruine linzen]
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De linzen verliezen hun vorm en de soep wordt duidelijk dikker en
+      bruiner.
+    done_when: De linzen vallen tussen uw vingers uiteen.
+  - do: >-
+      Klop de bloem glad met de tweehonderd milliliter water en roer de
+      tadouira in een dunne straal door de kokende soep.
+    uses: [tarwebloem, water]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: >-
+      De soep dikt binnen een minuut op, wordt zijdeglanzend en de bloemsmaak
+      verdwijnt na vijf minuten koken.
+    done_when: De soep is gebonden en smaakt niet meer naar bloem.
+    mistake: >-
+      Niet geklopte tadouira geeft klonten; giet in een dunne straal en roer
+      ondertussen door.
+  - do: >-
+      Laat de visblokken in de soep zakken en pocheer ze op laag vuur.
+    uses: [verse witte vis]
+    time: 5-6 minuten
+    heat: laag vuur
+    sense: >-
+      De blokken worden ondoorzichtig wit en laten in schilfers los zodra u er
+      met een vork in drukt.
+    done_when: >-
+      De vis is ondoorzichtig en 63 °C in de kern.
+    mistake: >-
+      Roeren breekt de vis tot draden; schuif de pan hoogstens heen en weer.
+  - do: >-
+      Roer de koriander en de peterselie voorzichtig door, laat die twee
+      minuten meetrekken en doe het vuur uit.
+    uses: [verse koriander, verse peterselie]
+    time: 4 minuten
+    heat: laag vuur
+    sense: De soep ruikt sterk naar koriander en de vis ligt nog in blokken.
+    done_when: De kruiden zijn opgenomen en de vis is heel.
+  - do: >-
+      Roer het citroensap erdoor en dien op met de citroenparten.
+    uses: [citroensap, citroenen]
+    time: 3 minuten
+    sense: Het zuur maakt de vis helder en haalt de zwaarte van de linzen weg.
+    done_when: De soep staat heet in de kommen met citroen ernaast.
+chefs_secrets:
+  - >-
+    De vis gaat er als laatste in, vijf minuten voor het opdienen. Alles wat
+    langer is, maakt hem tot draden.
+  - >-
+    Gebruik stevige witte vis in grote blokken; dunne filet valt in de soep
+    uiteen.
+  - >-
+    De tadouira bindt de soep, niet de vis. Bind voordat de vis erin gaat, want
+    daarna kunt u niet meer roeren.
+  - >-
+    Deze soep is niet te bewaren met de vis erin; maak de basis vooruit en
+    pocheer de vis vlak voor het opdienen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met chermoula door de soep in plaats van het droge kruidenmengsel, zoals
+      aan de kust bij vis gebruikelijk is.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met garnalen in plaats van witte vis; die hebben maar twee minuten nodig.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met de goedkoopste witte vis van de dag en honderd gram extra linzen; de
+      soep blijft dezelfde.
+serving: >-
+  Bij het verbreken van de vasten in de kustplaatsen, met dadels ervoor, brood
+  en citroen ernaast.
+storage:
+  fridge: >-
+    De basis zonder vis drie dagen bij 4 °C; met vis erin één dag.
+  freezer: Twee maanden bij -18 °C, uitsluitend de basis zonder vis.
+  reheat: >-
+    De basis tot 75 °C in de kern en daarna verse vis pocheren; opgewarmde vis
+    valt uiteen.
+  safety: >-
+    Gekookte vis houdt één dag in de koelkast; koel restanten binnen twee uur
+    tot onder 4 °C.
+allergens: [vis, gluten, selderij]
+cross_refs: [R035, R028, R093]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Harira met vis is aannemelijk in een havenstad als Safi, maar wij hebben
+      geen bron gevonden die haar als vastgelegd gerecht met een eigen naam
+      beschrijft; de Arabische naam is daarom weggelaten en de toeschrijving aan
+      Safi is onzeker. Laat een kok uit Safi of El Jadida nagaan of deze soep
+      daar bestaat en hoe zij heet.
+sources: [model-knowledge]
+images:
+  hero: {id: R159-hero, status: outstanding}
+  steps: []

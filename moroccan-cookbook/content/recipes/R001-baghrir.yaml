@@ -1,0 +1,153 @@
+id: R001
+slug: baghrir
+chapter: ontbijt
+title_nl: Baghrir — pannenkoeken met duizend gaatjes
+name_darija: baghrir
+name_ar: بغرير
+region: heel Marokko
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 15, cook: 25, rest: 40, rest_label: rijzen}
+intro: >-
+  De gaatjes zijn het hele punt. Een goede baghrir is aan één kant volledig
+  bezaaid met kleine kraters die zich tijdens het bakken openen, en die houden
+  straks de gesmolten boter en honing vast. Daarvoor is het beslag vloeibaarder
+  dan u gewend bent, moet het griesmeel fijn zijn en wordt de pannenkoek maar
+  aan één kant gebakken. Draaien doet u nooit. In Marokko staat baghrir bij het
+  ontbijt en bij de thee, en tijdens de ramadan op bijna elke iftartafel.
+equipment:
+  - item: blender of staafmixer
+    alt: een garde en tien minuten geduld
+  - item: koekenpan met dikke bodem, 20 cm
+    alt: een gietijzeren plaat
+    safety: De pan blijft droog; vet in de pan sluit de gaatjes.
+ingredients:
+  - group: deeg
+    items:
+      - qty: "250"
+        unit: g
+        item: fijne griesmeel (smida)
+        where: Gebruik de fijnste smida die u kunt vinden; grove korrel geeft geen gaatjes.
+      - qty: "75"
+        unit: g
+        item: tarwebloem
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1"
+        unit: tl
+        item: bakpoeder
+      - qty: "1"
+        unit: tl
+        item: kristalsuiker
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "650"
+        unit: ml
+        item: water
+        note: lauw, handwarm
+  - group: siroop
+    items:
+      - qty: "100"
+        unit: g
+        item: honing
+      - qty: "60"
+        unit: g
+        item: boter
+steps:
+  - do: >-
+      Doe de griesmeel, bloem, gist, bakpoeder, suiker en het zout in de blender
+      en giet het lauwe water erbij. Mix tot een volkomen glad beslag.
+    uses: [fijne griesmeel, tarwebloem, gedroogde gist, bakpoeder, kristalsuiker, zout, water]
+    time: 3 minuten
+    sense: Het beslag is dun als volle melk en voelt tussen de vingers niet korrelig meer.
+    done_when: Er zakt geen griesmeel meer naar de bodem als u even wacht.
+    mistake: Te dik beslag geeft een dichte pannenkoek zonder gaatjes.
+  - do: Dek de kom af met een doek en laat het beslag op een warme plek rijzen.
+    time: 30-40 minuten
+    heat: kamertemperatuur
+    sense: Er vormt zich een laag schuim op het oppervlak en het beslag ruikt licht gistig.
+    done_when: Het beslag is zichtbaar luchtig en bubbelt als u erin roert.
+  - do: >-
+      Verhit de droge pan en controleer de temperatuur met een paar druppels
+      beslag.
+    time: 3 minuten
+    heat: middelhoog vuur
+    sense: De druppels sissen zacht en zetten meteen uit.
+    done_when: Een druppel stolt binnen vijf seconden zonder te verbranden.
+  - do: >-
+      Giet met een soeplepel beslag in het midden van de pan en laat het zichzelf
+      uitlopen. Spreid het niet uit.
+    time: 10 seconden
+    heat: middelhoog vuur
+    sense: Het beslag vloeit uit tot een ronde schijf van ongeveer 15 cm.
+    done_when: De rand staat stil en is gelijkmatig rond.
+  - do: Laat de pannenkoek bakken zonder hem aan te raken of te keren.
+    time: 2-3 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Van de rand naar het midden openen zich honderden kleine gaatjes en de
+      bovenkant gaat van glanzend naar mat.
+    done_when: Het hele oppervlak is dof en droog en er glanst nergens nog nat beslag.
+    mistake: Keren maakt de gaatjes plat en de pannenkoek taai.
+  - do: >-
+      Schuif de baghrir op een schone doek, met de gaatjes naar boven, en laat
+      hem afkoelen zonder te stapelen.
+    time: 5 minuten
+    sense: De pannenkoek is aan de onderkant bleek en aan de bovenkant poreus als een spons.
+    done_when: De bovenkant voelt droog aan en plakt niet.
+  - do: >-
+      Smelt de boter met de honing in een klein pannetje en roer tot een gladde
+      siroop.
+    uses: [boter, honing]
+    time: 3 minuten
+    heat: laag vuur
+    sense: De twee mengen zich tot een egale, glanzende stroop.
+    done_when: De siroop is vloeibaar maar niet heet genoeg om te borrelen.
+  - do: >-
+      Stapel de baghrir nu wel, giet de siroop erover en dien meteen op.
+    time: 1 minuut
+    sense: De siroop zakt zichtbaar in de gaatjes weg.
+    done_when: De bovenste pannenkoek glanst en de siroop staat niet meer op het bord.
+chefs_secrets:
+  - >-
+    Laat de baghrir eerst los van elkaar afkoelen. Warm op elkaar gestapeld
+    plakken ze aan elkaar vast en gaan de gaatjes dicht.
+  - >-
+    Komen er geen gaatjes, dan is het beslag te dik of de pan te koud. Voeg een
+    scheut water toe en wacht tot de pan heter is.
+  - >-
+    Bak in een droge pan. Eén veeg olie is genoeg om het hele oppervlak glad en
+    gaatjesloos te maken.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige huizen gaat er een lepel fijn gemalen gerstemeel door het
+      beslag, wat een donkerdere en hartiger pannenkoek geeft.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Zonder blender kunt u alles met een garde kloppen, maar zeef het beslag dan
+      voordat u het laat rijzen.
+serving: >-
+  Warm, met gesmolten boter en honing, bij het ontbijt of bij de munthee. In de
+  ramadan staat baghrir naast de harira. Reken op twee tot drie per persoon.
+storage:
+  fridge: >-
+    Twee dagen in een gesloten bak, zonder siroop, met bakpapier tussen de
+    pannenkoeken.
+  freezer: Drie maanden bij -18 °C, gescheiden door bakpapier.
+  reheat: >-
+    Kort in een droge pan met de gaatjes naar boven, of twintig seconden in de
+    magnetron.
+allergens: [gluten, melk]
+cross_refs: [R002, R028]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R001-hero, status: outstanding}
+  steps:
+    - {id: R001-step-gaatjes, status: outstanding, caption: De gaatjes die zich van de rand naar het midden openen}

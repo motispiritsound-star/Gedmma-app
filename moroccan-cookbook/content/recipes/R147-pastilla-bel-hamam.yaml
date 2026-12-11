@@ -1,0 +1,340 @@
+id: R147
+slug: pastilla-bel-hamam
+chapter: feest
+title_nl: Pastilla bel hamam — duivenpastilla uit Fez
+name_darija: pastilla bel hamam
+name_ar: بسطيلة بالحمام
+region: Fez
+region_confidence: high
+difficulty: uitdagend
+servings: 4
+times: {prep: 80, cook: 95, rest: 20, rest_label: laten zetten voor het aansnijden}
+intro: >-
+  Pastilla is het gerecht waarmee een Fezzaanse tafel opent wanneer er iets te
+  vieren is, en de versie met duif is de oudste en de meest gezochte. Drie
+  lagen liggen boven elkaar onder een korst van warqa: gekruid duivenvlees, een
+  gebonden laag van ei en uien, en geroosterde amandelen met kaneel. Zoet en
+  hartig zitten in hetzelfde gerecht, en de poedersuiker op de korst hoort
+  erbij in plaats van eroverheen.
+equipment:
+  - item: ronde ovenschaal of springvorm van 26 cm
+    alt: een gietijzeren koekenpan die de oven in kan
+  - item: brede pan met deksel
+  - item: vochtige theedoek
+    alt: huishoudfolie over de vellen warqa
+    safety: >-
+      Warqa droogt binnen enkele minuten uit; houd alles wat u niet in uw
+      handen hebt bedekt.
+  - item: zeef
+    alt: een fijn theezeefje voor de poedersuiker
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "4"
+        unit: stuk
+        item: duif
+        note: schoongemaakt, 300 g per stuk
+        where: >-
+          Te koop bij Marokkaanse en Aziatische poeliers op bestelling; vraag om
+          schoonmaken en halveren.
+        substitute: 1 hele kip in stukken; de smaak wordt milder en minder wild
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: smen
+        substitute: 2 el boter; dan ontbreekt de scherpe ondertoon
+      - qty: "400"
+        unit: ml
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "0,5"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "2"
+        unit: tl
+        item: zout
+  - group: vulling
+    items:
+      - qty: "6"
+        unit: stuk
+        item: eieren
+        note: losgeklopt
+      - qty: "6"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+      - qty: "200"
+        unit: g
+        item: geblancheerde amandelen
+      - qty: "100"
+        unit: ml
+        item: frituurolie
+        note: om de amandelen te bakken
+      - qty: "3"
+        unit: el
+        item: poedersuiker
+      - qty: "1,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: deeg
+    items:
+      - qty: "10"
+        unit: stuk
+        item: warqa-vellen
+        substitute: filodeeg, dubbel gelegd per laag
+      - qty: "60"
+        unit: g
+        item: boter
+        note: gesmolten, om te bestrijken
+      - qty: "1"
+        unit: stuk
+        item: eieren
+        note: losgeklopt, om te sluiten
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: poedersuiker
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+steps:
+  - do: >-
+      Verhit de olijfolie en de smen in de brede pan en laat de ui zacht worden
+      zonder te kleuren.
+    uses: [olijfolie, smen, uien]
+    time: 15 minuten
+    heat: middellaag vuur
+    sense: >-
+      De ui zakt in tot een derde, wordt doorschijnend en blijft bleek; de smen
+      geeft een scherpe, kazige geur af.
+    done_when: De ui is volledig zacht en nergens gekleurd.
+    mistake: >-
+      Bruine ui maakt de vulling donker en bitter; dit is een kedra-achtige
+      basis zonder kleur.
+  - do: >-
+      Strooi het kruidenmengsel erover en schep het een minuut door.
+    uses: [saffraandraadjes, gemalen gember, gemalen kaneel, zwarte peper, kurkuma, zout]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: Het vet kleurt diepgeel en de saffraan geeft een hooiachtige geur af.
+    done_when: De specerijen zijn in het vet opgenomen.
+  - do: >-
+      Leg de duiven in de pan, schep ze om in het kruidenvet en giet het water
+      erbij.
+    uses: [duif, water]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vlees kleurt geel en het vocht komt tot halverwege de vogels; de pan
+      begint te koken.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Dek de pan af en laat de duiven op laag vuur garen.
+    time: 50-60 minuten
+    heat: laag vuur
+    sense: >-
+      Het vlees trekt van de botten weg en de bouillon wordt dik en diepgeel;
+      de geur wordt zoet van kaneel en gember.
+    done_when: >-
+      Het vlees laat met een vork van het bot los en de kern is 75 °C.
+  - do: >-
+      Haal de duiven uit de pan, laat ze afkoelen en pluk het vlees in draden
+      van de botten.
+    time: 20 minuten
+    sense: >-
+      Het vlees is donkergrijs en vezelig; de botten laten schoon los en het
+      vel komt er in één keer af.
+    done_when: Al het vlees ligt in draden op een schaal, zonder botjes en vel.
+  - do: >-
+      Kook de achtergebleven bouillon in tot ongeveer 150 milliliter.
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De bouillon wordt dik en stroperig en laat een spoor achter op de wand
+      van de pan.
+    done_when: Er staat een dikke, gele saus in de pan.
+    mistake: >-
+      Te veel vocht in de vulling weekt de warqa van binnenuit; de bodem wordt
+      dan nooit knapperig.
+  - do: >-
+      Roer de losgeklopte eieren, de peterselie, de koriander en het citroensap
+      door de ingekookte bouillon op laag vuur tot een dikke, gebonden massa.
+    uses: [eieren, verse peterselie, verse koriander, citroensap]
+    time: 10 minuten
+    heat: laag vuur
+    sense: >-
+      Het ei trekt in grove vlokken samen en bindt de saus tot een natte,
+      roerei-achtige massa.
+    done_when: De massa is gebonden en er loopt geen vrij vocht meer uit.
+  - do: >-
+      Bak de amandelen in de frituurolie goudbruin, laat ze uitlekken en hak ze
+      grof met de poedersuiker, de kaneel en het oranjebloesemwater.
+    uses: [geblancheerde amandelen, frituurolie, poedersuiker, gemalen kaneel, oranjebloesemwater]
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De amandelen kleuren in twee minuten goudbruin en ruiken naar marsepein;
+      gehakt met suiker worden zij een grof, plakkend gruis.
+    done_when: De amandelen zijn grof gehakt en plakken licht aan elkaar.
+  - do: >-
+      Verwarm de oven voor op 190 °C en bestrijk de vorm met gesmolten boter.
+    uses: [boter]
+    time: 15 minuten
+    heat: oven 190 °C
+    sense: De boter glanst in de vorm en loopt naar de rand.
+    done_when: De oven staat op 190 °C en de vorm is ingevet.
+  - do: >-
+      Leg vijf vellen warqa overlappend in de vorm, met de randen ruim over de
+      rand hangend, en bestrijk elk vel met boter.
+    uses: [warqa-vellen]
+    time: 10 minuten
+    sense: >-
+      De vellen liggen als een bloem over de rand; de boter maakt ze
+      doorschijnend en soepel.
+    done_when: De bodem en de wand zijn dubbel bedekt met overhangende randen.
+  - do: >-
+      Verdeel eerst het duivenvlees, dan de eimassa en dan twee derde van de
+      amandelen over de bodem.
+    time: 8 minuten
+    sense: >-
+      De drie lagen zijn duidelijk van elkaar te onderscheiden: grijs, geel en
+      goudbruin.
+    done_when: De drie lagen liggen vlak en gelijkmatig in de vorm.
+    mistake: >-
+      Door elkaar scheppen maakt er een vulling van; de lagen zijn het hele
+      kenmerk van pastilla.
+  - do: >-
+      Leg drie vellen over de vulling, sla de overhangende randen eroverheen en
+      sluit het geheel met losgeklopt ei.
+    uses: [eieren]
+    time: 10 minuten
+    sense: >-
+      Het pakket is rond en gesloten; het ei laat de randen onmiddellijk aan
+      elkaar plakken.
+    done_when: De pastilla is rondom gesloten zonder open naden.
+  - do: >-
+      Bestrijk de bovenkant met de rest van de boter en bak de pastilla in de
+      oven.
+    time: 30-35 minuten
+    heat: oven 190 °C
+    sense: >-
+      De korst bolt op, wordt goudbruin en bladert aan de rand; de onderkant
+      klinkt hol als u erop tikt.
+    done_when: De korst is rondom goudbruin en droog.
+  - do: >-
+      Laat de pastilla twintig minuten in de vorm staan en stort hem dan op een
+      schaal.
+    time: 20 minuten
+    sense: >-
+      De korst wordt steviger en de vulling zet; de pastilla laat van de wand
+      los.
+    done_when: De pastilla laat in één geheel uit de vorm komen.
+  - do: >-
+      Bestrooi hem met poedersuiker, trek met kaneel strepen in een ruitpatroon
+      en strooi de rest van de amandelen eroverheen.
+    uses: [poedersuiker, gemalen kaneel]
+    time: 6 minuten
+    sense: >-
+      De poedersuiker ligt als een witte laag op de korst en de kaneellijnen
+      tekenen scherp af.
+    done_when: Het ruitpatroon staat scherp op de witte korst.
+chefs_secrets:
+  - >-
+    Kook de bouillon in tot stroop voordat het ei erin gaat. Alle vocht dat
+    overblijft komt in de bodem terecht.
+  - >-
+    Laat de ui niet kleuren. Pastilla uit Fez is bleek van basis; bruine ui
+    verandert de hele smaak.
+  - >-
+    Houd een derde van de amandelen achter voor de bovenkant; dat is geen
+    garnering maar de derde laag die buiten de korst hoort.
+  - >-
+    Twintig minuten laten staan voordat u aansnijdt. Direct uit de oven loopt
+    de eilaag uit de korst.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In veel steden met kip in plaats van duif, wat vandaag de gewone versie is
+      geworden; de methode blijft dezelfde.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met filodeeg dubbel gelegd per laag; de korst wordt grover en bladert
+      minder fijn.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met kippenbouten in plaats van duif en de helft van de amandelen; de
+      lagen blijven herkenbaar.
+serving: >-
+  Heet, in punten, als eerste gerecht van een feestelijke tafel. Met de hand
+  gegeten uit het midden van de schaal, met niets ernaast.
+storage:
+  fridge: >-
+    Twee dagen bij 4 °C; de korst wordt zacht en komt bij opwarmen gedeeltelijk
+    terug.
+  freezer: >-
+    Een maand bij -18 °C, ongebakken samengesteld; bak hem bevroren in een oven
+    van 180 °C in zestig minuten.
+  reheat: >-
+    Afgedekt in een oven van 170 °C tot 75 °C in de kern en de laatste tien
+    minuten open voor de korst.
+  safety: >-
+    Gevogelte moet 75 °C in de kern bereiken; koel de vulling binnen twee uur
+    tot onder 4 °C als u de pastilla later samenstelt.
+allergens: [gluten, ei, noten, melk]
+cross_refs: [R097, R155, R024]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Duif is in Nederland en België alleen op bestelling te krijgen en de prijs
+      is hoog; de uitgever moet bepalen of dit recept met duif als hoofdvariant
+      blijft staan of met kip, met duif als variant.
+    - >-
+      De hoeveelheid warqa hangt af van de grootte van de vellen, die per
+      leverancier verschilt. Tien vellen is een schatting voor vellen van
+      ongeveer 25 cm en moet in een testkeuken worden vastgesteld.
+sources: [model-knowledge]
+images:
+  hero: {id: R147-hero, status: outstanding}
+  steps:
+    - {id: R147-step-eilaag, status: outstanding, caption: De eimassa die in grove vlokken bindt in de ingekookte bouillon}
+    - {id: R147-step-lagen, status: outstanding, caption: De drie lagen zichtbaar boven elkaar in de met warqa beklede vorm}
+    - {id: R147-step-sluiten, status: outstanding, caption: De overhangende randen die over de vulling worden geslagen}
+    - {id: R147-step-suiker, status: outstanding, caption: Het ruitpatroon van kaneel op de poedersuiker}

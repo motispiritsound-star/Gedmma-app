@@ -1,0 +1,234 @@
+id: R158
+slug: chorba-bel-frik
+chapter: ramadan
+title_nl: Chorba bel frik — soep met groene tarwe
+name_darija: chorba bel frik
+name_ar: شربة بالفريك
+region: oosten / Oujda
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 80, rest: 0}
+intro: >-
+  Frik is jonge tarwe die groen wordt geoogst en boven vuur geroosterd, en die
+  behandeling geeft deze soep een rokerige ondertoon die geen enkele andere
+  graansoort oplevert. In het oosten van Marokko, dicht bij de Algerijnse
+  grens, staat zij in de ramadan even vaak op tafel als harira elders. De
+  korrels blijven na een uur koken nog heel en geven de soep een beet die
+  harira niet heeft.
+equipment:
+  - item: grote soeppan
+  - item: zeef
+  - item: pollepel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "180"
+        unit: g
+        item: frik (groene tarwe)
+        substitute: gepelde gerst; die mist de rokerige smaak en kookt tien minuten langer
+      - qty: "400"
+        unit: g
+        item: lamsvlees in blokjes
+        note: met bot
+      - qty: "150"
+        unit: g
+        item: gedroogde kikkererwten
+        note: een nacht geweekt
+      - qty: "4"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "3"
+        unit: stuk
+        item: bleekselderij
+        note: met blad, fijngesneden
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: el
+        item: smen
+        substitute: 1 el boter; de soep wordt dan milder
+      - qty: "2"
+        unit: l
+        item: water
+  - group: kruidenmengsel
+    items:
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "3"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "5"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: citroensap
+      - qty: "1"
+        unit: tl
+        item: harissa
+        optional: true
+steps:
+  - do: >-
+      Spoel de frik in een zeef tot het water helder wegloopt en haal
+      kafresten eruit.
+    uses: [frik (groene tarwe)]
+    time: 8 minuten
+    sense: >-
+      Het eerste spoelwater is groengrijs en troebel; de korrels ruiken
+      duidelijk rokerig.
+    done_when: Het spoelwater is helder en er drijft geen kaf meer boven.
+    mistake: >-
+      Ongespoelde frik maakt de soep grauw en zanderig; spoel in drie keer
+      schoon water.
+  - do: >-
+      Verhit de olijfolie en de smen en laat de ui met de bleekselderij zacht
+      worden.
+    uses: [olijfolie, smen, uien, bleekselderij]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de selderij verliest zijn knapperigheid.
+    done_when: De ui is doorschijnend en de selderij is slap.
+  - do: >-
+      Strooi het kruidenmengsel erover, leg het vlees erin en schep het door
+      het kruidenvet.
+    uses: [gemalen komijn, zoete paprikapoeder, gemalen gember, gemalen kaneel, zwarte peper, zout, lamsvlees in blokjes]
+    time: 8 minuten
+    heat: middelhoog vuur
+    sense: >-
+      Het vlees kleurt roodbruin en de komijn en de paprika gaan sterk ruiken.
+    done_when: Het vlees is overal met het kruidenvet bedekt.
+  - do: >-
+      Roer de geraspte tomaat en de tomatenpuree erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De saus wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij, doe de kikkererwten erin en breng alles aan de
+      kook; schep het schuim eraf.
+    uses: [water, gedroogde kikkererwten]
+    time: 10 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim boven en het vocht wordt roodbruin.
+    done_when: De pan kookt en het schuim is weg.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat vlees en kikkererwten samen
+      koken.
+    time: 45-50 minuten
+    heat: laag vuur
+    sense: >-
+      De kikkererwten worden zacht en het vlees laat van het bot los; de soep
+      wordt troebel.
+    done_when: >-
+      De kikkererwten zijn zacht en het vlees is 63 °C of hoger en zacht.
+  - do: >-
+      Doe de gespoelde frik erbij en laat die meekoken.
+    time: 30-35 minuten
+    heat: laag vuur
+    sense: >-
+      De korrels zwellen op tot het dubbele en blijven heel; de soep wordt
+      dikker maar niet romig.
+    done_when: Een korrel frik is zacht en heeft nog een lichte beet.
+    mistake: >-
+      Doorkoken maakt van frik pap en dan verdwijnt juist de beet waarvoor u
+      hem gebruikt.
+  - do: >-
+      Roer de koriander en de peterselie erdoor en laat die kort meetrekken.
+    uses: [verse koriander, verse peterselie]
+    time: 6 minuten
+    heat: laag vuur
+    sense: De soep ruikt sterk naar koriander en wordt donkerder van kleur.
+    done_when: De kruiden zijn in de soep opgenomen.
+  - do: >-
+      Roer het citroensap erdoor en dien op, eventueel met een punt harissa in
+      elke kom.
+    uses: [citroensap, harissa]
+    time: 3 minuten
+    sense: Het zuur maakt de rokerige frik duidelijk merkbaar.
+    done_when: De soep staat heet in de kommen.
+chefs_secrets:
+  - >-
+    Spoel de frik drie keer. Het roosteren laat kaf en as achter, en die maken
+    de soep grauw.
+  - >-
+    Frik gaat er pas in nadat het vlees zacht is; samen koken geeft pap in
+    plaats van korrels.
+  - >-
+    Een beet in de korrel is het kenmerk van deze soep; laat haar niet
+    doorkoken tot zij op harira lijkt.
+  - >-
+    Wie frik niet kan vinden, kan gepelde gerst gebruiken, maar dan ontbreekt
+    de rokerige smaak en moet u dat ook zeggen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Oujda vaak met meer tomaat en een flinke punt harissa in de soep zelf
+      in plaats van ernaast.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met kip in plaats van lamsvlees; die heeft maar dertig minuten nodig in
+      de eerste fase.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder vlees, met extra kikkererwten en een scheut olijfolie op het
+      bord; de rokerige frik draagt dan de soep.
+serving: >-
+  Bij het verbreken van de vasten, met dadels ervoor en brood ernaast. In het
+  oosten vaak met harissa en citroen op tafel.
+storage:
+  fridge: Drie dagen bij 4 °C; de frik neemt in die tijd nog vocht op.
+  freezer: Twee maanden bij -18 °C.
+  reheat: >-
+    Op laag vuur met een kop water tot 75 °C in de kern, met regelmatig roeren.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: [gluten, melk, selderij]
+cross_refs: [R028, R157, R031]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Chorba bel frik is in Algerije een vast ramadangerecht en komt in het
+      oosten van Marokko voor; hoe wijdverbreid zij daar is en of de Marokkaanse
+      versie van de Algerijnse verschilt, hebben wij niet kunnen vaststellen.
+      Laat een kok uit Oujda dit nagaan.
+sources: [model-knowledge]
+images:
+  hero: {id: R158-hero, status: outstanding}
+  steps: []

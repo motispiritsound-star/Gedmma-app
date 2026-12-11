@@ -1,0 +1,41 @@
+# Phrases that must never appear in this book. Checked on every build.
+# Two kinds: generated-text filler, and claims we are not entitled to make.
+#
+# --- filler: could open any recipe, therefore says nothing
+dit heerlijke gerecht
+een echte klassieker
+niet alleen ... maar ook
+in marokko is eten meer dan
+een feest voor de zintuigen
+de perfecte combinatie
+een explosie van smaak
+duik in de wereld van
+laat u meenemen
+het geheim zit hem in
+of u nu ... of
+een must voor
+smelt in de mond
+boordevol smaak
+rijke smaken van marokko
+eeuwenoude tradities
+de ziel van marokko
+authentieke smaakbeleving
+culinaire reis
+een waar genot
+heerlijk en gezond
+makkelijk te maken en toch
+# --- claims we may not make (see docs/HONESTY_POLICY.md)
+mijn grootmoeder
+mijn oma
+leerde ik van
+zoals wolfert
+volgens wolfert
+volgens paula wolfert
+getest in onze keuken
+in onze testkeuken
+wetenschappelijk bewezen
+laboratorium
+bekroond
+bestseller
+beroemde chef-kok
+door experts goedgekeurd

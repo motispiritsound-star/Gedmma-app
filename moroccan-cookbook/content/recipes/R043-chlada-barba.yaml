@@ -1,0 +1,157 @@
+id: R043
+slug: chlada-barba
+chapter: salades
+title_nl: Chlada barba — bietensalade
+name_darija: chlada barba
+name_ar: شلادة البربا
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 15, cook: 50, rest: 30, rest_label: marineren}
+intro: >-
+  Biet is zoet en aards en vraagt om zuur en zout als tegenwicht. In de
+  Marokkaanse versie van deze salade gebeurt dat met citroensap, komijn en veel
+  peterselie, en soms met een snuf kaneel die de zoetheid nog verder naar voren
+  haalt. De bieten worden met schil gekookt zodat ze hun kleur en sap houden, en
+  pas daarna gepeld en gesneden. Het is een goedkope salade die rijk en
+  feestelijk op tafel staat.
+equipment:
+  - item: pan met deksel
+  - item: snijplank
+    safety: Bietensap kleurt hout en handen; gebruik een plastic plank.
+  - item: kom
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: bieten
+        note: ongeveer vier middelgrote
+      - qty: "1"
+        unit: l
+        item: water
+      - qty: "1"
+        unit: tl
+        item: zout
+        note: voor het kookwater
+  - group: marinade
+    items:
+      - qty: "3"
+        unit: el
+        item: citroensap
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+      - qty: "0,25"
+        unit: tl
+        item: kaneel
+      - qty: "2"
+        unit: teen
+        item: knoflook
+      - qty: "0,5"
+        unit: tl
+        item: zout
+      - qty: "0,25"
+        unit: tl
+        item: zwarte peper
+  - group: garnering
+    items:
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Was de bieten en snijd alleen het loof eraf; laat het velletje en de punt
+      heel.
+    uses: [bieten]
+    time: 5 minuten
+    sense: De schil is ruw en de bieten voelen hard aan.
+    done_when: De bieten zijn schoon en nog volledig ongeschonden.
+    mistake: >-
+      Bieten die u vooraf snijdt of schilt bloeden leeg in het kookwater; u
+      houdt bleke bieten en roze water over.
+  - do: >-
+      Kook de bieten in het gezouten water onder een deksel tot ze zacht zijn.
+    uses: [water, zout]
+    time: 40-50 minuten
+    heat: middellaag vuur
+    sense: Het water wordt diep roodbruin en de keuken ruikt zoet en aards.
+    done_when: Een satéprikker gaat zonder weerstand tot in het hart.
+  - do: >-
+      Giet de bieten af, laat ze iets afkoelen en wrijf de schil er met de duim
+      af onder stromend koud water.
+    time: 8 minuten
+    sense: De schil laat in stroken los en het vruchtvlees eronder is glanzend rood.
+    done_when: Alle bieten zijn geschild.
+  - do: >-
+      Snijd de bieten in blokjes van anderhalve centimeter of in dunne schijven.
+    time: 6 minuten
+    sense: Het vruchtvlees is vast en kleurt de plank direct.
+    done_when: De blokjes zijn gelijk van formaat.
+  - do: >-
+      Plet de knoflook met het zout en klop hem met het citroensap, de olijfolie,
+      de komijn, de kaneel en de zwarte peper tot een dressing.
+    uses: [knoflook, zout, citroensap, olijfolie, gemalen komijn, kaneel, zwarte peper]
+    time: 4 minuten
+    sense: De dressing is troebel en ruikt naar citroen met komijn en een zweem kaneel.
+    done_when: De dressing is gebonden.
+  - do: >-
+      Schep de dressing door de nog lauwe bieten en laat de salade marineren.
+    time: 30 minuten
+    heat: koelkast, 4 °C
+    sense: De bieten worden donkerder en er zakt rode dressing naar de bodem.
+    done_when: De bieten zijn koud en doortrokken.
+  - do: >-
+      Schep de peterselie erdoor, controleer het zout en maak de salade af met
+      olijfolie.
+    uses: [verse peterselie, olijfolie]
+    time: 3 minuten
+    sense: Het groen van de peterselie staat fel tegen het diepe rood.
+    done_when: De salade is op smaak en staat op een schaal.
+chefs_secrets:
+  - >-
+    Kook de bieten met schil en al. Dat houdt kleur, sap en zoetheid in de biet
+    in plaats van in het water.
+  - >-
+    Het snufje kaneel lijkt vreemd maar werkt: biet en kaneel versterken elkaars
+    zoetheid, en de citroen houdt het in balans.
+  - >-
+    Meng de peterselie er pas kort voor het opdienen door. In de dressing
+    verkleurt hij binnen een uur naar bruingroen.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige huizen gaat er sinaasappelsap in plaats van citroensap in de
+      dressing, wat de salade zoeter maakt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In de oven, in folie gewikkeld op 200 °C, worden de bieten in een uur gaar
+      en krijgen ze een vollere, geconcentreerde smaak.
+serving: >-
+  Koud als onderdeel van een mezze of als bijgerecht bij gegrild vlees. Op een
+  platte schaal met de peterselie er bovenop.
+storage:
+  fridge: Vier dagen in een gesloten bak bij 4 °C.
+  freezer: Niet geschikt; bieten worden slap na ontdooien.
+  reheat: Niet van toepassing.
+allergens: []
+cross_refs: [R042, R044, R046]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R043-hero, status: outstanding}
+  steps: []

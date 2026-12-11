@@ -1,0 +1,174 @@
+id: R048
+slug: foul-mcharmel
+chapter: salades
+title_nl: Foul mcharmel — verse tuinbonen met chermoula
+name_darija: foul mcharmel
+name_ar: فول مشرمل
+region: heel Marokko, voorjaarsgerecht
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 25, rest: 20, rest_label: afkoelen}
+intro: >-
+  In het voorjaar liggen verse tuinbonen op elke markt in Marokko, en dan worden
+  ze gedubbeld, kort gekookt en in chermoula gestoofd. De bonen blijven
+  herkenbaar heel en nemen de knoflook, komijn en citroen op. Het dubbelen, dus
+  het verwijderen van het taaie velletje rond elke boon, is het werk van dit
+  recept. Buiten het seizoen kunt u diepvriesbonen gebruiken; die zijn al
+  gedubbeld en de kwaliteit is verrassend goed.
+equipment:
+  - item: pan met deksel
+  - item: vergiet
+  - item: kom met koud water
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,2"
+        unit: kg
+        item: verse tuinbonen
+        note: in de schil gewogen
+        substitute: 600 g diepvriesbonen, al gedubbeld
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "6"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "150"
+        unit: ml
+        item: water
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "3"
+        unit: el
+        item: citroensap
+  - group: garnering
+    items:
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "1"
+        unit: stuk
+        item: citroenen
+        note: in parten
+steps:
+  - do: >-
+      Haal de bonen uit de schil. Blancheer ze een minuut in kokend water en laat
+      ze in koud water schrikken.
+    uses: [verse tuinbonen]
+    time: 15 minuten
+    heat: hoog vuur, daarna koud
+    sense: Het velletje rond de boon wordt rimpelig en laat los.
+    done_when: Het velletje laat zich met een nagel afknijpen.
+  - do: >-
+      Dubbel de bonen door het velletje eraf te knijpen; de felgroene boon komt
+      eruit.
+    time: 12 minuten
+    sense: De gedubbelde bonen zijn fel lichtgroen en zacht aan de buitenkant.
+    done_when: Alle bonen zijn gedubbeld.
+    mistake: >-
+      Niet dubbelen geeft taaie velletjes die in de chermoula onaangenaam
+      blijven; sla deze stap niet over.
+  - do: >-
+      Verhit de olijfolie in de pan en bak de geplette knoflook kort zonder hem
+      te laten kleuren.
+    uses: [olijfolie, knoflook]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De knoflook ruikt zoet en de olie wordt geurig.
+    done_when: De knoflook is zacht en nergens bruin.
+  - do: >-
+      Voeg de koriander, de peterselie, de komijn, het paprikapoeder en de chili
+      toe en laat de chermoula kort meebakken.
+    uses: [verse koriander, verse peterselie, gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 2 minuten
+    heat: middellaag vuur
+    sense: De pan slaat fel uit en de olie kleurt diep groen en rood.
+    done_when: De kruiden zijn geslonken en de olie is gekleurd.
+  - do: >-
+      Doe de bonen erbij met het zout en het water, zet het deksel erop en laat
+      alles zachtjes stoven.
+    uses: [zout, water]
+    time: 15-18 minuten
+    heat: laag vuur
+    sense: >-
+      De bonen worden donkerder groen, nemen de saus op en het vocht kookt in tot
+      een dikke laag rond de bonen.
+    done_when: >-
+      Een boon is zacht tot in het midden en er staat nog net saus in de pan.
+    mistake: >-
+      Doorkoken maakt van de bonen een puree; ze horen heel te blijven.
+  - do: >-
+      Roer het citroensap erdoor, haal de pan van het vuur en controleer het
+      zout.
+    uses: [citroensap]
+    time: 2 minuten
+    sense: Het zuur tilt de hele pan op en de kleuren worden feller.
+    done_when: Het gerecht is op smaak.
+  - do: >-
+      Laat de bonen tot lauw afkoelen, schep ze op een schaal en maak ze af met
+      olijfolie en citroenparten.
+    uses: [olijfolie, citroenen]
+    time: 20 minuten
+    heat: kamertemperatuur
+    sense: Lauw worden de kruiden duidelijker en de bonen steviger.
+    done_when: De schaal staat lauw op tafel.
+chefs_secrets:
+  - >-
+    Dubbelen is lastig en loont. Doe het met twee mensen voor de televisie en het
+    is in tien minuten gedaan.
+  - >-
+    Diepvriesbonen zijn een eerlijke vervanging en vaak beter dan verse bonen
+    buiten het korte seizoen.
+  - >-
+    Laat net genoeg saus in de pan om met brood op te nemen. Droge foul
+    mcharmel mist de helft van het gerecht.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een handvol artisjokharten erbij wordt het een voorjaarsgerecht dat in
+      het noorden zo gemaakt wordt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+  - kind: budget
+    traditional: false
+    text: >-
+      Met gedroogde gespleten tuinbonen in plaats van verse krijgt u een gerecht
+      dat dichter bij bissara komt, voor een fractie van de prijs.
+serving: >-
+  Lauw met brood als voorgerecht, of als bijgerecht bij gegrilde vis. In het
+  voorjaar vaak als hoofdgerecht met brood en olijven.
+storage:
+  fridge: Drie dagen in een gesloten bak bij 4 °C.
+  freezer: Twee maanden bij -18 °C; de bonen worden iets zachter.
+  reheat: Kort op laag vuur met een scheut water, of lauw eten.
+allergens: []
+cross_refs: [R030, R049, R013]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R048-hero, status: outstanding}
+  steps: []

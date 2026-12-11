@@ -1,0 +1,200 @@
+id: R078
+slug: brochettes-marocaines
+chapter: tajine-vlees
+title_nl: Marokkaanse brochettes — gemarineerde lamsspiesjes
+name_darija: brochettes / qotban
+name_ar: قطبان
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 30, cook: 12, rest: 120, rest_label: marineren in de koelkast}
+intro: >-
+  Op elke Marokkaanse markt staat een grill met qotban: kleine spiesjes van
+  lamsvlees, afgewisseld met blokjes vet, geroosterd boven houtskool en
+  opgediend in een half brood met komijn en zout. De marinade is kort en
+  eenvoudig, met geraspte ui, knoflook en een handvol kruiden. Het geheim zit
+  niet in de specerijen maar in dat vet tussen de blokjes vlees, dat smelt en
+  het magere lamsvlees van binnenuit bedruipt.
+equipment:
+  - item: metalen spiezen
+    alt: houten spiezen die u een half uur in water laat weken
+    safety: >-
+      Metalen spiezen worden gloeiend heet; pak ze alleen met een doek of tang
+      beet.
+  - item: barbecue met houtskool
+    alt: een gietijzeren grillpan op hoog vuur, of de grillstand van de oven
+    safety: >-
+      Druipend vet kan opvlammen. Houd een deksel binnen bereik en blus nooit
+      met water.
+  - item: rasp
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: lamsvlees in blokjes
+        note: uit de schouder
+        substitute: rundvlees in blokjes uit de dikke lende
+      - qty: "150"
+        unit: g
+        item: lamsvet (buikvet)
+        note: in kleine blokjes
+        substitute: laat weg en bestrijk de spiesjes tijdens het grillen met olie
+  - group: marinade
+    items:
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: geraspt en uitgelekt
+      - qty: "3"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "3"
+        unit: el
+        item: olijfolie
+  - group: topping
+    items:
+      - qty: "1"
+        unit: tl
+        item: gemalen komijn
+        note: apart op tafel
+      - qty: "0,5"
+        unit: tl
+        item: zout
+        note: apart op tafel
+steps:
+  - do: >-
+      Snijd het vlees in gelijke blokjes van ongeveer tweeënhalve centimeter en
+      snijd het vet in blokjes van de helft daarvan.
+    uses: [lamsvlees in blokjes, lamsvet (buikvet)]
+    time: 12 minuten
+    sense: De blokjes zijn even groot, zodat ze straks gelijk gaar worden.
+    done_when: Vlees en vet liggen in twee aparte schalen.
+    mistake: >-
+      Ongelijke blokjes geven spiesjes die aan één kant rauw en aan de andere
+      droog zijn.
+  - do: >-
+      Rasp de ui, knijp het sap eruit boven de gootsteen en meng het droge
+      uienvlees met de knoflook, de kruiden, de specerijen, het zout en de olie.
+    uses: [uien, knoflook, verse peterselie, verse koriander, gemalen komijn, zoete paprikapoeder, zwarte peper, zout, olijfolie]
+    time: 8 minuten
+    sense: De marinade is een dikke groene pasta die niet loopt.
+    done_when: De marinade is gemengd en er staat geen vocht meer in de kom.
+    mistake: >-
+      Uiensap in de marinade maakt het vlees waterig en laat het op de grill
+      stoven in plaats van roosteren.
+  - do: >-
+      Schep de marinade door het vlees, dek de kom af en laat hem in de koelkast
+      staan.
+    time: 120 minuten
+    sense: Het vlees is groen uitgeslagen en voelt licht plakkerig aan.
+    done_when: Het vlees heeft minstens twee uur gekoeld gemarineerd.
+  - do: >-
+      Rijg de blokjes aan de spiezen en zet na elke twee of drie stukjes vlees
+      een blokje vet.
+    time: 10 minuten
+    sense: Elke spies heeft vijf of zes stukjes vlees met vet ertussen.
+    done_when: Alle spiezen zijn gelijkmatig gevuld.
+  - do: >-
+      Stook de houtskool tot ze wit beslagen is, zonder vlam, en leg de spiezen
+      op het rooster.
+    time: 25 minuten
+    heat: hete kolen zonder vlam
+    sense: De kolen gloeien oranje onder een grijze aslaag en geven droge hitte.
+    done_when: De kolen zijn wit beslagen en er slaat geen vlam meer op.
+  - do: >-
+      Rooster de spiesjes en draai ze elke twee tot drie minuten een kwartslag.
+    time: 10-12 minuten
+    heat: hete kolen
+    sense: >-
+      Het vet druipt en sist; het vlees krijgt donkerbruine strepen en trekt
+      licht samen.
+    done_when: >-
+      Het vlees veert terug onder uw duim en geeft helder sap, geen rood vocht.
+  - do: >-
+      Meng de komijn met het zout en strooi de helft direct over de hete
+      spiesjes.
+    uses: [gemalen komijn, zout]
+    time: 2 minuten
+    sense: Het komijnzout springt op het hete vet en ruikt onmiddellijk sterk.
+    done_when: De spiesjes zijn bestrooid en de rest staat op tafel.
+  - do: >-
+      Stapel de spiesjes op een warme schaal en dien ze meteen op.
+    time: 2 minuten
+    sense: De spiesjes dampen en het vet glanst nog.
+    done_when: De spiesjes staan heet op tafel.
+chefs_secrets:
+  - >-
+    Het vet is het recept. Wie het weglaat houdt droog lamsvlees over; vraag uw
+    slager om buikvet, hij geeft het meestal zonder kosten mee.
+  - >-
+    Knijp het uiensap eruit. Alleen het uienvlees hoort in de marinade, anders
+    stooft het vlees boven de kolen.
+  - >-
+    Geen vlam, alleen gloeiende kolen. Vlammen verbranden de buitenkant voordat
+    de binnenkant warm is.
+  - >-
+    Niet langer dan vier uur marineren. Het zout in de marinade trekt daarna
+    vocht uit het vlees.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Marrakech worden qotban van lamslever met netvet gemaakt; dat is
+      boulfaf, een eigen gerecht.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met rundvlees uit de dikke lende; iets steviger van structuur, dezelfde
+      marinade en tijd.
+  - kind: apparatuur
+    traditional: false
+    text: >-
+      In een gietijzeren grillpan op hoog vuur, in twee ronden, of onder de
+      grillstand van de oven op de bovenste richel.
+serving: >-
+  In een half khobz met komijn, zout en een scherpe tomatensalade, of op een
+  schaal met gefrituurde aardappelen. Straatvoedsel; iedereen pakt zijn eigen
+  spies.
+storage:
+  fridge: >-
+    Gemarineerd rauw vlees één dag bij 4 °C; geroosterde spiesjes twee dagen.
+  freezer: >-
+    Gemarineerd en rauw drie maanden bij -18 °C; ontdooi in de koelkast en
+    nooit op het aanrecht.
+  reheat: >-
+    Kort in een hete pan of onder de grill tot 75 °C in de kern; in de microgolf
+    worden ze taai.
+  safety: >-
+    Lamsvlees aan de spies hoort door en door gaar te zijn. Gebruik een schone
+    schaal voor de geroosterde spiesjes, niet die waarin het rauwe vlees lag.
+allergens: []
+cross_refs: [R079, R151, R196]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R078-hero, status: outstanding}
+  steps:
+    - {id: R078-step-rijgen, status: outstanding, caption: Vlees en vet die afwisselend aan de spies worden geregen}

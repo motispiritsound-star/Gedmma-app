@@ -1,0 +1,146 @@
+id: R023
+slug: aghroum
+chapter: brood
+title_nl: Aghroum — Amazigh plat brood uit de kleipan
+name_darija: aghroum
+name_ar: أغروم
+region: Rif, Amazigh keuken
+region_confidence: medium
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 25, rest: 60, rest_label: rijzen}
+intro: >-
+  Aghroum is het Amazigh woord voor brood, en in het Rif staat het voor een plat
+  brood dat op een aardewerken plaat boven het vuur gebakken wordt. Het deeg is
+  eenvoudig en bevat vaak een deel gerst of mais, afhankelijk van wat er in huis
+  is. Het bakt in een paar minuten per kant en wordt warm gegeten, met olijfolie
+  of met een stoof. De naam en de precieze bereiding wisselen per streek; wij
+  geven de versie met tarwe en een deel maismeel.
+equipment:
+  - item: aardewerken plaat of zware koekenpan
+    alt: een gietijzeren plaat
+  - item: kom
+  - item: doek
+ingredients:
+  - group: deeg
+    items:
+      - qty: "350"
+        unit: g
+        item: tarwebloem
+      - qty: "150"
+        unit: g
+        item: maismeel
+        substitute: gerstemeel, wat een donkerder en hartiger brood geeft
+      - qty: "7"
+        unit: g
+        item: gedroogde gist
+      - qty: "1,5"
+        unit: tl
+        item: zout
+      - qty: "340"
+        unit: ml
+        item: water
+        note: lauw
+      - qty: "2"
+        unit: el
+        item: olijfolie
+  - group: topping
+    items:
+      - qty: "4"
+        unit: el
+        item: olijfolie
+        note: om erover te schenken
+      - qty: "1"
+        unit: tl
+        item: grof zeezout
+steps:
+  - do: >-
+      Los de gist op in het lauwe water en laat het mengsel schuimen.
+    uses: [gedroogde gist, water]
+    time: 8 minuten
+    heat: kamertemperatuur
+    sense: Er komt schuim op het oppervlak.
+    done_when: Het water schuimt duidelijk.
+  - do: >-
+      Meng de tarwebloem, het maismeel en het zout en giet het gistwater met de
+      olijfolie erbij.
+    uses: [tarwebloem, maismeel, zout, olijfolie]
+    time: 5 minuten
+    sense: Het deeg voelt zanderig door het maismeel en is minder elastisch dan tarwedeeg.
+    done_when: Al het meel is vochtig en het deeg komt samen.
+    mistake: >-
+      Maismeel bindt geen gluten. Meer dan een derde maismeel geeft een brood dat
+      uiteenvalt.
+  - do: Kneed het deeg tot het samenhangend en soepel is.
+    time: 10 minuten
+    sense: Het deeg wordt gladder maar blijft iets korrelig.
+    done_when: Het deeg laat de kom schoon achter en scheurt niet bij vouwen.
+  - do: Dek de kom af en laat het deeg rijzen.
+    time: 60 minuten
+    heat: 25-30 °C
+    sense: Het deeg loopt op maar verdubbelt niet helemaal.
+    done_when: Het deeg is ongeveer de helft gegroeid.
+  - do: >-
+      Verdeel het deeg in vier stukken en druk ze plat tot schijven van een
+      centimeter dik en ongeveer achttien centimeter breed.
+    time: 6 minuten
+    sense: Het deeg laat zich makkelijk uitdrukken zonder terug te veren.
+    done_when: De vier schijven zijn even dik.
+  - do: >-
+      Verhit de droge plaat en bak de eerste kant van elke schijf.
+    time: 5-6 minuten
+    heat: middellaag vuur
+    sense: >-
+      De onderkant krijgt bruine vlekken en het brood komt in het midden licht
+      op.
+    done_when: De onderkant heeft gelijkmatig verdeelde bruine vlekken.
+  - do: Keer de schijven en bak de tweede kant onder een deksel.
+    time: 5-6 minuten
+    heat: middellaag vuur
+    sense: Het brood wordt droog aan het oppervlak en voelt licht aan.
+    done_when: Beide kanten zijn gevlekt en het brood klinkt hol bij kloppen.
+    mistake: >-
+      Te hoog vuur verbrandt het maismeel aan de buitenkant; dat geeft een
+      bittere korst.
+  - do: >-
+      Schenk olijfolie over de warme broden, strooi grof zeezout erover en dien
+      ze op.
+    uses: [olijfolie, grof zeezout]
+    time: 2 minuten
+    sense: De olie trekt in de warme kruim en het zout blijft als korrels liggen.
+    done_when: De broden glanzen en staan warm op tafel.
+chefs_secrets:
+  - >-
+    Maismeel maakt het brood zoeter en zandiger. Houd de verhouding op maximaal
+    een derde, anders blijft het deeg niet bij elkaar.
+  - >-
+    Een aardewerken plaat geeft een zachtere hitte dan gietijzer en dus een
+    gelijkmatiger gebakken brood. Doe het vuur laag als u gietijzer gebruikt.
+  - >-
+    Eet aghroum dezelfde dag. Door het maismeel droogt het sneller uit dan brood
+    van alleen tarwe.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gerstemeel in plaats van maismeel krijgt u de versie die hoger in de
+      bergen gebruikelijker is.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Een handvol gehakte verse kruiden door het deeg maakt een kruidenbrood dat
+      goed bij soep past.
+serving: >-
+  Warm met olijfolie en zout, bij een stoof van bonen of linzen, of bij verse
+  kaas. In het Rif ook met gebakken sardines.
+storage:
+  fridge: Niet aanraden; het brood wordt stug.
+  freezer: Twee maanden bij -18 °C.
+  reheat: Kort in een droge pan tot het weer soepel is.
+allergens: [gluten]
+cross_refs: [R022, R014, R036]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R023-hero, status: outstanding}
+  steps: []

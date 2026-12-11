@@ -1,0 +1,220 @@
+id: R087
+slug: vleestajine-met-aardappel-en-olijven
+chapter: tajine-vlees
+title_nl: Vleestajine met aardappel en olijven
+name_darija: tajine lham bel batata wa zitoun
+name_ar: طاجين لحم بالبطاطا والزيتون
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 25, cook: 130, rest: 0}
+intro: >-
+  Zout, zuur en zetmeel: deze tajine bestaat uit niet meer dan dat, en juist
+  daarom staat hij zo vaak op tafel. De olijven en de ingemaakte citroen maken
+  de saus zilt en scherp, de aardappel vangt die saus op en maakt het geheel
+  een maaltijd. De saus is mchermel, rood van paprika en tomaat. Belangrijk is
+  dat de olijven laat in het proces erbij gaan: wie ze van het begin af mee
+  laat koken krijgt een bittere pan.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel
+  - item: zeef
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "700"
+        unit: g
+        item: rundvlees in blokjes
+        substitute: lamsschouder, die een half uur korter nodig heeft
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: stuk
+        item: tomaten
+        note: geraspt
+      - qty: "1"
+        unit: el
+        item: tomatenpuree
+      - qty: "600"
+        unit: ml
+        item: water
+      - qty: "700"
+        unit: g
+        item: aardappelen
+        note: in dikke lange parten
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "1,5"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,5"
+        unit: tl
+        item: kurkuma
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "150"
+        unit: g
+        item: groene olijven
+        note: ontpit
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in reepjes
+      - qty: "4"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "1"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Wrijf de saffraan fijn en meng haar met de paprika, de komijn, de gember,
+      de kurkuma, de peper en het zout.
+    uses: [saffraandraadjes, zoete paprikapoeder, gemalen komijn, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is roodoranje en ruikt scherp naar paprika en komijn.
+    done_when: De saffraan is verpulverd en alles is gemengd.
+  - do: >-
+      Wrijf de helft van het kruidenmengsel door het vlees en laat het staan.
+    uses: [rundvlees in blokjes]
+    time: 5 minuten
+    sense: De blokjes zijn rood gekleurd en plakken licht.
+    done_when: Alle blokjes zijn bedekt.
+  - do: >-
+      Verhit de olijfolie en laat de ui met de knoflook zacht worden.
+    uses: [olijfolie, uien, knoflook]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig; de knoflook ruikt zoet in plaats van scherp.
+    done_when: De ui is doorschijnend en nog bleek.
+  - do: >-
+      Voer het vuur op en laat het vlees in de pan rondom kleuren.
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vlees sist hoorbaar en krijgt bruine randen.
+    done_when: Alle blokjes zijn rondom bruin.
+  - do: >-
+      Roer de geraspte tomaat, de tomatenpuree en de rest van het kruidenmengsel
+      erdoor en laat alles inkoken.
+    uses: [tomaten, tomatenpuree]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: Het mengsel wordt donkerrood en het vet scheidt zich aan de rand af.
+    done_when: Er staat geen waterig tomatensap meer in de pan.
+  - do: >-
+      Giet het water erbij, dek de pan af en laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 70-80 minuten
+    heat: laag vuur
+    sense: De saus wordt roodbruin en dikker; de pan pruttelt zacht.
+    done_when: Het vlees geeft onder een vork mee zonder uiteen te vallen.
+  - do: >-
+      Leg de aardappelparten in de saus, zorg dat ze half onder staan en laat ze
+      afgedekt gaarkoken.
+    uses: [aardappelen]
+    time: 25-30 minuten
+    heat: laag vuur
+    sense: >-
+      De parten kleuren oranjerood aan de buitenkant en de saus wordt dikker van
+      het zetmeel.
+    done_when: Een mespunt gaat zonder weerstand door een part.
+    mistake: >-
+      Aardappel in kleine blokjes valt uiteen en maakt de saus pappig; houd de
+      parten dik.
+  - do: >-
+      Spoel de olijven af in een zeef, leg ze met de reepjes ingemaakte citroen
+      in de pan en laat alles kort meewarmen.
+    uses: [groene olijven, ingemaakte citroen]
+    time: 10 minuten
+    heat: laag vuur
+    sense: De saus ruikt onmiddellijk zilt en scherp.
+    done_when: De olijven zijn warm en de saus smaakt zout genoeg.
+    mistake: >-
+      Olijven die lang meekoken geven hun bitterheid af aan de hele pan.
+  - do: >-
+      Laat de saus met het deksel eraf inkoken, roer het citroensap en de helft
+      van de kruiden erdoor.
+    uses: [citroensap, verse koriander, verse peterselie]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De saus is dik, rood en glanzend en loopt niet meer uit elkaar.
+    done_when: Er staat geen dunne saus meer op de bodem.
+  - do: >-
+      Schik het vlees met de aardappelen in de schaal en strooi de rest van de
+      kruiden erover.
+    time: 4 minuten
+    sense: De olijven liggen groen tussen de rode saus en de aardappelen.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Spoel de olijven altijd af en voeg ze pas op het laatst toe. Dat is het
+    verschil tussen zilt en bitter.
+  - >-
+    Gebruik vastkokende aardappels. Kruimige soorten vallen in de saus uiteen
+    en maken haar dik en meelachtig.
+  - >-
+    Zout met beleid. De olijven en de ingemaakte citroen brengen zoveel zout mee
+    dat anderhalve theelepel in het kruidenmengsel genoeg is.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rode of paarse olijven in plaats van groene; dat geeft een rondere,
+      minder scherpe saus.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met lamsschouder in plaats van rundvlees; dezelfde methode, een half uur
+      minder stoven.
+  - kind: vegetarisch
+    traditional: false
+    text: >-
+      Zonder vlees met kikkererwten en een extra aardappel; de stooftijd zakt
+      naar veertig minuten.
+serving: >-
+  Uit de tajine op tafel met khobz, als volledige maaltijd. Een salade van rauwe
+  wortel of komkommer houdt het zoute in balans. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C; de aardappel neemt saus op en wordt zachter.
+  freezer: >-
+    Niet aan te raden; aardappel wordt na ontdooien korrelig. Vries desgewenst
+    alleen het vlees met saus in.
+  reheat: Afgedekt op laag vuur met een scheut water tot 75 °C in de kern.
+  safety: Koel restanten binnen twee uur en warm ze maar één keer op.
+allergens: []
+cross_refs: [R062, R083, R092]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R087-hero, status: outstanding}
+  steps: []

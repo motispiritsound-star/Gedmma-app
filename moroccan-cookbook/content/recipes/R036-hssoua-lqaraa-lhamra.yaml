@@ -1,0 +1,189 @@
+id: R036
+slug: hssoua-lqaraa-lhamra
+chapter: soepen
+title_nl: Hssoua l'qar3a l'hamra — pompoensoep met ras el hanout
+name_darija: hssoua qar3a hamra
+name_ar: null
+region: heel Marokko
+region_confidence: low
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 35, rest: 0}
+intro: >-
+  Pompoen is in Marokko vooral bekend als groente in de couscous, maar er wordt
+  ook soep van gemaakt: gladgekookt met ui, knoflook en ras el hanout, en
+  afgemaakt met olijfolie en geroosterde amandelen. De pompoen brengt zoetheid
+  mee die het specerijenmengsel goed verdraagt. Deze soep heeft geen vaste
+  regionale thuishaven en geen eenduidige naam; wij geven een bereiding die in
+  veel keukens zo gemaakt wordt.
+equipment:
+  - item: soeppan
+  - item: staafmixer
+    alt: een pureezeef
+  - item: koekenpan voor de amandelen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "900"
+        unit: g
+        item: pompoen
+        note: geschild, in blokken
+        where: Flespompoen of hokkaido; de laatste hoeft niet geschild te worden.
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "3"
+        unit: teen
+        item: knoflook
+      - qty: "1"
+        unit: stuk
+        item: wortelen
+        note: in schijven
+      - qty: "900"
+        unit: ml
+        item: groentebouillon
+        substitute: water met een extra snuf zout
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: kruidenmengsel
+    items:
+      - qty: "2"
+        unit: tl
+        item: ras el hanout
+      - qty: "0,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "0,25"
+        unit: tl
+        item: kaneel
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+  - group: garnering
+    items:
+      - qty: "50"
+        unit: g
+        item: amandelen
+        note: in schilfers
+      - qty: "2"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "1"
+        unit: snuf
+        item: kaneel
+steps:
+  - do: >-
+      Verhit de olijfolie en bak de ui met de wortel zacht zonder te laten
+      kleuren.
+    uses: [olijfolie, uien, wortelen]
+    time: 8 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de pan ruikt zoet.
+    done_when: De ui is doorschijnend en nergens bruin.
+  - do: >-
+      Voeg de knoflook, de ras el hanout, de gember, de kaneel en de zwarte peper
+      toe en laat ze kort meebakken.
+    uses: [knoflook, ras el hanout, gemalen gember, kaneel, zwarte peper]
+    time: 1 minuut
+    heat: middellaag vuur
+    sense: De olie wordt donker oranjebruin en de specerijen slaan vol uit.
+    done_when: U ruikt het specerijenmengsel duidelijk boven de pan.
+    mistake: >-
+      Ras el hanout verbrandt snel door zijn fijne maling; houd het bij één
+      minuut.
+  - do: >-
+      Voeg de pompoenblokken toe en schep ze door de gekruide olie.
+    uses: [pompoen]
+    time: 3 minuten
+    heat: middellaag vuur
+    sense: De blokken glanzen en kleuren aan de buitenkant iets donkerder.
+    done_when: Alle blokken zijn bedekt met de specerijenolie.
+  - do: >-
+      Giet de bouillon erbij met het zout en laat alles koken tot de pompoen
+      volledig zacht is.
+    uses: [groentebouillon, zout]
+    time: 20 minuten
+    heat: middellaag vuur
+    sense: De blokken verliezen hun scherpe hoeken en de bouillon wordt oranje.
+    done_when: Een blok valt uiteen als u er met een lepel tegen drukt.
+  - do: >-
+      Rooster de amandelschilfers in een droge pan terwijl de soep kookt.
+    uses: [amandelen]
+    time: 4 minuten
+    heat: middellaag vuur
+    sense: De schilfers kleuren lichtgoud en ruiken notig.
+    done_when: De schilfers zijn strogeel; donkerder worden ze bitter.
+  - do: >-
+      Maak de soep met de staafmixer volkomen glad en breng haar op dikte met
+      heet water.
+    time: 3 minuten
+    sense: De soep wordt diep oranje, fluweelachtig en glanzend.
+    done_when: De soep loopt soepel van de lepel zonder stukjes.
+  - do: >-
+      Controleer het zout en laat de soep nog kort doorwarmen.
+    time: 3 minuten
+    heat: laag vuur
+    sense: De soep ruikt vol naar specerijen en zoete pompoen.
+    done_when: De soep is heet en op smaak.
+  - do: >-
+      Schep de soep in schalen, schenk olijfolie erover en strooi amandelen,
+      koriander en een snuf kaneel erop.
+    uses: [olijfolie, verse koriander, kaneel]
+    time: 2 minuten
+    sense: De amandelen blijven op het dikke oppervlak liggen.
+    done_when: De schalen staan heet en gegarneerd op tafel.
+chefs_secrets:
+  - >-
+    Bak de pompoen eerst kort in de gekruide olie. Dat haalt zoetheid naar voren
+    die u met alleen koken niet krijgt.
+  - >-
+    Ras el hanout verschilt per winkel en per familie. Begin met twee theelepels
+    en bouw op; sommige mengsels zijn veel sterker.
+  - >-
+    Een snuf kaneel op het bord lijkt overbodig naast de ras el hanout, maar hij
+    tilt de zoetheid van de pompoen juist op.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Met groentebouillon is de soep volledig plantaardig; de garnering van
+      amandelen en olijfolie blijft hetzelfde.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met een handvol kikkererwten in de soep wordt hij steviger, zoals pompoen
+      ook in de couscous met kikkererwten samengaat.
+serving: >-
+  In diepe schalen met brood, als eerste gang of als lichte avondmaaltijd.
+  Harissa apart voor wie het pittig wil.
+storage:
+  fridge: Vier dagen bij 4 °C.
+  freezer: Drie maanden bij -18 °C in porties.
+  reheat: Met water op laag vuur tot 75 °C.
+allergens: [noten]
+cross_refs: [R108, R034, R196]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      De Darija-naam en de Arabische spelling zijn niet eenduidig vast te
+      stellen; het veld voor Arabisch schrift is leeg gelaten.
+    - >-
+      Deze soep heeft geen vastgestelde regionale oorsprong. De bereiding is
+      samengesteld uit gangbare Marokkaanse techniek en specerijengebruik.
+sources: [model-knowledge]
+images:
+  hero: {id: R036-hero, status: outstanding}
+  steps: []

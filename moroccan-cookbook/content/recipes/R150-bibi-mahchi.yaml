@@ -1,0 +1,281 @@
+id: R150
+slug: bibi-mahchi
+chapter: feest
+title_nl: Bibi mahchi — gevulde kalkoen met amandelen en pruimen
+name_darija: bibi mahchi
+name_ar: بيبي محشي
+region: heel Marokko, Eid en bruiloften
+region_confidence: medium
+difficulty: uitdagend
+servings: 4
+times: {prep: 55, cook: 130, rest: 20, rest_label: laten rusten voor het aansnijden}
+intro: >-
+  Kalkoen is in Marokko feestvlees en wordt bijna altijd gevuld: met couscous,
+  amandelen en gedroogde pruimen, en met veel kaneel. Bij een bruiloft gaat de
+  hele vogel in de oven, maar in een gewone keuken werkt dit beter met
+  uitgebeende kalkoenpoten die in een pan worden gesmoord in plaats van
+  droog geroosterd. Het resultaat ligt dichter bij een tajine dan bij een
+  braadstuk, en dat is bij kalkoen een voordeel, want het vlees droogt snel uit.
+equipment:
+  - item: brede pan met deksel
+    alt: een braadpan die in de oven kan
+  - item: keukentouw
+    safety: >-
+      Bind met katoenen touw, nooit met synthetisch; dat smelt bij hitte.
+  - item: vleesthermometer
+  - item: grill in de oven
+    alt: een hete pan om de rollen rondom in te bruinen
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "1,5"
+        unit: kg
+        item: kalkoen
+        note: poten, uitgebeend
+        where: >-
+          Vraag de poelier om uitbenen met het vel eraan; de poot moet vlak
+          open te leggen zijn.
+      - qty: "3"
+        unit: stuk
+        item: uien
+        note: in halve ringen
+      - qty: "3"
+        unit: el
+        item: olijfolie
+      - qty: "2"
+        unit: el
+        item: smen
+        substitute: 2 el boter; de saus wordt dan minder scherp
+      - qty: "600"
+        unit: ml
+        item: water
+      - qty: "1"
+        unit: el
+        item: honing
+  - group: kruidenmengsel
+    items:
+      - qty: "0,25"
+        unit: tl
+        item: saffraandraadjes
+        note: verkruimeld
+      - qty: "2"
+        unit: tl
+        item: gemalen gember
+      - qty: "1,5"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+  - group: vulling
+    items:
+      - qty: "150"
+        unit: g
+        item: fijne griesmeel (smida)
+        note: gestoomde couscous, afgekoeld
+      - qty: "120"
+        unit: g
+        item: gedroogde pruimen
+        note: ontpit, in stukken
+      - qty: "80"
+        unit: g
+        item: geblancheerde amandelen
+        note: grof gehakt en gebakken
+      - qty: "1"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "2"
+        unit: el
+        item: boter
+      - qty: "1"
+        unit: tl
+        item: gemalen kaneel
+      - qty: "1"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: el
+        item: oranjebloesemwater
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: el
+        item: geblancheerde amandelen
+        note: gebakken
+      - qty: "1"
+        unit: tl
+        item: sesamzaad
+        note: geroosterd
+      - qty: "2"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+steps:
+  - do: >-
+      Bak de gesnipperde ui voor de vulling in de boter zacht en roer de kaneel
+      en het zout erdoor.
+    uses: [uien, boter, gemalen kaneel, zout]
+    time: 10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en de kaneel geeft een zoete, warme geur af.
+    done_when: De ui is doorschijnend en gekruid.
+  - do: >-
+      Meng de gestoomde couscous met de ui, de pruimen, de gebakken amandelen en
+      het oranjebloesemwater en laat de vulling afkoelen.
+    uses: [fijne griesmeel (smida), gedroogde pruimen, geblancheerde amandelen, oranjebloesemwater]
+    time: 15 minuten
+    sense: >-
+      De vulling is los van korrel, licht vochtig en gevlekt donker van de
+      pruimen.
+    done_when: De vulling is lauw en valt los uiteen.
+    mistake: >-
+      Een warme vulling in rauw vlees houdt de kern te lang lauw; laat haar
+      eerst afkoelen.
+  - do: >-
+      Leg de uitgebeende poten open, wrijf ze in met de helft van het
+      kruidenmengsel en verdeel de vulling erover.
+    uses: [kalkoen, saffraandraadjes, gemalen gember, gemalen kaneel, zwarte peper, zout]
+    time: 15 minuten
+    sense: >-
+      Het vlees is geel van de saffraan; de vulling ligt in een laag van een
+      centimeter met een vrije rand.
+    done_when: Beide poten zijn ingewreven en gevuld.
+  - do: >-
+      Rol de poten op met het vel naar buiten en bind ze elke drie centimeter
+      af.
+    time: 12 minuten
+    sense: >-
+      De rollen zijn gelijkmatig dik en het vel sluit de naad; zij houden hun
+      vorm als u ze optilt.
+    done_when: Beide rollen zijn strak gebonden.
+    mistake: >-
+      Te los gebonden laat de vulling er bij het smoren uit lopen.
+  - do: >-
+      Verhit de olijfolie en de smen in de pan en braad de rollen rondom
+      lichtbruin.
+    uses: [olijfolie, smen]
+    time: 10 minuten
+    heat: middelhoog vuur
+    sense: Het vel kleurt goudbruin en trekt samen om de rol.
+    done_when: De rollen zijn rondom lichtbruin.
+  - do: >-
+      Haal de rollen eruit, laat de uienringen in hetzelfde vet zacht worden en
+      strooi de rest van het kruidenmengsel erover.
+    uses: [uien]
+    time: 12 minuten
+    heat: middellaag vuur
+    sense: De ui zakt in en neemt het bruine aanbaksel van de bodem op.
+    done_when: De ui is zacht en de bodem van de pan is schoon.
+  - do: >-
+      Leg de rollen op de ui, giet het water erbij en breng alles aan de kook.
+    uses: [water]
+    time: 6 minuten
+    heat: middelhoog vuur
+    sense: De saus is geeloranje en komt tot halverwege de rollen.
+    done_when: De pan kookt gelijkmatig.
+  - do: >-
+      Draai het vuur laag, dek de pan af en laat de rollen smoren; draai ze
+      halverwege om.
+    time: 70-80 minuten
+    heat: laag vuur
+    sense: >-
+      Het vlees wordt stevig en de saus dikt op; het touw tekent diep in de
+      rollen.
+    done_when: >-
+      Een thermometer in het midden van de vulling leest 75 °C.
+  - do: >-
+      Haal de rollen eruit, roer de honing door de saus en kook die in tot zij
+      stroperig is.
+    uses: [honing]
+    time: 15 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De saus wordt donker, glanzend en stroperig en laat een spoor achter op
+      de bodem.
+    done_when: De saus blijft dik op een lepel liggen.
+  - do: >-
+      Bestrijk de rollen met de stroperige saus en zet ze vijf minuten onder de
+      grill.
+    time: 8 minuten
+    heat: grill 230 °C
+    sense: >-
+      Het vel wordt donker en glanzend en de saus koekt tot een laklaag aan.
+    done_when: De rollen zijn donker en glanzend aan de buitenkant.
+    mistake: >-
+      Langer onder de grill verbrandt de honing in de saus; vijf minuten is
+      genoeg.
+  - do: >-
+      Laat de rollen twintig minuten rusten, knip het touw door en snijd ze in
+      dikke schijven.
+    time: 20 minuten
+    sense: >-
+      Het sap zakt terug in het vlees; elke schijf toont de spiraal met de
+      donkere pruimen.
+    done_when: De schijven blijven heel en de vulling valt er niet uit.
+  - do: >-
+      Schik de schijven met de saus en strooi de amandelen, het sesamzaad en de
+      peterselie erover.
+    uses: [geblancheerde amandelen, sesamzaad, verse peterselie]
+    time: 5 minuten
+    sense: De saus glanst donker onder de bleke amandelen.
+    done_when: De schaal staat op tafel met de saus erover.
+chefs_secrets:
+  - >-
+    Smoren in plaats van roosteren. Kalkoen heeft weinig vet en droogt in een
+    droge oven uit voordat de vulling warm is.
+  - >-
+    Meet de temperatuur in de vulling, niet in het vlees; de vulling is de
+    koudste plek en moet 75 °C bereiken.
+  - >-
+    De honing gaat pas in de saus nadat het vlees eruit is; eerder toegevoegd
+    brandt hij in tachtig minuten aan.
+  - >-
+    Rol met het vel naar buiten. Dat vel is wat de rol onder de grill zijn
+    glans geeft.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      De hele vogel gevuld en in de oven, zoals bij bruiloften; reken op vier
+      uur op 160 °C voor een kalkoen van vijf kilo en acht tot tien personen.
+  - kind: vervanging
+    traditional: true
+    text: >-
+      Met een hele kip in plaats van kalkoenpoten; de smoortijd wordt dan
+      vijftig minuten.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met rozijnen in plaats van pruimen en een extra theelepel kaneel, dichter
+      bij de zoete vulling uit het zuiden.
+serving: >-
+  In dikke schijven met de stroperige saus eroverheen, met khobz of met de
+  resterende couscous ernaast. Als hoofdgerecht van een feesttafel.
+storage:
+  fridge: Drie dagen bij 4 °C, in schijven met de saus.
+  freezer: Twee maanden bij -18 °C; de vulling wordt na ontdooien zachter.
+  reheat: Afgedekt met saus in een oven van 160 °C tot 75 °C in de kern.
+  safety: >-
+    Gevuld gevogelte moet 75 °C bereiken in de vulling; koel restanten binnen
+    twee uur tot onder 4 °C en warm ze maar één keer op.
+allergens: [gluten, noten, melk, sesam, sulfiet]
+cross_refs: [R149, R151, R061]
+verification:
+  research_verified: true
+  editorially_reviewed: false
+  kitchen_tested: false
+  requires_human_verification: true
+  open_questions:
+    - >-
+      Het feestgerecht is een hele gevulde kalkoen in de oven. Dit recept is
+      een bewerking voor vier personen in een pan; wij presenteren het dus niet
+      als de bruiloftsversie zelf. Laat een Marokkaanse kok nagaan of de
+      smoormethode hier gangbaar is of alleen onze keuze.
+sources: [model-knowledge]
+images:
+  hero: {id: R150-hero, status: outstanding}
+  steps: []

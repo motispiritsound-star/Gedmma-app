@@ -1,0 +1,58 @@
+# Every piece of furniture the book prints. A new language edition starts by
+# copying this file. A missing key falls back to Dutch and is reported.
+lang: nl
+dir: ltr
+difficulty: Niveau
+prep: Voorbereiden
+cook: Bereiden
+rest: Rusten
+total: Totaal
+servings: Personen
+persons: pers.
+ingredients: Ingrediënten
+equipment: Benodigdheden
+method: Bereiding
+secrets: Geheimen van de kok
+serving: Opdienen
+variations: Variaties
+storage: Bewaren
+fridge: Koelkast
+freezer: Vriezer
+reheat: Opwarmen
+safety: Let op
+pitfall: Valkuil
+instead: In plaats daarvan
+or_use: of
+protein: eiwit
+carbs: koolhydraten
+fat: vet
+fibre: vezels
+allergens: Allergenen
+no_allergens: geen van de veertien wettelijk aangewezen allergenen
+image_todo: Beeld nog te maken
+nutrition_disclaimer: >-
+  Geschatte waarden per portie, berekend uit een algemene voedingsmiddelentabel.
+  Geen laboratoriumanalyse. Zie 'Over de voedingswaarden' in het voorwerk.
+allergen_note: >-
+  Controleer bij een allergie altijd het etiket van uw eigen ingrediënten;
+  gedeelde frituurolie en gedeeld keukengerei kunnen sporen overbrengen.
+not_traditional: niet traditioneel
+variation_kind:
+  regionaal: Regionaal
+  budget: Voordeliger
+  vegetarisch: Vegetarisch
+  apparatuur: Ander keukengerei
+  vervanging: Vervanging buiten Marokko
+region_prefix: Streek
+region_all: Wordt in heel Marokko bereid
+region_hedge: Vooral verbonden met
+region_unsure: >-
+  Wordt in heel Marokko bereid; geen eenduidig gedocumenteerde regionale oorsprong
+# The second half of region_unsure on its own: the hedge that
+# follows a named region. Code must never split a sentence on
+# punctuation -- Arabic uses a different semicolon.
+region_unsure_tail: "geen eenduidig gedocumenteerde regionale oorsprong"
+contents: Inhoud
+chapter: Hoofdstuk
+recipes_in_chapter: recepten
+page: Pagina

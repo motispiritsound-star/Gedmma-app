@@ -1,0 +1,218 @@
+id: R072
+slug: vleestajine-met-artisjok-en-erwtjes
+chapter: tajine-vlees
+title_nl: Vleestajine met artisjok en erwtjes
+name_darija: tajine lham bel kharchouf wa jelbana
+name_ar: طاجين اللحم بالخرشوف والجلبانة
+region: Rabat, lente
+region_confidence: medium
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 105, rest: 0}
+intro: >-
+  Dit is een lentetajine. Artisjokken en verse erwtjes staan maar enkele weken
+  op de markt, en in die weken verschijnt dit gerecht op tafel in de steden aan
+  de Atlantische kust. De saus is een m'qualli: geel van saffraan, gember en
+  kurkuma, zonder tomaat of paprika. Dat is bewust, want de artisjok heeft een
+  bittere ondertoon die alleen in een milde, zilte saus tot zijn recht komt.
+  Wie het buiten het seizoen maakt, gebruikt artisjokharten uit de pot.
+equipment:
+  - item: tajine of brede pan met deksel
+    alt: een gietijzeren pan met deksel werkt even goed
+  - item: kom met citroenwater
+    alt: alleen nodig bij verse artisjokken
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "800"
+        unit: g
+        item: kalfsvlees in blokjes
+        substitute: lamsschouder, die iets vetter is en tien minuten langer stooft
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: fijngesnipperd
+      - qty: "4"
+        unit: teen
+        item: knoflook
+        note: geplet
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "30"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+      - qty: "400"
+        unit: ml
+        item: water
+      - qty: "8"
+        unit: stuk
+        item: artisjokharten
+        note: vers of uit de pot
+      - qty: "300"
+        unit: g
+        item: verse erwtjes
+        note: gedopt
+        substitute: diepvrieserwtjes, die vijf minuten korter nodig hebben
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "1,5"
+        unit: tl
+        item: zout
+  - group: garnering
+    items:
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in reepjes
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "2"
+        unit: el
+        item: citroensap
+steps:
+  - do: >-
+      Wrijf de saffraan fijn tussen uw vingers en meng haar met de gember, de
+      kurkuma, de zwarte peper en het zout.
+    uses: [saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 3 minuten
+    sense: Het poeder is diep geeloranje en ruikt warm en aards.
+    done_when: De saffraan is verpulverd en gelijkmatig door het mengsel verdeeld.
+  - do: >-
+      Wrijf tweederde van het kruidenmengsel door het vlees en laat het staan
+      terwijl u de rest klaarmaakt.
+    uses: [kalfsvlees in blokjes]
+    time: 5 minuten
+    sense: De blokjes zijn overal geel gekleurd en plakken licht.
+    done_when: Alle blokjes zijn bedekt met de specerijen.
+  - do: >-
+      Verhit de olijfolie met de smen en laat de ui en de knoflook zacht worden
+      zonder ze te laten kleuren.
+    uses: [olijfolie, smen, uien, knoflook]
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: De ui wordt glazig en zakt in; de pan ruikt zoet, niet geroosterd.
+    done_when: De ui is doorschijnend en nog bleek.
+    mistake: >-
+      Bruine uien maken de saus donker. Een m'qualli moet geel blijven.
+  - do: >-
+      Leg het vlees erbij en laat het op laag vuur net stijf worden, zonder het
+      aan te braden.
+    time: 6 minuten
+    heat: laag vuur
+    sense: Het vlees verkleurt van rood naar bleek geelgrijs en laat vocht.
+    done_when: Geen stukje is nog rauw aan de buitenkant.
+  - do: >-
+      Giet het water erbij met de rest van het kruidenmengsel, dek de pan af en
+      laat het vlees zachtjes stoven.
+    uses: [water]
+    time: 70-80 minuten
+    heat: laag vuur
+    sense: >-
+      De pan pruttelt nauwelijks hoorbaar; de saus wordt helder geel en iets
+      dikker.
+    done_when: Het vlees geeft onder een vork mee zonder uit elkaar te vallen.
+  - do: >-
+      Snijd verse artisjokharten in vieren en houd ze tot gebruik in citroenwater;
+      harten uit de pot laat u alleen uitlekken.
+    uses: [artisjokharten]
+    time: 10 minuten
+    sense: Het snijvlak van een verse artisjok wordt binnen een minuut bruin.
+    done_when: De harten liggen onder water of uitgelekt klaar.
+  - do: >-
+      Leg de artisjokharten in de pan, schep saus over ze heen en laat ze mee
+      stoven.
+    time: 15-18 minuten
+    heat: laag vuur
+    sense: De harten worden mat en lichtgeel en nemen de saffraan op.
+    done_when: Een mespunt gaat zonder weerstand door een hart.
+  - do: >-
+      Voeg de erwtjes toe en laat ze net gaar worden met het deksel eraf, zodat
+      de saus kan inkoken.
+    uses: [verse erwtjes]
+    time: 8-10 minuten
+    heat: middellaag vuur
+    sense: >-
+      De erwtjes worden feller groen en de saus trekt samen tot een dunne,
+      glanzende laag.
+    done_when: De erwtjes zijn zacht maar nog rond en groen.
+    mistake: >-
+      Erwtjes die van het begin af mee stoven worden grauw en papperig.
+  - do: >-
+      Roer de reepjes ingemaakte citroen, het citroensap en de helft van de
+      kruiden erdoor en laat alles twee minuten doorwarmen.
+    uses: [ingemaakte citroen, citroensap, verse peterselie, verse koriander]
+    time: 3 minuten
+    heat: laag vuur
+    sense: De saus ruikt scherp en fris boven de zoete uienbasis uit.
+    done_when: De saus smaakt zilt en licht zuur en kleeft aan een lepel.
+  - do: >-
+      Schik het vlees in het midden, leg de artisjokken en erwtjes eromheen en
+      strooi de rest van de kruiden erover.
+    time: 4 minuten
+    sense: De schaal is geel met groen en de saus staat glanzend op de bodem.
+    done_when: De tajine staat heet en opgemaakt op tafel.
+chefs_secrets:
+  - >-
+    Houd de saus geel. Geen tomaat, geen paprika, geen gebruinde ui; het verschil
+    tussen m'qualli en mchermel zit precies daarin.
+  - >-
+    Verse artisjokharten zijn veel werk maar onvergelijkbaar. Uit de pot werkt
+    wel, maar spoel ze goed af; het zuur uit de pot verstoort de saus.
+  - >-
+    Doe de erwtjes op het laatst en met het deksel eraf. Zo blijven ze groen en
+    kookt de saus tegelijk in.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In Fez wordt dezelfde tajine met kardoen (gedistelde artisjokstelen)
+      gemaakt in plaats van harten.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Buiten het seizoen met diepvrieserwtjes en artisjokharten uit de pot; de
+      smaak blijft goed, de structuur is zachter.
+  - kind: budget
+    traditional: true
+    text: >-
+      Met lamsnek in plaats van kalfsvlees wordt het gerecht goedkoper en
+      voller; reken op een half uur langer stoven.
+serving: >-
+  Uit de tajine op tafel met warm khobz om de saus op te nemen. Een lichte
+  komkommersalade ernaast houdt het geheel fris. Wordt gedeeld uit één schaal.
+storage:
+  fridge: Drie dagen bij 4 °C in een gesloten bak.
+  freezer: >-
+    Twee maanden bij -18 °C, maar de erwtjes en artisjokken worden week; vries
+    liever het vlees met saus in en voeg de groenten na het opwarmen toe.
+  reheat: Afgedekt op laag vuur tot 75 °C in de kern.
+  safety: >-
+    Koel restanten binnen twee uur tot koelkasttemperatuur en warm ze maar één
+    keer op.
+allergens: [melk]
+cross_refs: [R060, R071, R092]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R072-hero, status: outstanding}
+  steps: []

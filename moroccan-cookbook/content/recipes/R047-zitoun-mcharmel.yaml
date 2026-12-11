@@ -1,0 +1,166 @@
+id: R047
+slug: zitoun-mcharmel
+chapter: salades
+title_nl: Zitoun mcharmel — gemarineerde olijven
+name_darija: zitoun mcharmel
+name_ar: زيتون مشرمل
+region: heel Marokko
+region_confidence: high
+difficulty: makkelijk
+servings: 4
+times: {prep: 20, cook: 5, rest: 720, rest_label: marineren}
+intro: >-
+  Op elke Marokkaanse markt staan bakken olijven in tientallen kleuren en
+  maten, en bijna geen enkele wordt zonder marinade gegeten. Chermoula van
+  knoflook, koriander, komijn, paprikapoeder en citroen maakt van gewone olijven
+  een gerecht. Het zout komt uit de olijven zelf, dus er gaat geen zout bij. De
+  marinade heeft twaalf uur nodig om door de schil te trekken; sneller werkt
+  niet.
+equipment:
+  - item: schone glazen pot met deksel
+    safety: Spoel de pot met kokend water om en laat hem drogen.
+  - item: kom
+  - item: vergiet
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "400"
+        unit: g
+        item: groene olijven
+        note: met pit, licht gekneusd
+        where: Marokkaanse winkels verkopen olijven los uit de bak; die zijn beter dan uit pot.
+      - qty: "200"
+        unit: g
+        item: rode olijven
+        note: met pit
+  - group: marinade
+    items:
+      - qty: "6"
+        unit: teen
+        item: knoflook
+      - qty: "6"
+        unit: el
+        item: verse koriander
+        note: fijngehakt
+      - qty: "3"
+        unit: el
+        item: verse peterselie
+        note: fijngehakt
+      - qty: "2"
+        unit: tl
+        item: gemalen komijn
+      - qty: "1,5"
+        unit: tl
+        item: zoete paprikapoeder
+      - qty: "0,5"
+        unit: tl
+        item: gemalen chili
+      - qty: "1"
+        unit: stuk
+        item: ingemaakte citroen
+        note: in dunne reepjes
+      - qty: "4"
+        unit: el
+        item: citroensap
+      - qty: "8"
+        unit: el
+        item: olijfolie
+steps:
+  - do: >-
+      Spoel de olijven onder koud water af en laat ze goed uitlekken.
+    uses: [groene olijven, rode olijven]
+    time: 4 minuten
+    sense: Het water loopt eerst zout en troebel, daarna helder.
+    done_when: Er staat geen water meer onder de olijven.
+  - do: >-
+      Kneus de groene olijven licht met de platte kant van een mes, zodat de
+      marinade naar binnen kan.
+    time: 6 minuten
+    sense: De schil barst op één plek open zonder dat de olijf uiteenvalt.
+    done_when: Elke groene olijf heeft een barst in de schil.
+    mistake: >-
+      Te hard slaan maakt moes. Eén tik per olijf is genoeg.
+  - do: >-
+      Blancheer de olijven dertig seconden in kokend water als ze zeer zout zijn,
+      en laat ze daarna uitlekken.
+    time: 5 minuten
+    heat: hoog vuur
+    sense: De olijven worden iets zachter en het water wordt grijs.
+    done_when: >-
+      Een olijf is nog zout maar niet meer bijtend; sla deze stap over bij milde
+      olijven.
+  - do: >-
+      Plet de knoflook en meng hem met de koriander, de peterselie, de komijn,
+      het paprikapoeder en de chili tot een dikke chermoula.
+    uses: [knoflook, verse koriander, verse peterselie, gemalen komijn, zoete paprikapoeder, gemalen chili]
+    time: 6 minuten
+    sense: De chermoula is dik, diepgroen en ruikt scherp en kruidig.
+    done_when: De pasta houdt samen op de lepel.
+  - do: >-
+      Roer het citroensap en de olijfolie door de chermoula.
+    uses: [citroensap, olijfolie]
+    time: 2 minuten
+    sense: De marinade wordt vloeibaar en glanzend en kleurt dieper groen.
+    done_when: De marinade is schenkbaar maar nog dik.
+  - do: >-
+      Schep de olijven met de reepjes ingemaakte citroen door de marinade en doe
+      alles in de pot.
+    uses: [ingemaakte citroen]
+    time: 4 minuten
+    sense: Alle olijven zijn bedekt en de marinade staat tussen hen in.
+    done_when: De olijven liggen volledig in de marinade in de pot.
+  - do: >-
+      Laat de olijven minstens twaalf uur marineren in de koelkast en schud de
+      pot af en toe.
+    time: 12 uur
+    heat: koelkast, 4 °C
+    sense: De marinade wordt dunner doordat de olijven vocht afgeven en opnemen.
+    done_when: >-
+      Een doorgesneden olijf is tot aan de pit op smaak.
+  - do: >-
+      Haal de olijven een half uur voor het opdienen uit de koelkast en schep ze
+      in een schaaltje.
+    time: 30 minuten
+    heat: kamertemperatuur
+    sense: Op kamertemperatuur komt de olijfolie weer vrij en ruikt de chermoula vol.
+    done_when: De olijven staan op kamertemperatuur op tafel.
+chefs_secrets:
+  - >-
+    Voeg geen zout toe. Olijven brengen al meer zout mee dan welk gerecht nodig
+    heeft; zout erbij maakt ze oneetbaar.
+  - >-
+    Kneus alleen de groene olijven. Rode en zwarte olijven zijn zachter en
+    nemen de marinade ook zonder barst op.
+  - >-
+    De marinade wordt na een dag beter en houdt een week. Maak een dubbele pot;
+    hij gaat sneller dan u denkt.
+variations:
+  - kind: regionaal
+    traditional: true
+    text: >-
+      In sommige streken gaan er dunne reepjes wortel of hete peper mee in de
+      pot, wat de pot kleuriger en pittiger maakt.
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Het gerecht is van zichzelf plantaardig.
+serving: >-
+  Op kamertemperatuur in kleine schaaltjes, aan het begin van de maaltijd met
+  brood, of naast gegrild vlees en vis.
+storage:
+  fridge: >-
+    Tien dagen in een gesloten pot bij 4 °C, met de olijven onder de marinade.
+  freezer: Niet geschikt; de olijven worden slap.
+  reheat: Niet van toepassing.
+  safety: >-
+    Dit is een korte marinade in de koelkast, geen conservering. Het boek
+    behandelt het inmaken van verse olijven niet, omdat daarvoor andere
+    zoutverhoudingen en controles nodig zijn; raadpleeg daarvoor de NVWA of een
+    vergelijkbare instantie.
+allergens: []
+cross_refs: [R041, R196, R044]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R047-hero, status: outstanding}
+  steps: []

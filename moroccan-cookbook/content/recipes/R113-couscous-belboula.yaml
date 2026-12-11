@@ -1,0 +1,239 @@
+id: R113
+slug: couscous-belboula
+chapter: couscous
+title_nl: Couscous belboula — gerstecouscous
+name_darija: couscous belboula
+name_ar: كسكس بلبولة
+region: de Hoge Atlas, Amazigh keuken
+region_confidence: high
+difficulty: gemiddeld
+servings: 4
+times: {prep: 30, cook: 105, rest: 0}
+intro: >-
+  In de bergdorpen van de Hoge Atlas groeit gerst waar tarwe het niet haalt, en
+  belboula is de couscous die daarvan gemaakt wordt: grijsbruin, korreliger en
+  met een nootachtige, licht bittere smaak die niets met tarwecouscous te maken
+  heeft. Zij heeft meer stoom nodig en meer vocht, en hoort bij een eenvoudige
+  bouillon van groenten met weinig vlees. Een glas lben ernaast is er geen
+  bijzaak maar het gebruik.
+equipment:
+  - item: couscoussier
+    alt: >-
+      een ruime pan met een strak passende stoommand; dicht de naad af met een
+      vochtige doek
+    safety: >-
+      Stoom langs de naad verbrandt uw handen. Dicht de naad af en til de zeef
+      met een doek op.
+  - item: grote platte schaal
+  - item: houten lepel met lange steel
+ingredients:
+  - group: hoofdbestanddelen
+    items:
+      - qty: "500"
+        unit: g
+        item: gerstecouscous (belboula)
+        substitute: >-
+          middelgrove tarwecouscous; die heeft een derde minder vocht en
+          stoomtijd nodig
+      - qty: "400"
+        unit: g
+        item: lamsnek
+        note: in stukken met bot
+        substitute: laat het vlees weg en neem een extra ui en wortel
+      - qty: "2"
+        unit: stuk
+        item: uien
+        note: gesnipperd
+      - qty: "4"
+        unit: el
+        item: olijfolie
+      - qty: "1,8"
+        unit: l
+        item: water
+      - qty: "250"
+        unit: g
+        item: kikkererwten uit pot
+        note: uitgelekt
+      - qty: "60"
+        unit: g
+        item: smen
+        substitute: ongezouten boter met een snuf extra zout
+  - group: kruidenmengsel
+    items:
+      - qty: "1"
+        unit: snuf
+        item: saffraandraadjes
+      - qty: "1,5"
+        unit: tl
+        item: gemalen gember
+      - qty: "1"
+        unit: tl
+        item: kurkuma
+      - qty: "0,5"
+        unit: tl
+        item: zwarte peper
+      - qty: "2,5"
+        unit: tl
+        item: zout
+      - qty: "1"
+        unit: bos
+        item: verse koriander
+        note: samengebonden
+  - group: garnering
+    items:
+      - qty: "3"
+        unit: stuk
+        item: wortelen
+        note: in lange stukken
+      - qty: "2"
+        unit: stuk
+        item: witte rapen
+        note: in parten
+      - qty: "300"
+        unit: g
+        item: pompoen
+        note: in grove blokken
+      - qty: "300"
+        unit: g
+        item: witte kool
+        note: in grove parten
+      - qty: "500"
+        unit: ml
+        item: lben
+        note: koud, apart erbij
+steps:
+  - do: >-
+      Doe de belboula in de platte schaal, besprenkel haar met tweehonderd
+      milliliter lauw gezouten water en wrijf de korrels los.
+    uses: [gerstecouscous (belboula)]
+    time: 12 minuten
+    sense: >-
+      De korrels zijn grover en grijzer dan tarwecouscous en nemen het water
+      langzamer op.
+    done_when: Alle korrels zijn vochtig en er zitten geen klontjes meer in.
+    mistake: >-
+      Belboula met de hoeveelheid water van tarwecouscous blijft hard; zij vraagt
+      ongeveer een derde meer.
+  - do: >-
+      Verhit de olijfolie onderin de couscoussier en bak het vlees met de ui aan;
+      voeg de fijngewreven saffraan, de gember, de kurkuma, de peper en het zout
+      toe.
+    uses: [olijfolie, lamsnek, uien, saffraandraadjes, gemalen gember, kurkuma, zwarte peper, zout]
+    time: 14 minuten
+    heat: middelhoog vuur
+    sense: Het vlees kleurt bruin en de pan wordt geel van de specerijen.
+    done_when: Het vlees is rondom gekleurd en de specerijen zijn opgenomen.
+  - do: >-
+      Giet het water erbij, leg de bos koriander erin, breng alles aan de kook en
+      schep het schuim eraf.
+    uses: [water, verse koriander]
+    time: 8 minuten
+    heat: hoog vuur
+    sense: Er komt grijs schuim op dat u verwijdert.
+    done_when: Het schuim is weg en de bouillon kookt gelijkmatig.
+  - do: >-
+      Zet de zeef erop, dicht de naad af en stoom de belboula een eerste keer.
+    time: 25 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De stoom komt langzamer door dan bij tarwecouscous; de korrels bovenop
+      blijven aanvankelijk koel.
+    done_when: De stoom komt overal door de couscous heen.
+  - do: >-
+      Stort de belboula terug in de schaal, besprenkel haar met driehonderd
+      milliliter koud gezouten water en wrijf haar opnieuw los.
+    time: 12 minuten
+    sense: De korrels zijn gezwollen maar voelen nog stevig en korrelig aan.
+    done_when: De couscous valt los uit uw hand.
+  - do: >-
+      Voeg de wortelen en de rapen aan de bouillon toe en stoom de belboula een
+      tweede keer.
+    uses: [wortelen, witte rapen]
+    time: 25 minuten
+    heat: middelhoog vuur
+    sense: De korrels worden donkerder en zachter en ruiken nootachtig.
+    done_when: De korrel is bijna zacht, met nog een lichte beet.
+  - do: >-
+      Voeg de kool, de pompoen en de kikkererwten toe en stoom de belboula een
+      derde keer, losgewreven met honderd milliliter warme bouillon.
+    uses: [witte kool, pompoen, kikkererwten uit pot]
+    time: 25 minuten
+    heat: middelhoog vuur
+    sense: >-
+      De pompoen kleurt dieporanje en de kool wordt doorschijnend; de korrels
+      zijn volledig gezwollen.
+    done_when: >-
+      Een korrel belboula is zacht tot in de kern en de pompoen valt bijna uiteen.
+  - do: >-
+      Stort de belboula in de schaal, verdeel de smen in vlokken erover en werk
+      die er met een lepel door.
+    uses: [smen]
+    time: 6 minuten
+    sense: >-
+      De smen smelt direct in de hete korrels en geeft een licht zure,
+      gefermenteerde geur af.
+    done_when: De smen is volledig opgenomen.
+  - do: >-
+      Schik de belboula als een berg met een kuil, leg het vlees en de groenten
+      erin en schep er bouillon over.
+    time: 8 minuten
+    sense: De grijsbruine berg staat vol met oranje en wit van de groenten.
+    done_when: De schaal is opgemaakt.
+  - do: >-
+      Zet de rest van de bouillon in een kan en de koude lben in bekers op tafel.
+    uses: [lben]
+    time: 3 minuten
+    sense: De lben is koud en licht schuimend.
+    done_when: De schaal staat op tafel met bouillon en lben ernaast.
+chefs_secrets:
+  - >-
+    Belboula vraagt meer water en meer tijd dan tarwecouscous: reken op een
+    derde meer vocht en vijf minuten extra per stoomronde.
+  - >-
+    Smen in plaats van boter. De licht zure smaak past bij de nootachtige
+    bitterheid van gerst; gewone boter maakt het geheel vlakker.
+  - >-
+    Lben erbij is geen bijzaak. In de bergdorpen is dat de vaste combinatie, en
+    het zuur van de lben snijdt door de volle gerst heen.
+  - >-
+    Weinig vlees is hier traditie en geen bezuiniging; de gerst en de groenten
+    zijn de hoofdzaak.
+variations:
+  - kind: vegetarisch
+    traditional: true
+    text: >-
+      Zonder vlees, met een extra ui en wortel in de bouillon; zo wordt belboula
+      in de bergdorpen het vaakst gegeten.
+  - kind: regionaal
+    traditional: true
+    text: >-
+      Met gedroogde tuinbonen in de bouillon in plaats van kikkererwten, zoals
+      in sommige Atlasdorpen.
+  - kind: vervanging
+    traditional: false
+    text: >-
+      Met middelgrove tarwecouscous als u geen belboula kunt vinden; neem dan
+      een derde minder vocht en kortere stoomrondes.
+serving: >-
+  Uit één grote schaal, gedeeld, met de bouillon in een kan en koude lben in
+  bekers. Eenvoudig alledaags eten, geen feestgerecht.
+storage:
+  fridge: >-
+    Gekookte couscous één dag bij 4 °C, apart van vlees en bouillon bewaard.
+  freezer: >-
+    Vlees en bouillon drie maanden bij -18 °C; gestoomde belboula wordt na
+    ontdooien korrelig.
+  reheat: >-
+    Belboula vijftien minuten boven stoom, vlees en bouillon tot 75 °C in de
+    kern.
+  safety: >-
+    Gekookte couscous koelt langzaam af en is daardoor gevoelig voor Bacillus
+    cereus. Spreid hem uit om snel af te koelen, bewaar hem niet langer dan een
+    dag en warm hem maar één keer op.
+allergens: [gluten, melk]
+cross_refs: [R108, R114, R031]
+verification: {research_verified: true, editorially_reviewed: false, kitchen_tested: false, requires_human_verification: false, open_questions: []}
+sources: [model-knowledge]
+images:
+  hero: {id: R113-hero, status: outstanding}
+  steps: []
